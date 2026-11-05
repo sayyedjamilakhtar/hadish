@@ -1,0 +1,306 @@
+{
+  "bookNum": 17,
+  "title": "Prostration During Recital of Quran",
+  "arabicTitle": "كتاب سجود القرآن",
+  "hinglishTitle": "Quran Mein Sajda",
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Prostrations during the recitation of the Qur'an",
+      "arabicTitle": "باب مَا جَاءَ فِي سُجُودِ الْقُرْآنِ وَسُنَّتِهَا",
+      "hadithNums": [
+        1067
+      ]
+    },
+    {
+      "num": 2,
+      "title": "To prostrate during the recitation of Salat Tanzil - As-Sajda (No. 32)",
+      "arabicTitle": "باب سَجْدَةِ تَنْزِيلُ السَّجْدَةُ",
+      "hadithNums": [
+        1068
+      ]
+    },
+    {
+      "num": 3,
+      "title": "To prostrate while reciting Surat Sad (No. 38)",
+      "arabicTitle": "بَابُ سَجْدَةِ {ص}",
+      "hadithNums": [
+        1069
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The prostration in An-Najm (No. 53)",
+      "arabicTitle": "باب سَجْدَةِ النَّجْمِ",
+      "introEnglish": "Ibn 'Abbas رضي الله عنهما narrates this from the Prophet ﷺ. ​​",
+      "hadithNums": [
+        1070
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The prostrattion of Muslims along with Al-Mushrikun; and a Mushrik is Najasun (impure) and does not perform ablution;",
+      "arabicTitle": "باب سُجُودِ الْمُسْلِمِينَ مَعَ الْمُشْرِكِينَ. وَالْمُشْرِكُ نَجَسٌ لَيْسَ لَهُ وُضُوءٌ.",
+      "introEnglish": "Ibn 'Umar رضي الله عنه used to prostrate without ablution.",
+      "hadithNums": [
+        1071
+      ]
+    },
+    {
+      "num": 6,
+      "title": "Whoever recited the verses of prostration and did not prostrate",
+      "arabicTitle": "باب مَنْ قَرَأَ السَّجْدَةَ وَلَمْ يَسْجُدْ",
+      "hadithNums": [
+        1072,
+        1073
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Prostration while reciting Idhat-Sama'un-Shaqqat",
+      "arabicTitle": "باب سَجْدَةِ ‏{‏إِذَا السَّمَاءُ انْشَقَّتْ‏}‏",
+      "hadithNums": [
+        1074
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Whoever prostrated with the prostration of the reciter",
+      "arabicTitle": "باب مَنْ سَجَدَ لِسُجُودِ الْقَارِئِ",
+      "introEnglish": "And Ibn Mas'ud asked Tamim bin Hadhlam, while he was a boy, to recite Surah and said to him, \"Prostrate as you are our Imam.\" ​​",
+      "hadithNums": [
+        1075
+      ]
+    },
+    {
+      "num": 9,
+      "title": "The overcrowding of the people when the Imam recites As-Sajda",
+      "arabicTitle": "باب ازْدِحَامِ النَّاسِ إِذَا قَرَأَ الإِمَامُ السَّجْدَةَ",
+      "hadithNums": [
+        1076
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Whoever thinks that Allah has not made prostration of recitation compulsory",
+      "arabicTitle": "باب مَنْ رَأَى أَنَّ اللَّهَ عَزَّ وَجَلَّ لَمْ يُوجِبِ السُّجُودَ",
+      "introEnglish": "And 'Imran bin Hussain was asked if a man heard As-Sajda but was not sitting to listen to it (would the prostration be compulsory for him?) He said, \"In my opinion, prostration is not compulsory for him even if he were sitting to listen to it.\" And Salman (who once heard Surat As-Sajda but did not prostrate) said, \"I did not come with the intention of listening to it\", and 'Uthman رضي الله عنه said, \"The prostration is compulsory for the person who listens to it.\" And Az-Zuhri said, \"Do not perform the prostration of recitation without ablution, and when you are a non-traveler, face the Qiblah while performing the prostration of recitation and if you are riding perform it in whatever direction you are facing.\" And As-Sa'ib bin Yazid did not perform the prostrations of recitation while a story-teller or a preacher was reciting the Verses of prostration. ​​",
+      "hadithNums": [
+        1077
+      ]
+    },
+    {
+      "num": 11,
+      "title": "Whoever recited the Verse of Sajda during the Salat (prayer) and prostrated",
+      "arabicTitle": "باب مَنْ قَرَأَ السَّجْدَةَ فِي الصَّلاَةِ فَسَجَدَ بِهَا",
+      "hadithNums": [
+        1078
+      ]
+    },
+    {
+      "num": 12,
+      "title": "Whoever does not find a place for prostration (with the Imam) because of overcrowding",
+      "arabicTitle": "باب مَنْ لَمْ يَجِدْ مَوْضِعًا لِلسُّجُودِ مِنَ الزِّحَامِ",
+      "hadithNums": [
+        1079
+      ]
+    }
+  ],
+  "hadiths": [
+    {
+      "id": 1,
+      "globalNum": 1067,
+      "chapterNum": 1,
+      "narrator": "Riwayat hai: `Abdullah bin Mas`ud (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated `Abdullah bin Mas`ud (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا غُنْدَرٌ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، قَالَ سَمِعْتُ الأَسْوَدَ، عَنْ عَبْدِ اللَّهِ ـ رضى الله عنه ـ قَالَ قَرَأَ النَّبِيُّ صلى الله عليه وسلم النَّجْمَ بِمَكَّةَ فَسَجَدَ فِيهَا، وَسَجَدَ مَنْ مَعَهُ، غَيْرَ شَيْخٍ أَخَذَ كَفًّا مِنْ حَصًى أَوْ تُرَابٍ فَرَفَعَهُ إِلَى جَبْهَتِهِ وَقَالَ يَكْفِينِي هَذَا‏.‏ فَرَأَيْتُهُ بَعْدَ ذَلِكَ قُتِلَ كَافِرًا‏.‏",
+      "hinglishText": "<p>Nabi (ﷺ) recited Surat an-Najm (53) at Mecca and prostrated while reciting it and those who were with him did the same except an old man who took a handful of small stones or earth and lifted it to his forehead and said, \"This is sufficient for me.\" Later on, I saw him killed as a non-momin</p>",
+      "englishText": "<p>The Prophet (ﷺ) recited Surat an-Najm (53) at Mecca and prostrated while reciting it and those who were with him did the same except an old man who took a handful of small stones or earth and lifted it to his forehead and said, \"This is sufficient for me.\" Later on, I saw him killed as a non-believer</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1067",
+      "inBookRef": "Book 17, Hadith 1",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 1"
+    },
+    {
+      "id": 2,
+      "globalNum": 1068,
+      "chapterNum": 2,
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا سُفْيَانُ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، عَنْ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقْرَأُ فِي الْجُمُعَةِ فِي صَلاَةِ الْفَجْرِ ‏{‏الم * تَنْزِيلُ‏}‏ السَّجْدَةَ وَ‏{‏هَلْ أَتَى عَلَى الإِنْسَانِ‏}‏",
+      "hinglishText": "<p>On Fridays Nabi (ﷺ) used to recite Alif Lam Mim Tanzil-As-Sajda (in the first rak`a) and Hal ata `alal-insani i.e. Surat ad-Dahr (LXXVI) (in the second rak`a), in the Fajr namaz</p>",
+      "englishText": "<p>On Fridays the Prophet (ﷺ) used to recite Alif Lam Mim Tanzil-As-Sajda (in the first rak`a) and Hal ata `alal-insani i.e. Surat ad-Dahr (LXXVI) (in the second rak`a), in the Fajr prayer</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1068",
+      "inBookRef": "Book 17, Hadith 2",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 2"
+    },
+    {
+      "id": 3,
+      "globalNum": 1069,
+      "chapterNum": 3,
+      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، وَأَبُو النُّعْمَانِ، قَالاَ حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ ‏{‏ص‏}‏ لَيْسَ مِنْ عَزَائِمِ السُّجُودِ، وَقَدْ رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يَسْجُدُ فِيهَا‏.‏",
+      "hinglishText": "<p>The sajda of Sa`d is not a compulsory one but I saw Nabi (ﷺ) prostrating while reciting it</p>",
+      "englishText": "<p>The prostration of Sa`d is not a compulsory one but I saw the Prophet (ﷺ) prostrating while reciting it</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1069",
+      "inBookRef": "Book 17, Hadith 3",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 3"
+    },
+    {
+      "id": 4,
+      "globalNum": 1070,
+      "chapterNum": 4,
+      "narrator": "Riwayat hai: `Abdullah bin Mas`ud (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated `Abdullah bin Mas`ud (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، عَنِ الأَسْوَدِ، عَنْ عَبْدِ اللَّهِ ـ رضى الله عنه ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم قَرَأَ سُورَةَ النَّجْمِ فَسَجَدَ بِهَا، فَمَا بَقِيَ أَحَدٌ مِنَ الْقَوْمِ إِلاَّ سَجَدَ، فَأَخَذَ رَجُلٌ مِنَ الْقَوْمِ كَفًّا مِنْ حَصًى أَوْ تُرَابٍ، فَرَفَعَهُ إِلَى وَجْهِهِ وَقَالَ يَكْفِينِي هَذَا، فَلَقَدْ رَأَيْتُهُ بَعْدُ قُتِلَ كَافِرًا‏.‏",
+      "hinglishText": "<p>Nabi (ﷺ) recited Surat-an-Najm (53) and prostrated while reciting it and all the people prostrated and a man amongst the people took a handful of stones or earth and raised it to his face and said, \"This is sufficient for me.\" Later on I saw him killed as a non-momin</p>",
+      "englishText": "<p>The Prophet (ﷺ) recited Surat-an-Najm (53) and prostrated while reciting it and all the people prostrated and a man amongst the people took a handful of stones or earth and raised it to his face and said, \"This is sufficient for me.\" Later on I saw him killed as a non-believer</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1070",
+      "inBookRef": "Book 17, Hadith 4",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 4"
+    },
+    {
+      "id": 5,
+      "globalNum": 1071,
+      "chapterNum": 5,
+      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا عَبْدُ الْوَارِثِ، قَالَ حَدَّثَنَا أَيُّوبُ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما أَنَّ النَّبِيَّ صلى الله عليه وسلم سَجَدَ بِالنَّجْمِ وَسَجَدَ مَعَهُ الْمُسْلِمُونَ وَالْمُشْرِكُونَ وَالْجِنُّ وَالإِنْسُ‏.‏ وَرَوَاهُ ابْنُ طَهْمَانَ عَنْ أَيُّوبَ‏.‏",
+      "hinglishText": "<p>Nabi (ﷺ) prostrated while reciting An-Najm and with him prostrated the Muslims, the pagans, the jinns, and all human beings</p>",
+      "englishText": "<p>The Prophet (ﷺ) prostrated while reciting An-Najm and with him prostrated the Muslims, the pagans, the jinns, and all human beings</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1071",
+      "inBookRef": "Book 17, Hadith 5",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 5"
+    },
+    {
+      "id": 6,
+      "globalNum": 1072,
+      "chapterNum": 6,
+      "narrator": "Riwayat hai: `Ata' bin Yasar (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated `Ata' bin Yasar (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا سُلَيْمَانُ بْنُ دَاوُدَ أَبُو الرَّبِيعِ، قَالَ حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، قَالَ أَخْبَرَنَا يَزِيدُ بْنُ خُصَيْفَةَ، عَنِ ابْنِ قُسَيْطٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، أَنَّهُ أَخْبَرَهُ، أَنَّهُ، سَأَلَ زَيْدَ بْنَ ثَابِتٍ ـ رضى الله عنه ـ فَزَعَمَ أَنَّهُ قَرَأَ عَلَى النَّبِيِّ صلى الله عليه وسلم ‏{‏وَالنَّجْمِ‏}‏ فَلَمْ يَسْجُدْ فِيهَا‏.‏",
+      "hinglishText": "<p>Maine pucha Zaid bin Thabit about sajda on which Unhone farmaya that he had recited An-Najm before Nabi (ﷺ), yet he (Nabi (ﷺ)) had not performed a sajda</p>",
+      "englishText": "<p>I asked Zaid bin Thabit about prostration on which he said that he had recited An-Najm before the Prophet, yet he (the Prophet) had not performed a prostration</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1072",
+      "inBookRef": "Book 17, Hadith 6",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 6"
+    },
+    {
+      "id": 7,
+      "globalNum": 1073,
+      "chapterNum": 6,
+      "narrator": "Riwayat hai: Zaid bin Thabit (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Zaid bin Thabit (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، قَالَ حَدَّثَنَا يَزِيدُ بْنُ عَبْدِ اللَّهِ بْنِ قُسَيْطٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ زَيْدِ بْنِ ثَابِتٍ، قَالَ قَرَأْتُ عَلَى النَّبِيِّ صلى الله عليه وسلم ‏{‏وَالنَّجْمِ‏}‏ فَلَمْ يَسْجُدْ فِيهَا‏.‏",
+      "hinglishText": "<p>I recited An-Najm before Nabi (ﷺ), yet he did not perform a sajda</p>",
+      "englishText": "<p>I recited An-Najm before the Prophet, yet he did not perform a prostration</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1073",
+      "inBookRef": "Book 17, Hadith 7",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 7"
+    },
+    {
+      "id": 8,
+      "globalNum": 1074,
+      "chapterNum": 7,
+      "narrator": "Riwayat hai: Abu Salama (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Salama (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسْلِمٌ، وَمُعَاذُ بْنُ فَضَالَةَ، قَالاَ أَخْبَرَنَا هِشَامٌ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، قَالَ رَأَيْتُ أَبَا هُرَيْرَةَ ـ رضى الله عنه ـ قَرَأَ ‏{‏إِذَا السَّمَاءُ انْشَقَّتْ‏}‏ فَسَجَدَ بِهَا فَقُلْتُ يَا أَبَا هُرَيْرَةَ، أَلَمْ أَرَكَ تَسْجُدُ قَالَ لَوْ لَمْ أَرَ النَّبِيَّ صلى الله عليه وسلم يَسْجُدُ لَمْ أَسْجُدْ‏.‏",
+      "hinglishText": "<p>I saw Abu Huraira reciting Idha-Sama' un-Shaqqat and he prostrated during its recitation. Maine pucha Abu Huraira, \"Didn't I see you prostrating?\" Abu Huraira said, \"Had I not seen Nabi (ﷺ) prostrating, I would not have prostrated</p>",
+      "englishText": "<p>I saw Abu Huraira reciting Idha-Sama' un-Shaqqat and he prostrated during its recitation. I asked Abu Huraira, \"Didn't I see you prostrating?\" Abu Huraira said, \"Had I not seen the Prophet (ﷺ) prostrating, I would not have prostrated</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1074",
+      "inBookRef": "Book 17, Hadith 8",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 8"
+    },
+    {
+      "id": 9,
+      "globalNum": 1075,
+      "chapterNum": 8,
+      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ عُبَيْدِ اللَّهِ، قَالَ حَدَّثَنِي نَافِعٌ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقْرَأُ عَلَيْنَا السُّورَةَ فِيهَا السَّجْدَةُ، فَيَسْجُدُ وَنَسْجُدُ، حَتَّى مَا يَجِدُ أَحَدُنَا مَوْضِعَ جَبْهَتِهِ‏.‏",
+      "hinglishText": "<p>When Nabi (ﷺ) recited a Sura that contained the sajda he would prostrate and we would do the same and some of us (because of the heavy rush) could not find a place for sajda</p>",
+      "englishText": "<p>When the Prophet (ﷺ) recited a Sura that contained the prostration he would prostrate and we would do the same and some of us (because of the heavy rush) could not find a place for prostration</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1075",
+      "inBookRef": "Book 17, Hadith 9",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 9"
+    },
+    {
+      "id": 10,
+      "globalNum": 1076,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا بِشْرُ بْنُ آدَمَ، قَالَ حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، قَالَ أَخْبَرَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقْرَأُ السَّجْدَةَ وَنَحْنُ عِنْدَهُ فَيَسْجُدُ وَنَسْجُدُ مَعَهُ فَنَزْدَحِمُ حَتَّى مَا يَجِدُ أَحَدُنَا لِجَبْهَتِهِ مَوْضِعًا يَسْجُدُ عَلَيْهِ‏.‏",
+      "hinglishText": "<p>When Nabi (ﷺ) recited Surat As-Sajda and we were with him, he would prostrate and we also would prostrate with him and some of us (because of the heavy rush) would not find a place (for our foreheads) to prostrate on</p>",
+      "englishText": "<p>When the Prophet (ﷺ) recited Surat As-Sajda and we were with him, he would prostrate and we also would prostrate with him and some of us (because of the heavy rush) would not find a place (for our foreheads) to prostrate on</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1076",
+      "inBookRef": "Book 17, Hadith 10",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 10"
+    },
+    {
+      "id": 11,
+      "globalNum": 1077,
+      "chapterNum": 10,
+      "narrator": "Riwayat hai: Rabi`a (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Rabi`a (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُوسَى، قَالَ أَخْبَرَنَا هِشَامُ بْنُ يُوسُفَ، أَنَّ ابْنَ جُرَيْجٍ، أَخْبَرَهُمْ قَالَ أَخْبَرَنِي أَبُو بَكْرِ بْنُ أَبِي مُلَيْكَةَ، عَنْ عُثْمَانَ بْنِ عَبْدِ الرَّحْمَنِ التَّيْمِيِّ، عَنْ رَبِيعَةَ بْنِ عَبْدِ اللَّهِ بْنِ الْهُدَيْرِ التَّيْمِيِّ ـ قَالَ أَبُو بَكْرٍ وَكَانَ رَبِيعَةُ مِنْ خِيَارِ النَّاسِ عَمَّا حَضَرَ رَبِيعَةُ مِنْ عُمَرَ بْنِ الْخَطَّابِ ـ رضى الله عنه ـ قَرَأَ يَوْمَ الْجُمُعَةِ عَلَى الْمِنْبَرِ بِسُورَةِ النَّحْلِ حَتَّى إِذَا جَاءَ السَّجْدَةَ نَزَلَ فَسَجَدَ وَسَجَدَ النَّاسُ، حَتَّى إِذَا كَانَتِ الْجُمُعَةُ الْقَابِلَةُ قَرَأَ بِهَا حَتَّى إِذَا جَاءَ السَّجْدَةَ قَالَ يَا أَيُّهَا النَّاسُ إِنَّا نَمُرُّ بِالسُّجُودِ فَمَنْ سَجَدَ فَقَدْ أَصَابَ، وَمَنْ لَمْ يَسْجُدْ فَلاَ إِثْمَ عَلَيْهِ‏.‏ وَلَمْ يَسْجُدْ عُمَرُ ـ رضى الله عنه‏.‏ وَزَادَ نَافِعٌ عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما إِنَّ اللَّهَ لَمْ يَفْرِضِ السُّجُودَ إِلاَّ أَنْ نَشَاءَ‏.‏",
+      "hinglishText": "<p>`Umar bin Al-Khattab recited Surat-an-Nahl on a Friday on the pulpit and when he reached the verse of Sajda he got down from the pulpit and prostrated and the people also prostrated. The next Friday `Umar bin Al-Khattab recited the same Sura and when he reached the verse of Sajda</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"O people! When we recite the verses of Sajda (during the sermon) whoever prostrates does the right thing, yet it is no gunaah for the one who does not prostrate.\"</li>\n</ul>",
+      "englishText": "<p>`Umar bin Al-Khattab recited Surat-an-Nahl on a Friday on the pulpit and when he reached the verse of Sajda he got down from the pulpit and prostrated and the people also prostrated. The next Friday `Umar bin Al-Khattab recited the same Sura and when he reached the verse of Sajda</p>\n<ul>\n  <li><strong>he said:</strong> \"O people! When we recite the verses of Sajda (during the sermon) whoever prostrates does the right thing, yet it is no sin for the one who does not prostrate.\"</li>\n</ul>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1077",
+      "inBookRef": "Book 17, Hadith 11",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 11"
+    },
+    {
+      "id": 12,
+      "globalNum": 1078,
+      "chapterNum": 11,
+      "narrator": "Riwayat hai: Abu Rafi` (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Rafi` (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا مُعْتَمِرٌ، قَالَ سَمِعْتُ أَبِي قَالَ، حَدَّثَنِي بَكْرٌ، عَنْ أَبِي رَافِعٍ، قَالَ صَلَّيْتُ مَعَ أَبِي هُرَيْرَةَ الْعَتَمَةَ فَقَرَأَ ‏{‏إِذَا السَّمَاءُ انْشَقَّتْ‏}‏ فَسَجَدَ فَقُلْتُ مَا هَذِهِ قَالَ سَجَدْتُ بِهَا خَلْفَ أَبِي الْقَاسِمِ صلى الله عليه وسلم فَلاَ أَزَالُ أَسْجُدُ فِيهَا حَتَّى أَلْقَاهُ‏.‏",
+      "hinglishText": "<p>I offered the `Isha' namaz behind Abu Huraira and he recited Idhas-Sama' Un-Shaqqat, and prostrated. Maine arz kiya, \"What is this?\" Abu Huraira said, \"I prostrated behind Abul-Qasim and I will do the same till I meet him</p>",
+      "englishText": "<p>I offered the `Isha' prayer behind Abu Huraira and he recited Idhas-Sama' Un-Shaqqat, and prostrated. I said, \"What is this?\" Abu Huraira said, \"I prostrated behind Abul-Qasim and I will do the same till I meet him</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1078",
+      "inBookRef": "Book 17, Hadith 12",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 12"
+    },
+    {
+      "id": 13,
+      "globalNum": 1079,
+      "chapterNum": 12,
+      "narrator": "Riwayat hai: Ibn `Umar. (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Ibn `Umar. (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا صَدَقَةُ، قَالَ أَخْبَرَنَا يَحْيَى، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقْرَأُ السُّورَةَ الَّتِي فِيهَا السَّجْدَةُ فَيَسْجُدُ وَنَسْجُدُ حَتَّى مَا يَجِدُ أَحَدُنَا مَكَانًا لِمَوْضِعِ جَبْهَتِهِ‏.‏",
+      "hinglishText": "<p>Whenever Nabi (ﷺ) recited the Sura which contained the sajda of recitation he used to prostrate and then we too, would prostrate and some of us did not find a place for sajda</p>",
+      "englishText": "<p>Whenever the Prophet (ﷺ) recited the Sura which contained the prostration of recitation he used to prostrate and then we too, would prostrate and some of us did not find a place for prostration</p>",
+      "summaryMessage": "Is hadith se humein Quran Mein Sajda ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Prostration During Recital of Quran.",
+      "reference": "Sahih al-Bukhari 1079",
+      "inBookRef": "Book 17, Hadith 13",
+      "uscMsaRef": "Vol. 1, Book 17, Hadith 13"
+    }
+  ]
+}

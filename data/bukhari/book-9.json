@@ -1,0 +1,1538 @@
+{
+  "bookNum": 9,
+  "title": "Times of the Prayers",
+  "arabicTitle": "كتاب مواقيت الصلاة",
+  "hinglishTitle": "Namaz Ke Awqat",
+  "chapters": [
+    {
+      "num": 1,
+      "title": "The times of As-Salat (the prayers) and the superiority of offering Salat (prayers) in time",
+      "arabicTitle": "باب مَوَاقِيتِ الصَّلاَةِ وَفَضْلِهَا",
+      "introEnglish": "And the Statement of Allah: \"...Verily, As-Salat (the prayer) is enjoined on the believers at fixed hours.\" (V 4:103)",
+      "hadithNums": [
+        522
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The Statement of Allah عز وجل: (And remain always) turning in repentance to Him (only), and be afraid and dutiful to Him; and perform As-Salat (Iqamat-as-Salat) and be not of Al-Mushrikun (the disbelievers in the Oneness of Allah, polytheists, idolaters). (V.30:31)",
+      "arabicTitle": "بَابُ: {مُنِيبِينَ إِلَيْهِ وَاتَّقُوهُ وَأَقِيمُوا الصَّلاَةَ وَلاَ تَكُونُوا مِنَ الْمُشْرِكِينَ}",
+      "hadithNums": [
+        523
+      ]
+    },
+    {
+      "num": 3,
+      "title": "To give the Bai'ah (pledge) for Iqamat-as-Salat [the offering of As-Salat (the prayers).",
+      "arabicTitle": "باب الْبَيْعَةِ عَلَى إِقَامَةِ الصَّلاَةِ",
+      "hadithNums": [
+        524
+      ]
+    },
+    {
+      "num": 4,
+      "title": "As-Salat (the prayers) is expiation (of sins)",
+      "arabicTitle": "باب الصَّلاَةُ كَفَّارَةٌ",
+      "hadithNums": [
+        525,
+        526
+      ]
+    },
+    {
+      "num": 5,
+      "title": "Superiority of offering As-Salat (the prayers) at the stated times",
+      "arabicTitle": "باب فَضْلِ الصَّلاَةِ لِوَقْتِهَا",
+      "hadithNums": [
+        527
+      ]
+    },
+    {
+      "num": 6,
+      "title": "The five Salat (prayers) are expiations (of sins)",
+      "arabicTitle": "باب الصَّلَوَاتُ الْخَمْسُ كَفَّارَةٌ",
+      "hadithNums": [
+        528
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Not offering As-Salat (the prayers) at its stated fixed time",
+      "arabicTitle": "باب تَضْيِيعِ الصَّلاَةِ عَنْ وَقْتِهَا",
+      "hadithNums": [
+        529,
+        530
+      ]
+    },
+    {
+      "num": 8,
+      "title": "A person in Salat (prayer) is speaking in private to his Lord (Allah)",
+      "arabicTitle": "باب الْمُصَلِّي يُنَاجِي رَبَّهُ عَزَّ وَجَلَّ",
+      "hadithNums": [
+        531,
+        532
+      ]
+    },
+    {
+      "num": 9,
+      "title": "In severe heat, offer Zuhr prayers when it becomes (a bit) cooler",
+      "arabicTitle": "باب الإِبْرَادِ بِالظُّهْرِ فِي شِدَّةِ الْحَرِّ",
+      "hadithNums": [
+        534,
+        535,
+        537,
+        538
+      ]
+    },
+    {
+      "num": 10,
+      "title": "When going on a journey, pray Zuhr prayer when it becomes cooler",
+      "arabicTitle": "باب الإِبْرَادِ بِالظُّهْرِ فِي السَّفَرِ",
+      "hadithNums": [
+        539
+      ]
+    },
+    {
+      "num": 11,
+      "title": "The time of Zuhr prayer is when the sun declines (just after mid-day)",
+      "arabicTitle": "باب وَقْتِ الظُّهْرِ عِنْدَ الزَّوَالِ",
+      "introEnglish": "Jabir said: The Prophet ﷺ used to offer the Zuhr prayer just after mid-day (as the sun declines at noon.)",
+      "hadithNums": [
+        540,
+        541,
+        542
+      ]
+    },
+    {
+      "num": 12,
+      "title": "To deny the Zuhr (prayer) up to the 'Asr (prayer) time",
+      "arabicTitle": "باب تَأْخِيرِ الظُّهْرِ إِلَى الْعَصْرِ",
+      "hadithNums": [
+        543
+      ]
+    },
+    {
+      "num": 13,
+      "title": "The time of the Asr prayer",
+      "arabicTitle": "باب وَقْتِ الْعَصْرِ",
+      "introEnglish": "Narrated Hisham (that Aishah رضي الله عنها said) \"Sunshine used to be still inside my chamber (i.e., at the time of Asr prayer).",
+      "hadithNums": [
+        544,
+        545,
+        546,
+        547,
+        548,
+        549,
+        550,
+        551
+      ]
+    },
+    {
+      "num": 14,
+      "title": "The sin of one who misses the 'Asr prayer (intentionally)",
+      "arabicTitle": "باب إِثْمِ مَنْ فَاتَتْهُ الْعَصْرُ",
+      "hadithNums": [
+        552
+      ]
+    },
+    {
+      "num": 15,
+      "title": "One who omits (does not offer) the 'Asr prayer (intentionally)",
+      "arabicTitle": "باب مَنْ تَرَكَ الْعَصْرَ",
+      "hadithNums": [
+        553
+      ]
+    },
+    {
+      "num": 16,
+      "title": "Superiority of the 'Asr prayer",
+      "arabicTitle": "باب فَضْلِ صَلاَةِ الْعَصْرِ",
+      "hadithNums": [
+        554,
+        555
+      ]
+    },
+    {
+      "num": 17,
+      "title": "Whoever got (or was able to offer) only one Rak'a of the 'Asr prayer before sunset",
+      "arabicTitle": "باب مَنْ أَدْرَكَ رَكْعَةً مِنَ الْعَصْرِ قَبْلَ الْغُرُوبِ",
+      "hadithNums": [
+        556,
+        557,
+        558
+      ]
+    },
+    {
+      "num": 18,
+      "title": "The time of the Maghrib prayer (evening prayer)",
+      "arabicTitle": "باب وَقْتِ الْمَغْرِبِ",
+      "introEnglish": "‘Ata' said: \"A person who is sick can offer Maghrib and Isha' prayers together.\"",
+      "hadithNums": [
+        559,
+        560,
+        561,
+        562
+      ]
+    },
+    {
+      "num": 19,
+      "title": "Whoever disliked to call the Maghrib prayer as the 'Isha' prayer",
+      "arabicTitle": "باب مَنْ كَرِهَ أَنْ يُقَالَ لِلْمَغْرِبِ الْعِشَاءُ",
+      "hadithNums": [
+        563
+      ]
+    },
+    {
+      "num": 20,
+      "title": "The mention of 'Isha' and 'Atama and whoever took the two names as one and the same",
+      "arabicTitle": "باب ذِكْرِ الْعِشَاءِ وَالْعَتَمَةِ وَمَنْ رَآهُ وَاسِعًا",
+      "introEnglish": "Narrated Abu Hurairah رضي الله عنه: The Prophet ﷺ said, \"The most difficult and the hardest Salat (prayers) for the hypocrites are the Isha' (prayer) and the Fajr (prayer).\" He added, \"Had they known what is (the reward of) the Atama ('Isha') and the Fajr (prayers) they would have come to attend them even if they had to crawl.\"\r\n\r\nFew discussions about Maghrib, 'Atama i.e. 'Isha', which are merely repetition of the topic of this chapter, are mentioned here in the Arabic text.\r\n\r\nAbu Abdullah (Bukhari) said: It is better that one should call it Isha because of the words of Allah, the Most High: “…and after the Isha prayer” (the Quran, 24:58). It has been related of Abu Musa that he said: We used to take turns to be with the Prophet ﷺ at Isha prayer and he would say it late. Ibn Abbas and Aishah said: The Prophet ﷺ delayed the Isha prayer. Some reported from Aishah that the Prophet ﷺ delayed the Atamah prayer. Jabir said: The Prophet ﷺ used to say the Isha prayer. Abu Barzah said: The Prophet ﷺ used to delay the Isha prayer. Anas said: The Prophet ﷺ delayed the late Isha prayer. Ibn Umar, Abu Ayyub and Ibn Abbas said: The Prophet ﷺ said the Maghrib and the Isha prayers.",
+      "hadithNums": [
+        564
+      ]
+    },
+    {
+      "num": 21,
+      "title": "The time of the Isha prayer. If the people get together (pray earlier), and if they come late (delay it)",
+      "arabicTitle": "باب وَقْتِ الْعِشَاءِ إِذَا اجْتَمَعَ النَّاسُ أَوْ تَأَخَّرُوا",
+      "hadithNums": [
+        565
+      ]
+    },
+    {
+      "num": 22,
+      "title": "Superiority of the 'Isha prayer",
+      "arabicTitle": "باب فَضْلِ الْعِشَاءِ",
+      "hadithNums": [
+        566,
+        567
+      ]
+    },
+    {
+      "num": 23,
+      "title": "What is disliked about sleeping before the 'Isha prayer",
+      "arabicTitle": "باب مَا يُكْرَهُ مِنَ النَّوْمِ قَبْلَ الْعِشَاءِ",
+      "hadithNums": [
+        568
+      ]
+    },
+    {
+      "num": 24,
+      "title": "Sleeping before the 'Isha prayer if (one is) over-whelmed by it (sleep)",
+      "arabicTitle": "باب النَّوْمِ قَبْلَ الْعِشَاءِ لِمَنْ غُلِبَ",
+      "hadithNums": [
+        569,
+        571
+      ]
+    },
+    {
+      "num": 25,
+      "title": "Time of the 'Isha prayer is up to the middle of the night",
+      "arabicTitle": "باب وَقْتِ الْعِشَاءِ إِلَى نِصْفِ اللَّيْلِ",
+      "introEnglish": "And Abu Barza said that the Prophet ﷺ used to prefer to pray 'Isha' late. ​​",
+      "hadithNums": [
+        572
+      ]
+    },
+    {
+      "num": 26,
+      "title": "Superiority of the Fajr (early morning) prayer",
+      "arabicTitle": "باب فَضْلِ صَلاَةِ الْفَجْرِ",
+      "hadithNums": [
+        573,
+        574
+      ]
+    },
+    {
+      "num": 27,
+      "title": "Time of the Fajr (early morning) prayer",
+      "arabicTitle": "باب وَقْتِ الْفَجْرِ",
+      "hadithNums": [
+        575,
+        576,
+        577,
+        578
+      ]
+    },
+    {
+      "num": 28,
+      "title": "Whoever got (or was able to offer) one Rak'a of the Fajr prayer (in time). [One Rak'a means, one standing, one bowing, and two prostrations].",
+      "arabicTitle": "باب مَنْ أَدْرَكَ مِنَ الْفَجْرِ رَكْعَةً",
+      "hadithNums": [
+        579
+      ]
+    },
+    {
+      "num": 29,
+      "title": "Whoever got (or was able to offer) one Rak'a of a prayer (in time)",
+      "arabicTitle": "باب مَنْ أَدْرَكَ مِنَ الصَّلاَةِ رَكْعَةً",
+      "hadithNums": [
+        580
+      ]
+    },
+    {
+      "num": 30,
+      "title": "What is said regarding the offering of As-Salat (the prayers) between the Fajr prayer and sunrise.",
+      "arabicTitle": "باب الصَّلاَةِ بَعْدَ الْفَجْرِ حَتَّى تَرْتَفِعَ الشَّمْسُ",
+      "hadithNums": [
+        581,
+        583,
+        584
+      ]
+    },
+    {
+      "num": 31,
+      "title": "One should not try to offer As-Salat (the prayers) just before sunset",
+      "arabicTitle": "باب لاَ يَتَحَرَّى الصَّلاَةَ قَبْلَ غُرُوبِ الشَّمْسِ",
+      "hadithNums": [
+        585,
+        586,
+        587,
+        588
+      ]
+    },
+    {
+      "num": 32,
+      "title": "Whoever did not dislike to offer optional prayers except after the compulsory prayers of 'Asr and Fajr only",
+      "arabicTitle": "باب مَنْ لَمْ يَكْرَهِ الصَّلاَةَ إِلاَّ بَعْدَ الْعَصْرِ وَالْفَجْرِ",
+      "introEnglish": "This has been narrated by 'Umar, Ibn 'Umar, Abu Sa'id and Abu Hurairah. ​​",
+      "hadithNums": [
+        589
+      ]
+    },
+    {
+      "num": 33,
+      "title": "To offer the missed Salat (prayers) and the like after the 'Asr prayer",
+      "arabicTitle": "باب مَا يُصَلَّى بَعْدَ الْعَصْرِ مِنَ الْفَوَائِتِ وَنَحْوِهَا",
+      "introEnglish": "And narrated Umm Salama رضي الله عنها: The Prophet ﷺ offered two Rak'a after the 'Asr prayer and said, \"Some people of the tribe of 'Abdul-Qais made me busy and did not let me offer the two Rak'a after the Zuhr prayer.\" ​​",
+      "hadithNums": [
+        590,
+        591,
+        592,
+        593
+      ]
+    },
+    {
+      "num": 34,
+      "title": "To offer (the 'Asr prayers) earlier on a cloudy day",
+      "arabicTitle": "باب التَّبْكِيرِ بِالصَّلاَةِ فِي يَوْمِ غَيْمٍ",
+      "hadithNums": [
+        594
+      ]
+    },
+    {
+      "num": 35,
+      "title": "The Adhan for the Salat (prayer) after its stated time is over",
+      "arabicTitle": "باب الأَذَانِ بَعْدَ ذَهَابِ الْوَقْتِ",
+      "hadithNums": [
+        595
+      ]
+    },
+    {
+      "num": 36,
+      "title": "Whoever led the people in Salat (prayer) after its time was over",
+      "arabicTitle": "باب مَنْ صَلَّى بِالنَّاسِ جَمَاعَةً بَعْدَ ذَهَابِ الْوَقْتِ",
+      "hadithNums": [
+        596
+      ]
+    },
+    {
+      "num": 37,
+      "title": "One who forgets a Salat (prayer) should offer it when he remembers it, and should not repeat anything except that particular prayer",
+      "arabicTitle": "باب مَنْ نَسِيَ صَلاَةً فَلْيُصَلِّ إِذَا ذَكَرَهَا وَلاَ يُعِيدُ إِلاَّ تِلْكَ الصَّلاَةَ",
+      "introEnglish": "Ibrahim said: If one missed unintentionally one prayer 20 years ago then he should offer only that Salat (prayer). ​​",
+      "hadithNums": [
+        597
+      ]
+    },
+    {
+      "num": 38,
+      "title": "The Qada of prayers (Qada means to perform or offer or do a missed religious obligation after its stated time)",
+      "arabicTitle": "باب قَضَاءِ الصَّلَوَاتِ الأُولَى فَالأُولَى",
+      "hadithNums": [
+        598
+      ]
+    },
+    {
+      "num": 39,
+      "title": "What is disliked about talking after the 'Isha prayer",
+      "arabicTitle": "باب مَا يُكْرَهُ مِنَ السَّمَرِ بَعْدَ الْعِشَاءِ",
+      "hadithNums": [
+        599
+      ]
+    },
+    {
+      "num": 40,
+      "title": "Talking about the Islamic jurisprudence and good things after the 'Isha prayer",
+      "arabicTitle": "باب السَّمَرِ فِي الْفِقْهِ وَالْخَيْرِ بَعْدَ الْعِشَاءِ",
+      "hadithNums": [
+        600,
+        601
+      ]
+    },
+    {
+      "num": 41,
+      "title": "To talk with the family and the guests after the 'sha prayer.",
+      "arabicTitle": "باب السَّمَرِ مَعَ الضَّيْفِ وَالأَهْلِ",
+      "hadithNums": [
+        602
+      ]
+    }
+  ],
+  "hadiths": [
+    {
+      "id": 1,
+      "globalNum": 522,
+      "chapterNum": 1,
+      "narrator": "Riwayat hai: 'Urwa bin Az-Zubair (رحمه الله) se:",
+      "narratorEnglish": "Narrated 'Urwa bin Az-Zubair (may Allah have mercy upon him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، قَالَ قَرَأْتُ عَلَى مَالِكٍ عَنِ ابْنِ شِهَابٍ، أَنَّ عُمَرَ بْنَ عَبْدِ الْعَزِيزِ، أَخَّرَ الصَّلاَةَ يَوْمًا، فَدَخَلَ عَلَيْهِ عُرْوَةُ بْنُ الزُّبَيْرِ، فَأَخْبَرَهُ أَنَّ الْمُغِيرَةَ بْنَ شُعْبَةَ أَخَّرَ الصَّلاَةَ يَوْمًا وَهْوَ بِالْعِرَاقِ، فَدَخَلَ عَلَيْهِ أَبُو مَسْعُودٍ الأَنْصَارِيُّ فَقَالَ مَا هَذَا يَا مُغِيرَةُ أَلَيْسَ قَدْ عَلِمْتَ أَنَّ جِبْرِيلَ نَزَلَ فَصَلَّى، فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم ثُمَّ صَلَّى فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم ثُمَّ صَلَّى فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم ثُمَّ صَلَّى فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم ثُمَّ صَلَّى فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم ثُمَّ قَالَ ‏ \"‏ بِهَذَا أُمِرْتُ ‏\"‏‏.‏ فَقَالَ عُمَرُ لِعُرْوَةَ اعْلَمْ مَا تُحَدِّثُ أَوَإِنَّ جِبْرِيلَ هُوَ أَقَامَ لِرَسُولِ اللَّهِ صلى الله عليه وسلم وَقْتَ الصَّلاَةِ‏.‏ قَالَ عُرْوَةُ كَذَلِكَ كَانَ بَشِيرُ بْنُ أَبِي مَسْعُودٍ يُحَدِّثُ عَنْ أَبِيهِ‏.‏ قَالَ عُرْوَةُ وَلَقَدْ حَدَّثَتْنِي عَائِشَةُ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يُصَلِّي الْعَصْرَ، وَالشَّمْسُ فِي حُجْرَتِهَا قَبْلَ أَنْ تَظْهَرَ‏.‏",
+      "hinglishText": "<p>Ek martaba Ameer-ul-Momineen 'Umar bin 'Abdul 'Aziz (رحمه الله) ne namaz mein kuch taakheer (delay) ki, toh 'Urwa bin Az-Zubair (رحمه الله) unke paas aaye aur farmaya:</p>\n<ul>\n  <li><strong>Mughira bin Shu'ba Ka Waqia:</strong> \"'Iraq mein ek martaba Al-Mughira bin Shu'ba (رضي الله عنه) ne namaz mein dair ki toh Abu Mas'ud Al-Ansari (رضي الله عنه) unke paas tashreef laye aur farmaya: 'Aye Mughira! Yeh kya kar rahe ho? Kya aapko nahi maloom ke Jibril (عليه السلام) naazil hue aur unhone namaz padhi toh Rasoolullah (ﷺ) ne bhi namaz padhi, phir Jibril ne namaz padhi toh Nabi (ﷺ) ne bhi padhi (paanchon waqt ki namaz ka demo diya), phir Jibril ne farmaya: Mujhe isi tarah auqaat (fixed timings) sikhane ka hukum diya gaya tha!''\"</li>\n  <li><strong>'Umar bin 'Abdul 'Aziz Ka Sawal:</strong> \"'Umar bin 'Abdul 'Aziz ne pucha: 'Aye 'Urwa! Gaur se baat kaho, kya waqai Jibril (عليه السلام) ne Nabi (ﷺ) ko namazon ke auqaat mukarrar karke sikhaye the?'\"</li>\n  <li><strong>Sanad Ki Tasdeeq:</strong> \"'Urwa ne farmaya: 'Haan! Bashir bin Abi Mas'ud ne apne walid se yahi riwayat bayaan ki hai.' Aur Hazrat 'Aisha (رضي الله عنها) ne bhi mujhe bataya ke Rasoolullah (ﷺ) 'Asr ki namaz us waqt padhte the jab dhoop unke hujre (room) mein dhalne se pehle maujood hoti thi.\"</li>\n</ul>",
+      "englishText": "<p>Once 'Umar bin 'Abdul 'Aziz delayed the prayer, and 'Urwa bin Az-Zubair went to him and narrated:</p>\n<ul>\n  <li><strong>The Incident of Al-Mughira:</strong> \"'Once in Iraq, Al-Mughira bin Shu'ba delayed his prayer, whereupon Abu Mas'ud Al-Ansari entered upon him and rebuked: 'O Mughira! What is this? Do you not know that Gabriel descended and prayed, so Allah's Messenger (ﷺ) prayed; then Gabriel prayed again and Allah's Messenger prayed (demonstrating all five times), and Gabriel declared: 'Thus was I commanded to establish the prayer timings!'''\"</li>\n  <li><strong>Verification by 'Umar bin 'Abdul 'Aziz:</strong> \"'Umar bin 'Abdul 'Aziz asked: 'O 'Urwa! Be completely certain of what you say; did Gabriel truly lead Allah's Messenger (ﷺ) to establish the prayer times?'\"</li>\n  <li><strong>Confirmation of the Chain:</strong> \"'Urwa replied: 'Indeed, Bashir bin Abi Mas'ud narrated this directly from his father.' 'Urwa further added: ''Aisha informed me that the Messenger of Allah (ﷺ) used to pray 'Asr while sunlight was still clearly illuminated inside her chamber.'\"</li>\n</ul>",
+      "summaryMessage": "Paanchon namazon ke auqaat Allah Ta'ala ki taraf se Jibril (عليه السلام) ke zariye tay shuda hain; unhein waqt par ada karna farz hai aur bila wajah taakheer karna mana hai.",
+      "summaryMessageEnglish": "The designated prayer timings were divinely revealed and demonstrated through the Archangel Gabriel; observing them punctually without unwarranted delay is a fundamental obligation.",
+      "reference": "Sahih al-Bukhari 522",
+      "inBookRef": "Book 9, Hadith 1",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 1"
+    },
+    {
+      "id": 2,
+      "globalNum": 523,
+      "chapterNum": 2,
+      "narrator": "Riwayat hai: Ibn 'Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Ibn 'Abbas (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قَالَ حَدَّثَنَا عَبَّادٌ ـ هُوَ ابْنُ عَبَّادٍ ـ عَنْ أَبِي جَمْرَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَدِمَ وَفْدُ عَبْدِ الْقَيْسِ عَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالُوا إِنَّا مِنْ هَذَا الْحَىِّ مِنْ رَبِيعَةَ، وَلَسْنَا نَصِلُ إِلَيْكَ إِلاَّ فِي الشَّهْرِ الْحَرَامِ، فَمُرْنَا بِشَىْءٍ نَأْخُذْهُ عَنْكَ، وَنَدْعُو إِلَيْهِ مَنْ وَرَاءَنَا‏.‏ فَقَالَ ‏ \"‏ آمُرُكُمْ بِأَرْبَعٍ، وَأَنْهَاكُمْ عَنْ أَرْبَعٍ الإِيمَانِ بِاللَّهِ ـ ثُمَّ فَسَّرَهَا لَهُمْ شَهَادَةُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَنِّي رَسُولُ اللَّهِ، وَإِقَامُ الصَّلاَةِ، وَإِيتَاءُ الزَّكَاةِ، وَأَنْ تُؤَدُّوا إِلَىَّ خُمُسَ مَا غَنِمْتُمْ، وَأَنْهَى عَنِ الدُّبَّاءِ وَالْحَنْتَمِ وَالْمُقَيَّرِ وَالنَّقِيرِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Abbas (رضي الله عنهما) bayaan karte hain ke jab Qabeela 'Abdul Qais ka wafd (delegation) Rasoolullah (ﷺ) ki khidmat mein haazir hua, toh unhone arz kiya:</p>\n<ul>\n  <li><strong>Wafd Ki Darkhwast:</strong> \"'Hum Rabi'ah qabeele se hain aur humare aur aapke darmiyan kuffar-e-Mudar rehte hain, isliye hum sirf hurmat wale maheenon (sacred months) mein hi aapke paas aa sakte hain. Hamein koi aisi ahem baatein sikha dijiye jin par hum khud bhi amal karein aur apne peeche chhoot jaane walon ko bhi dawat dein!'\"</li>\n  <li><strong>Nabi (ﷺ) Ke 4 Ahkaam:</strong> \"Nabi Kareem (ﷺ) ne unhein 4 baaton ka hukum diya: Allah par Imaan lana (gawahi dena ke Allah ke siwa koi mabood nahi aur Muhammad Allah ke Rasool hain), Namaz qayam karna (Iqamat-as-Salat), Zakat ada karna, aur maale ghaneemat (war booty) ka paanchwan hissa (Khums) ada karna.\"</li>\n  <li><strong>4 Manahi (Prohibitions):</strong> \"Aur chaar qism ke bartano (Dubba, Hantam, Muzaffat, Naqeer) mein sharab banane se mana farmaya.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Ibn 'Abbas that when the delegation of 'Abdul Qais visited the Messenger of Allah (ﷺ), they said:</p>\n<ul>\n  <li><strong>Request of the Delegation:</strong> \"'We belong to the tribe of Rabi'ah and can only travel to you during the sacred months due to hostile pagan tribes. Teach us definitive commandments that we may practice ourselves and convey to those left behind!'\"</li>\n  <li><strong>Four Mandatory Commandments:</strong> \"The Prophet (ﷺ) enjoined upon them four deeds: Faith in Allah alone (bearing witness that none has the right to be worshipped except Allah and that Muhammad is His Messenger), establishing regular prayer (Salat), paying Zakat, and dedicating the one-fifth share (Khums) of spoils of war.\"</li>\n  <li><strong>Four Prohibitions:</strong> \"He also forbade fermenting intoxicating beverages in certain specific containers (Dubba, Hantam, Muzaffat, and Naqeer).\"</li>\n</ul>",
+      "summaryMessage": "Imaan ke baad Namaz qayam karna deen ka sabse pehla aur markazi sutoon hai, jiska har musalman ko ahem tareen ahad lena zaroori hai.",
+      "summaryMessageEnglish": "Establishing regular prayer is the foremost foundational pillar of Islam directly following faith, forming the core pledge of every believer.",
+      "reference": "Sahih al-Bukhari 523",
+      "inBookRef": "Book 9, Hadith 2",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 2"
+    },
+    {
+      "id": 3,
+      "globalNum": 524,
+      "chapterNum": 3,
+      "narrator": "Riwayat hai: Jarir bin 'Abdullah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Jarir bin 'Abdullah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا يَحْيَى، قَالَ حَدَّثَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنَا قَيْسٌ، عَنْ جَرِيرِ بْنِ عَبْدِ اللَّهِ، قَالَ بَايَعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَلَى إِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالنُّصْحِ لِكُلِّ مُسْلِمٍ‏.‏",
+      "hinglishText": "<p>Hazrat Jarir bin 'Abdullah (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Musalman Hone Ki Bai'at:</strong> \"Maine Rasoolullah (ﷺ) ke dast-e-mubarak par teen ahem baaton par bai'at (pledge / pakka ahad) ki:\"</li>\n  <li><strong>1. Namaz:</strong> \"Namaz ko uske theek auqaat par khushoo ke saath qayam karna.\"</li>\n  <li><strong>2. Zakat:</strong> \"Paak dil se Zakat ki adaigi karna.\"</li>\n  <li><strong>3. Naseehat:</strong> \"Aur har musalman ke saath khair-khwahi (sincere goodwill / bhalaai) ka maamla karna.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jarir bin 'Abdullah:</p>\n<ul>\n  <li><strong>The Comprehensive Pledge:</strong> \"I pledged allegiance to Allah's Messenger (ﷺ) upon three cornerstone obligations:\"</li>\n  <li><strong>1. Establishing Prayer:</strong> \"To offer prayers perfectly and punctually.\"</li>\n  <li><strong>2. Obligatory Charity:</strong> \"To pay the prescribed Zakat regularly.\"</li>\n  <li><strong>3. Sincere Goodwill:</strong> \"And to maintain sincere advice and goodwill toward every fellow Muslim.\"</li>\n</ul>",
+      "summaryMessage": "Namaz ki pabandi aur har musalman ki khair-khwahi (well-wishing) aapas mein jude hue hain; sachha momin wohi hai jo ibadat aur ikhlaq dono ka paasdar ho.",
+      "summaryMessageEnglish": "Fulfilling prayers punctually and demonstrating sincere goodwill toward others are inseparable hallmarks of genuine Islamic faith.",
+      "reference": "Sahih al-Bukhari 524",
+      "inBookRef": "Book 9, Hadith 3",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 3"
+    },
+    {
+      "id": 4,
+      "globalNum": 525,
+      "chapterNum": 4,
+      "narrator": "Riwayat hai: Hudhaifa bin Al-Yaman (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Hudhaifa bin Al-Yaman (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنِ الأَعْمَشِ، قَالَ حَدَّثَنِي شَقِيقٌ، قَالَ سَمِعْتُ حُذَيْفَةَ، قَالَ كُنَّا جُلُوسًا عِنْدَ عُمَرَ ـ رضى الله عنه ـ فَقَالَ أَيُّكُمْ يَحْفَظُ قَوْلَ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي الْفِتْنَةِ قُلْتُ أَنَا، كَمَا قَالَهُ‏.‏ قَالَ إِنَّكَ عَلَيْهِ ـ أَوْ عَلَيْهَا ـ لَجَرِيءٌ‏.‏ قُلْتُ ‏ \"‏ فِتْنَةُ الرَّجُلِ فِي أَهْلِهِ وَمَالِهِ وَوَلَدِهِ وَجَارِهِ تُكَفِّرُهَا الصَّلاَةُ وَالصَّوْمُ وَالصَّدَقَةُ وَالأَمْرُ وَالنَّهْىُ ‏\"‏‏.‏ قَالَ لَيْسَ هَذَا أُرِيدُ، وَلَكِنِ الْفِتْنَةُ الَّتِي تَمُوجُ كَمَا يَمُوجُ الْبَحْرُ‏.‏ قَالَ لَيْسَ عَلَيْكَ مِنْهَا بَأْسٌ يَا أَمِيرَ الْمُؤْمِنِينَ، إِنَّ بَيْنَكَ وَبَيْنَهَا بَابًا مُغْلَقًا‏.‏ قَالَ أَيُكْسَرُ أَمْ يُفْتَحُ قَالَ يُكْسَرُ‏.‏ قَالَ إِذًا لاَ يُغْلَقَ أَبَدًا‏.‏ قُلْنَا أَكَانَ عُمَرُ يَعْلَمُ الْبَابَ قَالَ نَعَمْ، كَمَا أَنَّ دُونَ الْغَدِ اللَّيْلَةَ، إِنِّي حَدَّثْتُهُ بِحَدِيثٍ لَيْسَ بِالأَغَالِيطِ‏.‏ فَهِبْنَا أَنْ نَسْأَلَ حُذَيْفَةَ، فَأَمَرْنَا مَسْرُوقًا فَسَأَلَهُ فَقَالَ الْبَابُ عُمَرُ‏.‏",
+      "hinglishText": "<p>Shaqiq riwayat karte hain ke unhone Hazrat Hudhaifa (رضي الله عنه) ko sunte hue farmate suna:</p>\n<ul>\n  <li><strong>Hazrat 'Umar Ka Sawal:</strong> \"Ek martaba main Hazrat 'Umar (رضي الله عنه) ki majlis mein baitha tha toh unhone pucha: 'Tum mein se kisko fitnon (trials & tribulations) ke baare mein Rasoolullah (ﷺ) ka farman yaad hai?' Maine arz kiya: 'Mujhe theek usi tarah yaad hai jaise aap (ﷺ) ne farmaya tha.' Hazrat 'Umar ne farmaya: 'Beshak tum bade jur'at mand ho!'\"</li>\n  <li><strong>Gharelu Fitna Ka Kaffara:</strong> \"Maine kaha: 'Insaan ka fitna (aazmaish) jo uski biwi, maal, aulad aur padosi ke maamle mein hota hai, uska kaffara namaz, roza, sadqa aur amr bil-maroof wa nahi anil-munkar (bhalayi ka hukum aur burayi se rokna) ban jate hain.'\"</li>\n  <li><strong>Samandar Ki Maujon Jaisa Fitna:</strong> \"Hazrat 'Umar ne farmaya: 'Main is fitne ki baat nahi kar raha, balki us azeem fitne ki baat kar raha hoon jo samandar ki maujon ki tarah thapede marega!' Maine arz kiya: 'Aye Ameer-ul-Momineen! Aapko usse ghabrane ki zaroorat nahi, kyunke aapke aur us fitne ke darmiyan ek band darwaza hai!' Hazrat 'Umar ne pucha: 'Kya woh darwaza toda jayega ya khola jayega?' Maine kaha: 'Balki woh toda jayega!' Hazrat 'Umar ne farmaya: 'Tab toh woh kabhi dobara band nahi ho sakega!'\"</li>\n  <li><strong>Darwaza Kaun Tha?:</strong> \"Logon ne baad mein Hudhaifa se pucha ke kya 'Umar jaante the ke darwaza kaun hai? Hudhaifa ne farmaya: 'Haan! Woh aisi yaqeen ke saath jaante the jaise subah se pehle raat ka aana yaqeeni hai; aur woh darwaza khud Hazrat 'Umar the (unki shahadat ke baad ummat par fitnon ke darwaze khul gaye)!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Shaqiq from Hudhaifa bin Al-Yaman:</p>\n<ul>\n  <li><strong>'Umar's Inquiry:</strong> \"While sitting with 'Umar, he inquired: 'Who amongst you remembers what Allah's Messenger (ﷺ) said concerning tribulations?' I replied: 'I remember it precisely as he stated.' 'Umar remarked: 'You are indeed bold!'\"</li>\n  <li><strong>Expiation for Everyday Afflictions:</strong> \"I said: 'The everyday temptations and shortcomings a man encounters through his wife, wealth, children, and neighbors are thoroughly expiated by his prayers, fasting, charity, and enjoining virtue and forbidding wrongdoing.'\"</li>\n  <li><strong>The Great Tumultuous Storm:</strong> \"'Umar replied: 'I do not mean that minor test, but rather the massive tribulation that will surge uncontrollably like waves of the ocean!' I assured him: 'O Commander of the Faithful! You have nothing to fear from it, for between you and that tribulation stands a securely locked door.' 'Umar asked: 'Will that door be unlocked or broken open?' I answered: 'It will be violently broken open!' 'Umar said: 'Then it will never be shut again!'\"</li>\n  <li><strong>The Identity of the Door:</strong> \"When asked later whether 'Umar recognized what that door represented, Hudhaifa answered: 'Indeed, he knew it as certainly as day follows night; that door was 'Umar himself (his martyrdom unleashed the gates of civil discord upon the community)!'\"</li>\n</ul>",
+      "summaryMessage": "Namaz aur sadqa rozmarrah ki kotahiyon aur gharelu khataon ko mita dete hain; aur adil hukmaran ummat ke liye fitnon ke aage ek mazboot dhaal hote hain.",
+      "summaryMessageEnglish": "Daily prayers and acts of charity continuously expiate personal lapses, while just leadership serves as a divine barrier against devastating societal upheaval.",
+      "reference": "Sahih al-Bukhari 525",
+      "inBookRef": "Book 9, Hadith 4",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 4"
+    },
+    {
+      "id": 5,
+      "globalNum": 526,
+      "chapterNum": 4,
+      "narrator": "Riwayat hai: Ibn Mas'ud (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Ibn Mas'ud (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنِ ابْنِ مَسْعُودٍ، أَنَّ رَجُلاً، أَصَابَ مِنَ امْرَأَةٍ قُبْلَةً، فَأَتَى النَّبِيَّ صلى الله عليه وسلم فَأَخْبَرَهُ، فَأَنْزَلَ اللَّهُ ‏{‏أَقِمِ الصَّلاَةَ طَرَفَىِ النَّهَارِ وَزُلَفًا مِنَ اللَّيْلِ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ‏}‏‏.‏ فَقَالَ الرَّجُلُ يَا رَسُولَ اللَّهِ أَلِي هَذَا قَالَ ‏\"‏ لِجَمِيعِ أُمَّتِي كُلِّهِمْ ‏\"‏‏.‏",
+      "hinglishText": "<p>Ek shakhs ne kisi ghair-mehram aurat ka (be-ikhtiyar) bosa (kiss) le liya, phir shadeed sharmindgi aur pachtaway ke saath Nabi Kareem (ﷺ) ki khidmat mein haazir hua aur apna gunah bayaan kiya.</p>\n<ul>\n  <li><strong>Quran Majeed Ki Aayat Ka Nuzool:</strong> \"Allah Ta'ala ne yeh aayat naazil farmaayi: 'Aur din ke dono sirron (fajr, maghrib) aur raat ke hisson mein namaz qayam karo; beshak nek aamaal buraiyon ko mita dete hain!' (Surah Hud: 114).\"</li>\n  <li><strong>Sahabi Ka Sawal:</strong> \"Us shakhs ne nihayat umeed ke saath pucha: 'Aye Allah ke Rasool! Kya yeh maghfirat ki khushkhabri sirf mere liye khaas hai?'\"</li>\n  <li><strong>Nabi Kareem (ﷺ) Ka Farman:</strong> \"Aap (ﷺ) ne farmaya: 'Nahi! Balki yeh meri poori ummat ke har us shakhs ke liye aam hai jo tauba kare aur nek aamaal ikhtiyar kare!'\"</li>\n</ul>",
+      "englishText": "<p>A man unlawfully kissed a non-mahram woman, and feeling immense remorse, he approached the Prophet (ﷺ) confessing his misdeed.</p>\n<ul>\n  <li><strong>Divine Revelation of Mercy:</strong> \"Allah Almighty revealed the verse: 'And establish regular prayers at the two ends of the day and in some hours of the night; indeed, good deeds remove evil deeds!' (11:114).\"</li>\n  <li><strong>The Question of Scope:</strong> \"The repentant man asked: 'O Messenger of Allah! Is this forgiveness exclusively for me?'\"</li>\n  <li><strong>The Universal Promise:</strong> \"The Prophet (ﷺ) replied: 'No, it is for every single member of my community who turns back in repentance and performs good deeds!'\"</li>\n</ul>",
+      "summaryMessage": "Gunah ho jaane par mayoos hone ke bajaye foran tauba karein aur Namaz qayam karein; namaz insaan ke chote gunahon ko paak saaf kar deti hai.",
+      "summaryMessageEnglish": "Never despair after falling into error; immediate sincere repentance accompanied by obligatory prayers cleanses minor sins and revives the soul.",
+      "reference": "Sahih al-Bukhari 526",
+      "inBookRef": "Book 9, Hadith 5",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 5"
+    },
+    {
+      "id": 6,
+      "globalNum": 527,
+      "chapterNum": 5,
+      "narrator": "Riwayat hai: 'Abdullah bin Mas'ud (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin Mas'ud (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، هِشَامُ بْنُ عَبْدِ الْمَلِكِ قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ الْوَلِيدُ بْنُ الْعَيْزَارِ أَخْبَرَنِي قَالَ سَمِعْتُ أَبَا عَمْرٍو الشَّيْبَانِيَّ، يَقُولُ حَدَّثَنَا صَاحِبُ، هَذِهِ الدَّارِ وَأَشَارَ إِلَى دَارِ عَبْدِ اللَّهِ قَالَ سَأَلْتُ النَّبِيَّ صلى الله عليه وسلم أَىُّ الْعَمَلِ أَحَبُّ إِلَى اللَّهِ قَالَ ‏\"‏ الصَّلاَةُ عَلَى وَقْتِهَا ‏\"‏‏.‏ قَالَ ثُمَّ أَىُّ قَالَ ‏\"‏ ثُمَّ بِرُّ الْوَالِدَيْنِ ‏\"‏‏.‏ قَالَ ثُمَّ أَىُّ قَالَ ‏\"‏ الْجِهَادُ فِي سَبِيلِ اللَّهِ ‏\"‏‏.‏ قَالَ حَدَّثَنِي بِهِنَّ وَلَوِ اسْتَزَدْتُهُ لَزَادَنِي‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin Mas'ud (رضي الله عنه) farmate hain ke maine Rasoolullah (ﷺ) se daryaft kiya:</p>\n<ul>\n  <li><strong>Sawal:</strong> \"'Aye Allah ke Nabi! Kaun sa amal Allah Ta'ala ko sabse zyada mehboob aur pyara hai?'\"</li>\n  <li><strong>1. Pehla Amal:</strong> \"Aap (ﷺ) ne farmaya: 'Namaz ko uske theek shuruati waqt par ada karna (As-Salatu 'ala waqtiha).'\"</li>\n  <li><strong>2. Doosra Amal:</strong> \"Maine arz kiya: 'Uske baad kaun sa?' Farmaya: 'Walidain (parents) ke saath husn-e-sulook aur bhalayi karna.'\"</li>\n  <li><strong>3. Teesri Fazilat:</strong> \"Maine arz kiya: 'Uske baad kaun sa?' Farmaya: 'Allah ki raah mein Jihad (struggle in Allah's cause) karna.'\"</li>\n  <li><strong>Wazahat:</strong> \"Ibn Mas'ud farmate hain: 'Nabi (ﷺ) ne mujhe yeh baatein batayein, aur agar main mazeed puchta toh aap aur bhi bayaan farmate.'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin Mas'ud that he asked the Messenger of Allah (ﷺ):</p>\n<ul>\n  <li><strong>The Inquiry:</strong> \"'Which deed is dearest to Allah Almighty?'\"</li>\n  <li><strong>1. The Foremost Deed:</strong> \"The Prophet (ﷺ) answered: 'To offer prayers punctually at their early designated times.'\"</li>\n  <li><strong>2. The Second Rank:</strong> \"I asked: 'Then what comes next?' He replied: 'To be dutiful, respectful, and benevolent toward one's parents.'\"</li>\n  <li><strong>3. The Third Rank:</strong> \"I asked: 'Then what follows?' He replied: 'To strive sincerely in the cause of Allah (Jihad).'\"</li>\n  <li><strong>Narrator's Reflection:</strong> \"'Abdullah bin Mas'ud added: 'He informed me of these, and had I inquired further, he would have continued to enumerate more virtuous deeds.'\"</li>\n</ul>",
+      "summaryMessage": "Namaz ko uske muqarrara waqt par parhna aamaal mein sabse afzal tareen darja rakhta hai; waqt ki pabandi hi deen-e-Islam ka husn hai.",
+      "summaryMessageEnglish": "Offering prayers promptly within their prescribed earliest hours ranks as the most beloved deed to Allah, laying the foundation for righteous conduct.",
+      "reference": "Sahih al-Bukhari 527",
+      "inBookRef": "Book 9, Hadith 6",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 6"
+    },
+    {
+      "id": 7,
+      "globalNum": 528,
+      "chapterNum": 6,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ حَمْزَةَ، قَالَ حَدَّثَنِي ابْنُ أَبِي حَازِمٍ، وَالدَّرَاوَرْدِيُّ، عَنْ يَزِيدَ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ أَرَأَيْتُمْ لَوْ أَنَّ نَهَرًا بِبَابِ أَحَدِكُمْ، يَغْتَسِلُ فِيهِ كُلَّ يَوْمٍ خَمْسًا، مَا تَقُولُ ذَلِكَ يُبْقِي مِنْ دَرَنِهِ ‏\"‏‏.‏ قَالُوا لاَ يُبْقِي مِنْ دَرَنِهِ شَيْئًا‏.‏ قَالَ ‏\"‏ فَذَلِكَ مِثْلُ الصَّلَوَاتِ الْخَمْسِ، يَمْحُو اللَّهُ بِهَا الْخَطَايَا ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke unhone Rasoolullah (ﷺ) ko yeh misaal bayaan karte hue suna:</p>\n<ul>\n  <li><strong>Nahar Ki Misaal:</strong> \"'Batao agar tum mein se kisi ke darwaze par koi nahar (river) behti ho aur woh usme rozana paanch martaba nahaye, toh kya uske jism par thodi si bhi mail-kuchail (dirt) baaqi rahegi?'\"</li>\n  <li><strong>Sahaba Ka Jawaab:</strong> \"Sahaba-e-Kiram ne arz kiya: 'Uske jism par koi mail baaqi nahi rahegi!'\"</li>\n  <li><strong>Paanch Namazon Ka Asar:</strong> \"Aap (ﷺ) ne farmaya: 'Yahi misaal paanchon waqt ki namazon ki hai; Allah Ta'ala in namazon ke zariye insaan ke gunahon ko poori tarah dho kar mita deta hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that he heard Allah's Messenger (ﷺ) sharing this profound parable:</p>\n<ul>\n  <li><strong>The Parable of the Flowing River:</strong> \"'Tell me, if there were a flowing river right outside the doorstep of any of you, in which he bathed five times a day, would any trace of dirt remain on his body?'\"</li>\n  <li><strong>The Companions' Reply:</strong> \"The Companions replied: 'Not a single speck of dirt would remain upon him!'\"</li>\n  <li><strong>The Spiritual Cleansing of Daily Prayer:</strong> \"The Prophet (ﷺ) declared: 'That is the precise likeness of the five daily prayers; through them Allah wipes away errors and purifies spiritual impurities!'\"</li>\n</ul>",
+      "summaryMessage": "Rozana paanch waqt ki namaz rooh ka aab-e-hayat hai; jo shakhs pabandi se wudu aur namaz ada karta hai, uska batin aur zahir gunahon se paak rehta hai.",
+      "summaryMessageEnglish": "The five daily prayers act as a continual spiritual river, cleansing the heart and wiping out daily errors so the soul remains spiritually immaculate.",
+      "reference": "Sahih al-Bukhari 528",
+      "inBookRef": "Book 9, Hadith 7",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 7"
+    },
+    {
+      "id": 8,
+      "globalNum": 529,
+      "chapterNum": 7,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ حَدَّثَنَا مَهْدِيٌّ، عَنْ غَيْلاَنَ، عَنْ أَنَسٍ، قَالَ مَا أَعْرِفُ شَيْئًا مِمَّا كَانَ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم‏.‏ قِيلَ الصَّلاَةُ‏.‏ قَالَ أَلَيْسَ ضَيَّعْتُمْ مَا ضَيَّعْتُمْ فِيهَا‏.‏",
+      "hinglishText": "<p>Khadim-e-Rasool Hazrat Anas bin Malik (رضي الله عنه) ne zamana-e-baad ke logon ke halaat dekh kar dukh ke saath farmaya:</p>\n<ul>\n  <li><strong>Sunnat Se Doori Par Afsos:</strong> \"'Main aaj ke daur mein unn cheezon mein se koi aisi cheez nahi paata jaisi Rasoolullah (ﷺ) ke mubarak zamane mein maujood thi!'\"</li>\n  <li><strong>Sahaba Ka Sawal:</strong> \"Kaha gaya: 'Kya Namaz bhi waisi nahi rahi?'\"</li>\n  <li><strong>Hazrat Anas Ka Jawaab:</strong> \"Unhone farmaya: 'Kya tumne namaz ke auqaat aur tareeqon mein woh kotahiyan nahi kardi jo tumne ki hain (yaani auqaat mein laparwahi barati gayi)?'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik with sorrow regarding the changing religious practices in subsequent generations:</p>\n<ul>\n  <li><strong>Grief Over Departed Sunnah:</strong> \"'I no longer recognize among prevailing practices the sublime standards that were upheld during the lifetime of the Prophet (ﷺ)!'\"</li>\n  <li><strong>The Inquiry:</strong> \"It was said to him: 'Has even the prayer been neglected?'\"</li>\n  <li><strong>Anas's Admonition:</strong> \"He replied: 'Have you not introduced into prayer timings and solemnity the compromises and delays that you know full well you committed?'\"</li>\n</ul>",
+      "summaryMessage": "Namaz ko uske sunnat tareeqe aur theek waqt par ada karna pehli sadi ke buzurgon ka tareeqa tha; namaz mein susti aur taakheer karna deeni zawal ki nishani hai.",
+      "summaryMessageEnglish": "Vigilant preservation of exact prayer timings and sincere humility is the authentic prophetic standard; casual tardiness reflects communal spiritual decay.",
+      "reference": "Sahih al-Bukhari 529",
+      "inBookRef": "Book 9, Hadith 8",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 8"
+    },
+    {
+      "id": 9,
+      "globalNum": 530,
+      "chapterNum": 7,
+      "narrator": "Riwayat hai: Az-Zuhri (رحمه الله) se:",
+      "narratorEnglish": "Narrated Az-Zuhri (may Allah have mercy upon him):",
+      "arabicText": "حَدَّثَنَا عَمْرُو بْنُ زُرَارَةَ، قَالَ أَخْبَرَنَا عَبْدُ الْوَاحِدِ بْنُ وَاصِلٍ أَبُو عُبَيْدَةَ الْحَدَّادُ، عَنْ عُثْمَانَ بْنِ أَبِي رَوَّادٍ، أَخِي عَبْدِ الْعَزِيزِ قَالَ سَمِعْتُ الزُّهْرِيَّ، يَقُولُ دَخَلْتُ عَلَى أَنَسِ بْنِ مَالِكٍ بِدِمَشْقَ وَهُوَ يَبْكِي فَقُلْتُ مَا يُبْكِيكَ فَقَالَ لاَ أَعْرِفُ شَيْئًا مِمَّا أَدْرَكْتُ إِلاَّ هَذِهِ الصَّلاَةَ، وَهَذِهِ الصَّلاَةُ قَدْ ضُيِّعَتْ‏.‏ وَقَالَ بَكْرٌ حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ الْبُرْسَانِيُّ أَخْبَرَنَا عُثْمَانُ بْنُ أَبِي رَوَّادٍ نَحْوَهُ‏.‏",
+      "hinglishText": "<p>Imam Ibn Shihab Az-Zuhri (رحمه الله) bayaan karte hain:</p>\n<ul>\n  <li><strong>Damascus Mein Hazrat Anas Se Mulaqat:</strong> \"Main Dimashq (Damascus) mein Hazrat Anas bin Malik (رضي الله عنه) ki khidmat mein haazir hua, toh dekha ke woh ro rahe the. Maine arz kiya: 'Aapko kis cheez ne rulaya hai?'\"</li>\n  <li><strong>Hazrat Anas Ka Dardnak Jawaab:</strong> \"Unhone farmaya: 'Maine jis deen aur ibadat ko paya tha usme se aaj sirf yeh ek Namaz baaqi reh gayi thi, aur ab logon ne is namaz ko bhi uske theek waqt se zaya aur taakheer karna shuru kar diya hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Az-Zuhri regarding his visit to Anas bin Malik:</p>\n<ul>\n  <li><strong>Encountering Anas Weeping in Damascus:</strong> \"I visited Anas bin Malik in Damascus and found him weeping intensely. I asked him: 'What brings you to tears?'\"</li>\n  <li><strong>Anas's Agonized Reflection:</strong> \"He replied: 'I do not recognize anything remaining from the pure practices I witnessed except this prayer, and now even this prayer is being neglected and delayed beyond its proper time!'\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Kiram namaz ke auqaat mein mamooli taakheer dekh kar bhi aabdeeda ho jaate the; humein apne auqaat-e-namaz ka sakht muhaasba karna chahiye.",
+      "summaryMessageEnglish": "The Companions wept when prayer timings were compromised; believers must fiercely protect their schedule around divine worship.",
+      "reference": "Sahih al-Bukhari 530",
+      "inBookRef": "Book 9, Hadith 9",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 9"
+    },
+    {
+      "id": 10,
+      "globalNum": 531,
+      "chapterNum": 8,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا هِشَامٌ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ إِنَّ أَحَدَكُمْ إِذَا صَلَّى يُنَاجِي رَبَّهُ فَلاَ يَتْفِلَنَّ عَنْ يَمِينِهِ، وَلَكِنْ تَحْتَ قَدَمِهِ الْيُسْرَى ‏\"‏‏.‏ وَقَالَ سَعِيدٌ عَنْ قَتَادَةَ لاَ يَتْفِلُ قُدَّامَهُ أَوْ بَيْنَ يَدَيْهِ، وَلَكِنْ عَنْ يَسَارِهِ أَوْ تَحْتَ قَدَمَيْهِ‏.‏ وَقَالَ شُعْبَةُ لاَ يَبْزُقُ بَيْنَ يَدَيْهِ وَلاَ عَنْ يَمِينِهِ، وَلَكِنْ عَنْ يَسَارِهِ أَوْ تَحْتَ قَدَمِهِ‏.‏ وَقَالَ حُمَيْدٌ عَنْ أَنَسٍ عَنِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ لاَ يَبْزُقْ فِي الْقِبْلَةِ وَلاَ عَنْ يَمِينِهِ، وَلَكِنْ عَنْ يَسَارِهِ أَوْ تَحْتَ قَدَمِهِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Namaz Mein Rab Se Raaz-o-Niyaz:</strong> \"'Jab tum mein se koi shakhs namaz mein khada hota hai, toh woh dar-haqeeqat apne Parwardigar se chupke chupke sargoshi (private communion / munajat) kar raha hota hai!'\"</li>\n  <li><strong>Qibla Aur Dahini Taraf Thookne Ki Mumani'at:</strong> \"'Isliye woh hargiz apne aage (qibla rukh) na thooke aur na hi apni dahini taraf (right side), balki agar zaroorat pesh aaye toh apni baanyi taraf (left side) apne paaon ke neeche thooke ya rumaal se saaf kare.'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik that the Prophet (ﷺ) said:</p>\n<ul>\n  <li><strong>Intimate Divine Communion:</strong> \"'Whenever any of you stands up in prayer, he is conversing in intimate, private communion with his Almighty Lord!'\"</li>\n  <li><strong>Reverence Toward the Sanctuary:</strong> \"'Therefore, let him never spit in front of him (facing the Qibla) nor to his right side; rather, if necessary, let him do so toward his left side beneath his foot or into a cloth.'\"</li>\n</ul>",
+      "summaryMessage": "Namaz Allah Ta'ala se direct guftagu aur munajat ka maqaam hai; is doran mukammal adab, tawajjuh aur paakeezgi ka ehtemaam farz hai.",
+      "summaryMessageEnglish": "Prayer is an intimate private conversation with the Creator; it demands deep reverence, unbroken focus, and immaculate etiquette.",
+      "reference": "Sahih al-Bukhari 531",
+      "inBookRef": "Book 9, Hadith 10",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 10"
+    },
+    {
+      "id": 11,
+      "globalNum": 532,
+      "chapterNum": 8,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، قَالَ حَدَّثَنَا يَزِيدُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا قَتَادَةُ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ اعْتَدِلُوا فِي السُّجُودِ، وَلاَ يَبْسُطْ ذِرَاعَيْهِ كَالْكَلْبِ، وَإِذَا بَزَقَ فَلاَ يَبْزُقَنَّ بَيْنَ يَدَيْهِ وَلاَ عَنْ يَمِينِهِ، فَإِنَّهُ يُنَاجِي رَبَّهُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Shadeed Garmi Mein Zuhr Ko Thanda Karna:</strong> \"'Jab garmi shadeed ho jaye toh Zuhr ki namaz ko thanda karke (dhoop ki tezi dhalne par) padha karo!'\"</li>\n  <li><strong>Garmi Ki Asliyat:</strong> \"'Kyunke garmi ki shiddat Jahannam ki aag ke josh maarne (fayh-e-Jahannam) ki wajah se hoti hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Messenger of Allah (ﷺ) said:</p>\n<ul>\n  <li><strong>Cooling the Zuhr Prayer in Severe Heat:</strong> \"'When the heat becomes severe, delay the Zuhr prayer until it becomes cooler!'\"</li>\n  <li><strong>The Origin of Intense Heat:</strong> \"'For indeed, extreme oppressive heat originates from the raging outburst of the Hell-fire!'\"</li>\n</ul>",
+      "summaryMessage": "Deen-e-Islam aasaani aur maslahat ka deen hai; shadeed garmi mein namaz ko halka thanda karke parhna sunnat hai taake khushoo aur jama'at asan ho.",
+      "summaryMessageEnglish": "Islam values ease and mercy; delaying Zuhr slightly until midday scorching heat abates preserves congregation and devout focus.",
+      "reference": "Sahih al-Bukhari 532",
+      "inBookRef": "Book 9, Hadith 11",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 11"
+    },
+    {
+      "id": 12,
+      "globalNum": 534,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: Abu Sa'eed Al-Khudri (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Sa'eed Al-Khudri (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَيُّوبُ بْنُ سُلَيْمَانَ، قَالَ حَدَّثَنَا أَبُو بَكْرٍ، عَنْ سُلَيْمَانَ، قَالَ صَالِحُ بْنُ كَيْسَانَ حَدَّثَنَا الأَعْرَجُ عَبْدُ الرَّحْمَنِ، وَغَيْرُهُ، عَنْ أَبِي هُرَيْرَةَ‏.‏وَنَافِعٌ مَوْلَى عَبْدِ اللَّهِ بْنِ عُمَرَ عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُمَا حَدَّثَاهُ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم أَنَّهُ قَالَ ‏ \"‏ إِذَا اشْتَدَّ الْحَرُّ فَأَبْرِدُوا عَنِ الصَّلاَةِ، فَإِنَّ شِدَّةَ الْحَرِّ مِنْ فَيْحِ جَهَنَّمَ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Sa'eed Al-Khudri (رضي الله عنه) farmate hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Ibraad Bi-z-Zuhr:</strong> \"'Zuhr ki namaz ko thanda karke padho, kyunke garmi ki shadeed tapish Jahannam ke bhabhke (raging flare) ka hissa hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Sa'eed Al-Khudri that Allah's Messenger (ﷺ) said:</p>\n<ul>\n  <li><strong>Relief Through Cooler Timings:</strong> \"'Pray the Zuhr prayer when it becomes cooler, as the severity of intense heat stems from the blazing exhalation of Hell!'\"</li>\n</ul>",
+      "summaryMessage": "Mausam ki sakhti ke waqt shari'at aasaani deti hai taake banday sakoon aur raahat ke saath ibadat mein mashghool ho sakein.",
+      "summaryMessageEnglish": "Divine law provides compassionate flexibility during extreme weather so worshippers can focus upon devotion comfortably.",
+      "reference": "Sahih al-Bukhari 534",
+      "inBookRef": "Book 9, Hadith 12",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 12"
+    },
+    {
+      "id": 13,
+      "globalNum": 535,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: Abu Dharr Al-Ghifari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Dharr Al-Ghifari (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا ابْنُ بَشَّارٍ، قَالَ حَدَّثَنَا غُنْدَرٌ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنِ الْمُهَاجِرِ أَبِي الْحَسَنِ، سَمِعَ زَيْدَ بْنَ وَهْبٍ، عَنْ أَبِي ذَرٍّ، قَالَ أَذَّنَ مُؤَذِّنُ النَّبِيِّ صلى الله عليه وسلم الظُّهْرَ فَقَالَ ‏\"‏ أَبْرِدْ أَبْرِدْ ـ أَوْ قَالَ ـ انْتَظِرِ انْتَظِرْ ‏\"‏‏.‏ وَقَالَ ‏\"‏ شِدَّةُ الْحَرِّ مِنْ فَيْحِ جَهَنَّمَ، فَإِذَا اشْتَدَّ الْحَرُّ فَأَبْرِدُوا عَنِ الصَّلاَةِ ‏\"‏‏.‏ حَتَّى رَأَيْنَا فَىْءَ التُّلُولِ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Dharr Al-Ghifari (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Safar Mein Zuhr Ki Azaan:</strong> \"Nabi Kareem (ﷺ) ke muazzin ne Zuhr ki azaan deni chaahi toh Nabi (ﷺ) ne farmaya: 'Thanda hone do, thanda hone do!' Ya farmaya: 'Intezar karo, intezar karo!'\"</li>\n  <li><strong>Sabab:</strong> \"'Kyunke shadeed garmi Jahannam ke josh ka nateeja hai; jab sakht garmi ho toh us waqt tak intezar karo jab tak ke teelon aur pahadiyon ka saaya wazeh na ho jaye!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Dharr Al-Ghifari:</p>\n<ul>\n  <li><strong>The Call to Prayer on a Journey:</strong> \"The Prophet's caller to prayer (Mu'adh-dhin) intended to pronounce the Adhan for Zuhr during intense heat, whereupon the Prophet (ﷺ) instructed: 'Let it cool down, let it cool down!' Or said: 'Wait, wait!'\"</li>\n  <li><strong>Rationale of the Delay:</strong> \"'Because intense heat is from the fury of the Hell-fire; therefore, in severe hot weather, delay the prayer until you clearly observe the shadows cast by mounds and hillocks!'\"</li>\n</ul>",
+      "summaryMessage": "Safar aur garmi ke aalam mein azaan aur jama'at mein aisi munasib taakheer sunnat hai jisse namaziyon ko takleef na ho.",
+      "summaryMessageEnglish": "During strenuous journeys and extreme heat, postponing the prayer slightly until shadows lengthen embodies prophetic wisdom and communal mercy.",
+      "reference": "Sahih al-Bukhari 535",
+      "inBookRef": "Book 9, Hadith 13",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 13"
+    },
+    {
+      "id": 14,
+      "globalNum": 537,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا سُفْيَانُ، قَالَ حَفِظْنَاهُ مِنَ الزُّهْرِيِّ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ إِذَا اشْتَدَّ الْحَرُّ فَأَبْرِدُوا بِالصَّلاَةِ، فَإِنَّ شِدَّةَ الْحَرِّ مِنْ فَيْحِ جَهَنَّمَ ‏\"‏‏.‏ ‏\"‏ وَاشْتَكَتِ النَّارُ إِلَى رَبِّهَا فَقَالَتْ يَا رَبِّ أَكَلَ بَعْضِي بَعْضًا‏.‏ فَأَذِنَ لَهَا بِنَفَسَيْنِ نَفَسٍ فِي الشِّتَاءِ، وَنَفَسٍ فِي الصَّيْفِ، فَهُوَ أَشَدُّ مَا تَجِدُونَ مِنَ الْحَرِّ، وَأَشَدُّ مَا تَجِدُونَ مِنَ الزَّمْهَرِيرِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضI الله عنه) se riwayat hai ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Jahannam Ki Faryad:</strong> \"Dozakh ne apne Rab ke huzoor shikwa kiya aur arz ki: 'Aye mere Rab! Meri aag ke hissay ek doosre ko khaye ja rahe hain!'\"</li>\n  <li><strong>Do Saans Ki Ijazat:</strong> \"Toh Allah Ta'ala ne usko do martaba saans lene ki ijazat di: ek saans sardi ke mausam mein aur ek saans garmi ke mausam mein.\"</li>\n  <li><strong>Mausamon Ka Asar:</strong> \"Pas garmi ke mausam mein jo tumhein shadeed tareen garmi mehsoos hoti hai woh uski garmi ka asar hai, aur sardi mein jo shadeed tareen thand (Zamhareer) hoti hai woh uski thandi saans ka asar hai!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Prophet (ﷺ) said:</p>\n<ul>\n  <li><strong>The Complaint of the Hell-fire:</strong> \"The Hell-fire complained to its Lord, saying: 'O my Lord! My flames are consuming and crushing one another!'\"</li>\n  <li><strong>Two Permitted Breaths:</strong> \"So Allah permitted it two breaths: one breath in winter and another breath in summer.\"</li>\n  <li><strong>Cosmic Reflection in Seasons:</strong> \"Thus, the most scorching heat you experience in the peak of summer is from its fiery breath, and the bitterest biting cold you feel in deep winter is from its frigid breath!\"</li>\n</ul>",
+      "summaryMessage": "Duniya ki shadeed garmi aur thand aakhirat aur Dozakh ke azaab ki yaad dilaati hai; momin ko chahiye ke har mausam mein Allah ki panah maange.",
+      "summaryMessageEnglish": "Climatic extremes of blistering heat and piercing frost serve as visceral worldly reminders of the hereafter, urging believers to seek divine protection.",
+      "reference": "Sahih al-Bukhari 537",
+      "inBookRef": "Book 9, Hadith 14",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 14"
+    },
+    {
+      "id": 15,
+      "globalNum": 538,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عُمَرُ بْنُ حَفْصٍ، قَالَ حَدَّثَنَا أَبِي قَالَ، حَدَّثَنَا الأَعْمَشُ، حَدَّثَنَا أَبُو صَالِحٍ، عَنْ أَبِي سَعِيدٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَبْرِدُوا بِالظُّهْرِ، فَإِنَّ شِدَّةَ الْحَرِّ مِنْ فَيْحِ جَهَنَّمَ ‏\"‏‏.‏ تَابَعَهُ سُفْيَانُ وَيَحْيَى وَأَبُو عَوَانَةَ عَنِ الأَعْمَشِ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Ibraad Ka Hukum:</strong> \"'Zuhr ki namaz ko thande waqt mein padha karo, kyunke garmi ki shiddat Jahannam ke josh ka asar hoti hai.'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Messenger of Allah (ﷺ) said:</p>\n<ul>\n  <li><strong>Command for Cooler Prayer:</strong> \"'Offer the Zuhr prayer when the day becomes cooler, for intense oppressive heat is a manifestation of Hell's raging heat.'\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein sakoon aur khushoo paida karne ke liye shari'at ne dhoop dhalne tak munasib rukne ki rukhsat di hai.",
+      "summaryMessageEnglish": "Divine law grants latitude to delay midday prayer until temperatures temper, safeguarding tranquility and focused devotion.",
+      "reference": "Sahih al-Bukhari 538",
+      "inBookRef": "Book 9, Hadith 15",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 15"
+    },
+    {
+      "id": 16,
+      "globalNum": 539,
+      "chapterNum": 10,
+      "narrator": "Riwayat hai: Abu Dharr (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Dharr (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ حَدَّثَنَا مُهَاجِرٌ أَبُو الْحَسَنِ، مَوْلًى لِبَنِي تَيْمِ اللَّهِ قَالَ سَمِعْتُ زَيْدَ بْنَ وَهْبٍ، عَنْ أَبِي ذَرٍّ الْغِفَارِيِّ، قَالَ كُنَّا مَعَ النَّبِيِّ صلى الله عليه وسلم فِي سَفَرٍ، فَأَرَادَ الْمُؤَذِّنُ أَنْ يُؤَذِّنَ لِلظُّهْرِ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ أَبْرِدْ ‏\"‏‏.‏ ثُمَّ أَرَادَ أَنْ يُؤَذِّنَ فَقَالَ لَهُ ‏\"‏ أَبْرِدْ ‏\"‏‏.‏ حَتَّى رَأَيْنَا فَىْءَ التُّلُولِ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ إِنَّ شِدَّةَ الْحَرِّ مِنْ فَيْحِ جَهَنَّمَ، فَإِذَا اشْتَدَّ الْحَرُّ فَأَبْرِدُوا بِالصَّلاَةِ ‏\"‏‏.‏ وَقَالَ ابْنُ عَبَّاسٍ تَتَفَيَّأُ تَتَمَيَّلُ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Dharr (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Safar Ki Dhoop Aur Intezar:</strong> \"Hum Nabi Kareem (ﷺ) ke saath ek safar mein the aur muazzin ne Zuhr ki azaan deni chaahi toh Nabi (ﷺ) ne farmaya: 'Thanda hone do!' Usne phir thodi dair baad azaan deni chaahi toh aap (ﷺ) ne phir farmaya: 'Thanda hone do yahan tak ke teelon ke saaye lambe ho jayein!'\"</li>\n  <li><strong>Farman-e-Nabawi:</strong> \"Beshak garmi ki shadeed tapish Jahannam ke bhabhke se hoti hai, isliye sakht garmi mein thanda karke namaz padha karo.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Dharr:</p>\n<ul>\n  <li><strong>Patience in the Blazing Sun:</strong> \"We were accompanying the Prophet (ﷺ) on a journey when the caller intended to call the Adhan for Zuhr. The Prophet (ﷺ) advised: 'Wait until it cools down!' After a while he intended to call it again, and the Prophet repeated: 'Wait until it cools down and the shadows of mounds lengthen!'\"</li>\n  <li><strong>Prophetic Guidance:</strong> \"'The severity of heat is from the furious venting of Hell; therefore, in severe heat offer prayer when it cools.'\"</li>\n</ul>",
+      "summaryMessage": "Safar mein logon ki suhulat aur garmi se hifazat ko deeni ahkaam mein ahem ri'ayat di gayi hai.",
+      "summaryMessageEnglish": "Accommodating travel conditions and shielding worshippers from dangerous heat reflect profound compassionate wisdom in Islamic jurisprudence.",
+      "reference": "Sahih al-Bukhari 539",
+      "inBookRef": "Book 9, Hadith 16",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 16"
+    },
+    {
+      "id": 17,
+      "globalNum": 540,
+      "chapterNum": 11,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي أَنَسُ بْنُ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم خَرَجَ حِينَ زَاغَتِ الشَّمْسُ فَصَلَّى الظُّهْرَ، فَقَامَ عَلَى الْمِنْبَرِ، فَذَكَرَ السَّاعَةَ، فَذَكَرَ أَنَّ فِيهَا أُمُورًا عِظَامًا ثُمَّ قَالَ ‏\"‏ مَنْ أَحَبَّ أَنْ يَسْأَلَ عَنْ شَىْءٍ فَلْيَسْأَلْ، فَلاَ تَسْأَلُونِي عَنْ شَىْءٍ إِلاَّ أَخْبَرْتُكُمْ مَا دُمْتُ فِي مَقَامِي هَذَا ‏\"‏‏.‏ فَأَكْثَرَ النَّاسُ فِي الْبُكَاءِ، وَأَكْثَرَ أَنْ يَقُولَ ‏\"‏ سَلُونِي ‏\"‏‏.‏ فَقَامَ عَبْدُ اللَّهِ بْنُ حُذَافَةَ السَّهْمِيُّ فَقَالَ مَنْ أَبِي قَالَ ‏\"‏ أَبُوكَ حُذَافَةُ ‏\"‏‏.‏ ثُمَّ أَكْثَرَ أَنْ يَقُولَ ‏\"‏ سَلُونِي ‏\"‏‏.‏ فَبَرَكَ عُمَرُ عَلَى رُكْبَتَيْهِ فَقَالَ رَضِينَا بِاللَّهِ رَبًّا، وَبِالإِسْلاَمِ دِينًا، وَبِمُحَمَّدٍ نَبِيًّا‏.‏ فَسَكَتَ ثُمَّ قَالَ ‏\"‏ عُرِضَتْ عَلَىَّ الْجَنَّةُ وَالنَّارُ آنِفًا فِي عُرْضِ هَذَا الْحَائِطِ فَلَمْ أَرَ كَالْخَيْرِ وَالشَّرِّ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) bayaan karte hain ke zawaal (sun declining at midday) ke waqt Rasoolullah (ﷺ) tashreef laaye aur Zuhr ki namaz padhaayi. Namaz ke baad aap mimbar par khade hue aur Qayamat ka zikr farmaya ke us din bade azeem aur haulnak waqiat honge. Phir aap (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Sawalaat Ka Mauqa:</strong> \"'Jo shakhs mujhse kisi cheez ke baare mein sawal karna chahta hai woh zaroor pooche, kyunke jab tak main is jagah khada hoon tum jo kuch poochoge main uska jawaab doonga!'\"</li>\n  <li><strong>Sahaba Ki Girya-o-Zaari:</strong> \"Log yeh sun kar dahshat aur ro'ab se ro pade, aur Nabi (ﷺ) baar baar farmate rahe: 'Poocho mujhse!' Us dauran 'Abdullah bin Hudhafa As-Sahmi (رضي الله عنه) khade hue aur pucha: 'Mera baap kaun hai?'\"</li>\n  <li><strong>Nabi (ﷺ) Ka Jawaab:</strong> \"Aap (ﷺ) ne farmaya: 'Tumhara baap Hudhafa hai!'\"</li>\n  <li><strong>Hazrat 'Umar Ki Aaji:</strong> \"Jab Nabi (ﷺ) ne baar baar farmaya ke 'Poocho mujhse', toh Hazrat 'Umar (رضي الله عنه) ghutnon ke bal baith gaye aur nihayat adab se arz kiya: 'Hum Allah ke Rab hone par, Islam ke deen hone par, aur Muhammad (ﷺ) ke Rasool hone par poori tarah raazi aur mutma'in hain!' Yeh sun kar Nabi Kareem (ﷺ) khamosh ho gaye.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik that the Messenger of Allah (ﷺ) emerged when the sun passed its meridian and led the Zuhr prayer. Then he mounted the pulpit and delivered a momentous discourse concerning the Day of Resurrection, describing its awe-inspiring terrors. Then he proclaimed:</p>\n<ul>\n  <li><strong>Open Invitation to Inquire:</strong> \"'Whoever wishes to ask me concerning anything, let him ask; for as long as I stand at this place, I shall answer whatever you ask!'\"</li>\n  <li><strong>Weeping of the Gathering:</strong> \"Hearing the solemnity of his tone, the people wept copiously while the Prophet repeatedly said: 'Ask me!' Thereupon 'Abdullah bin Hudhafa As-Sahmi stood up and asked: 'Who is my father?'\"</li>\n  <li><strong>Prophetic Clarification:</strong> \"The Prophet (ﷺ) answered: 'Your father is Hudhafa!'\"</li>\n  <li><strong>'Umar's Reverent Submission:</strong> \"As the Prophet continued repeating 'Ask me,' 'Umar bin Al-Khattab dropped to his knees and pleaded reverently: 'We are completely well-pleased with Allah as our Lord, with Islam as our religion, and with Muhammad (ﷺ) as our Messenger!' Hearing this heartfelt submission, the Prophet (ﷺ) became pacified and silent.\"</li>\n</ul>",
+      "summaryMessage": "Bila zaroorat aur fazool sawalaat se parhez karna chahiye; deen mein adab, shukr aur Allah aur Uske Rasool par mukammal itminaan momin ka asal sarmaaya hai.",
+      "summaryMessageEnglish": "Avoid unnecessary probing inquiries; true faith flourishes in humble reverence, contentment with divine decree, and honoring the Messenger of Allah.",
+      "reference": "Sahih al-Bukhari 540",
+      "inBookRef": "Book 9, Hadith 17",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 17"
+    },
+    {
+      "id": 18,
+      "globalNum": 541,
+      "chapterNum": 11,
+      "narrator": "Riwayat hai: Abu Barza Al-Aslami (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Barza Al-Aslami (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي الْمِنْهَالِ، عَنْ أَبِي بَرْزَةَ، كَانَ النَّبِيُّ صلى الله عليه وسلم يُصَلِّي الصُّبْحَ وَأَحَدُنَا يَعْرِفُ جَلِيسَهُ، وَيَقْرَأُ فِيهَا مَا بَيْنَ السِّتِّينَ إِلَى الْمِائَةِ، وَيُصَلِّي الظُّهْرَ إِذَا زَالَتِ الشَّمْسُ، وَالْعَصْرَ وَأَحَدُنَا يَذْهَبُ إِلَى أَقْصَى الْمَدِينَةِ ثُمَّ يَرْجِعُ وَالشَّمْسُ حَيَّةٌ، وَنَسِيتُ مَا قَالَ فِي الْمَغْرِبِ، وَلاَ يُبَالِي بِتَأْخِيرِ الْعِشَاءِ إِلَى ثُلُثِ اللَّيْلِ‏.‏ ثُمَّ قَالَ إِلَى شَطْرِ اللَّيْلِ‏.‏ وَقَالَ مُعَاذٌ قَالَ شُعْبَةُ ثُمَّ لَقِيتُهُ مَرَّةً فَقَالَ أَوْ ثُلُثِ اللَّيْلِ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Barza (رضي الله عنه) bayaan karte hain ke Rasoolullah (ﷺ) paanchon namazein kin auqaat mein ada farmate the:</p>\n<ul>\n  <li><strong>1. Fajr:</strong> \"Fajr ki namaz aisi roshni mein khatam farmate the ke insaan apne paas baithe shakhs ko pehchan leta tha, aur isme 60 se 100 aayatein tilawat farmate the.\"</li>\n  <li><strong>2. Zuhr:</strong> \"Zuhr us waqt padhte the jab suraj dhal jaata (zawaal ke foran baad).\"</li>\n  <li><strong>3. 'Asr:</strong> \"'Asr aisi dhoop mein padhte the ke koi shakhs namaz ke baad Madina ke aakhri siray tak ja kar wapas aa jaye toh bhi dhoop garam aur zinda rehti thi.\"</li>\n  <li><strong>4. 'Isha:</strong> \"Aur 'Isha ki namaz ko raat ke ek tihaai (one third) ya aadhi raat (midnight) tak taakheer karne mein koi haraj nahi samajhte the, aur 'Isha se pehle sone aur uske baad fazool baatein karne ko na-pasand farmate the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Barza regarding the precise timing of the five daily prayers observed by Allah's Messenger (ﷺ):</p>\n<ul>\n  <li><strong>1. Fajr (Dawn):</strong> \"He concluded the dawn prayer when one could clearly recognize his neighbor, reciting between 60 to 100 verses of the Qur'an.\"</li>\n  <li><strong>2. Zuhr (Midday):</strong> \"He offered the Zuhr prayer as soon as the sun declined past its zenith.\"</li>\n  <li><strong>3. 'Asr (Late Afternoon):</strong> \"He offered 'Asr while the sun was vibrant and hot, such that one could travel to the distant edges of Medina and return while the sunlight remained strong.\"</li>\n  <li><strong>4. 'Isha (Nightfall):</strong> \"He did not mind delaying the 'Isha prayer until one-third of the night or midnight, and he disliked sleeping prior to 'Isha or indulging in idle chatter after it.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Fajr mein lambi tilawat, 'Asr ko jald ada karna, aur 'Isha ke baad fazool guftagu se bach kar foran aaram karna Sunnat-e-Nabawi hai.",
+      "summaryMessageEnglish": "Reciting lengthily in Fajr, offering 'Asr promptly while sunlight is vibrant, and avoiding idle conversation after 'Isha embody classical prophetic practice.",
+      "reference": "Sahih al-Bukhari 541",
+      "inBookRef": "Book 9, Hadith 18",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 18"
+    },
+    {
+      "id": 19,
+      "globalNum": 542,
+      "chapterNum": 11,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدٌ ـ يَعْنِي ابْنَ مُقَاتِلٍ ـ قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا خَالِدُ بْنُ عَبْدِ الرَّحْمَنِ، حَدَّثَنِي غَالِبٌ الْقَطَّانُ، عَنْ بَكْرِ بْنِ عَبْدِ اللَّهِ الْمُزَنِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كُنَّا إِذَا صَلَّيْنَا خَلْفَ رَسُولِ اللَّهِ صلى الله عليه وسلم بِالظَّهَائِرِ فَسَجَدْنَا عَلَى ثِيَابِنَا اتِّقَاءَ الْحَرِّ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Shadeed Garmi Mein Kapde Par Sajda:</strong> \"Jab hum Rasoolullah (ﷺ) ke peeche shadeed garmi ke mausam mein Zuhr ki namaz padhte the, toh zameen ki tapish aur jalan se bachne ke liye apne kapdon (chadar ya asteen) ke kinaray par sajda kar liya karte the!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Prostrating upon Garments in Extreme Heat:</strong> \"Whenever we offered the Zuhr prayer behind Allah's Messenger (ﷺ) under intense heat, we would prostrate upon the folds of our garments to shield our faces from the scorching desert ground!\"</li>\n</ul>",
+      "summaryMessage": "Ibadat mein agar zameen ki shadeed garmi ya thand se takleef ho toh kapde ya rumaal par sajda karna jaiz hai; shari'at mein ghair-zaroori mashaqqat pasandida nahi.",
+      "summaryMessageEnglish": "When excessive ground heat or freezing conditions cause physical pain, prostrating upon garments is fully permissible, illustrating religion's inherent mercy.",
+      "reference": "Sahih al-Bukhari 542",
+      "inBookRef": "Book 9, Hadith 19",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 19"
+    },
+    {
+      "id": 20,
+      "globalNum": 543,
+      "chapterNum": 12,
+      "narrator": "Riwayat hai: Ibn 'Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Ibn 'Abbas (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا أَبُو النُّعْمَانِ، قَالَ حَدَّثَنَا حَمَّادٌ ـ هُوَ ابْنُ زَيْدٍ ـ عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ جَابِرِ بْنِ زَيْدٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم صَلَّى بِالْمَدِينَةِ سَبْعًا وَثَمَانِيًا الظُّهْرَ وَالْعَصْرَ، وَالْمَغْرِبَ وَالْعِشَاءَ‏.‏ فَقَالَ أَيُّوبُ لَعَلَّهُ فِي لَيْلَةٍ مَطِيرَةٍ‏.‏ قَالَ عَسَى‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Abbas (رضي الله عنهما) farmate hain:</p>\n<ul>\n  <li><strong>Madina Mein Jama' Karna:</strong> \"Rasoolullah (ﷺ) ne Madina Munawwarah mein (bila khauf aur bila baarish ke) aath rakat (Zuhr aur 'Asr ko mila kar) aur saat rakat (Maghrib aur 'Isha ko mila kar) ada farmayi.\"</li>\n  <li><strong>Aiyub Ka Sawal:</strong> \"Aiyub Sakhtiyani ne pucha: 'Shayad woh baarish ki raat hogi?' Abu Ash-Sha'tha ne farmaya: 'Shayad aisi hi koi majboori ya aasaani ki wajah hogi.'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Ibn 'Abbas:</p>\n<ul>\n  <li><strong>Joining Prayers in Medina:</strong> \"The Prophet (ﷺ) prayed eight rak'at together (combining Zuhr and 'Asr) and seven rak'at together (combining Maghrib and 'Isha) in Medina.\"</li>\n  <li><strong>Reasoning:</strong> \"Aiyub questioned: 'Perhaps that was on a rainy night?' Abu Ash-Sha'tha replied: 'Quite possibly so, or to provide ease for the community under circumstance.'\"</li>\n</ul>",
+      "summaryMessage": "Ghair-mamooli halaat, baarish ya shadeed mushkil ke waqt shari'at do namazon ko jama' (combine) karne ki sahulat deti hai taake ummat mashaqqat mein na pade.",
+      "summaryMessageEnglish": "During extraordinary circumstances or inclement weather, combining consecutive prayers without shortening provides legitimate relief for the believers.",
+      "reference": "Sahih al-Bukhari 543",
+      "inBookRef": "Book 9, Hadith 20",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 20"
+    },
+    {
+      "id": 21,
+      "globalNum": 544,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ، قَالَ حَدَّثَنَا أَنَسُ بْنُ عِيَاضٍ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، أَنَّ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُصَلِّي الْعَصْرَ وَالشَّمْسُ لَمْ تَخْرُجْ مِنْ حُجْرَتِهَا‏.‏ وَقَالَ أَبُو أُسَامَةَ عَنْ هِشَامٍ مِنْ قَعْرِ حُجْرَتِهَا‏.‏",
+      "hinglishText": "<p>Ummul Momineen Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>'Asr Ki Namaz Ka Waqt:</strong> \"Rasoolullah (ﷺ) 'Asr ki namaz us waqt ada farmate the jab dhoop mere hujre (room) ke andar aangan mein hoti thi, aur deewar ka saaya abhi aangan par nahi gira tha.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>Early Timing of 'Asr:</strong> \"Allah's Messenger (ﷺ) used to offer the 'Asr prayer at a time when bright sunlight was still illuminating the interior floor of my living chamber, before any shadow had enveloped it.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-'Asr ko dhoop zard hone se pehle pehle, uske shuruati roshan waqt par ada karna behtareen aur mustahab tareeqa hai.",
+      "summaryMessageEnglish": "Offering the 'Asr prayer promptly in its earliest window while the sun remains brilliantly bright is the beloved sunnah practice.",
+      "reference": "Sahih al-Bukhari 544",
+      "inBookRef": "Book 9, Hadith 21",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 21"
+    },
+    {
+      "id": 22,
+      "globalNum": 545,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم صَلَّى الْعَصْرَ وَالشَّمْسُ فِي حُجْرَتِهَا، لَمْ يَظْهَرِ الْفَىْءُ مِنْ حُجْرَتِهَا‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha (رضي الله عنها) se riwayat hai:</p>\n<ul>\n  <li><strong>Hujre Mein Dhoop Ka Nishan:</strong> \"Rasoolullah (ﷺ) 'Asr ki namaz padhte the aur dhoop mere kamre mein wazeh chamak rahi hoti thi, saaya kamre se bahar nahi nikla tha.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>Sunlight Within the Chamber:</strong> \"Allah's Messenger (ﷺ) prayed 'Asr while the bright sunshine was still clearly visible inside my room, before it had climbed up or shifted away.\"</li>\n</ul>",
+      "summaryMessage": "Hazrat 'Aisha ki yeh riwayat saaf daleel hai ke Nabi Kareem (ﷺ) 'Asr ki namaz bilkul pehle waqt par parha karte the.",
+      "summaryMessageEnglish": "'Aisha's observation firmly proves that the Prophet (ﷺ) consistently observed the 'Asr prayer right at the inception of its time.",
+      "reference": "Sahih al-Bukhari 545",
+      "inBookRef": "Book 9, Hadith 22",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 22"
+    },
+    {
+      "id": 23,
+      "globalNum": 546,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: Sayyar bin Salama (رحمه الله) se:",
+      "narratorEnglish": "Narrated Sayyar bin Salama (may Allah have mercy upon him):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ أَخْبَرَنَا ابْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ كَانَ النَّبِيُّ صلى الله عليه وسلم يُصَلِّي صَلاَةَ الْعَصْرِ وَالشَّمْسُ طَالِعَةٌ فِي حُجْرَتِي لَمْ يَظْهَرِ الْفَىْءُ بَعْدُ‏.‏ وَقَالَ مَالِكٌ وَيَحْيَى بْنُ سَعِيدٍ وَشُعَيْبٌ وَابْنُ أَبِي حَفْصَةَ وَالشَّمْسُ قَبْلَ أَنْ تَظْهَرَ‏.‏",
+      "hinglishText": "<p>Sayyar bin Salama (رحمه الله) bayaan karte hain:</p>\n<ul>\n  <li><strong>Abu Barza Se Namazon Ke Auqaat Ki Daryaft:</strong> \"Main apne walid ke saath Hazrat Abu Barza Al-Aslami (رضي الله عنه) ke paas gaya, aur mere walid ne pucha: 'Rasoolullah (ﷺ) farz namazein kis waqt padhte the?'\"</li>\n  <li><strong>Namaz-e-Hajeer (Zuhr):</strong> \"Unhone farmaya: 'Aap (ﷺ) Zuhr (jise hajeer kehte hain) us waqt padhte the jab suraj dhal jata tha.'\"</li>\n  <li><strong>Namaz-e-'Asr:</strong> \"'Aur 'Asr aisi roshni mein padhte the ke koi shakhs Madina ke door-daraaz ilaqe (Awaali) tak jakar wapas laut aata aur suraj chamakta rehta tha.'\"</li>\n  <li><strong>Maghrib, 'Isha Aur Fajr:</strong> \"'Maghrib suraj doobte hi padhte the, 'Isha ko aadhi raat tak taakheer karna pasand farmate the aur usse pehle sone aur baad mein guftagu ko na-pasand karte the, aur Fajr aisi roshni mein ada karte the ke insaan apne paas wale ko pehchaan leta tha aur usme 60 se 100 aayatein tilawat farmate the.'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Sayyar bin Salama:</p>\n<ul>\n  <li><strong>Inquiry Regarding the Prescribed Timings:</strong> \"I accompanied my father to visit Abu Barza Al-Aslami, and my father asked him: 'How did Allah's Messenger (ﷺ) observe the compulsory prayers?'\"</li>\n  <li><strong>Zuhr:</strong> \"He replied: 'He offered Zuhr (referred to as Al-Hajeer) right as the sun passed the zenith.'\"</li>\n  <li><strong>'Asr:</strong> \"'He would pray 'Asr such that one could travel to the distant outskirts of Medina and return while the sun was still high and hot.'\"</li>\n  <li><strong>Maghrib, 'Isha, and Fajr:</strong> \"'He prayed Maghrib immediately at sunset, preferred delaying 'Isha toward midnight while disliking sleep before it and conversation after it, and concluded Fajr when a man could recognize his neighbor, reciting between 60 to 100 verses.'\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) ka poora din namazon ke auqaat ke ird-gird munazzam tha; 'Isha ke baad fauran sona aur Fajr mein lamba quran sunna roohani shifa hai.",
+      "summaryMessageEnglish": "The Prophet's entire daily rhythm revolved around sacred prayer windows; retiring early after 'Isha and reciting deeply in Fajr fortify body and soul.",
+      "reference": "Sahih al-Bukhari 546",
+      "inBookRef": "Book 9, Hadith 23",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 23"
+    },
+    {
+      "id": 24,
+      "globalNum": 547,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا عَوْفٌ، عَنْ سَيَّارِ بْنِ سَلاَمَةَ، قَالَ دَخَلْتُ أَنَا وَأَبِي، عَلَى أَبِي بَرْزَةَ الأَسْلَمِيِّ، فَقَالَ لَهُ أَبِي كَيْفَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُصَلِّي الْمَكْتُوبَةَ فَقَالَ كَانَ يُصَلِّي الْهَجِيرَ الَّتِي تَدْعُونَهَا الأُولَى حِينَ تَدْحَضُ الشَّمْسُ، وَيُصَلِّي الْعَصْرَ، ثُمَّ يَرْجِعُ أَحَدُنَا إِلَى رَحْلِهِ فِي أَقْصَى الْمَدِينَةِ وَالشَّمْسُ حَيَّةٌ ـ وَنَسِيتُ مَا قَالَ فِي الْمَغْرِبِ ـ وَكَانَ يَسْتَحِبُّ أَنْ يُؤَخِّرَ الْعِشَاءَ الَّتِي تَدْعُونَهَا الْعَتَمَةَ، وَكَانَ يَكْرَهُ النَّوْمَ قَبْلَهَا وَالْحَدِيثَ بَعْدَهَا، وَكَانَ يَنْفَتِلُ مِنْ صَلاَةِ الْغَدَاةِ حِينَ يَعْرِفُ الرَّجُلُ جَلِيسَهُ، وَيَقْرَأُ بِالسِّتِّينَ إِلَى الْمِائَةِ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>'Asr Ke Baad Quba Ka Safar:</strong> \"Hum Nabi Kareem (ﷺ) ke saath 'Asr ki namaz padhte the, phir hum mein se koi shakhs Quba (Bani 'Amr bin 'Auf) jata toh woh wahan aise waqt pahunchta ke wahan ke log abhi 'Asr ki namaz padh rahe hote the (yaani dhoop poori baaqi hoti thi)!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Visiting Quba After 'Asr:</strong> \"We used to pray 'Asr with the Prophet (ﷺ), and subsequently if anyone among us walked to Quba (the dwelling of Banu 'Amr bin 'Awf), he would arrive while they were just commencing their 'Asr prayer and the sun was fully elevated!\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) 'Asr ki namaz aisi awwal waqt mein padhaate the ke namaz ke baad meelon ka faasla tay karne ke bawajood dhoop baaqi rehti thi.",
+      "summaryMessageEnglish": "The Messenger of Allah (ﷺ) prayed 'Asr promptly at its earliest phase, allowing worshippers to travel considerable distances before sunset.",
+      "reference": "Sahih al-Bukhari 547",
+      "inBookRef": "Book 9, Hadith 24",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 24"
+    },
+    {
+      "id": 25,
+      "globalNum": 548,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كُنَّا نُصَلِّي الْعَصْرَ ثُمَّ يَخْرُجُ الإِنْسَانُ إِلَى بَنِي عَمْرِو بْنِ عَوْفٍ فَنَجِدُهُمْ يُصَلُّونَ الْعَصْرَ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Bani 'Amr Bin 'Auf Mein 'Asr:</strong> \"Hum Rasoolullah (ﷺ) ke saath 'Asr padhte the, uske baad agar koi shakhs Bani 'Amr bin 'Auf ke qabeele mein jata toh unhein abhi 'Asr padhte hue pata tha.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Early Afternoon Worship:</strong> \"We would pray the 'Asr prayer with Allah's Messenger (ﷺ), and if someone went to the quarters of Banu 'Amr bin 'Awf thereafter, he would find them still offering 'Asr.\"</li>\n</ul>",
+      "summaryMessage": "Awwal waqt mein namaz ada karna Masjid-e-Nabawi aur Sahaba ka mamool tha, jisme sabse zyada sawab aur ajar hai.",
+      "summaryMessageEnglish": "Commencing prayer at the earliest time was the standard prophetic custom in the Prophet's Mosque, securing maximal spiritual reward.",
+      "reference": "Sahih al-Bukhari 548",
+      "inBookRef": "Book 9, Hadith 25",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 25"
+    },
+    {
+      "id": 26,
+      "globalNum": 549,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: Abu Umamah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Umamah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا ابْنُ مُقَاتِلٍ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا أَبُو بَكْرِ بْنُ عُثْمَانَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، قَالَ سَمِعْتُ أَبَا أُمَامَةَ، يَقُولُ صَلَّيْنَا مَعَ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ الظُّهْرَ، ثُمَّ خَرَجْنَا حَتَّى دَخَلْنَا عَلَى أَنَسِ بْنِ مَالِكٍ فَوَجَدْنَاهُ يُصَلِّي الْعَصْرَ فَقُلْتُ يَا عَمِّ، مَا هَذِهِ الصَّلاَةُ الَّتِي صَلَّيْتَ قَالَ الْعَصْرُ، وَهَذِهِ صَلاَةُ رَسُولِ اللَّهِ صلى الله عليه وسلم الَّتِي كُنَّا نُصَلِّي مَعَهُ‏.‏",
+      "hinglishText": "<p>Ibn Shihab Az-Zuhri bayaan karte hain ke unhone Abu Umamah ko farmate suna:</p>\n<ul>\n  <li><strong>'Umar bin 'Abdul 'Aziz Ke Sath Zuhr:</strong> \"Humne Madina mein 'Umar bin 'Abdul 'Aziz ke peeche Zuhr ki namaz padhi, uske baad hum Hazrat Anas bin Malik (رضي الله عنه) ke paas gaye toh dekha ke woh 'Asr ki namaz padh rahe the!\"</li>\n  <li><strong>Abu Umamah Ka Sawal:</strong> \"Maine pucha: 'Aye chacha! Yeh kaun si namaz padh rahe hain?'\"</li>\n  <li><strong>Hazrat Anas Ka Jawaab:</strong> \"Unhone farmaya: 'Yeh 'Asr ki namaz hai, aur yahi Rasoolullah (ﷺ) ki namaz ka waqt hai jisme hum aapke peeche namaz ada kiya karte the!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Ibn Shihab that he heard Abu Umamah say:</p>\n<ul>\n  <li><strong>Zuhr with 'Umar bin 'Abdul 'Aziz:</strong> \"We offered the Zuhr prayer behind 'Umar bin 'Abdul 'Aziz, and immediately afterwards went to visit Anas bin Malik, only to find him already offering 'Asr!\"</li>\n  <li><strong>Abu Umamah's Amazement:</strong> \"I asked: 'O uncle! What prayer is this you are praying right now?'\"</li>\n  <li><strong>Anas's Answer:</strong> \"He replied: 'This is the 'Asr prayer; and this was precisely the prompt prophetic timing in which we used to pray behind Allah's Messenger (ﷺ)!'\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Kiram Sunnat-e-Nabawi ke auqaat par sakhti se qayam the aur unhone baad ke ameer-o-hukkam ke mutabiq auqaat ko badalne nahi diya.",
+      "summaryMessageEnglish": "The venerable Companions tenaciously preserved authentic prophetic prayer schedules, resisting temporal compromises introduced by subsequent rulers.",
+      "reference": "Sahih al-Bukhari 549",
+      "inBookRef": "Book 9, Hadith 26",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 26"
+    },
+    {
+      "id": 27,
+      "globalNum": 550,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ حَدَّثَنِي أَنَسُ بْنُ مَالِكٍ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُصَلِّي الْعَصْرَ وَالشَّمْسُ مُرْتَفِعَةٌ حَيَّةٌ، فَيَذْهَبُ الذَّاهِبُ إِلَى الْعَوَالِي فَيَأْتِيهِمْ وَالشَّمْسُ مُرْتَفِعَةٌ، وَبَعْضُ الْعَوَالِي مِنَ الْمَدِينَةِ عَلَى أَرْبَعَةِ أَمْيَالٍ أَوْ نَحْوِهِ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) riwayat karte hain:</p>\n<ul>\n  <li><strong>'Asr Ke Waqt Suraj Ki Halat:</strong> \"Rasoolullah (ﷺ) 'Asr ki namaz us waqt padhte the jab suraj bilkul buland, roshan aur garam hota tha; agar koi shakhs namaz ke baad Al-'Awali (Madina ki oopar wali bastiyon) mein jata toh suraj tab bhi uncha aur tez rehta tha.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Brightness of the Sun at 'Asr:</strong> \"Allah's Messenger (ﷺ) used to offer the 'Asr prayer while the sun was still high, brilliant, and hot; if a person traveled to the elevated outskirts of Medina (Al-'Awali) after prayer, he would reach it while the sun was still distinctly elevated.\"</li>\n</ul>",
+      "summaryMessage": "'Asr ki namaz ko uske awwal waqt mein parhna chahiye; suraj ke zard padne tak taakheer karna munafiqat ki alamat qaraar di gayi hai.",
+      "summaryMessageEnglish": "'Asr must be observed early while sunlight is strong; delaying it until the sun turns pale yellow was cautioned against as a hypocritical trait.",
+      "reference": "Sahih al-Bukhari 550",
+      "inBookRef": "Book 9, Hadith 27",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 27"
+    },
+    {
+      "id": 28,
+      "globalNum": 551,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كُنَّا نُصَلِّي الْعَصْرَ ثُمَّ يَذْهَبُ الذَّاهِبُ مِنَّا إِلَى قُبَاءٍ، فَيَأْتِيهِمْ وَالشَّمْسُ مُرْتَفِعَةٌ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) farmate hain:</p>\n<ul>\n  <li><strong>Quba Pahunchne Ka Waqt:</strong> \"Hum Nabi (ﷺ) ke saath 'Asr padhte the aur uske baad koi shakhs Quba pahunch jata tha aur suraj tab bhi buland hota tha.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Reaching Quba:</strong> \"We would pray 'Asr with the Prophet (ﷺ) and then one could journey to Quba and arrive while the sun remained high above the horizon.\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) ki sunnat awwal waqt ki pabandi thi, jisse din ke baki aamaal mein barkat aur nizam qayam rehta tha.",
+      "summaryMessageEnglish": "Punctual observance at the prime hour fosters divine blessing throughout the remainder of the day's obligations.",
+      "reference": "Sahih al-Bukhari 551",
+      "inBookRef": "Book 9, Hadith 28",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 28"
+    },
+    {
+      "id": 29,
+      "globalNum": 552,
+      "chapterNum": 14,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ الَّذِي تَفُوتُهُ صَلاَةُ الْعَصْرِ كَأَنَّمَا وُتِرَ أَهْلَهُ وَمَالَهُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>'Asr Chhootne Ka Shadeed Nuqsan:</strong> \"'Jis shakhs ki 'Asr ki namaz chhoot gayi (faut ho gayi), toh goya uska ahal-o-ayaal (family) aur maal-o-daulat sab kuch loot kar khatam kar diya gaya ho!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar that the Messenger of Allah (ﷺ) warned:</p>\n<ul>\n  <li><strong>The Colossal Loss of Missing 'Asr:</strong> \"'Whoever misses the 'Asr prayer intentionally, it is as though his entire family and wealth have been utterly ruined and stolen away!'\"</li>\n</ul>",
+      "summaryMessage": "'Asr ki namaz chhodna roohani aur deeni aitebar se aisi azeem tabaahi hai jaise kisi ka poora gharana aur daulat tabah ho gayi ho; is namaz ki sakht hifazat farz hai.",
+      "summaryMessageEnglish": "Missing the 'Asr prayer represents a catastrophic spiritual forfeiture equivalent to the total devastation of one's entire household and fortunes.",
+      "reference": "Sahih al-Bukhari 552",
+      "inBookRef": "Book 9, Hadith 29",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 29"
+    },
+    {
+      "id": 30,
+      "globalNum": 553,
+      "chapterNum": 15,
+      "narrator": "Riwayat hai: Abu Al-Malih (رحمه الله) se:",
+      "narratorEnglish": "Narrated Abu Al-Malih (may Allah have mercy upon him):",
+      "arabicText": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا هِشَامٌ، قَالَ حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَبِي الْمَلِيحِ، قَالَ كُنَّا مَعَ بُرَيْدَةَ فِي غَزْوَةٍ فِي يَوْمٍ ذِي غَيْمٍ فَقَالَ بَكِّرُوا بِصَلاَةِ الْعَصْرِ فَإِنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ تَرَكَ صَلاَةَ الْعَصْرِ فَقَدْ حَبِطَ عَمَلُهُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Abu Al-Malih bayaan karte hain:</p>\n<ul>\n  <li><strong>Badli Ke Din 'Asr:</strong> \"Hum ek gazway (battle) mein badli (cloudy day) ke waqt Hazrat Buraida Al-Aslami (رضي الله عنه) ke saath the, toh unhone farmaya: 'Asr ki namaz jald ada kar lo!'\"</li>\n  <li><strong>Farman-e-Nabawi:</strong> \"'Kyunke Nabi Kareem (ﷺ) ne farmaya hai: Jisne 'Asr ki namaz tark ki (chhod di), uske saare aamaal barbaad aur zaaya (habbat a'maluhu) ho gaye!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Al-Malih:</p>\n<ul>\n  <li><strong>Prompt 'Asr on an Overcast Day:</strong> \"We were accompanying Buraida Al-Aslami in an expedition on a cloudy day, whereupon he urged: 'Hasten to offer the 'Asr prayer early!'\"</li>\n  <li><strong>Prophetic Warning:</strong> \"'For the Prophet (ﷺ) explicitly declared: 'Whoever neglects the 'Asr prayer, all his good deeds become null and void!'''\"</li>\n</ul>",
+      "summaryMessage": "'Asr ki namaz jaan-boojh kar chhodne se saare nek aamaal barbad ho jate hain; badli ya shaq ke waqt foran pehle waqt mein namaz ada karni chahiye.",
+      "summaryMessageEnglish": "Willfully abandoning the 'Asr prayer invalidates righteous deeds; cloudiness or uncertainty requires prompt, early worship.",
+      "reference": "Sahih al-Bukhari 553",
+      "inBookRef": "Book 9, Hadith 30",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 30"
+    },
+    {
+      "id": 31,
+      "globalNum": 554,
+      "chapterNum": 16,
+      "narrator": "Riwayat hai: Jarir bin 'Abdullah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Jarir bin 'Abdullah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا الْحُمَيْدِيُّ، قَالَ حَدَّثَنَا مَرْوَانُ بْنُ مُعَاوِيَةَ، قَالَ حَدَّثَنَا إِسْمَاعِيلُ، عَنْ قَيْسٍ، عَنْ جَرِيرٍ، قَالَ كُنَّا عِنْدَ النَّبِيِّ صلى الله عليه وسلم فَنَظَرَ إِلَى الْقَمَرِ لَيْلَةً ـ يَعْنِي الْبَدْرَ ـ فَقَالَ ‏\"‏ إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ لاَ تُضَامُّونَ فِي رُؤْيَتِهِ، فَإِنِ اسْتَطَعْتُمْ أَنْ لاَ تُغْلَبُوا عَلَى صَلاَةٍ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَا فَافْعَلُوا ‏\"‏‏.‏ ثُمَّ قَرَأَ ‏{‏وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ الْغُرُوبِ‏}‏‏.‏ قَالَ إِسْمَاعِيلُ افْعَلُوا لاَ تَفُوتَنَّكُمْ‏.‏",
+      "hinglishText": "<p>Hazrat Jarir bin 'Abdullah (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Chaudhween Ka Chand Aur Didar-e-Ilahi:</strong> \"Hum Nabi Kareem (ﷺ) ke saath baithe the ke aapne chaudhween raat ke chand (full moon) ki taraf dekha aur farmaya: 'Yaqeenan tum apne Parwardigar ko aisi hi wazahat se dekhoge jaise is chand ko dekh rahe ho, Uske deedar mein tumhe koi bheed ya takleef pesh nahi aayegi!'\"</li>\n  <li><strong>Fajr Aur 'Asr Ki Hifazat:</strong> \"'Pas agar tum suraj nikalne se pehle ki namaz (Fajr) aur suraj doobne se pehle ki namaz ('Asr) par haavi hone ki taaqat rakhte ho toh hargiz mat chhooko!'\"</li>\n  <li><strong>Quran Ki Aayat Ki Tilawat:</strong> \"Phir aap (ﷺ) ne yeh aayat tilawat farmaayi: 'Aur apne Rab ki tareef ke saath tasbeeh karo suraj nikalne se pehle aur uske ghurub hone se pehle!' (Surah Qaf: 39).\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jarir bin 'Abdullah:</p>\n<ul>\n  <li><strong>The Vision of the Lord Like the Full Moon:</strong> \"We were sitting with the Prophet (ﷺ) when he gazed at the luminous full moon and remarked: 'Verily, you will behold your Lord in the hereafter as clearly as you see this radiant moon, facing no hindrance or crowding in gazing upon Him!'\"</li>\n  <li><strong>Safeguarding Dawn and Late Afternoon Prayers:</strong> \"'So if you are able not to be overpowered from offering prayer before the rising of the sun (Fajr) and before its setting ('Asr), then diligently ensure you do so!'\"</li>\n  <li><strong>Recitation of the Verse:</strong> \"Then he recited the verse: 'And celebrate the praises of your Lord before the rising of the sun and before its setting' (50:39).\"</li>\n</ul>",
+      "summaryMessage": "Jannat mein Allah Ta'ala ka deedaar Naseeb hona Fajr aur 'Asr ki pabandi se wabasta hai; in do auqaat ki namaz hargiz qaza nahi karni chahiye.",
+      "summaryMessageEnglish": "Beholding the majesty of the Almighty in Paradise is divinely tethered to punctually safeguarding Fajr and 'Asr prayers without fail.",
+      "reference": "Sahih al-Bukhari 554",
+      "inBookRef": "Book 9, Hadith 31",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 31"
+    },
+    {
+      "id": 32,
+      "globalNum": 555,
+      "chapterNum": 16,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا مَالِكٌ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ يَتَعَاقَبُونَ فِيكُمْ مَلاَئِكَةٌ بِاللَّيْلِ وَمَلاَئِكَةٌ بِالنَّهَارِ، وَيَجْتَمِعُونَ فِي صَلاَةِ الْفَجْرِ وَصَلاَةِ الْعَصْرِ، ثُمَّ يَعْرُجُ الَّذِينَ بَاتُوا فِيكُمْ، فَيَسْأَلُهُمْ وَهْوَ أَعْلَمُ بِهِمْ كَيْفَ تَرَكْتُمْ عِبَادِي فَيَقُولُونَ تَرَكْنَاهُمْ وَهُمْ يُصَلُّونَ، وَأَتَيْنَاهُمْ وَهُمْ يُصَلُّونَ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Farishton Ki Baari:</strong> \"'Raat ke farishte aur din ke farishte baari baari (shift mein) tumhare paas aate hain, aur woh sab Fajr ki namaz aur 'Asr ki namaz ke waqt ek jagah jama hote hain.'\"</li>\n  <li><strong>Allah Ta'ala Ka Sawal:</strong> \"'Phir jo farishte tumhare paas raat guzaar kar asmaan par jaate hain, Allah Ta'ala unse daryaft farmata hai—halaanke Woh apne bandon ke haal se khoob waqif hai—: Tumne mere bandon ko kis haal mein chhoda?'\"</li>\n  <li><strong>Farishton Ki Gawahi:</strong> \"'Farishte arz karte hain: Aye Rab! Hum jab unke paas gaye the tab bhi woh namaz padh rahe the, aur jab humne unhein chhoda tab bhi woh namaz padh rahe the!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Messenger of Allah (ﷺ) said:</p>\n<ul>\n  <li><strong>The Changing of the Angelic Guard:</strong> \"'Angels of the night and angels of the day visit you in successive shifts, and they all converge together at the times of the Fajr and 'Asr prayers.'\"</li>\n  <li><strong>The Divine Inquiry:</strong> \"'Then those angels who ascended after spending the night with you are asked by Allah—though He is fully Cognizant of His servants: 'In what state did you leave My servants?''\"</li>\n  <li><strong>The Blessed Testimony:</strong> \"'The angels reply: 'O our Lord! When we arrived among them, they were offering prayer; and when we departed from them, they were still engaged in prayer!''\"</li>\n</ul>",
+      "summaryMessage": "Fajr aur 'Asr ke waqt asmani farishton ki shift badalti hai; agar in auqaat mein namaz qayam ki jaye toh Allah ke huzoor farishte hamare haq mein nek gawahi dete hain.",
+      "summaryMessageEnglish": "Angels change guard at Fajr and 'Asr; spending these pivotal moments in prayer secures an honorable angelic testimony before the Divine Throne.",
+      "reference": "Sahih al-Bukhari 555",
+      "inBookRef": "Book 9, Hadith 32",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 32"
+    },
+    {
+      "id": 33,
+      "globalNum": 556,
+      "chapterNum": 17,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِذَا أَدْرَكَ أَحَدُكُمْ سَجْدَةً مِنْ صَلاَةِ الْعَصْرِ قَبْلَ أَنْ تَغْرُبَ الشَّمْسُ فَلْيُتِمَّ صَلاَتَهُ، وَإِذَا أَدْرَكَ سَجْدَةً مِنْ صَلاَةِ الصُّبْحِ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ فَلْيُتِمَّ صَلاَتَهُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Ghurub Se Pehle Ek Rakat Paana:</strong> \"'Jis shakhs ne suraj doobne se pehle 'Asr ki ek rakat (sajday ke saath) paa li, toh usko chahiye ke apni baaqi namaz poori kare (uski 'Asr ada shumar hogi)!'\"</li>\n  <li><strong>Tulu' Se Pehle Fajr Ki Ek Rakat:</strong> \"'Aur jis shakhs ne suraj nikalne se pehle Fajr ki ek rakat paa li, toh woh bhi apni baaqi namaz poori kar le (uski Fajr ada mani jayegi)!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that Allah's Messenger (ﷺ) said:</p>\n<ul>\n  <li><strong>Catching One Rak'a Before Sunset:</strong> \"'Whoever catches one rak'a of the 'Asr prayer before the sun sets, let him complete his prayer (it is accounted as valid in time)!'\"</li>\n  <li><strong>Catching One Rak'a Before Sunrise:</strong> \"'And whoever catches one rak'a of the Fajr prayer before the sun rises, let him complete his prayer!'\"</li>\n</ul>",
+      "summaryMessage": "Waqt khatam hone se pehle agar ek rakat bhi ba-jama'at ya sajday ke saath mil jaye toh namaz qaza ke bajaye ada maani jaati hai; aakhri waqt tak koshish karni chahiye.",
+      "summaryMessageEnglish": "Attaining even one completed rak'a before the expiration of prayer time secures the status of punctual prayer rather than missed prayer.",
+      "reference": "Sahih al-Bukhari 556",
+      "inBookRef": "Book 9, Hadith 33",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 33"
+    },
+    {
+      "id": 34,
+      "globalNum": 557,
+      "chapterNum": 17,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنِي إِبْرَاهِيمُ، عَنِ ابْنِ شِهَابٍ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، أَنَّهُ أَخْبَرَهُ أَنَّهُ، سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ إِنَّمَا بَقَاؤُكُمْ فِيمَا سَلَفَ قَبْلَكُمْ مِنَ الأُمَمِ كَمَا بَيْنَ صَلاَةِ الْعَصْرِ إِلَى غُرُوبِ الشَّمْسِ، أُوتِيَ أَهْلُ التَّوْرَاةِ التَّوْرَاةَ فَعَمِلُوا حَتَّى إِذَا انْتَصَفَ النَّهَارُ عَجَزُوا، فَأُعْطُوا قِيرَاطًا قِيرَاطًا، ثُمَّ أُوتِيَ أَهْلُ الإِنْجِيلِ الإِنْجِيلَ فَعَمِلُوا إِلَى صَلاَةِ الْعَصْرِ، ثُمَّ عَجَزُوا، فَأُعْطُوا قِيرَاطًا قِيرَاطًا، ثُمَّ أُوتِينَا الْقُرْآنَ فَعَمِلْنَا إِلَى غُرُوبِ الشَّمْسِ، فَأُعْطِينَا قِيرَاطَيْنِ قِيرَاطَيْنِ، فَقَالَ أَهْلُ الْكِتَابَيْنِ أَىْ رَبَّنَا أَعْطَيْتَ هَؤُلاَءِ قِيرَاطَيْنِ قِيرَاطَيْنِ، وَأَعْطَيْتَنَا قِيرَاطًا قِيرَاطًا، وَنَحْنُ كُنَّا أَكْثَرَ عَمَلاً، قَالَ قَالَ اللَّهُ عَزَّ وَجَلَّ هَلْ ظَلَمْتُكُمْ مِنْ أَجْرِكُمْ مِنْ شَىْءٍ قَالُوا لاَ، قَالَ فَهْوَ فَضْلِي أُوتِيهِ مَنْ أَشَاءُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) bayaan karte hain ke unhone Rasoolullah (ﷺ) ko farmate suna:</p>\n<ul>\n  <li><strong>Pichli Ummaton Ke Muqable Mein Hamari Umar:</strong> \"'Tumhara thaharne ka zamana pichli ummaton ke muqable mein bas itna hai jaise 'Asr se lekar Maghrib (suraj ghurub hone) tak ka waqt!'\"</li>\n  <li><strong>Yahood-o-Nasara Aur Musalman:</strong> \"'Ahl-e-Tawrat (Yahood) ko Subah se dopahar (Zuhr) tak amal diya gaya aur unhein ek ek Qeerat sawab mila; Ahl-e-Injeel (Esaai) ko Zuhr se 'Asr tak amal diya gaya aur unhein ek ek Qeerat mila; phir tumhein 'Asr se Maghrib tak thoda waqt diya gaya lekin tumhein do do Qeerat ajar mila!'\"</li>\n  <li><strong>Allah Ka Fazl:</strong> \"'Unhone arz kiya: Aye Rab! Inka amal kam aur ajar zyada? Allah Ta'ala ne farmaya: Kya Maine tumhare haq mein koi kami ki? Unhone kaha: Nahi! Farmaya: Yeh Mera fazl hai jise chahoon ata karoon!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar that he heard the Messenger of Allah (ﷺ) saying:</p>\n<ul>\n  <li><strong>The Brevity of this Ummah's Span:</strong> \"'Your duration in comparison to the previous nations is merely like the span between 'Asr prayer and sunset!'\"</li>\n  <li><strong>The Parable of the Workers:</strong> \"'The people of the Torah worked from dawn until midday and received one Qirat of reward; the people of the Gospel worked from midday until 'Asr and received one Qirat; then you were commissioned from 'Asr until sunset and awarded two Qirats each!'\"</li>\n  <li><strong>Divine Grace:</strong> \"'The former nations protested: 'O Lord! They worked less yet received twice the reward!' Allah replied: 'Did I withhold anything from your rightful wages?' They replied: 'No!' Allah proclaimed: 'That is My supreme bounty which I grant to whomsoever I will!''\"</li>\n</ul>",
+      "summaryMessage": "Ummat-e-Muhammadiya ko thode waqt mein azeem ajar se nawaza gaya hai; 'Asr ke waqt ki qadr karna Allah ke azeem fazl ko paane ka zariya hai.",
+      "summaryMessageEnglish": "This Ummah has been gifted double reward for sincere devotion despite a shorter lifespan; appreciating these sacred hours unlocks divine bounty.",
+      "reference": "Sahih al-Bukhari 557",
+      "inBookRef": "Book 9, Hadith 34",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 34"
+    },
+    {
+      "id": 35,
+      "globalNum": 558,
+      "chapterNum": 17,
+      "narrator": "Riwayat hai: Abu Musa Al-Ash'ari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Musa Al-Ash'ari (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو كُرَيْبٍ، قَالَ حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ بُرَيْدٍ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، عَنِ النَّبِيِّ صلى الله عليه وسلم ‏ \"‏ مَثَلُ الْمُسْلِمِينَ وَالْيَهُودِ وَالنَّصَارَى كَمَثَلِ رَجُلٍ اسْتَأْجَرَ قَوْمًا يَعْمَلُونَ لَهُ عَمَلاً إِلَى اللَّيْلِ، فَعَمِلُوا إِلَى نِصْفِ النَّهَارِ، فَقَالُوا لاَ حَاجَةَ لَنَا إِلَى أَجْرِكَ، فَاسْتَأْجَرَ آخَرِينَ فَقَالَ أَكْمِلُوا بَقِيَّةَ يَوْمِكُمْ، وَلَكُمُ الَّذِي شَرَطْتُ، فَعَمِلُوا حَتَّى إِذَا كَانَ حِينَ صَلاَةِ الْعَصْرِ قَالُوا لَكَ مَا عَمِلْنَا‏.‏ فَاسْتَأْجَرَ قَوْمًا فَعَمِلُوا بَقِيَّةَ يَوْمِهِمْ حَتَّى غَابَتِ الشَّمْسُ، وَاسْتَكْمَلُوا أَجْرَ الْفَرِيقَيْنِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Musa (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Mazdooron Ki Misaal:</strong> \"'Musalmano, Yahood aur Esaaiyon ki misaal us shakhs ki tarah hai jisne kuch mazdooron ko raat tak ke kaam par rakha. Ek giroh ne aadhi dopahar tak kaam karke kaha humein tumhari mazdoori ki zaroorat nahi aur unka amal zaya hua.'\"</li>\n  <li><strong>Doosra Giroh:</strong> \"'Doosre giroh ne 'Asr tak kaam kiya aur thak kar chhod diya.'\"</li>\n  <li><strong>Musalmano Ka Amal:</strong> \"'Phir teesre giroh (Musalmano) ne 'Asr se lekar Maghrib tak bache hue hisse mein poori mehnat se kaam mukammal kiya, toh malik ne unhein dono girohon ke barabar poora dugna ajar ata farmaya!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Musa Al-Ash'ari that the Prophet (ﷺ) said:</p>\n<ul>\n  <li><strong>The Parable of the Hired Laborers:</strong> \"'The likeness of Muslims, Jews, and Christians is that of a master who hired workers to toil until nightfall. The first group labored until midday and abandoned their task, relinquishing their recompense.'\"</li>\n  <li><strong>The Second Cohort:</strong> \"'The second group toiled until 'Asr and then grew weary, forfeiting their full prize.'\"</li>\n  <li><strong>The Steadfast Believers:</strong> \"'Then the third group (the Muslims) stepped forward and completed the remainder of the day from 'Asr until sunset, whereupon the master bestowed upon them double the reward of both previous groups combined!'\"</li>\n</ul>",
+      "summaryMessage": "Aakhir tak saabit-qadam rehna kamyabi ki kungi hai; jo log din ke aakhri hisse mein bhi himmat se ibadat karte hain woh dugne ajar ke mustahiq bante hain.",
+      "summaryMessageEnglish": "Steadfast perseverance until the finish line brings victory; faithfully worshiping through life's final phases yields boundless divine compensation.",
+      "reference": "Sahih al-Bukhari 558",
+      "inBookRef": "Book 9, Hadith 35",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 35"
+    },
+    {
+      "id": 36,
+      "globalNum": 559,
+      "chapterNum": 18,
+      "narrator": "Riwayat hai: Rafi' bin Khadij (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Rafi' bin Khadij (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مِهْرَانَ، قَالَ حَدَّثَنَا الْوَلِيدُ، قَالَ حَدَّثَنَا الأَوْزَاعِيُّ، قَالَ حَدَّثَنَا أَبُو النَّجَاشِيِّ، صُهَيْبٌ مَوْلَى رَافِعِ بْنِ خَدِيجٍ قَالَ سَمِعْتُ رَافِعَ بْنَ خَدِيجٍ، يَقُولُ كُنَّا نُصَلِّي الْمَغْرِبَ مَعَ النَّبِيِّ صلى الله عليه وسلم فَيَنْصَرِفُ أَحَدُنَا وَإِنَّهُ لَيُبْصِرُ مَوَاقِعَ نَبْلِهِ‏.‏",
+      "hinglishText": "<p>Hazrat Rafi' bin Khadij (رضي الله عنه) farmate hain:</p>\n<ul>\n  <li><strong>Maghrib Ki Namaz Ka Waqt:</strong> \"Hum Rasoolullah (ﷺ) ke saath Maghrib ki namaz padha karte the, aur namaz ke khatam hone ke baad jab hum wapas aate toh aisi roshni rehti thi ke hum mein se koi shakhs teer ke girne ki jagah ko saaf dekh sakta tha (yaani namaz ghurub ke foran baad ada hoti thi)!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Rafi' bin Khadij:</p>\n<ul>\n  <li><strong>Immediate Timing of Maghrib:</strong> \"We used to offer the Maghrib prayer alongside the Prophet (ﷺ), and upon departing after prayer, there remained sufficient daylight that one could clearly see the landing spot of an arrow shot from a bow!\"</li>\n</ul>",
+      "summaryMessage": "Maghrib ki namaz mein taakheer karna makrooh hai; suraj ghurub hote hi bila dair namaz qayam karna Sunnat hai.",
+      "summaryMessageEnglish": "Delaying Maghrib is strongly disapproved; observing it immediately upon sunset while ambient light lingers is prophetic practice.",
+      "reference": "Sahih al-Bukhari 559",
+      "inBookRef": "Book 9, Hadith 36",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 36"
+    },
+    {
+      "id": 37,
+      "globalNum": 560,
+      "chapterNum": 18,
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin 'Abdullah (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ سَعْدٍ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ الْحَسَنِ بْنِ عَلِيٍّ، قَالَ قَدِمَ الْحَجَّاجُ فَسَأَلْنَا جَابِرَ بْنَ عَبْدِ اللَّهِ فَقَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يُصَلِّي الظُّهْرَ بِالْهَاجِرَةِ، وَالْعَصْرَ وَالشَّمْسُ نَقِيَّةٌ، وَالْمَغْرِبَ إِذَا وَجَبَتْ، وَالْعِشَاءَ أَحْيَانًا وَأَحْيَانًا، إِذَا رَآهُمُ اجْتَمَعُوا عَجَّلَ، وَإِذَا رَآهُمْ أَبْطَوْا أَخَّرَ، وَالصُّبْحَ كَانُوا ـ أَوْ كَانَ النَّبِيُّ صلى الله عليه وسلم يُصَلِّيهَا بِغَلَسٍ‏.‏",
+      "hinglishText": "<p>Hazrat Jabir bin 'Abdullah (رضي الله عنهما) riwayat karte hain:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) Ki Namazon Ka Nizam:</strong> \"Nabi Kareem (ﷺ) Zuhr theek dopahar dhalne par padhte the, 'Asr us waqt padhte jab suraj saaf aur chamakdar hota tha, aur Maghrib suraj ghurub hote hi padhte the.\"</li>\n  <li><strong>'Isha Ka Mamool:</strong> \"'Isha ke maamle mein jab dekhte ke log jaldi jama ho gaye hain toh jaldi padha dete, aur jab dekhte ke log aane mein late hain toh taakheer farma dete.\"</li>\n  <li><strong>Fajr Ka Waqt:</strong> \"Aur Fajr ki namaz ko aap andhere (Ghalas) mein shuru farmate the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jabir bin 'Abdullah:</p>\n<ul>\n  <li><strong>Prophetic Timetable for Prayers:</strong> \"The Prophet (ﷺ) used to pray Zuhr as soon as the sun declined, 'Asr when the sun was brilliantly radiant, and Maghrib immediately as the sun vanished.\"</li>\n  <li><strong>Flexibility for 'Isha:</strong> \"Regarding 'Isha, if he observed that the congregation had assembled early, he would expedite it; and if they were slow in gathering, he would delay it.\"</li>\n  <li><strong>Dawn in Twilight:</strong> \"As for the Fajr prayer, he would commence it during the lingering darkness of dawn (Ghalas).\"</li>\n</ul>",
+      "summaryMessage": "Imam ko jama'at ki sahulat ka khayal rakhna chahiye; agar log jama ho jayein toh 'Isha jaldi padha dein, aur Fajr subah ke andhere mein padhna afzal hai.",
+      "summaryMessageEnglish": "A prayer leader must accommodate the congregation's convenience, expediting 'Isha when they gather and commencing Fajr in the serene twilight.",
+      "reference": "Sahih al-Bukhari 560",
+      "inBookRef": "Book 9, Hadith 37",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 37"
+    },
+    {
+      "id": 38,
+      "globalNum": 561,
+      "chapterNum": 18,
+      "narrator": "Riwayat hai: Salama bin Al-Akwa' (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Salama bin Al-Akwa' (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا الْمَكِّيُّ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا يَزِيدُ بْنُ أَبِي عُبَيْدٍ، عَنْ سَلَمَةَ، قَالَ كُنَّا نُصَلِّي مَعَ النَّبِيِّ صلى الله عليه وسلم الْمَغْرِبَ إِذَا تَوَارَتْ بِالْحِجَابِ‏.‏",
+      "hinglishText": "<p>Hazrat Salama bin Al-Akwa' (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Maghrib Ghurub-e-Aftab Par:</strong> \"Hum Rasoolullah (ﷺ) ke saath Maghrib ki namaz theek us waqt padhte the jab suraj ufaq (horizon) ke peeche chup jata tha (parda kar leta tha)!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Salama bin Al-Akwa':</p>\n<ul>\n  <li><strong>Maghrib at Sunset:</strong> \"We used to pray the Maghrib prayer with Allah's Messenger (ﷺ) right at the very instant the disk of the sun dipped beneath the horizon!\"</li>\n</ul>",
+      "summaryMessage": "Maghrib ka waqt suraj ghurub hote hi daakhil hota hai aur bila wajah ek lamha bhi taakheer nahi karni chahiye.",
+      "summaryMessageEnglish": "The Maghrib prayer enters the instant the sun sets; delaying it unnecessarily diminishes its abundant blessing.",
+      "reference": "Sahih al-Bukhari 561",
+      "inBookRef": "Book 9, Hadith 38",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 38"
+    },
+    {
+      "id": 39,
+      "globalNum": 562,
+      "chapterNum": 18,
+      "narrator": "Riwayat hai: Ibn 'Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Ibn 'Abbas (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ حَدَّثَنَا عَمْرُو بْنُ دِينَارٍ، قَالَ سَمِعْتُ جَابِرَ بْنَ زَيْدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ صَلَّى النَّبِيُّ صلى الله عليه وسلم سَبْعًا جَمِيعًا وَثَمَانِيًا جَمِيعًا‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Abbas (رضي الله عنهما) bayaan karte hain:</p>\n<ul>\n  <li><strong>Madina Mein Namazon Ko Mila Kar Padhan:</strong> \"Rasoolullah (ﷺ) ne Madina Munawwarah mein (bila khauf aur bila safar ke) saat rakat ek saath (Maghrib aur 'Isha ko mila kar) aur aath rakat ek saath (Zuhr aur 'Asr ko mila kar) ada farmaayein.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Ibn 'Abbas:</p>\n<ul>\n  <li><strong>Joining Prayers in Medina:</strong> \"The Prophet (ﷺ) prayed seven rak'at together (combining Maghrib and 'Isha) and eight rak'at together (combining Zuhr and 'Asr) in Medina without fear or travel.\"</li>\n</ul>",
+      "summaryMessage": "Deen-e-Islam mein ummat ke liye aasani rakhi gayi hai; shaded zaroorat ya mushkil ke waqt do namazon ko jama' karna shari'atan jaiz hai.",
+      "summaryMessageEnglish": "Islam facilitates ease for believers; combining consecutive prayers under compelling circumstances is legally sanctioned to alleviate hardship.",
+      "reference": "Sahih al-Bukhari 562",
+      "inBookRef": "Book 9, Hadith 39",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 39"
+    },
+    {
+      "id": 40,
+      "globalNum": 563,
+      "chapterNum": 19,
+      "narrator": "Riwayat hai: 'Abdullah bin Mughaffal Al-Muzani (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin Mughaffal Al-Muzani (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو مَعْمَرٍ ـ هُوَ عَبْدُ اللَّهِ بْنُ عَمْرٍو ـ قَالَ حَدَّثَنَا عَبْدُ الْوَارِثِ، عَنِ الْحُسَيْنِ، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بُرَيْدَةَ، قَالَ حَدَّثَنِي عَبْدُ اللَّهِ الْمُزَنِيُّ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ تَغْلِبَنَّكُمُ الأَعْرَابُ عَلَى اسْمِ صَلاَتِكُمُ الْمَغْرِبِ ‏\"‏‏.‏ قَالَ الأَعْرَابُ وَتَقُولُ هِيَ الْعِشَاءُ‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin Mughaffal (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Maghrib Ke Naam Ki Hifazat:</strong> \"'Dehaati (bedouins) log tumhari Maghrib ki namaz ke naam par ghalib na aa jayein; woh log Maghrib ko 'Isha' kehte the (kyunke woh oontniyon ka doodh dohne mein dair karte the), halaanke is namaz ka Quran-o-Sunnat mein naam Maghrib hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin Mughaffal that the Prophet (ﷺ) cautioned:</p>\n<ul>\n  <li><strong>Preserving the Designation of Maghrib:</strong> \"'Do not let the bedouins influence you to alter the name of your Maghrib prayer, for they refer to it as 'Isha (due to their late milking routines), whereas its divinely designated name is Maghrib!'\"</li>\n</ul>",
+      "summaryMessage": "Shara'i istelahaat (religious terms) aur namazon ke makhsoos naamo ki hifazat zaroori hai; urf ya rawaj ke sabab sharai naamo ko tabdeel nahi karna chahiye.",
+      "summaryMessageEnglish": "Islamic legal nomenclature and ritual terms must be diligently safeguarded rather than displaced by colloquial habits.",
+      "reference": "Sahih al-Bukhari 563",
+      "inBookRef": "Book 9, Hadith 40",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 40"
+    },
+    {
+      "id": 41,
+      "globalNum": 564,
+      "chapterNum": 20,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، قَالَ سَالِمٌ أَخْبَرَنِي عَبْدُ اللَّهِ، قَالَ صَلَّى لَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم لَيْلَةً صَلاَةَ الْعِشَاءِ ـ وَهْىَ الَّتِي يَدْعُو النَّاسُ الْعَتَمَةَ ـ ثُمَّ انْصَرَفَ فَأَقْبَلَ عَلَيْنَا فَقَالَ ‏ \"‏ أَرَأَيْتُمْ لَيْلَتَكُمْ هَذِهِ فَإِنَّ رَأْسَ مِائَةِ سَنَةٍ مِنْهَا لاَ يَبْقَى مِمَّنْ هُوَ عَلَى ظَهْرِ الأَرْضِ أَحَدٌ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) bayaan karte hain:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) Ki Aakhri 'Isha:</strong> \"Ek raat Rasoolullah (ﷺ) ne apni zindagi ke aakhri daur mein humein 'Isha ki namaz padhaayi—jise log 'Atamah' bhi kehte the. Namaz se salaam pherne ke baad aap (ﷺ) khade hue aur farmaya:\"</li>\n  <li><strong>Sau Saal Ka Ahad:</strong> \"'Kya tumne apni is raat par gaur kiya? Aaj ki raat se sau (100) saal ke khatmay par, zameen ki satah par mojood logon mein se ek shakhs bhi zinda nahi bachega (yaani mojooda nasl khatam ho jayegi)!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar:</p>\n<ul>\n  <li><strong>The Prophet's Discourse After 'Isha:</strong> \"In the late days of his noble life, Allah's Messenger (ﷺ) led us in the 'Isha prayer—which people occasionally termed Al-'Atama. After pronouncing the concluding Taslim, he stood up and said:\"</li>\n  <li><strong>The Century Milestone:</strong> \"'Do you contemplate this night of yours? At the culmination of one hundred years from this very night, none of those presently living upon the surface of the earth will remain alive!'\"</li>\n</ul>",
+      "summaryMessage": "Duniya ki zindagi intehaai mukhtasar aur faani hai; insaan ko har lamha aakhirat ki tayyari aur tosha-e-aakhirat jam'a karne mein mashghool rehna chahiye.",
+      "summaryMessageEnglish": "Human life on earth is finite and rapidly fleeting; a believer must continuously prepare for the eternal hereafter with righteous deeds.",
+      "reference": "Sahih al-Bukhari 564",
+      "inBookRef": "Book 9, Hadith 41",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 41"
+    },
+    {
+      "id": 42,
+      "globalNum": 565,
+      "chapterNum": 21,
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin 'Abdullah (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو ـ هُوَ ابْنُ الْحَسَنِ بْنِ عَلِيٍّ ـ قَالَ سَأَلْنَا جَابِرَ بْنَ عَبْدِ اللَّهِ عَنْ صَلاَةِ النَّبِيِّ، صلى الله عليه وسلم فَقَالَ كَانَ يُصَلِّي الظُّهْرَ بِالْهَاجِرَةِ، وَالْعَصْرَ وَالشَّمْسُ حَيَّةٌ، وَالْمَغْرِبَ إِذَا وَجَبَتْ، وَالْعِشَاءَ إِذَا كَثُرَ النَّاسُ عَجَّلَ، وَإِذَا قَلُّوا أَخَّرَ، وَالصُّبْحَ بِغَلَسٍ‏.‏",
+      "hinglishText": "<p>Muhammad bin 'Amr farmate hain ke humne Hazrat Jabir bin 'Abdullah (رضي الله عنهما) se Rasoolullah (ﷺ) ke namazon ke auqaat ke baare mein pucha, toh unhone bayaan kiya:</p>\n<ul>\n  <li><strong>Zuhr:</strong> \"Zuhr dopahar dhalne par padhte the.\"</li>\n  <li><strong>'Asr:</strong> \"'Asr us waqt padhte the jab suraj bilkul chamakdar aur saaf hota tha.\"</li>\n  <li><strong>Maghrib:</strong> \"Maghrib suraj ghurub hote hi foran ada farmate the.\"</li>\n  <li><strong>'Isha:</strong> \"'Isha mein agar dekhte ke log jaldi jama ho gaye hain toh jaldi padha dete, aur agar aane mein taakheer hoti toh namaz mein bhi taakheer farmate the.\"</li>\n  <li><strong>Fajr:</strong> \"Aur Subah (Fajr) ki namaz andhere (Ghalas) mein shuru farmate the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Muhammad bin 'Amr that they asked Jabir bin 'Abdullah about the prayer timings observed by the Prophet (ﷺ), and he answered:</p>\n<ul>\n  <li><strong>Zuhr:</strong> \"He offered Zuhr right when the sun passed midday.\"</li>\n  <li><strong>'Asr:</strong> \"He prayed 'Asr while the sun was clear, radiant, and hot.\"</li>\n  <li><strong>Maghrib:</strong> \"He offered Maghrib immediately upon sunset.\"</li>\n  <li><strong>'Isha:</strong> \"Regarding 'Isha, if he noticed the congregation gathered early, he hastened it; if they gathered late, he deferred it.\"</li>\n  <li><strong>Fajr:</strong> \"And he initiated the dawn prayer in the dim morning twilight.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Fajr subah ke noorani andhere mein shuru karna aur baaqi namazon ko unke sunnat auqaat par ada karna barakat ka sabab hai.",
+      "summaryMessageEnglish": "Commencing the Fajr prayer in early twilight and adhering to the authentic prophetic timetable for daily prayers brings great divine blessing.",
+      "reference": "Sahih al-Bukhari 565",
+      "inBookRef": "Book 9, Hadith 42",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 42"
+    },
+    {
+      "id": 43,
+      "globalNum": 566,
+      "chapterNum": 22,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، أَنَّ عَائِشَةَ، أَخْبَرَتْهُ قَالَتْ، أَعْتَمَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَيْلَةً بِالْعِشَاءِ، وَذَلِكَ قَبْلَ أَنْ يَفْشُوَ الإِسْلاَمُ، فَلَمْ يَخْرُجْ حَتَّى قَالَ عُمَرُ نَامَ النِّسَاءُ وَالصِّبْيَانُ‏.‏ فَخَرَجَ فَقَالَ لأَهْلِ الْمَسْجِدِ ‏ \"‏ مَا يَنْتَظِرُهَا أَحَدٌ مِنْ أَهْلِ الأَرْضِ غَيْرُكُمْ ‏\"‏‏.‏",
+      "hinglishText": "<p>Ummul Momineen Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>Shuruati Daur Mein 'Isha Ki Taakheer:</strong> \"Ek martaba Rasoolullah (ﷺ) ne 'Isha ki namaz mein dair ki—aur yeh us zamane ki baat hai jab Islam Madina se bahar zyada phaila nahi tha. Nabi (ﷺ) bahar tashreef nahi laaye yahan tak ke Hazrat 'Umar (رضي الله عنه) ne aawaaz di: 'Auratain aur bachay so gaye hain!'\"</li>\n  <li><strong>Nabi Kareem (ﷺ) Ka Khitab:</strong> \"Aap (ﷺ) bahar tashreef laaye aur masjid mein baithe logon se farmaya: 'Zameen walo mein se tumhare siwa is waqt koi bhi shakhs namaz ka intezar nahi kar raha hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>Prolonging 'Isha in Early Islam:</strong> \"Once Allah's Messenger (ﷺ) delayed the 'Isha prayer during the early era before Islam had spread widely across regions. The Prophet (ﷺ) remained inside until 'Umar called out: 'The women and children have fallen asleep!'\"</li>\n  <li><strong>The Prophet's Encouraging Address:</strong> \"He emerged and addressed the congregation in the mosque: 'None upon the surface of the entire earth is waiting for this prayer tonight except you!'\"</li>\n</ul>",
+      "summaryMessage": "Masjid mein baith kar namaz ka intezar karna azeem ibadat hai; jab tak banda namaz ke intezar mein rehta hai usko musalsal namaz ka ajar milta rehta hai.",
+      "summaryMessageEnglish": "Waiting in the mosque in devout expectation of prayer earns continuous divine reward; the angels shower mercy upon the waiting worshipper.",
+      "reference": "Sahih al-Bukhari 566",
+      "inBookRef": "Book 9, Hadith 43",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 43"
+    },
+    {
+      "id": 44,
+      "globalNum": 567,
+      "chapterNum": 22,
+      "narrator": "Riwayat hai: Abu Musa Al-Ash'ari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Musa Al-Ash'ari (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلاَءِ، قَالَ أَخْبَرَنَا أَبُو أُسَامَةَ، عَنْ بُرَيْدٍ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ كُنْتُ أَنَا وَأَصْحَابِي الَّذِينَ، قَدِمُوا مَعِي فِي السَّفِينَةِ نُزُولاً فِي بَقِيعِ بُطْحَانَ، وَالنَّبِيُّ صلى الله عليه وسلم بِالْمَدِينَةِ، فَكَانَ يَتَنَاوَبُ النَّبِيَّ صلى الله عليه وسلم عِنْدَ صَلاَةِ الْعِشَاءِ كُلَّ لَيْلَةٍ نَفَرٌ مِنْهُمْ، فَوَافَقْنَا النَّبِيَّ ـ عليه السلام ـ أَنَا وَأَصْحَابِي وَلَهُ بَعْضُ الشُّغْلِ فِي بَعْضِ أَمْرِهِ فَأَعْتَمَ بِالصَّلاَةِ حَتَّى ابْهَارَّ اللَّيْلُ، ثُمَّ خَرَجَ النَّبِيُّ صلى الله عليه وسلم فَصَلَّى بِهِمْ، فَلَمَّا قَضَى صَلاَتَهُ قَالَ لِمَنْ حَضَرَهُ ‏\"‏ عَلَى رِسْلِكُمْ، أَبْشِرُوا إِنَّ مِنْ نِعْمَةِ اللَّهِ عَلَيْكُمْ أَنَّهُ لَيْسَ أَحَدٌ مِنَ النَّاسِ يُصَلِّي هَذِهِ السَّاعَةَ غَيْرُكُمْ ‏\"‏‏.‏ أَوْ قَالَ ‏\"‏ مَا صَلَّى هَذِهِ السَّاعَةَ أَحَدٌ غَيْرُكُمْ ‏\"‏‏.‏ لاَ يَدْرِي أَىَّ الْكَلِمَتَيْنِ قَالَ‏.‏ قَالَ أَبُو مُوسَى فَرَجَعْنَا فَفَرِحْنَا بِمَا سَمِعْنَا مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏",
+      "hinglishText": "<p>Hazrat Abu Musa Al-Ash'ari (رضي الله عنه) bayaan karte hain ke woh aur unke kashti wale saathi (Ashaab-e-Safeena) Madina ke qareeb ek jagah thehre hue the, aur baari baari Nabi (ﷺ) ke peeche 'Isha padhne aate the:</p>\n<ul>\n  <li><strong>'Isha Mein Dair:</strong> \"Ek raat Rasoolullah (ﷺ) apne kisi ahem kaam mein mashghool rahe aur namaz mein aadhi raat tak taakheer ho gayi. Phir aap (ﷺ) tashreef laaye aur unhein namaz padhaayi.\"</li>\n  <li><strong>Nabi (ﷺ) Ki Khushkhabri:</strong> \"Namaz ke baad aap (ﷺ) ne logon se farmaya: 'Khush ho jao aur itminaan rakho! Beshak Allah ka tum par yeh khaas inaam hai ke tamaam logon mein tumhare siwa koi bhi insaan is waqt namaz nahi padh raha hai!'\"</li>\n  <li><strong>Sahaba Ki Khushi:</strong> \"Abu Musa farmate hain: Hum Rasoolullah (ﷺ) se yeh khushkhabri sun kar intehaai khush hue.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Musa Al-Ash'ari regarding the companions of the boat who lodged near Medina and took turns attending 'Isha with the Prophet (ﷺ):</p>\n<ul>\n  <li><strong>Delaying 'Isha till Midnight:</strong> \"One night Allah's Messenger (ﷺ) was engaged in urgent matters and delayed 'Isha until near midnight. Then he emerged and led them in prayer.\"</li>\n  <li><strong>Glad Tidings from the Prophet:</strong> \"Upon concluding, he turned to the worshippers and announced: 'Rejoice and be at ease! For indeed, it is from the unique bounty of Allah upon you that no other people on earth are offering prayer at this late hour except you!'\"</li>\n  <li><strong>Joy of the Believers:</strong> \"Abu Musa added: 'We returned immensely delighted at having heard this sublime glad tiding from the Messenger of Allah.'\"</li>\n</ul>",
+      "summaryMessage": "Raat ke sannate mein jaag kar Allah ke huzoor sajda-raiz hona auliya aur mukhlis bandon ka shewa hai; yeh Allah ke qurb ka behtareen lamha hai.",
+      "summaryMessageEnglish": "Vigilantly standing in worship through silent night hours is the cherished trait of the sincere, unlocking distinctive closeness to Allah.",
+      "reference": "Sahih al-Bukhari 567",
+      "inBookRef": "Book 9, Hadith 44",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 44"
+    },
+    {
+      "id": 45,
+      "globalNum": 568,
+      "chapterNum": 23,
+      "narrator": "Riwayat hai: Abu Barza Al-Aslami (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Barza Al-Aslami (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلاَمٍ، قَالَ أَخْبَرَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، قَالَ حَدَّثَنَا خَالِدٌ الْحَذَّاءُ، عَنْ أَبِي الْمِنْهَالِ، عَنْ أَبِي بَرْزَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَكْرَهُ النَّوْمَ قَبْلَ الْعِشَاءِ وَالْحَدِيثَ بَعْدَهَا‏.‏",
+      "hinglishText": "<p>Hazrat Abu Barza (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>'Isha Se Pehle Sona Aur Baad Mein Baatein Karna:</strong> \"Rasoolullah (ﷺ) 'Isha ki namaz se pehle sone ko, aur 'Isha ke baad fazool guftagu (idle talk) karne ko sakht na-pasand farmate the!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Barza:</p>\n<ul>\n  <li><strong>Dislike of Sleeping Before and Chattering After 'Isha:</strong> \"Allah's Messenger (ﷺ) strongly disliked sleeping prior to the 'Isha prayer, and indulging in idle conversation after it!\"</li>\n</ul>",
+      "summaryMessage": "'Isha se pehle sone se namaz qaza hone ka khatra hota hai, aur 'Isha ke baad fazool guftagu se Fajr chhootne ka andesha hota hai; isliye 'Isha ke baad jald sona sunnat hai.",
+      "summaryMessageEnglish": "Sleeping before 'Isha risks missing the prayer entirely, while socializing after it risks forfeiting Fajr; retiring promptly after 'Isha is the sunnah routine.",
+      "reference": "Sahih al-Bukhari 568",
+      "inBookRef": "Book 9, Hadith 45",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 45"
+    },
+    {
+      "id": 46,
+      "globalNum": 569,
+      "chapterNum": 24,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا أَيُّوبُ بْنُ سُلَيْمَانَ، قَالَ حَدَّثَنِي أَبُو بَكْرٍ، عَنْ سُلَيْمَانَ، قَالَ صَالِحُ بْنُ كَيْسَانَ أَخْبَرَنِي ابْنُ شِهَابٍ، عَنْ عُرْوَةَ، أَنَّ عَائِشَةَ، قَالَتْ أَعْتَمَ رَسُولُ اللَّهِ صلى الله عليه وسلم بِالْعِشَاءِ حَتَّى نَادَاهُ عُمَرُ الصَّلاَةَ، نَامَ النِّسَاءُ وَالصِّبْيَانُ‏.‏ فَخَرَجَ فَقَالَ ‏ \"‏ مَا يَنْتَظِرُهَا أَحَدٌ مِنْ أَهْلِ الأَرْضِ غَيْرُكُمْ ‏\"‏‏.‏ قَالَ وَلاَ يُصَلَّى يَوْمَئِذٍ إِلاَّ بِالْمَدِينَةِ، وَكَانُوا يُصَلُّونَ فِيمَا بَيْنَ أَنْ يَغِيبَ الشَّفَقُ إِلَى ثُلُثِ اللَّيْلِ الأَوَّلِ‏.‏",
+      "hinglishText": "<p>Ummul Momineen Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>'Umar Ki Aawaaz:</strong> \"Ek martaba Rasoolullah (ﷺ) ne 'Isha ki namaz ko bohat dair tak muakhkhar (delay) kiya, yahan tak ke Hazrat 'Umar (رضي الله عنه) ne aawaaz lagayi: 'Namaz ka waqt ho gaya hai! Auratain aur bachay so gaye hain!'\"</li>\n  <li><strong>Nabi (ﷺ) Ka Farman:</strong> \"Nabi Kareem (ﷺ) bahar tashreef laaye aur farmaya: 'Zameen par tumhare siwa koi bhi is namaz ka intezar nahi kar raha hai.' Aur un dino Madina ke siwa kahin aur namaz nahi padhi jaati thi. Aap 'Isha ko shafaq (twilight) gayab hone se lekar raat ke pehle tihaai hisse tak padha karte the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>'Umar's Reminder:</strong> \"Once Allah's Messenger (ﷺ) delayed the 'Isha prayer until late in the night, until 'Umar called out: 'The prayer, O Messenger of Allah! The women and children have fallen asleep!'\"</li>\n  <li><strong>Prophetic Confirmation:</strong> \"The Prophet (ﷺ) came out and said: 'None upon the face of the earth is waiting for this prayer except you.' In those days, prayer was not yet established outside Medina. He used to pray 'Isha between the disappearance of dusk and the first third of the night.\"</li>\n</ul>",
+      "summaryMessage": "Jama'at ke azaim aur kamzor logon (auraton aur bachon) ki zaroorat ka khayal rakhna chahiye taake unpar ghalba-e-neend ya takleef na ho.",
+      "summaryMessageEnglish": "Compassionate consideration must be accorded to the elderly, women, and children within the congregation so lengthy delays do not induce hardship.",
+      "reference": "Sahih al-Bukhari 569",
+      "inBookRef": "Book 9, Hadith 46",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 46"
+    },
+    {
+      "id": 47,
+      "globalNum": 571,
+      "chapterNum": 24,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مَحْمُودٌ، قَالَ أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، قَالَ أَخْبَرَنِي ابْنُ جُرَيْجٍ، قَالَ أَخْبَرَنِي نَافِعٌ، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم شُغِلَ عَنْهَا لَيْلَةً، فَأَخَّرَهَا حَتَّى رَقَدْنَا فِي الْمَسْجِدِ، ثُمَّ اسْتَيْقَظْنَا ثُمَّ رَقَدْنَا ثُمَّ اسْتَيْقَظْنَا، ثُمَّ خَرَجَ عَلَيْنَا النَّبِيُّ صلى الله عليه وسلم ثُمَّ قَالَ ‏\"‏ لَيْسَ أَحَدٌ مِنْ أَهْلِ الأَرْضِ يَنْتَظِرُ الصَّلاَةَ غَيْرُكُمْ ‏\"‏‏.‏ وَكَانَ ابْنُ عُمَرَ لاَ يُبَالِي أَقَدَّمَهَا أَمْ أَخَّرَهَا إِذَا كَانَ لاَ يَخْشَى أَنْ يَغْلِبَهُ النَّوْمُ عَنْ وَقْتِهَا، وَكَانَ يَرْقُدُ قَبْلَهَا‏.‏ قَالَ ابْنُ جُرَيْجٍ قُلْتُ لِعَطَاءٍ وَقَالَ سَمِعْتُ ابْنَ عَبَّاسٍ، يَقُولُ أَعْتَمَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَيْلَةً بِالْعِشَاءِ حَتَّى رَقَدَ النَّاسُ وَاسْتَيْقَظُوا، وَرَقَدُوا وَاسْتَيْقَظُوا، فَقَامَ عُمَرُ بْنُ الْخَطَّابِ فَقَالَ الصَّلاَةَ‏.‏ قَالَ عَطَاءٌ قَالَ ابْنُ عَبَّاسٍ فَخَرَجَ نَبِيُّ اللَّهِ صلى الله عليه وسلم كَأَنِّي أَنْظُرُ إِلَيْهِ الآنَ، يَقْطُرُ رَأْسُهُ مَاءً، وَاضِعًا يَدَهُ عَلَى رَأْسِهِ فَقَالَ ‏\"‏ لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي لأَمَرْتُهُمْ أَنْ يُصَلُّوهَا هَكَذَا ‏\"‏‏.‏ فَاسْتَثْبَتُّ عَطَاءً كَيْفَ وَضَعَ النَّبِيُّ صلى الله عليه وسلم عَلَى رَأْسِهِ يَدَهُ كَمَا أَنْبَأَهُ ابْنُ عَبَّاسٍ، فَبَدَّدَ لِي عَطَاءٌ بَيْنَ أَصَابِعِهِ شَيْئًا مِنْ تَبْدِيدٍ، ثُمَّ وَضَعَ أَطْرَافَ أَصَابِعِهِ عَلَى قَرْنِ الرَّأْسِ ثُمَّ ضَمَّهَا، يُمِرُّهَا كَذَلِكَ عَلَى الرَّأْسِ حَتَّى مَسَّتْ إِبْهَامُهُ طَرَفَ الأُذُنِ مِمَّا يَلِي الْوَجْهَ عَلَى الصُّدْغِ، وَنَاحِيَةِ اللِّحْيَةِ، لاَ يُقَصِّرُ وَلاَ يَبْطُشُ إِلاَّ كَذَلِكَ وَقَالَ ‏\"‏ لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي لأَمَرْتُهُمْ أَنْ يُصَلُّوا هَكَذَا ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) bayaan karte hain:</p>\n<ul>\n  <li><strong>'Isha Ka Intezar Aur Sahaba Ki Neend:</strong> \"Ek raat Rasoolullah (ﷺ) kisi ahem kaam mein masroof the toh 'Isha ki namaz mein bohat dair ho gayi, yahan tak ke hum masjid mein baithe baithe so gaye, phir jaage, phir so gaye, phir jaage!\"</li>\n  <li><strong>Nabi (ﷺ) Ki Tashreef Aawri:</strong> \"Aakhirkaar Nabi Kareem (ﷺ) bahar tashreef laaye aur namaz padhayi (aur Sahaba ne baghair naye wudu ke namaz ada ki kyunke woh baith kar ungh rahe the).\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar:</p>\n<ul>\n  <li><strong>Dozing While Awaiting 'Isha:</strong> \"One night Allah's Messenger (ﷺ) was occupied with pressing affairs, so the 'Isha prayer was considerably delayed until we dozed off in the mosque, awakened, dozed off again, and awakened once more!\"</li>\n  <li><strong>Arrival of the Prophet:</strong> \"Finally the Prophet (ﷺ) came out and led them in prayer (without requiring fresh ablution as they were dozing upright).\"</li>\n</ul>",
+      "summaryMessage": "Namaz ke intezar mein masjid mein baith kar aana wali mamooli ungh se wudu nahi toot-ta jab tak ke insaan zameen par theek se baitha rahe.",
+      "summaryMessageEnglish": "Light dozing while seated upright in the mosque awaiting prayer does not nullify ritual purity, demonstrating practical legal ease.",
+      "reference": "Sahih al-Bukhari 571",
+      "inBookRef": "Book 9, Hadith 47",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 47"
+    },
+    {
+      "id": 48,
+      "globalNum": 572,
+      "chapterNum": 25,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ الرَّحِيمِ الْمُحَارِبِيُّ، قَالَ حَدَّثَنَا زَائِدَةُ، عَنْ حُمَيْدٍ الطَّوِيلِ، عَنْ أَنَسٍ، قَالَ أَخَّرَ النَّبِيُّ صلى الله عليه وسلم صَلاَةَ الْعِشَاءِ إِلَى نِصْفِ اللَّيْلِ، ثُمَّ صَلَّى ثُمَّ قَالَ ‏ \"‏ قَدْ صَلَّى النَّاسُ وَنَامُوا، أَمَا إِنَّكُمْ فِي صَلاَةٍ مَا انْتَظَرْتُمُوهَا ‏\"‏‏.‏ وَزَادَ ابْنُ أَبِي مَرْيَمَ أَخْبَرَنَا يَحْيَى بْنُ أَيُّوبَ حَدَّثَنِي حُمَيْدٌ سَمِعَ أَنَسًا كَأَنِّي أَنْظُرُ إِلَى وَبِيصِ خَاتَمِهِ لَيْلَتَئِذٍ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Aadhi Raat Tak 'Isha Ki Taakheer:</strong> \"Nabi Kareem (ﷺ) ne ek raat 'Isha ki namaz aadhi raat (midnight) tak taakheer farmaayi. Phir aapne namaz padhaayi aur farmaya:\"</li>\n  <li><strong>Nabi (ﷺ) Ka Farman:</strong> \"'Logon ne namaz padh li aur so gaye, lekin tum log jab tak namaz ka intezar kar rahe the, tab tak musalsal namaz hi ki haalat mein shumar kiye ja rahe the!'\"</li>\n  <li><strong>Hazrat Anas Ka Mushahida:</strong> \"Hazrat Anas farmate hain: Main goya us raat Nabi Kareem (ﷺ) ki chaandi ki angoothi (silver ring) ki chamak dekh raha hoon!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Delaying 'Isha till the Middle of the Night:</strong> \"The Prophet (ﷺ) deferred the 'Isha prayer until midnight. After leading the prayer, he turned to face us and proclaimed:\"</li>\n  <li><strong>The Virtue of Waiting for Prayer:</strong> \"'The people have offered their prayer and gone to sleep, but as for you, you have continuously been accounted as being in active prayer throughout the entire time you were awaiting it!'\"</li>\n  <li><strong>Anas's Vivid Memory:</strong> \"Anas added: 'It is as though I am still looking at the luminous gleam of the Prophet's silver ring that very night!'\"</li>\n</ul>",
+      "summaryMessage": "Namaz ke intezar mein bitaya gaya har ek lamha ibadat mein shumar hota hai aur uspar farishte rehmat ki duayein bhejte hain.",
+      "summaryMessageEnglish": "Every moment spent patiently awaiting prayer is divinely counted as active worship, surrounded by angels invoking mercy.",
+      "reference": "Sahih al-Bukhari 572",
+      "inBookRef": "Book 9, Hadith 48",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 48"
+    },
+    {
+      "id": 49,
+      "globalNum": 573,
+      "chapterNum": 26,
+      "narrator": "Riwayat hai: Jarir bin 'Abdullah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Jarir bin 'Abdullah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ إِسْمَاعِيلَ، حَدَّثَنَا قَيْسٌ، قَالَ لِي جَرِيرُ بْنُ عَبْدِ اللَّهِ كُنَّا عِنْدَ النَّبِيِّ صلى الله عليه وسلم إِذْ نَظَرَ إِلَى الْقَمَرِ لَيْلَةَ الْبَدْرِ فَقَالَ ‏\"‏ أَمَا إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا، لاَ تُضَامُّونَ ـ أَوْ لاَ تُضَاهُونَ ـ فِي رُؤْيَتِهِ، فَإِنِ اسْتَطَعْتُمْ أَنْ لاَ تُغْلَبُوا عَلَى صَلاَةٍ قَبْلَ طُلُوعِ الشَّمْسِ، وَقَبْلَ غُرُوبِهَا فَافْعَلُوا ‏\"‏‏.‏ ثُمَّ قَالَ ‏\"‏ فَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَا ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Jarir bin 'Abdullah (رضي الله عنه) riwayat karte hain:</p>\n<ul>\n  <li><strong>Chaudhween Ki Raat Ka Waqia:</strong> \"Hum chaudhween raat ko Nabi (ﷺ) ki majlis mein the. Aapne chand ki taraf dekha aur farmaya: 'Yaqeenan tum apne Parwardigar ko aisi hi shaffafiyat se dekhoge jaise is chand ko dekh rahe ho, Uske deedar mein tumhe koi dhakka ya shaq nahi hoga!'\"</li>\n  <li><strong>Fajr Aur 'Asr Ki Pabandi:</strong> \"'Pas agar tum suraj nikalne se pehle (Fajr) aur suraj doobne se pehle ('Asr) ki namaz ko ada karne par qadir ho toh hargiz susti na karo!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jarir bin 'Abdullah:</p>\n<ul>\n  <li><strong>The Full Moon Discourse:</strong> \"We were in the presence of the Prophet (ﷺ) on a full-moon night. He looked up at the radiant moon and declared: 'Certainly you will behold your Lord in the hereafter as plainly as you view this moon, facing no crowd or obscurity in His vision!'\"</li>\n  <li><strong>Protecting Fajr and 'Asr:</strong> \"'So if you have the power not to be prevented from offering prayer before sunrise (Fajr) and before sunset ('Asr), then preserve them diligently!'\"</li>\n</ul>",
+      "summaryMessage": "Deedar-e-Ilahi ki azeem naimat unhi logon ko naseeb hogi jo Fajr aur 'Asr ki thandi namazon ki hifazat karte hain.",
+      "summaryMessageEnglish": "The ultimate bliss of gazing upon the Divine Countenance in Paradise is promised to those who steadfastly preserve dawn and afternoon prayers.",
+      "reference": "Sahih al-Bukhari 573",
+      "inBookRef": "Book 9, Hadith 49",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 49"
+    },
+    {
+      "id": 50,
+      "globalNum": 574,
+      "chapterNum": 26,
+      "narrator": "Riwayat hai: Abu Musa Al-Ash'ari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Musa Al-Ash'ari (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا هُدْبَةُ بْنُ خَالِدٍ، قَالَ حَدَّثَنَا هَمَّامٌ، حَدَّثَنِي أَبُو جَمْرَةَ، عَنْ أَبِي بَكْرِ بْنِ أَبِي مُوسَى، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ صَلَّى الْبَرْدَيْنِ دَخَلَ الْجَنَّةَ ‏\"‏‏.‏ وَقَالَ ابْنُ رَجَاءٍ حَدَّثَنَا هَمَّامٌ عَنْ أَبِي جَمْرَةَ أَنَّ أَبَا بَكْرِ بْنَ عَبْدِ اللَّهِ بْنِ قَيْسٍ أَخْبَرَهُ بِهَذَا‏.‏ حَدَّثَنَا إِسْحَاقُ، عَنْ حَبَّانَ، حَدَّثَنَا هَمَّامٌ، حَدَّثَنَا أَبُو جَمْرَةَ، عَنْ أَبِي بَكْرِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم مِثْلَهُ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Musa Al-Ash'ari (رضي الله عنه) bayaan karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Do Thandi Namazein (Al-Bardayn):</strong> \"'Jis shakhs ne do thandi namazein—Fajr aur 'Asr—ada karein, woh seedha Jannat mein daakhil hoga!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Musa Al-Ash'ari that the Messenger of Allah (ﷺ) announced:</p>\n<ul>\n  <li><strong>The Two Cool Prayers (Al-Bardayn):</strong> \"'Whoever regularly offers the two cool prayers—namely Fajr and 'Asr—shall enter Paradise!'\"</li>\n</ul>",
+      "summaryMessage": "Fajr aur 'Asr ko Al-Bardayn (do thandi namazein) kaha gaya hai kyunke yeh subah aur shaam ke thande auqaat mein aati hain; inki pabandi Jannat ki zamanat hai.",
+      "summaryMessageEnglish": "Fajr and 'Asr are termed Al-Bardayn due to the cool atmospheric tranquility of dawn and dusk; safeguarding them guarantees entry into Paradise.",
+      "reference": "Sahih al-Bukhari 574",
+      "inBookRef": "Book 9, Hadith 50",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 50"
+    },
+    {
+      "id": 51,
+      "globalNum": 575,
+      "chapterNum": 27,
+      "narrator": "Riwayat hai: Zaid bin Thabit (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Zaid bin Thabit (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَمْرُو بْنُ عَاصِمٍ، قَالَ حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنَّ زَيْدَ بْنَ ثَابِتٍ، حَدَّثَهُ أَنَّهُمْ، تَسَحَّرُوا مَعَ النَّبِيِّ صلى الله عليه وسلم ثُمَّ قَامُوا إِلَى الصَّلاَةِ‏.‏ قُلْتُ كَمْ بَيْنَهُمَا قَالَ قَدْرُ خَمْسِينَ أَوْ سِتِّينَ ـ يَعْنِي آيَةً ـ ح‏.‏",
+      "hinglishText": "<p>Hazrat Zaid bin Thabit (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) Ke Sath Sehri:</strong> \"Humne Rasoolullah (ﷺ) ke saath Sehri (Suhur) khayi, phir foran subah ki namaz ke liye khade ho gaye.\"</li>\n  <li><strong>Darmiyani Waqt Ka Sawal:</strong> \"Hazrat Anas ne pucha: 'Sehri se farigh hone aur namaz ke darmiyan kitna faasla tha?'\"</li>\n  <li><strong>Hazrat Zaid Ka Jawaab:</strong> \"Unhone farmaya: 'Taqreeban pachaas (50) aayatein tilawat karne ke barabar waqt!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Zaid bin Thabit:</p>\n<ul>\n  <li><strong>Suhur with the Prophet:</strong> \"We partook of the pre-dawn meal (Suhur) in the company of the Prophet (ﷺ), and then immediately stood up for the dawn prayer.\"</li>\n  <li><strong>Duration of the Interval:</strong> \"Anas asked: 'What was the duration between the completion of Suhur and the start of prayer?'\"</li>\n  <li><strong>Zaid's Estimate:</strong> \"He replied: 'The time required to recite approximately fifty verses of the Qur'an!'\"</li>\n</ul>",
+      "summaryMessage": "Sehri ko aakhri waqt tak taakheer karna aur namaz-e-Fajr ko subah saadiq ke foran baad ada karna Sunnat hai.",
+      "summaryMessageEnglish": "Delaying the pre-dawn meal until shortly before true dawn and commencing Fajr promptly thereafter mirrors prophetic guidance.",
+      "reference": "Sahih al-Bukhari 575",
+      "inBookRef": "Book 9, Hadith 51",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 51"
+    },
+    {
+      "id": 52,
+      "globalNum": 576,
+      "chapterNum": 27,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا حَسَنُ بْنُ صَبَّاحٍ، سَمِعَ رَوْحًا، حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ نَبِيَّ اللَّهِ صلى الله عليه وسلم وَزَيْدَ بْنَ ثَابِتٍ تَسَحَّرَا، فَلَمَّا فَرَغَا مِنْ سَحُورِهِمَا قَامَ نَبِيُّ اللَّهِ صلى الله عليه وسلم إِلَى الصَّلاَةِ فَصَلَّى‏.‏ قُلْنَا لأَنَسٍ كَمْ كَانَ بَيْنَ فَرَاغِهِمَا مِنْ سَحُورِهِمَا وَدُخُولِهِمَا فِي الصَّلاَةِ قَالَ قَدْرُ مَا يَقْرَأُ الرَّجُلُ خَمْسِينَ آيَةً‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) riwayat karte hain:</p>\n<ul>\n  <li><strong>Sehri Aur Fajr Ka Fasla:</strong> \"Nabi Kareem (ﷺ) aur Hazrat Zaid bin Thabit (رضي الله عنه) ne mil kar Sehri khayi, phir jab khane se farigh hue toh Nabi (ﷺ) khade hue aur Fajr ki namaz padhaayi. Humne pucha: 'Dono ke darmiyan kitna waqt tha?' Farmaya: 'Pachaas aayatein parhne ke barabar.'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Interval Between Suhur and Fajr:</strong> \"The Prophet (ﷺ) and Zaid bin Thabit ate the pre-dawn meal together, and upon concluding, the Prophet stood up and led the dawn prayer. We inquired: 'How long was the interval between the two?' He answered: 'The time it takes to recite fifty verses.'\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Kiram apne auqaat ka hisab Quran ki tilawat ke pemane se lagate the, jo unke dilon ka Quran se gehra ta'alluq zahir karta hai.",
+      "summaryMessageEnglish": "The Companions measured time by the serene duration of Qur'anic recitation, reflecting their intimate attachment to the Word of Allah.",
+      "reference": "Sahih al-Bukhari 576",
+      "inBookRef": "Book 9, Hadith 52",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 52"
+    },
+    {
+      "id": 53,
+      "globalNum": 577,
+      "chapterNum": 27,
+      "narrator": "Riwayat hai: Sahl bin Sa'd (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Sahl bin Sa'd (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي أُوَيْسٍ، عَنْ أَخِيهِ، عَنْ سُلَيْمَانَ، عَنْ أَبِي حَازِمٍ، أَنَّهُ سَمِعَ سَهْلَ بْنَ سَعْدٍ، يَقُولُ كُنْتُ أَتَسَحَّرُ فِي أَهْلِي ثُمَّ يَكُونُ سُرْعَةٌ بِي أَنْ أُدْرِكَ صَلاَةَ الْفَجْرِ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏",
+      "hinglishText": "<p>Hazrat Sahl bin Sa'd (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Ghar Walo Ke Sath Sehri:</strong> \"Main apne ghar walon ke saath Sehri khata tha, phir itni jaldi tezi se nikalta tha taake Rasoolullah (ﷺ) ke saath Fajr ki namaz mein sajda paa sakoon!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Sahl bin Sa'd:</p>\n<ul>\n  <li><strong>Hastening to Catch the Prophet's Congregation:</strong> \"I used to take the pre-dawn meal with my family, and then hasten briskly to catch the Fajr prayer in congregation behind Allah's Messenger (ﷺ)!\"</li>\n</ul>",
+      "summaryMessage": "Masjid ki pehli takbeer aur ba-jama'at namaz paane ke liye shauq aur jaldi karna Sahaba ki sachhi aadat thi.",
+      "summaryMessageEnglish": "Eagerly hastening to join the initial Takbir with the congregation reflects the profound dedication of the early believers.",
+      "reference": "Sahih al-Bukhari 577",
+      "inBookRef": "Book 9, Hadith 53",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 53"
+    },
+    {
+      "id": 54,
+      "globalNum": 578,
+      "chapterNum": 27,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ أَخْبَرَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، قَالَ أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، أَنَّ عَائِشَةَ، أَخْبَرَتْهُ قَالَتْ، كُنَّ نِسَاءُ الْمُؤْمِنَاتِ يَشْهَدْنَ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم صَلاَةَ الْفَجْرِ مُتَلَفِّعَاتٍ بِمُرُوطِهِنَّ، ثُمَّ يَنْقَلِبْنَ إِلَى بُيُوتِهِنَّ حِينَ يَقْضِينَ الصَّلاَةَ، لاَ يَعْرِفُهُنَّ أَحَدٌ مِنَ الْغَلَسِ‏.‏",
+      "hinglishText": "<p>Ummul Momineen Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>Momin Auraton Ka Fajr Mein Shareek Hona:</strong> \"Momin auratain apni chadaron (Murūt) mein poori tarah lipat kar Rasoolullah (ﷺ) ke saath Fajr ki namaz mein shareek hoti theen.\"</li>\n  <li><strong>Subah Ka Andhera (Ghalas):</strong> \"Phir namaz khatam hone ke baad woh apne gharon ko laut jaati theen aur subah ke andhere (Ghalas) ki wajah se koi shakhs unhein pehchaan nahi pata tha!\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>Believing Women Attending Fajr:</strong> \"The believing women, completely enveloped in their woolen cloaks, would attend the Fajr prayer alongside the Messenger of Allah (ﷺ).\"</li>\n  <li><strong>Departure in Twilight:</strong> \"Upon finishing the prayer, they returned to their homes unidentifiable by anyone owing to the lingering darkness of the dawn twilight (Ghalas)!\"</li>\n</ul>",
+      "summaryMessage": "Parde aur sharai sharam-o-haya ke mukammal ehtemaam ke saath auraton ka masjid aana jaiz hai, aur Fajr ko andhere mein padhna mustahab hai.",
+      "summaryMessageEnglish": "Women attending the mosque while upholding comprehensive modesty is lawful, and praying Fajr in twilight was the established sunnah.",
+      "reference": "Sahih al-Bukhari 578",
+      "inBookRef": "Book 9, Hadith 54",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 54"
+    },
+    {
+      "id": 55,
+      "globalNum": 579,
+      "chapterNum": 28,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، وَعَنْ بُسْرِ بْنِ سَعِيدٍ، وَعَنِ الأَعْرَجِ، يُحَدِّثُونَهُ عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ أَدْرَكَ مِنَ الصُّبْحِ رَكْعَةً قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ فَقَدْ أَدْرَكَ الصُّبْحَ، وَمَنْ أَدْرَكَ رَكْعَةً مِنَ الْعَصْرِ قَبْلَ أَنْ تَغْرُبَ الشَّمْسُ فَقَدْ أَدْرَكَ الْعَصْرَ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Tulu' Se Pehle Fajr Ki Rakat:</strong> \"'Jis shakhs ne suraj nikalne se pehle Fajr ki ek rakat paa li, usne subah ki namaz paa li!'\"</li>\n  <li><strong>Ghurub Se Pehle 'Asr Ki Rakat:</strong> \"'Aur jis shakhs ne suraj doobne se pehle 'Asr ki ek rakat paa li, usne 'Asr ki namaz paa li!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that Allah's Messenger (ﷺ) said:</p>\n<ul>\n  <li><strong>Attaining Fajr:</strong> \"'Whoever secures one rak'a of the Fajr prayer before the sun rises has caught the prayer!'\"</li>\n  <li><strong>Attaining 'Asr:</strong> \"'And whoever secures one rak'a of the 'Asr prayer before the sun sets has caught the prayer!'\"</li>\n</ul>",
+      "summaryMessage": "Agar aakhri lamhaat mein bhi ek mukammal rakat mil jaye toh namaz waqt par ada shumar hoti hai, shari'at banday par aasaani karti hai.",
+      "summaryMessageEnglish": "Catching one full rak'a before the expiration of the legal period grants the entire prayer valid status in its time.",
+      "reference": "Sahih al-Bukhari 579",
+      "inBookRef": "Book 9, Hadith 55",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 55"
+    },
+    {
+      "id": 56,
+      "globalNum": 580,
+      "chapterNum": 29,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ أَدْرَكَ رَكْعَةً مِنَ الصَّلاَةِ فَقَدْ أَدْرَكَ الصَّلاَةَ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Namaz Ki Ek Rakat Ka Hukum:</strong> \"'Jis shakhs ne kisi bhi namaz ki ek rakat (uske waqt ke andar) paa li, toh usne goya poori namaz paa li!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Messenger of Allah (ﷺ) said:</p>\n<ul>\n  <li><strong>Catching One Rak'a of Any Prayer:</strong> \"'Whoever catches one rak'a of a prayer within its prescribed time has caught the prayer!'\"</li>\n</ul>",
+      "summaryMessage": "Har namaz ke aakhri waqt mein bhi na-umeed nahi hona chahiye; jitna ho sake foran namaz qayam karein taake farz sar se utar sake.",
+      "summaryMessageEnglish": "Never despair even in the closing moments of a prayer window; strive to join immediately to secure validity.",
+      "reference": "Sahih al-Bukhari 580",
+      "inBookRef": "Book 9, Hadith 56",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 56"
+    },
+    {
+      "id": 57,
+      "globalNum": 581,
+      "chapterNum": 30,
+      "narrator": "Riwayat hai: 'Umar bin Al-Khattab aur Ibn 'Abbas (رضي الله عنهم) se:",
+      "narratorEnglish": "Narrated 'Umar bin Al-Khattab and Ibn 'Abbas (may Allah be pleased with them):",
+      "arabicText": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، قَالَ حَدَّثَنَا هِشَامٌ، عَنْ قَتَادَةَ، عَنْ أَبِي الْعَالِيَةِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ شَهِدَ عِنْدِي رِجَالٌ مَرْضِيُّونَ وَأَرْضَاهُمْ عِنْدِي عُمَرُ أَنَّ النَّبِيَّ صلى الله عليه وسلم نَهَى عَنِ الصَّلاَةِ بَعْدَ الصُّبْحِ حَتَّى تَشْرُقَ الشَّمْسُ، وَبَعْدَ الْعَصْرِ حَتَّى تَغْرُبَ‏.‏ حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، سَمِعْتُ أَبَا الْعَالِيَةِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ حَدَّثَنِي نَاسٌ، بِهَذَا‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Abbas (رضي الله عنهما) bayaan karte hain ke Madina ke muta'addid pasandeeda aur mu'tamad buzurgon ne—jin mein sabse behtareen Hazrat 'Umar (رضي الله عنه) the—yeh gawahi di:</p>\n<ul>\n  <li><strong>Do Auqaat Mein Nafal Namaz Ki Mumani'at:</strong> \"Nabi Kareem (ﷺ) ne Fajr ki namaz ke baad suraj nikalne aur buland hone tak, aur 'Asr ki namaz ke baad suraj poori tarah ghurub hone tak kisi qism ki nafal namaz padhne se mana farmaya hai!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Ibn 'Abbas that many trustworthy and esteemed Companions—foremost among whom was 'Umar bin Al-Khattab—testified to him:</p>\n<ul>\n  <li><strong>Prohibition of Voluntary Prayers at Two Intervals:</strong> \"The Prophet (ﷺ) explicitly forbade offering voluntary prayers after the morning prayer until the sun rises, and after the 'Asr prayer until the sun completely sets!\"</li>\n</ul>",
+      "summaryMessage": "Fajr ke baad suraj nikalne tak aur 'Asr ke baad suraj doobne tak nafal ibadat mana hai; shariat ke teh-shuda auqaat aur hudood ka ehtaram lazim hai.",
+      "summaryMessageEnglish": "Voluntary prayers are prohibited after Fajr until sunrise and after 'Asr until sunset, honoring divine boundaries regarding prayer times.",
+      "reference": "Sahih al-Bukhari 581",
+      "inBookRef": "Book 9, Hadith 57",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 57"
+    },
+    {
+      "id": 58,
+      "globalNum": 583,
+      "chapterNum": 30,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ هِشَامٍ، قَالَ أَخْبَرَنِي أَبِي قَالَ، أَخْبَرَنِي ابْنُ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ لاَ تَحَرَّوْا بِصَلاَتِكُمْ طُلُوعَ الشَّمْسِ وَلاَ غُرُوبَهَا ‏\"‏‏.‏ وَقَالَ حَدَّثَنِي ابْنُ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِذَا طَلَعَ حَاجِبُ الشَّمْسِ فَأَخِّرُوا الصَّلاَةَ حَتَّى تَرْتَفِعَ، وَإِذَا غَابَ حَاجِبُ الشَّمْسِ فَأَخِّرُوا الصَّلاَةَ حَتَّى تَغِيبَ ‏\"‏‏.‏ تَابَعَهُ عَبْدَةُ‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Shaitan Ke Seeng Ka Waqt:</strong> \"'Suraj nikalte waqt aur suraj doobte waqt namaz padhne ka qasd (irada) mat karo; kyunke suraj shaitan ke do seengon ke darmiyan nikalta hai (mushrikeen us waqt suraj ko sajda karte hain)!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar that the Messenger of Allah (ﷺ) warned:</p>\n<ul>\n  <li><strong>Avoiding the Horns of Satan:</strong> \"'Do not seek out the precise times of sunrise or sunset to offer prayer, for the sun rises between the two horns of Satan (the period when sun-worshippers prostrate to it)!'\"</li>\n</ul>",
+      "summaryMessage": "Musalman ko mushrikeen aur suraj-paraston ki aadaat se poori tarah alag rehna chahiye; tulu' aur ghurub ke theek waqt sajda karna mana hai.",
+      "summaryMessageEnglish": "Believers must distinctly dissociate from pagan customs of celestial worship; prostrating during exact sunrise or sunset is prohibited.",
+      "reference": "Sahih al-Bukhari 583",
+      "inBookRef": "Book 9, Hadith 58",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 58"
+    },
+    {
+      "id": 59,
+      "globalNum": 584,
+      "chapterNum": 30,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عُبَيْدُ بْنُ إِسْمَاعِيلَ، عَنْ أَبِي أُسَامَةَ، عَنْ عُبَيْدِ اللَّهِ، عَنْ خُبَيْبِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ حَفْصِ بْنِ عَاصِمٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَهَى عَنْ بَيْعَتَيْنِ وَعَنْ لِبْسَتَيْنِ وَعَنْ صَلاَتَيْنِ نَهَى عَنِ الصَّلاَةِ بَعْدَ الْفَجْرِ حَتَّى تَطْلُعَ الشَّمْسُ، وَبَعْدَ الْعَصْرِ حَتَّى تَغْرُبَ الشَّمْسُ، وَعَنِ اشْتِمَالِ الصَّمَّاءِ وَعَنْ الاِحْتِبَاءِ فِي ثَوْبٍ وَاحِدٍ يُفْضِي بِفَرْجِهِ إِلَى السَّمَاءِ، وَعَنِ الْمُنَابَذَةِ وَالْمُلاَمَسَةِ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) bayaan karte hain ke Rasoolullah (ﷺ) ne:</p>\n<ul>\n  <li><strong>2 Qism Ki Tijarat Se Roka:</strong> \"Mulamasah aur Munabadhah (jahalat ki andhi khareed-o-farokht).\"</li>\n  <li><strong>2 Qism Ke Libaas Se Roka:</strong> \"As-Samma (chadar ko is tarah lapetna ke haath bahar na nikal sakein) aur Ihtiba (sharmgah khulne ke khatre ke saath ghutne baandh kar baithna).\"</li>\n  <li><strong>2 Namazon Ke Baad Nafal Se Roka:</strong> \"Fajr ke baad suraj nikalne tak, aur 'Asr ke baad suraj ghurub hone tak.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that Allah's Messenger (ﷺ) forbade:</p>\n<ul>\n  <li><strong>Two Commercial Transactions:</strong> \"Mulamasah and Munabadhah (ambiguous trade practices without proper inspection).\"</li>\n  <li><strong>Two Forms of Dress:</strong> \"As-Samma (wrapping oneself in a garment restricting hands) and Ihtiba (squatting with drawn knees risking indecent exposure).\"</li>\n  <li><strong>Two Prayer Intervals:</strong> \"Praying voluntary prayers after Fajr until sunrise, and after 'Asr until sunset.\"</li>\n</ul>",
+      "summaryMessage": "Islam ne tijarat, libaas aur ibadat har shobay mein wazeh qawaneen aur parda-daari sikhaayi hai taake maashra paak aur azaad rahe.",
+      "summaryMessageEnglish": "Islam establishes clarity and ethical boundaries across commerce, clothing, and worship to preserve integrity and dignity.",
+      "reference": "Sahih al-Bukhari 584",
+      "inBookRef": "Book 9, Hadith 59",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 59"
+    },
+    {
+      "id": 60,
+      "globalNum": 585,
+      "chapterNum": 31,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يَتَحَرَّى أَحَدُكُمْ فَيُصَلِّي عِنْدَ طُلُوعِ الشَّمْسِ وَلاَ عِنْدَ غُرُوبِهَا ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) bayaan karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Tulu' Aur Ghurub Ka Qasd Na Karo:</strong> \"'Tum mein se koi shakhs suraj nikalte waqt ya suraj doobte waqt jaan-boojh kar namaz padhne ki koshish na kare!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar that Allah's Messenger (ﷺ) said:</p>\n<ul>\n  <li><strong>Do Not Target Sunrise or Sunset:</strong> \"'None of you should deliberately time your prayer to coincide with the rising or setting of the sun!'\"</li>\n</ul>",
+      "summaryMessage": "Aukat-e-makrooha (suraj nikalna, dhalna, doobna) mein nafal namaz se bachna deen ke adab ka laazmi hissa hai.",
+      "summaryMessageEnglish": "Abstaining from voluntary prayers during disapproved celestial transitions is an essential component of sacred etiquette.",
+      "reference": "Sahih al-Bukhari 585",
+      "inBookRef": "Book 9, Hadith 60",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 60"
+    },
+    {
+      "id": 61,
+      "globalNum": 586,
+      "chapterNum": 31,
+      "narrator": "Riwayat hai: Abu Sa'eed Al-Khudri (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Sa'eed Al-Khudri (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنْ صَالِحٍ، عَنِ ابْنِ شِهَابٍ، قَالَ أَخْبَرَنِي عَطَاءُ بْنُ يَزِيدَ الْجُنْدَعِيُّ، أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ لاَ صَلاَةَ بَعْدَ الصُّبْحِ حَتَّى تَرْتَفِعَ الشَّمْسُ، وَلاَ صَلاَةَ بَعْدَ الْعَصْرِ حَتَّى تَغِيبَ الشَّمْسُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Sa'eed Al-Khudri (رضي الله عنه) riwayat karte hain ke unhone Rasoolullah (ﷺ) ko farmate suna:</p>\n<ul>\n  <li><strong>Subah Aur 'Asr Ke Baad Koi Namaz Nahi:</strong> \"'Subah (Fajr) ki namaz ke baad koi namaz nahi yahan tak ke suraj buland ho jaye, aur 'Asr ki namaz ke baad koi namaz nahi yahan tak ke suraj poori tarah doob jaye!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Sa'eed Al-Khudri that he heard Allah's Messenger (ﷺ) proclaiming:</p>\n<ul>\n  <li><strong>No Voluntary Prayer After Fajr and 'Asr:</strong> \"'There is no prayer after the morning prayer until the sun rises high, and there is no prayer after the 'Asr prayer until the sun completely sets!'\"</li>\n</ul>",
+      "summaryMessage": "In mamnoo auqaat mein namaz ke bajaye zikr-o-azkaar, tilawat aur duaon mein waqt lagana chahiye.",
+      "summaryMessageEnglish": "During these restricted intervals, believers should engage in remembrance of Allah, supplication, and contemplation rather than voluntary prayer.",
+      "reference": "Sahih al-Bukhari 586",
+      "inBookRef": "Book 9, Hadith 61",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 61"
+    },
+    {
+      "id": 62,
+      "globalNum": 587,
+      "chapterNum": 31,
+      "narrator": "Riwayat hai: Mu'awiyah bin Abi Sufyan (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Mu'awiyah bin Abi Sufyan (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبَانَ، قَالَ حَدَّثَنَا غُنْدَرٌ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي التَّيَّاحِ، قَالَ سَمِعْتُ حُمْرَانَ بْنَ أَبَانَ، يُحَدِّثُ عَنْ مُعَاوِيَةَ، قَالَ إِنَّكُمْ لَتُصَلُّونَ صَلاَةً، لَقَدْ صَحِبْنَا رَسُولَ اللَّهِ صلى الله عليه وسلم فَمَا رَأَيْنَاهُ يُصَلِّيهَا، وَلَقَدْ نَهَى عَنْهُمَا، يَعْنِي الرَّكْعَتَيْنِ بَعْدَ الْعَصْرِ‏.‏",
+      "hinglishText": "<p>Hazrat Mu'awiyah (رضي الله عنه) ne logon ko khitab karte hue farmaya:</p>\n<ul>\n  <li><strong>'Asr Ke Baad Do Rakat Par Tanbih:</strong> \"'Tum aisi do rakat ('Asr ke baad) padhte ho jinhein maine Rasoolullah (ﷺ) ke humrah rehte hue kabhi padhte nahi dekha, balki aap (ﷺ) ne toh isse wazeh taur par mana farmaya tha!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Mu'awiyah bin Abi Sufyan during a sermon:</p>\n<ul>\n  <li><strong>Admonition Concerning Two Rak'at After 'Asr:</strong> \"'You offer a two rak'a prayer after 'Asr which I never observed Allah's Messenger (ﷺ) performing while we accompanied him; rather, he explicitly forbade it!'\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Kiram sunnat ki mukhalfat ya bid'at ke aamaal par foran tanbih karte the taake deen apni asli shakal mein mehfooz rahe.",
+      "summaryMessageEnglish": "The Companions actively corrected novel ritual practices to preserve the authentic simplicity of the Sunnah.",
+      "reference": "Sahih al-Bukhari 587",
+      "inBookRef": "Book 9, Hadith 62",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 62"
+    },
+    {
+      "id": 63,
+      "globalNum": 588,
+      "chapterNum": 31,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلاَمٍ، قَالَ حَدَّثَنَا عَبْدَةُ، عَنْ عُبَيْدِ اللَّهِ، عَنْ خُبَيْبٍ، عَنْ حَفْصِ بْنِ عَاصِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ صَلاَتَيْنِ بَعْدَ الْفَجْرِ حَتَّى تَطْلُعَ الشَّمْسُ، وَبَعْدَ الْعَصْرِ حَتَّى تَغْرُبَ الشَّمْسُ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) farmate hain ke Rasoolullah (ﷺ) ne do namazon ke baad namaz padhne se mana farmaya:</p>\n<ul>\n  <li><strong>1. Fajr:</strong> \"Subah ki namaz ke baad suraj nikalne tak.\"</li>\n  <li><strong>2. 'Asr:</strong> \"'Asr ki namaz ke baad suraj ghurub hone tak.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Messenger of Allah (ﷺ) forbade prayers at two intervals:</p>\n<ul>\n  <li><strong>1. Fajr:</strong> \"After the dawn prayer until the sun rises.\"</li>\n  <li><strong>2. 'Asr:</strong> \"After the 'Asr prayer until the sun sets.\"</li>\n</ul>",
+      "summaryMessage": "Yeh ahkaam tawatar se saabit hain ke Fajr aur 'Asr ke baad aam nafal padhna mana hai.",
+      "summaryMessageEnglish": "It is conclusively established across multiple authentic narrations that voluntary prayers are prohibited after Fajr and 'Asr.",
+      "reference": "Sahih al-Bukhari 588",
+      "inBookRef": "Book 9, Hadith 63",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 63"
+    },
+    {
+      "id": 64,
+      "globalNum": 589,
+      "chapterNum": 32,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا أَبُو النُّعْمَانِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ أَيُّوبَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ أُصَلِّي كَمَا رَأَيْتُ أَصْحَابِي يُصَلُّونَ، لاَ أَنْهَى أَحَدًا يُصَلِّي بِلَيْلٍ وَلاَ نَهَارٍ مَا شَاءَ، غَيْرَ أَنْ لاَ تَحَرَّوْا طُلُوعَ الشَّمْسِ وَلاَ غُرُوبَهَا‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) bayaan karte hain:</p>\n<ul>\n  <li><strong>Sahaba Ka Tareeqa:</strong> \"'Main usi tarah namaz padhta hoon jaise maine apne saathiyon ko padhte dekha; main din ya raat ke kisi bhi lamhe mein namaz padhne se kisi ko nahi rokta, siwaye us waqt ke jab suraj tulu' ho raha ho ya ghurub ho raha ho!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar:</p>\n<ul>\n  <li><strong>Following the Companions' Custom:</strong> \"'I pray just as I saw my companions praying; I do not forbid anyone from praying at any hour of the day or night, except during the precise moments of sunrise and sunset!'\"</li>\n</ul>",
+      "summaryMessage": "Bila rok-tok din aur raat mein nafal ibadat ki ijazat hai, siwaye un lamhaat ke jahan shariat ne makhsoos mumani'at lagayi hai.",
+      "summaryMessageEnglish": "Voluntary worship is generally permissible throughout day and night, respecting only specific divinely exempted intervals.",
+      "reference": "Sahih al-Bukhari 589",
+      "inBookRef": "Book 9, Hadith 64",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 64"
+    },
+    {
+      "id": 65,
+      "globalNum": 590,
+      "chapterNum": 33,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ أَيْمَنَ، قَالَ حَدَّثَنِي أَبِي أَنَّهُ، سَمِعَ عَائِشَةَ، قَالَتْ وَالَّذِي ذَهَبَ بِهِ مَا تَرَكَهُمَا حَتَّى لَقِيَ اللَّهَ، وَمَا لَقِيَ اللَّهَ تَعَالَى حَتَّى ثَقُلَ عَنِ الصَّلاَةِ، وَكَانَ يُصَلِّي كَثِيرًا مِنْ صَلاَتِهِ قَاعِدًا ـ تَعْنِي الرَّكْعَتَيْنِ بَعْدَ الْعَصْرِ ـ وَكَانَ النَّبِيُّ صلى الله عليه وسلم يُصَلِّيهِمَا، وَلاَ يُصَلِّيهِمَا فِي الْمَسْجِدِ مَخَافَةَ أَنْ يُثَقِّلَ عَلَى أُمَّتِهِ، وَكَانَ يُحِبُّ مَا يُخَفَّفُ عَنْهُمْ‏.‏",
+      "hinglishText": "<p>Ummul Momineen Hazrat 'Aisha (رضي الله عنها) qasam kha kar farmati hain:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) Ka Mamool:</strong> \"'Qasam us Zaat ki jisne Nabi Kareem (ﷺ) ki rooh qabz farmaayi! Nabi (ﷺ) ne 'Asr ke baad ki do rakat kabhi nahi chhodi yahan tak ke aap Allah se ja mile; aur aakhri dino mein jab aap kamzor ho gaye the toh yeh do rakat baith kar ada farmate the!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha swearing by the Divine:</p>\n<ul>\n  <li><strong>The Prophet's Private Habit:</strong> \"'By Him Who took the Prophet's soul! He never omitted those two rak'at after the 'Asr prayer until he met Allah; and in his final days when standing grew heavy, he offered them while seated!'\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) ke liye 'Asr ke baad ki do rakat ek khaas qaza (Zuhr ke baad ke chootay hue nafal) ke badle mein thi jise aapne ba-dastoor qayam rakha.",
+      "summaryMessageEnglish": "The Prophet's regular performance of two rak'at after 'Asr was a personal continuous practice compensating for a missed delegation duty.",
+      "reference": "Sahih al-Bukhari 590",
+      "inBookRef": "Book 9, Hadith 65",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 65"
+    },
+    {
+      "id": 66,
+      "globalNum": 591,
+      "chapterNum": 33,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se ('Urwa bin Az-Zubair ke waseele se):",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her) to 'Urwa:",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، قَالَ حَدَّثَنَا هِشَامٌ، قَالَ أَخْبَرَنِي أَبِي قَالَتْ، عَائِشَةُ ابْنَ أُخْتِي مَا تَرَكَ النَّبِيُّ صلى الله عليه وسلم السَّجْدَتَيْنِ بَعْدَ الْعَصْرِ عِنْدِي قَطُّ‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha (رضي الله عنها) ne apne bhanje 'Urwa se farmaya:</p>\n<ul>\n  <li><strong>Hujre Mein Do Rakat:</strong> \"'Aye meri behan ke bete! Nabi Kareem (ﷺ) ne mere ghar ke andar 'Asr ke baad do rakat sajday (namaz) kabhi nahi chhode!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha addressing 'Urwa:</p>\n<ul>\n  <li><strong>Continuous Practice in the House:</strong> \"'O son of my sister! The Prophet (ﷺ) never omitted two rak'at after the 'Asr prayer inside my chamber!'\"</li>\n</ul>",
+      "summaryMessage": "Ummul Momineen ne Nabi (ﷺ) ki gharelu aur batin zindagi ke mamoolat ko ba-khoobi mehfooz kiya aur ummat tak pahunchaya.",
+      "summaryMessageEnglish": "The Mother of the Believers meticulously documented the intimate home devotions of the Prophet (ﷺ) for the Ummah.",
+      "reference": "Sahih al-Bukhari 591",
+      "inBookRef": "Book 9, Hadith 66",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 66"
+    },
+    {
+      "id": 67,
+      "globalNum": 592,
+      "chapterNum": 33,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ حَدَّثَنَا عَبْدُ الْوَاحِدِ، قَالَ حَدَّثَنَا الشَّيْبَانِيُّ، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ الأَسْوَدِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ رَكْعَتَانِ لَمْ يَكُنْ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَعُهُمَا سِرًّا وَلاَ عَلاَنِيَةً رَكْعَتَانِ قَبْلَ صَلاَةِ الصُّبْحِ، وَرَكْعَتَانِ بَعْدَ الْعَصْرِ‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>Hamesha Ada Ki Jaane Wali Rakat:</strong> \"Rasoolullah (ﷺ) ne do rakat Fajr se pehle aur do rakat 'Asr ke baad (apne ghar mein) kabhi nahi chhodi, khwah khul-e-aam ho ya posheeda!\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>Unyielding Regularity:</strong> \"Allah's Messenger (ﷺ) never omitted two rak'at before the Fajr prayer and two rak'at after the 'Asr prayer, whether openly or privately!\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) jab koi nafal amal shuru farmate the toh us par hamesha mudawamat (consistency) ikhtiyar karte the.",
+      "summaryMessageEnglish": "When the Prophet (ﷺ) initiated a virtuous voluntary action, he maintained it with unwavering consistency.",
+      "reference": "Sahih al-Bukhari 592",
+      "inBookRef": "Book 9, Hadith 67",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 67"
+    },
+    {
+      "id": 68,
+      "globalNum": 593,
+      "chapterNum": 33,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ عَرْعَرَةَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، قَالَ رَأَيْتُ الأَسْوَدَ وَمَسْرُوقًا شَهِدَا عَلَى عَائِشَةَ قَالَتْ مَا كَانَ النَّبِيُّ صلى الله عليه وسلم يَأْتِينِي فِي يَوْمٍ بَعْدَ الْعَصْرِ إِلاَّ صَلَّى رَكْعَتَيْنِ‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha (رضي الله عنها) riwayat karti hain:</p>\n<ul>\n  <li><strong>Ghar Mein Tashreef Aawri:</strong> \"Nabi Kareem (ﷺ) jab bhi 'Asr ke baad mere paas tashreef laate, toh hamesha do rakat namaz zaroor ada farmate the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>Arrival at Her Residence:</strong> \"Whenever the Prophet (ﷺ) entered my home after the 'Asr prayer, he invariably performed two rak'at.\"</li>\n</ul>",
+      "summaryMessage": "Yeh do rakat Nabi (ﷺ) ki zaat-e-aqdas ke sath makhsoos thi taake ummat ko aam tor par 'Asr ke baad nafal padhne se roka ja sake aur shaitan ke seeng se bacha ja sake.",
+      "summaryMessageEnglish": "This private ritual was an exceptional prerogative of the Prophet, while the general prohibition for the community guarded against pagan imitation.",
+      "reference": "Sahih al-Bukhari 593",
+      "inBookRef": "Book 9, Hadith 68",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 68"
+    },
+    {
+      "id": 69,
+      "globalNum": 594,
+      "chapterNum": 34,
+      "narrator": "Riwayat hai: Abu Al-Malih (رحمه الله) se:",
+      "narratorEnglish": "Narrated Abu Al-Malih (may Allah have mercy upon him):",
+      "arabicText": "حَدَّثَنَا مُعَاذُ بْنُ فَضَالَةَ، قَالَ حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى ـ هُوَ ابْنُ أَبِي كَثِيرٍ ـ عَنْ أَبِي قِلاَبَةَ، أَنَّ أَبَا الْمَلِيحِ، حَدَّثَهُ قَالَ كُنَّا مَعَ بُرَيْدَةَ فِي يَوْمٍ ذِي غَيْمٍ فَقَالَ بَكِّرُوا بِالصَّلاَةِ فَإِنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ تَرَكَ صَلاَةَ الْعَصْرِ حَبِطَ عَمَلُهُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Abu Al-Malih bayaan karte hain ke woh Hazrat Buraida (رضي الله عنه) ke saath badli (abro-alood din) ke waqt the, toh unhone farmaya:</p>\n<ul>\n  <li><strong>'Asr Mein Jaldi Karna:</strong> \"'Asr ki namaz awwal waqt mein padh lo, kyunke Nabi Kareem (ﷺ) ne farmaya: Jisne 'Asr ki namaz tark ki, uske saare nek aamaal barbad ho gaye!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Al-Malih from Buraida:</p>\n<ul>\n  <li><strong>Expediting 'Asr under Clouds:</strong> \"'Offer the 'Asr prayer early, for the Prophet (ﷺ) explicitly declared: 'Whoever abandons the 'Asr prayer, all his good deeds are rendered null and void!'''\"</li>\n</ul>",
+      "summaryMessage": "'Asr ki namaz ki deen mein azeem tareen ahmiyat hai; ise chhodna aamaal ko zaya kar deta hai.",
+      "summaryMessageEnglish": "Preserving 'Asr is paramount; neglecting it jeopardizes the validity of one's accumulated good works.",
+      "reference": "Sahih al-Bukhari 594",
+      "inBookRef": "Book 9, Hadith 69",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 69"
+    },
+    {
+      "id": 70,
+      "globalNum": 595,
+      "chapterNum": 35,
+      "narrator": "Riwayat hai: Abu Qatada Al-Ansari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Qatada Al-Ansari (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عِمْرَانُ بْنُ مَيْسَرَةَ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، قَالَ حَدَّثَنَا حُصَيْنٌ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ، عَنْ أَبِيهِ، قَالَ سِرْنَا مَعَ النَّبِيِّ صلى الله عليه وسلم لَيْلَةً فَقَالَ بَعْضُ الْقَوْمِ لَوْ عَرَّسْتَ بِنَا يَا رَسُولَ اللَّهِ‏.‏ قَالَ ‏\"‏ أَخَافُ أَنْ تَنَامُوا عَنِ الصَّلاَةِ ‏\"‏‏.‏ قَالَ بِلاَلٌ أَنَا أُوقِظُكُمْ‏.‏ فَاضْطَجَعُوا وَأَسْنَدَ بِلاَلٌ ظَهْرَهُ إِلَى رَاحِلَتِهِ، فَغَلَبَتْهُ عَيْنَاهُ فَنَامَ، فَاسْتَيْقَظَ النَّبِيُّ صلى الله عليه وسلم وَقَدْ طَلَعَ حَاجِبُ الشَّمْسِ فَقَالَ ‏\"‏ يَا بِلاَلُ أَيْنَ مَا قُلْتَ ‏\"‏‏.‏ قَالَ مَا أُلْقِيَتْ عَلَىَّ نَوْمَةٌ مِثْلُهَا قَطُّ‏.‏ قَالَ ‏\"‏ إِنَّ اللَّهَ قَبَضَ أَرْوَاحَكُمْ حِينَ شَاءَ، وَرَدَّهَا عَلَيْكُمْ حِينَ شَاءَ، يَا بِلاَلُ قُمْ فَأَذِّنْ بِالنَّاسِ بِالصَّلاَةِ ‏\"‏‏.‏ فَتَوَضَّأَ فَلَمَّا ارْتَفَعَتِ الشَّمْسُ وَابْيَاضَّتْ قَامَ فَصَلَّى‏.‏",
+      "hinglishText": "<p>Hazrat Abu Qatada (رضي الله عنه) ek safar ka lamba aur pur-asar waqia bayaan karte hain:</p>\n<ul>\n  <li><strong>Safar Ki Thakan Aur Padaw:</strong> \"Hum Nabi Kareem (ﷺ) ke saath raat bhar safar kar rahe the. Kuch logon ne arz kiya: 'Kaash hum thodi dair aaraam ke liye padaw daal lein!' Aap (ﷺ) ne farmaya: 'Mujhe andesha hai ke tum namaz (Fajr) se soye reh jaoge!' Hazrat Bilal (رضي الله عنه) ne arz kiya: 'Main aap sabko jagaaonga!'\"</li>\n  <li><strong>Neend Ka Ghalba:</strong> \"Sab log so gaye aur Bilal ne apni oontni se tek lagayi toh unpar bhi aisi neend ghalib aayi ke unki aankh na khuli. Yahan tak ke suraj ki dhoop ki garmi ne unhein jagaya!\"</li>\n  <li><strong>Nabi (ﷺ) Ka Tareeqa:</strong> \"Nabi Kareem (ﷺ) ne bilkul ghabraye baghair farmaya: 'Sawaariyon ko aage badhao kyunke yeh aisi jagah hai jahan shaitan haazir hua tha.' Phir thoda aage jakar wudu farmaya aur Bilal ko azaan dene ka hukum diya.\"</li>\n  <li><strong>Qaza Namaz Ki Adaigi:</strong> \"Bilal ne azaan di, phir pehle Fajr ki do sunnatein padhi gayi, phir iqamat keh kar Rasoolullah (ﷺ) ne usi tarah ba-jama'at Fajr ki namaz padhaayi jaise har roz padhaate the!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Qatada regarding an extraordinary event during a nighttime expedition:</p>\n<ul>\n  <li><strong>Fatigue and Setting Camp:</strong> \"We journeyed by night alongside the Prophet (ﷺ) until exhaustion set in. Some companions pleaded: 'If only we rested a while!' The Prophet warned: 'I fear you will sleep through the dawn prayer!' Bilal assured: 'I shall keep watch and awaken you!'\"</li>\n  <li><strong>Overwhelmed by Sleep:</strong> \"All slept, and Bilal rested against his mount until deep slumber overcame him as well, so that none awoke until aroused by the heat of the rising sun!\"</li>\n  <li><strong>Prophetic Composure:</strong> \"Calmly, the Prophet (ﷺ) instructed: 'Move your mounts forward, for this valley is inhabited by a demonic distraction.' Proceeding further, he performed ablution and directed Bilal to proclaim the call to prayer.\"</li>\n  <li><strong>Orderly Congregational Qada:</strong> \"Bilal gave the Adhan, they prayed the two Sunnah rak'at, and then the Iqamah was called and the Prophet led them in the Fajr congregation precisely as performed every single day!\"</li>\n</ul>",
+      "summaryMessage": "Agar neend ya bhool se namaz chhoot jaye toh jaagte hi bila ghabrahat azaan, sunnat aur farz ba-jama'at ada karni chahiye; deen mein har mushkil ka hal maujood hai.",
+      "summaryMessageEnglish": "When sleep inadvertently overtakes prayer, performing orderly congregational make-up prayer with Adhan and Sunnah upon waking restores sacred duty seamlessly.",
+      "reference": "Sahih al-Bukhari 595",
+      "inBookRef": "Book 9, Hadith 70",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 70"
+    },
+    {
+      "id": 71,
+      "globalNum": 596,
+      "chapterNum": 36,
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin 'Abdullah (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُعَاذُ بْنُ فَضَالَةَ، قَالَ حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، جَاءَ يَوْمَ الْخَنْدَقِ بَعْدَ مَا غَرَبَتِ الشَّمْسُ، فَجَعَلَ يَسُبُّ كُفَّارَ قُرَيْشٍ قَالَ يَا رَسُولَ اللَّهِ مَا كِدْتُ أُصَلِّي الْعَصْرَ حَتَّى كَادَتِ الشَّمْسُ تَغْرُبُ‏.‏ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ وَاللَّهِ مَا صَلَّيْتُهَا ‏\"‏‏.‏ فَقُمْنَا إِلَى بُطْحَانَ، فَتَوَضَّأَ لِلصَّلاَةِ، وَتَوَضَّأْنَا لَهَا فَصَلَّى الْعَصْرَ بَعْدَ مَا غَرَبَتِ الشَّمْسُ، ثُمَّ صَلَّى بَعْدَهَا الْمَغْرِبَ‏.‏",
+      "hinglishText": "<p>Hazrat Jabir bin 'Abdullah (رضي الله عنهما) bayaan karte hain:</p>\n<ul>\n  <li><strong>Ghazwa-e-Khandaq Mein 'Asr Ka Waqia:</strong> \"Ghazwa-e-Khandaq ke din suraj ghurub hone ke baad Hazrat 'Umar bin Al-Khattab (رضي الله عنه) kuffar-e-Quraish ko bura bhala kehte hue aaye aur arz kiya: 'Aye Allah ke Rasool! Suraj doobne ko aa gaya lekin main 'Asr ki namaz nahi padh saka!'\"</li>\n  <li><strong>Nabi (ﷺ) Ka Jawaab:</strong> \"Nabi Kareem (ﷺ) ne farmaya: 'Allah ki qasam! Maine bhi abhi tak namaz nahi padhi hai!'\"</li>\n  <li><strong>Bathan Ki Wadi Mein Wudu:</strong> \"Chunanche hum Wadi-e-Bathan gaye, wahan Nabi (ﷺ) aur hum sab ne wudu kiya. Phir suraj ghurub hone ke baad pehle 'Asr ki namaz ada farmayi aur uske foran baad Maghrib ki namaz padhi!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jabir bin 'Abdullah:</p>\n<ul>\n  <li><strong>The Delayed 'Asr at the Trench:</strong> \"On the day of the Battle of the Trench, after sunset, 'Umar bin Al-Khattab came severely reproaching the pagan disbelievers of Quraish, exclaiming: 'O Messenger of Allah! The sun had nearly set before I could offer 'Asr!'\"</li>\n  <li><strong>The Prophet's Consolation:</strong> \"The Prophet (ﷺ) replied: 'By Allah, I too have not yet offered it!'\"</li>\n  <li><strong>Ablution at the Valley of Buthan:</strong> \"They descended into the Valley of Buthan, where the Prophet and all Companions performed ablution. After sunset, he led them first in the missed 'Asr prayer, followed immediately by Maghrib!\"</li>\n</ul>",
+      "summaryMessage": "Jang ya shadeed aafat ke waqt agar namaz qaza ho jaye toh farigh hote hi tarteeb ke saath (pehli namaz pehle, doosri baad mein) qaza ada karni chahiye.",
+      "summaryMessageEnglish": "During extreme crisis or battle, missed prayers must be orderly made up in succession as soon as safety is restored.",
+      "reference": "Sahih al-Bukhari 596",
+      "inBookRef": "Book 9, Hadith 71",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 71"
+    },
+    {
+      "id": 72,
+      "globalNum": 597,
+      "chapterNum": 37,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، وَمُوسَى بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ مَنْ نَسِيَ صَلاَةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لاَ كَفَّارَةَ لَهَا إِلاَّ ذَلِكَ ‏\"‏‏.‏ ‏{‏وَأَقِمِ الصَّلاَةَ لِذِكْرِي‏}‏ قَالَ مُوسَى قَالَ هَمَّامٌ سَمِعْتُهُ يَقُولُ بَعْدُ ‏{‏وَأَقِمِ الصَّلاَةَ لِذِكْرِي‏}‏‏.‏وَقَالَ حَبَّانُ حَدَّثَنَا هَمَّامٌ، حَدَّثَنَا قَتَادَةُ، حَدَّثَنَا أَنَسٌ، عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Bhooli Hui Namaz Ka Kaffara:</strong> \"'Jo shakhs koi namaz bhool jaye (ya sota reh jaye), toh uska kaffara yahi hai ke jab bhi usko yaad aaye foran us namaz ko ada kare; iske siwa uska koi doosra kaffara nahi hai!'\"</li>\n  <li><strong>Aayat-e-Kareema:</strong> \"Aur Allah Ta'ala ka farman hai: 'Aur Meri yaad ke liye namaz qayam karo!' (Surah Taha: 14).\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik that the Prophet (ﷺ) declared:</p>\n<ul>\n  <li><strong>Expiation for a Forgotten Prayer:</strong> \"'Whoever forgets a prayer (or sleeps through it), its sole expiation is that he must offer it the instant he remembers it; there is no other expiation for it!'\"</li>\n  <li><strong>Divine Injunction:</strong> \"And Allah the Almighty proclaimed: 'And establish prayer for My remembrance' (20:14).\"</li>\n</ul>",
+      "summaryMessage": "Bhooli hui namaz yaad aate hi foran padhna farz hai; use agli namaz tak taalna sakht ghalat hai.",
+      "summaryMessageEnglish": "A forgotten prayer must be discharged the moment memory returns; procrastinating further is strictly unlawful.",
+      "reference": "Sahih al-Bukhari 597",
+      "inBookRef": "Book 9, Hadith 72",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 72"
+    },
+    {
+      "id": 73,
+      "globalNum": 598,
+      "chapterNum": 38,
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin 'Abdullah (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ هِشَامٍ، قَالَ حَدَّثَنَا يَحْيَى ـ هُوَ ابْنُ أَبِي كَثِيرٍ ـ عَنْ أَبِي سَلَمَةَ، عَنْ جَابِرٍ، قَالَ جَعَلَ عُمَرُ يَوْمَ الْخَنْدَقِ يَسُبُّ كُفَّارَهُمْ وَقَالَ مَا كِدْتُ أُصَلِّي الْعَصْرَ حَتَّى غَرَبَتْ‏.‏ قَالَ فَنَزَلْنَا بُطْحَانَ، فَصَلَّى بَعْدَ مَا غَرَبَتِ الشَّمْسُ، ثُمَّ صَلَّى الْمَغْرِبَ‏.‏",
+      "hinglishText": "<p>Hazrat Jabir (رضي الله عنه) bayaan karte hain ke Khandaq ke din Hazrat 'Umar (رضي الله عنه) ne aakar arz kiya:</p>\n<ul>\n  <li><strong>Qaza Namazon Ki Tarteeb:</strong> \"'Aye Allah ke Rasool! Suraj doobne laga aur main 'Asr nahi padh saka.' Nabi (ﷺ) ne farmaya ke maine bhi nahi padhi. Phir Wadi-e-Bathan mein wudu karke suraj ghurub hone ke baad pehle 'Asr padhi, phir uske baad Maghrib ada farmayi.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jabir that 'Umar arrived on the day of Khandaq saying:</p>\n<ul>\n  <li><strong>Sequential Make-up of Prayers:</strong> \"'O Allah's Messenger! The sun nearly set and I could not offer 'Asr.' The Prophet replied that he had not offered it either. After performing ablution at Buthan, he prayed 'Asr first after sunset, followed directly by Maghrib.\"</li>\n</ul>",
+      "summaryMessage": "Chhooti hui namazein tarteeb-waar padhna sunnat aur wujoob ka darja rakhta hai.",
+      "summaryMessageEnglish": "Sequential performance of missed prayers preserves the divine structure of daily worship.",
+      "reference": "Sahih al-Bukhari 598",
+      "inBookRef": "Book 9, Hadith 73",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 73"
+    },
+    {
+      "id": 74,
+      "globalNum": 599,
+      "chapterNum": 39,
+      "narrator": "Riwayat hai: Abu Barza Al-Aslami (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Barza Al-Aslami (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، قَالَ حَدَّثَنَا عَوْفٌ، قَالَ حَدَّثَنَا أَبُو الْمِنْهَالِ، قَالَ انْطَلَقْتُ مَعَ أَبِي إِلَى أَبِي بَرْزَةَ الأَسْلَمِيِّ فَقَالَ لَهُ أَبِي حَدِّثْنَا كَيْفَ، كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُصَلِّي الْمَكْتُوبَةَ قَالَ كَانَ يُصَلِّي الْهَجِيرَ وَهْىَ الَّتِي تَدْعُونَهَا الأُولَى حِينَ تَدْحَضُ الشَّمْسُ، وَيُصَلِّي الْعَصْرَ، ثُمَّ يَرْجِعُ أَحَدُنَا إِلَى أَهْلِهِ فِي أَقْصَى الْمَدِينَةِ وَالشَّمْسُ حَيَّةٌ، وَنَسِيتُ مَا قَالَ فِي الْمَغْرِبِ‏.‏ قَالَ وَكَانَ يَسْتَحِبُّ أَنْ يُؤَخِّرَ الْعِشَاءَ‏.‏ قَالَ وَكَانَ يَكْرَهُ النَّوْمَ قَبْلَهَا وَالْحَدِيثَ بَعْدَهَا، وَكَانَ يَنْفَتِلُ مِنْ صَلاَةِ الْغَدَاةِ حِينَ يَعْرِفُ أَحَدُنَا جَلِيسَهُ، وَيَقْرَأُ مِنَ السِّتِّينَ إِلَى الْمِائَةِ‏.‏",
+      "hinglishText": "<p>Abu Al-Minhal riwayat karte hain ke unke walid ne Hazrat Abu Barza (رضي الله عنه) se pucha ke Rasoolullah (ﷺ) farz namazein kaise padhte the:</p>\n<ul>\n  <li><strong>Farman-e-Nabawi:</strong> \"Unhone farmaya: Nabi (ﷺ) Zuhr dhalne par padhte the, 'Asr aisi dhoop mein padhte the ke koi door tak jakar laut aaye toh suraj zinda rehta tha, Maghrib ghurub hote hi padhte the, 'Isha mein aadhi raat tak taakheer ko pasand farmate the aur usse pehle sone aur baad mein guftagu ko na-pasand karte the, aur Fajr andhere mein shuru karke 60 se 100 aayatein tilawat farmate the!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu-l-Minhal from Abu Barza Al-Aslami regarding the congregational prayer timings:</p>\n<ul>\n  <li><strong>Summary of All Five Prayers:</strong> \"He stated: The Prophet (ﷺ) prayed Zuhr as the sun declined, 'Asr while the sun was vibrant such that one could travel far and return before sunset, Maghrib at sunset, 'Isha delayed toward midnight while disliking sleep before it or chatter after it, and concluded Fajr with 60 to 100 recited verses.\"</li>\n</ul>",
+      "summaryMessage": "Namazo ke sahih auqaat aur unke aadaab par musalsal qayam rehna shakhsiyat aur imaan ko chamkata hai.",
+      "summaryMessageEnglish": "Consistency upon authentic prayer timings cultivates spiritual nobility and unwavering piety.",
+      "reference": "Sahih al-Bukhari 599",
+      "inBookRef": "Book 9, Hadith 74",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 74"
+    },
+    {
+      "id": 75,
+      "globalNum": 600,
+      "chapterNum": 40,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الصَّبَّاحِ، قَالَ حَدَّثَنَا أَبُو عَلِيٍّ الْحَنَفِيُّ، حَدَّثَنَا قُرَّةُ بْنُ خَالِدٍ، قَالَ انْتَظَرْنَا الْحَسَنَ وَرَاثَ عَلَيْنَا حَتَّى قَرُبْنَا مِنْ وَقْتِ قِيَامِهِ، فَجَاءَ فَقَالَ دَعَانَا جِيرَانُنَا هَؤُلاَءِ‏.‏ ثُمَّ قَالَ قَالَ أَنَسٌ نَظَرْنَا النَّبِيَّ صلى الله عليه وسلم ذَاتَ لَيْلَةٍ حَتَّى كَانَ شَطْرُ اللَّيْلِ يَبْلُغُهُ، فَجَاءَ فَصَلَّى لَنَا، ثُمَّ خَطَبَنَا فَقَالَ ‏ \"‏ أَلاَ إِنَّ النَّاسَ قَدْ صَلَّوْا ثُمَّ رَقَدُوا، وَإِنَّكُمْ لَمْ تَزَالُوا فِي صَلاَةٍ مَا انْتَظَرْتُمُ الصَّلاَةَ ‏\"‏‏.‏ قَالَ الْحَسَنُ وَإِنَّ الْقَوْمَ لاَ يَزَالُونَ بِخَيْرٍ مَا انْتَظَرُوا الْخَيْرَ‏.‏ قَالَ قُرَّةُ هُوَ مِنْ حَدِيثِ أَنَسٍ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضI الله عنه) riwayat karte hain:</p>\n<ul>\n  <li><strong>'Isha Ki Taakheer Ka Sabaq:</strong> \"Humne ek raat Rasoolullah (ﷺ) ka 'Isha ke liye aadhi raat tak intezar kiya. Jab aap tashreef laaye aur namaz padhaayi toh farmaya: 'Log namaz padh kar so chuke hain, lekin tum jab tak namaz ka intezar karte rahe, tab tak barabar namaz hi ki haalat mein rahe!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Enduring Lesson of Waiting for 'Isha:</strong> \"We waited for Allah's Messenger (ﷺ) until midnight for 'Isha. Upon concluding the prayer, he addressed us: 'People have prayed and slept, but as for you, you remained continually in prayer throughout your waiting!'\"</li>\n</ul>",
+      "summaryMessage": "Namaz ka shauq aur intezar insaan ko farishton ki saf mein khada kar deta hai.",
+      "summaryMessageEnglish": "Awaiting divine prayer elevates the humble worshipper into angelic company.",
+      "reference": "Sahih al-Bukhari 600",
+      "inBookRef": "Book 9, Hadith 75",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 75"
+    },
+    {
+      "id": 76,
+      "globalNum": 601,
+      "chapterNum": 40,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ حَدَّثَنِي سَالِمُ بْنُ عَبْدِ اللَّهِ بْنِ عُمَرَ، وَأَبُو بَكْرِ بْنُ أَبِي حَثْمَةَ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ صَلَّى النَّبِيُّ صلى الله عليه وسلم صَلاَةَ الْعِشَاءِ فِي آخِرِ حَيَاتِهِ، فَلَمَّا سَلَّمَ قَامَ النَّبِيُّ صلى الله عليه وسلم فَقَالَ ‏\"‏ أَرَأَيْتَكُمْ لَيْلَتَكُمْ هَذِهِ فَإِنَّ رَأْسَ مِائَةٍ لاَ يَبْقَى مِمَّنْ هُوَ الْيَوْمَ عَلَى ظَهْرِ الأَرْضِ أَحَدٌ ‏\"‏‏.‏ فَوَهِلَ النَّاسُ فِي مَقَالَةِ رَسُولِ اللَّهِ ـ عَلَيْهِ السَّلاَمُ ـ إِلَى مَا يَتَحَدَّثُونَ مِنْ هَذِهِ الأَحَادِيثِ عَنْ مِائَةِ سَنَةٍ، وَإِنَّمَا قَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ لاَ يَبْقَى مِمَّنْ هُوَ الْيَوْمَ عَلَى ظَهْرِ الأَرْضِ ‏\"‏ يُرِيدُ بِذَلِكَ أَنَّهَا تَخْرِمُ ذَلِكَ الْقَرْنَ‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) riwayat karte hain:</p>\n<ul>\n  <li><strong>Namaz Ke Baad Taleem:</strong> \"Nabi Kareem (ﷺ) ne apni aakhri umar mein ek raat 'Isha ki namaz padhaayi, phir salaam ke baad khade hokar farmaya: 'Kya tumne apni is raat ko dekha? Aaj se sau baras baad is zameen par maujood koi shakhs zinda nahi rahega!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar:</p>\n<ul>\n  <li><strong>Beneficial Discourse Following 'Isha:</strong> \"The Prophet (ﷺ) led us in 'Isha during his final days, and upon concluding, stood and addressed: 'Do you realize this night? One hundred years from tonight, none presently alive upon the earth shall remain!'\"</li>\n</ul>",
+      "summaryMessage": "'Isha ke baad deeni taleem, wa'az aur ilm-o-hikmat ki baatein karna jaiz aur mustahab hai; sirf be-faida dunya-daari ki guftagu mana hai.",
+      "summaryMessageEnglish": "Imparting spiritual knowledge and wisdom after 'Isha is commendable; only frivolous, idle socializing is discouraged.",
+      "reference": "Sahih al-Bukhari 601",
+      "inBookRef": "Book 9, Hadith 76",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 76"
+    },
+    {
+      "id": 77,
+      "globalNum": 602,
+      "chapterNum": 41,
+      "narrator": "Riwayat hai: 'Abdur Rahman bin Abi Bakr (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdur Rahman bin Abi Bakr (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا أَبُو النُّعْمَانِ، قَالَ حَدَّثَنَا مُعْتَمِرُ بْنُ سُلَيْمَانَ، قَالَ حَدَّثَنَا أَبِي، حَدَّثَنَا أَبُو عُثْمَانَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ، أَنَّ أَصْحَابَ الصُّفَّةِ، كَانُوا أُنَاسًا فُقَرَاءَ، وَأَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ كَانَ عِنْدَهُ طَعَامُ اثْنَيْنِ فَلْيَذْهَبْ بِثَالِثٍ، وَإِنْ أَرْبَعٌ فَخَامِسٌ أَوْ سَادِسٌ ‏\"‏‏.‏ وَأَنَّ أَبَا بَكْرٍ جَاءَ بِثَلاَثَةٍ فَانْطَلَقَ النَّبِيُّ صلى الله عليه وسلم بِعَشَرَةٍ، قَالَ فَهْوَ أَنَا وَأَبِي وَأُمِّي، فَلاَ أَدْرِي قَالَ وَامْرَأَتِي وَخَادِمٌ بَيْنَنَا وَبَيْنَ بَيْتِ أَبِي بَكْرٍ‏.‏ وَإِنَّ أَبَا بَكْرٍ تَعَشَّى عِنْدَ النَّبِيِّ صلى الله عليه وسلم ثُمَّ لَبِثَ حَيْثُ صُلِّيَتِ الْعِشَاءُ، ثُمَّ رَجَعَ فَلَبِثَ حَتَّى تَعَشَّى النَّبِيُّ صلى الله عليه وسلم فَجَاءَ بَعْدَ مَا مَضَى مِنَ اللَّيْلِ مَا شَاءَ اللَّهُ، قَالَتْ لَهُ امْرَأَتُهُ وَمَا حَبَسَكَ عَنْ أَضْيَافِكَ ـ أَوْ قَالَتْ ضَيْفِكَ ـ قَالَ أَوَمَا عَشَّيْتِيهِمْ قَالَتْ أَبَوْا حَتَّى تَجِيءَ، قَدْ عُرِضُوا فَأَبَوْا‏.‏ قَالَ فَذَهَبْتُ أَنَا فَاخْتَبَأْتُ فَقَالَ يَا غُنْثَرُ، فَجَدَّعَ وَسَبَّ، وَقَالَ كُلُوا لاَ هَنِيئًا‏.‏ فَقَالَ وَاللَّهِ لاَ أَطْعَمُهُ أَبَدًا، وَايْمُ اللَّهِ مَا كُنَّا نَأْخُذُ مِنْ لُقْمَةٍ إِلاَّ رَبَا مِنْ أَسْفَلِهَا أَكْثَرُ مِنْهَا‏.‏ قَالَ يَعْنِي حَتَّى شَبِعُوا وَصَارَتْ أَكْثَرَ مِمَّا كَانَتْ قَبْلَ ذَلِكَ، فَنَظَرَ إِلَيْهَا أَبُو بَكْرٍ فَإِذَا هِيَ كَمَا هِيَ أَوْ أَكْثَرُ مِنْهَا‏.‏ فَقَالَ لاِمْرَأَتِهِ يَا أُخْتَ بَنِي فِرَاسٍ مَا هَذَا قَالَتْ لاَ وَقُرَّةِ عَيْنِي لَهِيَ الآنَ أَكْثَرُ مِنْهَا قَبْلَ ذَلِكَ بِثَلاَثِ مَرَّاتٍ‏.‏ فَأَكَلَ مِنْهَا أَبُو بَكْرٍ وَقَالَ إِنَّمَا كَانَ ذَلِكَ مِنَ الشَّيْطَانِ ـ يَعْنِي يَمِينَهُ ـ ثُمَّ أَكَلَ مِنْهَا لُقْمَةً، ثُمَّ حَمَلَهَا إِلَى النَّبِيِّ صلى الله عليه وسلم فَأَصْبَحَتْ عِنْدَهُ، وَكَانَ بَيْنَنَا وَبَيْنَ قَوْمٍ عَقْدٌ، فَمَضَى الأَجَلُ، فَفَرَّقَنَا اثْنَا عَشَرَ رَجُلاً، مَعَ كُلِّ رَجُلٍ مِنْهُمْ أُنَاسٌ، اللَّهُ أَعْلَمُ كَمْ مَعَ كُلِّ رَجُلٍ فَأَكَلُوا مِنْهَا أَجْمَعُونَ، أَوْ كَمَا قَالَ‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdur Rahman bin Abi Bakr (رضي الله عنهما) bayaan karte hain:</p>\n<ul>\n  <li><strong>Ashaab-e-Suffa Ki Mehmaan-Nawazi:</strong> \"Ashaab-e-Suffa ghareeb aur mustahiq sahaba the. Nabi Kareem (ﷺ) ne farmaya: 'Jiske paas do aadmiyon ka khana ho woh teesre ko le jaye, aur jiske paas chaar ka khana ho woh paanchwe ya chatte ko le jaye!' Chunanche Hazrat Abu Bakr (رضي الله عنه) teen mehmaano ko apne ghar le aaye aur Nabi (ﷺ) das afraad ko le gaye.\"</li>\n  <li><strong>'Isha Ke Baad Mehmaan Ki Khidmat:</strong> \"Hazrat Abu Bakr (رضي الله عنه) ne Nabi (ﷺ) ke saath 'Isha ki namaz padhi aur wahan thodi dair thahar gaye. Jab raat dhal gayi toh ghar wapas laute. Unki biwi ne kaha: 'Aapne apne mehmaano ko tanha kyun chhod diya?' Hazrat Abu Bakr ne pucha: 'Kya tumne unhein khana nahi khilaya?' Unhone kaha: 'Unhone aapke aane tak khana khane se inkaar kar diya tha!'\"</li>\n  <li><strong>Barkat Ka Maujiza:</strong> \"Phir jab sab ne mil kar khana khaya, toh jis luqmay ko bhi uthaya jata uske neeche se mazeed khana ubhar aata! Yahan tak ke sab ser (pet bhar) ho gaye aur khana pehle se teen guna zyada baaqi reh gaya! Hazrat Abu Bakr ne woh mubarak khana Nabi Kareem (ﷺ) ki khidmat mein bhej diya jisse doosre bohat se musalmano ne bhi khana khaya!\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdur Rahman bin Abi Bakr:</p>\n<ul>\n  <li><strong>Hospitality to the Companions of the Suffa:</strong> \"The residents of As-Suffa were impoverished companions. The Prophet (ﷺ) instructed: 'Whoever has food for two, let him take a third; whoever has food for four, let him take a fifth or sixth!' Abu Bakr brought three guests home, while the Prophet hosted ten.\"</li>\n  <li><strong>Attending to Guests After 'Isha:</strong> \"Abu Bakr offered 'Isha with the Prophet and stayed a while in discussion, returning home late at night. His wife remarked: 'Why kept you away from your guests?' He asked: 'Have you not served them dinner?' She explained: 'They politely refused to eat until you arrived!'\"</li>\n  <li><strong>The Miracle of Divine Abundance:</strong> \"When they gathered to eat, with every morsel lifted, more food miraculously welled up from underneath! All ate until fully satiated, yet more food remained than when they began! Abu Bakr sent the blessed food to the Prophet (ﷺ), feeding numerous other believers.\"</li>\n</ul>",
+      "summaryMessage": "'Isha ke baad mehmaan-nawazi aur ahal-o-ayaal ki dekhbhaal karna deen ka hissa aur baise barkat hai; sakhi ke dastarkhwan par Allah Ta'ala azeem barkat ata farmata hai.",
+      "summaryMessageEnglish": "Extending generous hospitality to guests and caring for family after 'Isha is spiritually meritorious; charity and generosity attract miraculous divine abundance.",
+      "reference": "Sahih al-Bukhari 602",
+      "inBookRef": "Book 9, Hadith 77",
+      "uscMsaRef": "Vol. 1, Book 9, Hadith 77"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "bookNum": 36,
+  "title": "Pre-emption",
+  "arabicTitle": "كتاب الشفعة",
+  "hinglishTitle": "Shuf'a Ka Haq",
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Shuf'a is valid if the property is undivided",
+      "arabicTitle": "باب الشُّفْعَةُ مَا لَمْ يُقْسَمْ، فَإِذَا وَقَعَتِ الْحُدُودُ فَلاَ شُفْعَةَ",
+      "hadithNums": [
+        2257
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The partner should inform his partner before selling",
+      "arabicTitle": "باب عَرْضِ الشُّفْعَةِ عَلَى صَاحِبِهَا قَبْلَ الْبَيْعِ",
+      "introEnglish": "Al-Hakam said, “If the pre-emptor allows his partner to sell before selling, then he has no pre-emption any more.” Ash-Sha‘bi said, “If the pre-emptor witnesses the sale of what he has the right to buy by pre-emption and does not object to that sale, he loses the right of pre-emption.”",
+      "hadithNums": [
+        2258
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Who is considered the nearer neighbour?",
+      "arabicTitle": "باب أَىُّ الْجِوَارِ أَقْرَبُ",
+      "hadithNums": [
+        2259
+      ]
+    }
+  ],
+  "hadiths": [
+    {
+      "id": 1,
+      "globalNum": 2257,
+      "chapterNum": 1,
+      "narrator": "Riwayat hai: Jabir bin `Abdullah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Jabir bin `Abdullah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا عَبْدُ الْوَاحِدِ، حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ ـ رضى الله عنهما ـ قَالَ قَضَى رَسُولُ اللَّهِ صلى الله عليه وسلم بِالشُّفْعَةِ فِي كُلِّ مَا لَمْ يُقْسَمْ، فَإِذَا وَقَعَتِ الْحُدُودُ وَصُرِّفَتِ الطُّرُقُ فَلاَ شُفْعَةَ‏.‏",
+      "hinglishText": "<p>Allah ke Rasool (ﷺ) gave a verdict regarding Shuf'a in every undivided joint thing (property). But if the limits are defined (or demarcated) or the ways and streets are fixed, then there is no pre-emption</p>",
+      "englishText": "<p>Allah's Messenger (ﷺ) gave a verdict regarding Shuf'a in every undivided joint thing (property). But if the limits are defined (or demarcated) or the ways and streets are fixed, then there is no pre-emption</p>",
+      "summaryMessage": "Is hadith se humein Shuf'a Ka Haq ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Pre-emption.",
+      "reference": "Sahih al-Bukhari 2257",
+      "inBookRef": "Book 36, Hadith 1",
+      "uscMsaRef": "Vol. 1, Book 36, Hadith 1"
+    },
+    {
+      "id": 2,
+      "globalNum": 2258,
+      "chapterNum": 2,
+      "narrator": "Riwayat hai: `Amr bin Ash-Sharid (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated `Amr bin Ash-Sharid (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا الْمَكِّيُّ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي إِبْرَاهِيمُ بْنُ مَيْسَرَةَ، عَنْ عَمْرِو بْنِ الشَّرِيدِ، قَالَ وَقَفْتُ عَلَى سَعْدِ بْنِ أَبِي وَقَّاصٍ، فَجَاءَ الْمِسْوَرُ بْنُ مَخْرَمَةَ فَوَضَعَ يَدَهُ عَلَى إِحْدَى مَنْكِبَىَّ إِذْ جَاءَ أَبُو رَافِعٍ مَوْلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ يَا سَعْدُ ابْتَعْ مِنِّي بَيْتَىَّ فِي دَارِكَ‏.‏ فَقَالَ سَعْدٌ وَاللَّهِ مَا أَبْتَاعُهُمَا‏.‏ فَقَالَ الْمِسْوَرُ وَاللَّهِ لَتَبْتَاعَنَّهُمَا‏.‏ فَقَالَ سَعْدٌ وَاللَّهِ لاَ أَزِيدُكَ عَلَى أَرْبَعَةِ آلاَفٍ، مُنَجَّمَةٍ أَوْ مُقَطَّعَةٍ‏.‏ قَالَ أَبُو رَافِعٍ لَقَدْ أُعْطِيتُ بِهَا خَمْسَمِائَةِ دِينَارٍ، وَلَوْلاَ أَنِّي سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ الْجَارُ أَحَقُّ بِسَقَبِهِ ‏\"‏‏.‏ مَا أَعْطَيْتُكَهَا بِأَرْبَعَةِ آلاَفٍ، وَأَنَا أُعْطَى بِهَا خَمْسَمِائَةِ دِينَارٍ‏.‏ فَأَعْطَاهَا إِيَّاهُ‏.‏",
+      "hinglishText": "<p>While I was standing with Sa`d bin Abi Waqqas, Al-Miswar bin Makhrama came and put his hand on my shoulder.  Meanwhile Abu Rafi`, the freed slave of Nabi (ﷺ) came and asked Sa`d to buy from him the (two) dwellings which were in his house.</p>\n<p>Sa`d said, \"By Allah I will not buy them.\" Al- Miswar said, \"By Allah, you shall buy them.\" Sa`d replied, \"By Allah, I will not pay more than four thousand (Dirhams) by installments.\" Abu Rafi` said, \"I have been offered five hundred Dinars (for it) and had I not heard Nabi (ﷺ) saying, 'The neighbor has more right than anyone else because of his nearness, I would not give them to you for four-thousand (Dirhams) while I am offered five-hundred Dinars (one Dinar equals ten Dirhams) for them.\" So, he sold it to Sa`d</p>",
+      "englishText": "<p>While I was standing with Sa`d bin Abi Waqqas, Al-Miswar bin Makhrama came and put his hand on my shoulder.  Meanwhile Abu Rafi`, the freed slave of the Prophet (ﷺ) came and asked Sa`d to buy from him the (two) dwellings which were in his house.</p>\n<p>Sa`d said, \"By Allah I will not buy them.\" Al- Miswar said, \"By Allah, you shall buy them.\" Sa`d replied, \"By Allah, I will not pay more than four thousand (Dirhams) by installments.\" Abu Rafi` said, \"I have been offered five hundred Dinars (for it) and had I not heard the Prophet (ﷺ) saying, 'The neighbor has more right than anyone else because of his nearness, I would not give them to you for four-thousand (Dirhams) while I am offered five-hundred Dinars (one Dinar equals ten Dirhams) for them.\" So, he sold it to Sa`d</p>",
+      "summaryMessage": "Is hadith se humein Shuf'a Ka Haq ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Pre-emption.",
+      "reference": "Sahih al-Bukhari 2258",
+      "inBookRef": "Book 36, Hadith 2",
+      "uscMsaRef": "Vol. 1, Book 36, Hadith 2"
+    },
+    {
+      "id": 3,
+      "globalNum": 2259,
+      "chapterNum": 3,
+      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا حَجَّاجٌ، حَدَّثَنَا شُعْبَةُ، ح وَحَدَّثَنِي عَلِيُّ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا شَبَابَةُ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا أَبُو عِمْرَانَ، قَالَ سَمِعْتُ طَلْحَةَ بْنَ عَبْدِ اللَّهِ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قُلْتُ يَا رَسُولَ اللَّهِ، إِنَّ لِي جَارَيْنِ، فَإِلَى أَيِّهِمَا أُهْدِي قَالَ ‏ \"‏ إِلَى أَقْرَبِهِمَا مِنْكِ بَابًا ‏\"‏‏.‏",
+      "hinglishText": "<p>Maine arz kiya, \"O Allah ke Rasool (ﷺ)! I have two neighbors and would like to know to which of them I should give presents.\"</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"To the one whose door is nearer to you\"</li>\n</ul>",
+      "englishText": "<p>I said, \"O Allah's Messenger (ﷺ)! I have two neighbors and would like to know to which of them I should give presents.\"</p>\n<ul>\n  <li><strong>He replied:</strong> \"To the one whose door is nearer to you\"</li>\n</ul>",
+      "summaryMessage": "Is hadith se humein Shuf'a Ka Haq ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
+      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Pre-emption.",
+      "reference": "Sahih al-Bukhari 2259",
+      "inBookRef": "Book 36, Hadith 3",
+      "uscMsaRef": "Vol. 1, Book 36, Hadith 3"
+    }
+  ]
+}

@@ -1,0 +1,949 @@
+{
+  "bookNum": 5,
+  "title": "Bathing (Ghusl)",
+  "arabicTitle": "كتاب الغسل",
+  "hinglishTitle": "Ghusl Ka Tariqa",
+  "chapters": [
+    {
+      "num": 1,
+      "title": "The performance of ablution before taking a bath",
+      "arabicTitle": "باب الْوُضُوءِ قَبْلَ الْغُسْلِ",
+      "hadithNums": [
+        248,
+        249
+      ]
+    },
+    {
+      "num": 2,
+      "title": "Taking a bath by a man along with his wife",
+      "arabicTitle": "باب غُسْلِ الرَّجُلِ مَعَ امْرَأَتِهِ",
+      "hadithNums": [
+        250
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Taking a bath with a Sa' of water or so (One Sa' = 3 kilograms approx.)",
+      "arabicTitle": "باب الْغُسْلِ بِالصَّاعِ وَنَحْوِهِ",
+      "hadithNums": [
+        251,
+        252,
+        253
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Pouring water thrice on one's head",
+      "arabicTitle": "باب مَنْ أَفَاضَ عَلَى رَأْسِهِ ثَلاَثًا",
+      "hadithNums": [
+        254,
+        255,
+        256
+      ]
+    },
+    {
+      "num": 5,
+      "title": "To wash the body (parts) once only",
+      "arabicTitle": "باب الْغُسْلِ مَرَّةً وَاحِدَةً",
+      "hadithNums": [
+        257
+      ]
+    },
+    {
+      "num": 6,
+      "title": "Starting one's bath by scenting oneself with Hilab or some other scent",
+      "arabicTitle": "باب مَنْ بَدَأَ بِالْحِلاَبِ أَوِ الطِّيبِ عِنْدَ الْغُسْلِ",
+      "hadithNums": [
+        258
+      ]
+    },
+    {
+      "num": 7,
+      "title": "To rinse the mouth and to clean the nose by putting water in it and then blowing it out while taking the bath of Janaba",
+      "arabicTitle": "باب الْمَضْمَضَةِ وَالاِسْتِنْشَاقِ فِي الْجَنَابَةِ",
+      "hadithNums": [
+        259
+      ]
+    },
+    {
+      "num": 8,
+      "title": "The rubbing of hands with earth in ore to clean them thoroughly",
+      "arabicTitle": "باب مَسْحِ الْيَدِ بِالتُّرَابِ لِيَكُونَ أَنْقَى",
+      "hadithNums": [
+        260
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Can a Junub (a person who has yet to take bath after the sexual act or wet dream) put his hands in a pot (containing water) before washing them if they are not polluted with a dirty thing except Janaba?",
+      "arabicTitle": "باب هَلْ يُدْخِلُ الْجُنُبُ يَدَهُ فِي الإِنَاءِ قَبْلَ أَنْ يَغْسِلَهَا إِذَا لَمْ يَكُنْ عَلَى يَدِهِ قَذَرٌ غَيْرُ الْجَنَابَةِ",
+      "hadithNums": [
+        261,
+        262,
+        263,
+        264
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Interval during ablution or bath",
+      "arabicTitle": "باب تَفْرِيقِ الْغُسْلِ وَالْوُضُوءِ",
+      "hadithNums": [
+        265
+      ]
+    },
+    {
+      "num": 11,
+      "title": "Pouring water with one's right hand over the left one, during the bath",
+      "arabicTitle": "باب مَنْ أَفْرَغَ بِيَمِينِهِ عَلَى شِمَالِهِ فِي الْغُسْلِ",
+      "hadithNums": [
+        266
+      ]
+    },
+    {
+      "num": 12,
+      "title": "Having sexual intercourse and repeating it. And engaging with one's own wives and taking a single bath (after doing so)",
+      "arabicTitle": "باب إِذَا جَامَعَ ثُمَّ عَادَ، وَمَنْ دَارَ عَلَى نِسَائِهِ فِي غُسْلٍ وَاحِدٍ",
+      "hadithNums": [
+        267,
+        268
+      ]
+    },
+    {
+      "num": 13,
+      "title": "The washing away of emotional urethral discharge and performing ablution after it",
+      "arabicTitle": "باب غَسْلِ الْمَذْىِ وَالْوُضُوءِ مِنْهُ",
+      "hadithNums": [
+        269
+      ]
+    },
+    {
+      "num": 14,
+      "title": "Whoever scented himself and then took a bath while the effect of scent remained even after bathing",
+      "arabicTitle": "باب مَنْ تَطَيَّبَ ثُمَّ اغْتَسَلَ وَبَقِيَ أَثَرُ الطِّيبِ",
+      "hadithNums": [
+        270,
+        271
+      ]
+    },
+    {
+      "num": 15,
+      "title": "To rub the hair thoroughly (while taking a bath) till one feels that one has made his skin wet (underneath the hair) and the one pours water over it",
+      "arabicTitle": "باب تَخْلِيلِ الشَّعَرِ حَتَّى إِذَا ظَنَّ أَنَّهُ قَدْ أَرْوَى بَشَرَتَهُ أَفَاضَ عَلَيْهِ",
+      "hadithNums": [
+        272
+      ]
+    },
+    {
+      "num": 16,
+      "title": "Whoever performed the ablution of Janaba and then washed his body but did not wash once again the parts which were washed in ablution",
+      "arabicTitle": "بَابُ مَنْ تَوَضَّأَ فِي الْجَنَابَةِ ثُمَّ غَسَلَ سَائِرَ جَسَدِهِ، وَلَمْ يُعِدْ، غَسْلَ مَوَاضِعِ الْوُضُوءِ مَرَّةً أُخْرَى",
+      "hadithNums": [
+        273
+      ]
+    },
+    {
+      "num": 17,
+      "title": "If someone while in the mosque remembers that he is Junub, he should leave (the mosque to take a bath) and should not perform Tayammum",
+      "arabicTitle": "باب إِذَا ذَكَرَ فِي الْمَسْجِدِ أَنَّهُ جُنُبٌ يَخْرُجُ كَمَا هُوَ وَلاَ يَتَيَمَّمُ",
+      "hadithNums": [
+        274
+      ]
+    },
+    {
+      "num": 18,
+      "title": "The removing of water from one's body with one's hands after taking the bath of Janaba",
+      "arabicTitle": "باب نَفْضِ الْيَدَيْنِ مِنَ الْغُسْلِ عَنِ الْجَنَابَةِ",
+      "hadithNums": [
+        275
+      ]
+    },
+    {
+      "num": 19,
+      "title": "Starting from the right side of one's head while taking a bath",
+      "arabicTitle": "باب مَنْ بَدَأَ بِشِقِّ رَأْسِهِ الأَيْمَنِ فِي الْغُسْلِ",
+      "hadithNums": [
+        276
+      ]
+    },
+    {
+      "num": 20,
+      "title": "Whosoever took a bath alone (in seclusion) completely naked",
+      "arabicTitle": "باب مَنِ اغْتَسَلَ عُرْيَانًا وَحْدَهُ فِي الْخَلْوَةِ، وَمَنْ تَسَتَّرَ فَالتَّسَتُّرُ أَفْضَلُ",
+      "hadithNums": [
+        277,
+        278
+      ]
+    },
+    {
+      "num": 21,
+      "title": "To screen oneself from the people while taking a bath",
+      "arabicTitle": "باب التَّسَتُّرِ فِي الْغُسْلِ عِنْدَ النَّاسِ",
+      "hadithNums": [
+        279,
+        280
+      ]
+    },
+    {
+      "num": 22,
+      "title": "If a woman has a wet dream (nocturnal sexual discharge)",
+      "arabicTitle": "باب إِذَا احْتَلَمَتِ الْمَرْأَةُ",
+      "hadithNums": [
+        281
+      ]
+    },
+    {
+      "num": 23,
+      "title": "(What is said regarding) the sweat of a Junub. And a Muslim never becomes impure",
+      "arabicTitle": "باب عَرَقِ الْجُنُبِ وَأَنَّ الْمُسْلِمَ لاَ يَنْجُسُ",
+      "hadithNums": [
+        282
+      ]
+    },
+    {
+      "num": 24,
+      "title": "A Junub person) can go out and walk in the market or anywhere else",
+      "arabicTitle": "باب الْجُنُبُ يَخْرُجُ وَيَمْشِي فِي السُّوقِ وَغَيْرِهِ",
+      "hadithNums": [
+        283,
+        284
+      ]
+    },
+    {
+      "num": 25,
+      "title": "A Junub can stay at home without taking a bath but with ablution",
+      "arabicTitle": "باب كَيْنُونَةِ الْجُنُبِ فِي الْبَيْتِ إِذَا تَوَضَّأَ قَبْلَ أَنْ يَغْتَسِلَ",
+      "hadithNums": [
+        285
+      ]
+    },
+    {
+      "num": 26,
+      "title": "Sleeping of a Junub person",
+      "arabicTitle": "باب نَوْمِ الْجُنُبِ",
+      "hadithNums": [
+        286
+      ]
+    },
+    {
+      "num": 27,
+      "title": "A Junub person should perform ablution before sleeping",
+      "arabicTitle": "باب الْجُنُبِ يَتَوَضَّأُ ثُمَّ يَنَامُ",
+      "hadithNums": [
+        287,
+        288,
+        289,
+        290
+      ]
+    },
+    {
+      "num": 28,
+      "title": "When male and female organs come in close contact (bath becomes compulsory)",
+      "arabicTitle": "باب إِذَا الْتَقَى الْخِتَانَانِ",
+      "hadithNums": [
+        291
+      ]
+    },
+    {
+      "num": 29,
+      "title": "Washing away what comes out from the private parts of a woman (woman's discharge) if one gets soiled with that",
+      "arabicTitle": "باب غَسْلِ مَا يُصِيبُ مِنْ فَرْجِ الْمَرْأَةِ",
+      "hadithNums": [
+        292,
+        293
+      ]
+    }
+  ],
+  "hadiths": [
+    {
+      "id": 1,
+      "globalNum": 248,
+      "chapterNum": 1,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ بَدَأَ فَغَسَلَ يَدَيْهِ، ثُمَّ يَتَوَضَّأُ كَمَا يَتَوَضَّأُ لِلصَّلاَةِ، ثُمَّ يُدْخِلُ أَصَابِعَهُ فِي الْمَاءِ، فَيُخَلِّلُ بِهَا أُصُولَ شَعَرِهِ ثُمَّ يَصُبُّ عَلَى رَأْسِهِ ثَلاَثَ غُرَفٍ بِيَدَيْهِ، ثُمَّ يُفِيضُ الْمَاءَ عَلَى جِلْدِهِ كُلِّهِ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat 'Aisha (رضي الله عنها) bayaan karti hain ke Nabi Kareem (ﷺ) jab Janabat (ritual impurity after intimacy) ka ghusl farmaate the, toh tareeqa yeh hota tha:</p>\n<ul>\n  <li><strong>Pehla Marhala:</strong> Sabse pehle apne dono haath dho kar paak karte the.</li>\n  <li><strong>Doosra Marhala:</strong> Phir namaz jaisa mukammal wuzu farmate the.</li>\n  <li><strong>Teesra Marhala:</strong> Phir apni ungliyan paani mein daal kar sar ke baalon ki jadon tak paani pohnchate (khilaal karte) the.</li>\n  <li><strong>Chautha Marhala:</strong> Phir apne dono haathon se teen (3) chullu paani bhar kar sar par bahaate the.</li>\n  <li><strong>Aakhri Marhala:</strong> Uske baad apne poore jism par paani baha kar achhi tarah ghusl farmate the.</li>\n</ul>",
+      "englishText": "<p>'Aisha (Mother of the Believers) narrated the complete prophetic method for the bath of Janaba (ritual purification):</p>\n<ul>\n  <li><strong>Initial Step:</strong> He (ﷺ) would start by thoroughly washing both his hands.</li>\n  <li><strong>Ablution:</strong> Then he performed complete ablution just as he did for prayer.</li>\n  <li><strong>Roots of Hair:</strong> Then he dipped his fingers into water and ran them through the roots of his hair to ensure water reached the scalp.</li>\n  <li><strong>Pouring over Head:</strong> Then he poured three handfuls of water over his head.</li>\n  <li><strong>Entire Body:</strong> Finally, he poured water over his entire body, completing the bath.</li>\n</ul>",
+      "summaryMessage": "Janabat ke ghusl mein sunnat tareeqa yeh hai ke pehle haath aur wuzu mukammal kiya jaye, phir baalon ki jadon tak paani pohnchakar poore jism ko paak kiya jaye.",
+      "summaryMessageEnglish": "The prophetic bath combines preliminary cleansing and full ablution before thoroughly saturating the hair roots and washing the entire body.",
+      "reference": "Sahih al-Bukhari 248",
+      "inBookRef": "Book 5, Hadith 1",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 1"
+    },
+    {
+      "id": 2,
+      "globalNum": 249,
+      "chapterNum": 1,
+      "narrator": "Riwayat hai: Maymuna (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Maimuna (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ، عَنْ مَيْمُونَةَ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم قَالَتْ تَوَضَّأَ رَسُولُ اللَّهِ صلى الله عليه وسلم وُضُوءَهُ لِلصَّلاَةِ غَيْرَ رِجْلَيْهِ، وَغَسَلَ فَرْجَهُ، وَمَا أَصَابَهُ مِنَ الأَذَى، ثُمَّ أَفَاضَ عَلَيْهِ الْمَاءَ، ثُمَّ نَحَّى رِجْلَيْهِ فَغَسَلَهُمَا، هَذِهِ غُسْلُهُ مِنَ الْجَنَابَةِ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat Maymuna (رضي الله عنها) riwayat karti hain:</p>\n<ul>\n  <li><strong>Maymuna ne farmaya:</strong> \"Nabi Kareem (ﷺ) ne namaz jaisa wuzu farmaya, magar paaon nahi dhoye. Pehle sharamgaah se aasaar-e-napaaki ko dhoya, phir poore jism par paani bahaaya.\"</li>\n  <li><strong>Paaon dhone ka tareeqa:</strong> \"Uske baad aap us jagah se thoda hat kar doosri jagah khade hue aur dono paaon dhoye. Yeh tha Janabat ke ghusl ka aapka azeem tareeqa.\"</li>\n</ul>",
+      "englishText": "<p>Maimuna (the wife of the Prophet) narrated:</p>\n<ul>\n  <li><strong>Maimuna described:</strong> \"Allah's Messenger (ﷺ) performed ablution like that for prayer, except washing his feet. He first washed off the impurities from his private parts and then poured water over his body.\"</li>\n  <li><strong>Washing of Feet:</strong> \"He then stepped aside from the washing spot and washed both his feet. That was his customary method for the bath of Janaba.\"</li>\n</ul>",
+      "summaryMessage": "Ghusl ke dauran jism se behne wale paani se alag hat kar aakhir mein paaon dhona sunnat aur paakizgi ka aala tareeqa hai.",
+      "summaryMessageEnglish": "Stepping aside from the bath puddle at the conclusion of Ghusl to wash both feet ensures pristine cleanliness and follows the prophetic Sunnah.",
+      "reference": "Sahih al-Bukhari 249",
+      "inBookRef": "Book 5, Hadith 2",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 2"
+    },
+    {
+      "id": 3,
+      "globalNum": 250,
+      "chapterNum": 2,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ كُنْتُ أَغْتَسِلُ أَنَا وَالنَّبِيُّ، صلى الله عليه وسلم مِنْ إِنَاءٍ وَاحِدٍ مِنْ قَدَحٍ يُقَالُ لَهُ الْفَرَقُ‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>'Aisha ne farmaya:</strong> \"Nabi Kareem (ﷺ) aur main ek hi bartan se ghusl kiya karte the jise 'Faraq' (ek makhsoos paimana / large vessel) kaha jata tha.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>'Aisha said:</strong> \"The Prophet (ﷺ) and I used to take a bath together from a single water vessel called 'Faraq'.\"</li>\n</ul>",
+      "summaryMessage": "Miyaan-biwi ka ek hi bartan se ghusl karna jayaz aur sunnat hai. Yeh aapas mein gehre pyaar, saadgi aur be-takallufi ki nishaani hai.",
+      "summaryMessageEnglish": "A husband and wife bathing together from a single water container is fully permissible and reflects mutual affection, intimacy, and simplicity.",
+      "reference": "Sahih al-Bukhari 250",
+      "inBookRef": "Book 5, Hadith 3",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 3"
+    },
+    {
+      "id": 4,
+      "globalNum": 251,
+      "chapterNum": 3,
+      "narrator": "Riwayat hai: Abu Salama (رحمه الله) se:",
+      "narratorEnglish": "Narrated Abu Salama (may Allah have mercy on him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنِي عَبْدُ الصَّمَدِ، قَالَ حَدَّثَنِي شُعْبَةُ، قَالَ حَدَّثَنِي أَبُو بَكْرِ بْنُ حَفْصٍ، قَالَ سَمِعْتُ أَبَا سَلَمَةَ، يَقُولُ دَخَلْتُ أَنَا وَأَخُو، عَائِشَةَ عَلَى عَائِشَةَ فَسَأَلَهَا أَخُوهَا عَنْ غُسْلِ النَّبِيِّ، صلى الله عليه وسلم فَدَعَتْ بِإِنَاءٍ نَحْوًا مِنْ صَاعٍ، فَاغْتَسَلَتْ وَأَفَاضَتْ عَلَى رَأْسِهَا، وَبَيْنَنَا وَبَيْنَهَا حِجَابٌ‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ قَالَ يَزِيدُ بْنُ هَارُونَ وَبَهْزٌ وَالْجُدِّيُّ عَنْ شُعْبَةَ قَدْرِ صَاعٍ‏.‏",
+      "hinglishText": "<p>Abu Salama bayaan karte hain ke main aur Hazrat 'Aisha ke razaa'i bhai unki khidmat mein hazir hue aur Nabi Kareem (ﷺ) ke ghusl ke baare mein daryaft kiya:</p>\n<ul>\n  <li><strong>'Aisha ka amali sabaq:</strong> \"Unhone taqreeban ek Sa' (approx. 3 litre) paani ka bartan mangwaya aur parda (screen) ke peeche se ghusl karke apne sar par paani baha kar dikhaya ke paani ka kitna ahtimam aur miqdar kaafi hoti hai.\"</li>\n</ul>",
+      "englishText": "<p>Abu Salama narrated that he and 'Aisha's foster brother visited 'Aisha and inquired about the Prophet's bath:</p>\n<ul>\n  <li><strong>'Aisha's Practical Demonstration:</strong> \"She brought a container holding about a Sa' of water (approx. 3 liters), and washed behind a screen, pouring water over her head to illustrate the sufficient quantity of water and the correct procedure.\"</li>\n</ul>",
+      "summaryMessage": "Shara'i masayal sikhane ke liye parde aur haya ke daayre mein rehte hue amali rehnumai dena azdawaj-e-mutahharat ki azeem deeni khidmat thi.",
+      "summaryMessageEnglish": "Imparting religious instruction with absolute modesty behind a screen exemplifies the pedagogical dedication of the Mothers of the Believers.",
+      "reference": "Sahih al-Bukhari 251",
+      "inBookRef": "Book 5, Hadith 4",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 4"
+    },
+    {
+      "id": 5,
+      "globalNum": 252,
+      "chapterNum": 3,
+      "narrator": "Riwayat hai: Abu Ja'far (رحمه الله) se:",
+      "narratorEnglish": "Narrated Abu Ja'far (may Allah have mercy on him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا يَحْيَى بْنُ آدَمَ، قَالَ حَدَّثَنَا زُهَيْرٌ، عَنْ أَبِي إِسْحَاقَ، قَالَ حَدَّثَنَا أَبُو جَعْفَرٍ، أَنَّهُ كَانَ عِنْدَ جَابِرِ بْنِ عَبْدِ اللَّهِ هُوَ وَأَبُوهُ، وَعِنْدَهُ قَوْمٌ فَسَأَلُوهُ عَنِ الْغُسْلِ،‏.‏ فَقَالَ يَكْفِيكَ صَاعٌ‏.‏ فَقَالَ رَجُلٌ مَا يَكْفِينِي‏.‏ فَقَالَ جَابِرٌ كَانَ يَكْفِي مَنْ هُوَ أَوْفَى مِنْكَ شَعَرًا، وَخَيْرٌ مِنْكَ، ثُمَّ أَمَّنَا فِي ثَوْبٍ‏.‏",
+      "hinglishText": "<p>Abu Ja'far bayaan karte hain ke main aur mere walid Hazrat Jabir bin 'Abdullah (رضي الله عنه) ke paas baithe the ke logon ne ghusl ke paani ki miqdar ke baare mein pucha:</p>\n<ul>\n  <li><strong>Jabir bin 'Abdullah ne farmaya:</strong> \"Tumhare liye ek Sa' (approx. 3 litre) paani kaafi hai.\"</li>\n  <li><strong>Ek shakhs ne aitraaz kiya:</strong> \"Mere liye ek Sa' paani kaafi nahi hota (mere baal zyada hain)!\"</li>\n  <li><strong>Jabir (رضي الله عنه) ne dandaan-shikan jawaab diya:</strong> \"Ek Sa' paani un hasti ke liye kaafi ho jata tha jinke baal tumse kahin zyada ghane the aur jo tumse kahin behtar aur azeem the — yani Nabi Kareem (ﷺ)!\"</li>\n  <li><strong>Uske baad:</strong> Hazrat Jabir ne ek kapda pehan kar logon ko namaz padhayi.</li>\n</ul>",
+      "englishText": "<p>Abu Ja'far narrated that while he and his father were seated with Jabir bin 'Abdullah, some people inquired regarding the volume of water needed for Ghusl:</p>\n<ul>\n  <li><strong>Jabir replied:</strong> \"A single Sa' (approx. 3 liters) of water is sufficient for you.\"</li>\n  <li><strong>A man objected:</strong> \"A Sa' is not sufficient for me (my hair is too thick)!\"</li>\n  <li><strong>Jabir reprimanded him:</strong> \"A Sa' was fully sufficient for someone whose hair was far thicker than yours and who was infinitely superior to you — meaning Allah's Messenger (ﷺ)!\"</li>\n  <li><strong>Conclusion:</strong> Jabir then wrapped his single garment and led them in prayer.</li>\n</ul>",
+      "summaryMessage": "Paani ke istemaal mein israaf (fuzool-kharchi) se bachna chahiye. Nabi ﷺ ki sunnat har maamle mein kamil, aasan aur kifayat-shi'ar hai.",
+      "summaryMessageEnglish": "Avoiding water wastage is an essential religious obligation; the modest quantity utilized by the Prophet ﷺ serves as the ideal benchmark.",
+      "reference": "Sahih al-Bukhari 252",
+      "inBookRef": "Book 5, Hadith 5",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 5"
+    },
+    {
+      "id": 6,
+      "globalNum": 253,
+      "chapterNum": 3,
+      "narrator": "Riwayat hai: Ibn 'Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Ibn 'Abbas (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا ابْنُ عُيَيْنَةَ، عَنْ عَمْرٍو، عَنْ جَابِرِ بْنِ زَيْدٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم وَمَيْمُونَةَ كَانَا يَغْتَسِلاَنِ مِنْ إِنَاءٍ وَاحِدٍ‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ كَانَ ابْنُ عُيَيْنَةَ يَقُولُ أَخِيرًا عَنِ ابْنِ عَبَّاسٍ عَنْ مَيْمُونَةَ، وَالصَّحِيحُ مَا رَوَى أَبُو نُعَيْمٍ‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Abbas (رضي الله عنهما) riwayat karte hain:</p>\n<ul>\n  <li><strong>Ibn 'Abbas ne bataya:</strong> \"Nabi Kareem (ﷺ) aur Momino ki Maa Hazrat Maymuna (رضي الله عنها) ek hi bartan se ghusl kiya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Ibn 'Abbas:</p>\n<ul>\n  <li><strong>Ibn 'Abbas said:</strong> \"The Prophet (ﷺ) and Maimuna used to bathe together from a single water container.\"</li>\n</ul>",
+      "summaryMessage": "Shauhar aur biwi ka ek sath ek bartan se paani lekar nahana mukammal taur par sunnat aur paakizgi ka nishaan hai.",
+      "summaryMessageEnglish": "Spouses sharing a single water basin for Ghusl is firmly established in prophetic practice and reinforces domestic harmony.",
+      "reference": "Sahih al-Bukhari 253",
+      "inBookRef": "Book 5, Hadith 6",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 6"
+    },
+    {
+      "id": 7,
+      "globalNum": 254,
+      "chapterNum": 4,
+      "narrator": "Riwayat hai: Jubair bin Mut'im (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Jubair bin Mut'im (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا زُهَيْرٌ، عَنْ أَبِي إِسْحَاقَ، قَالَ حَدَّثَنِي سُلَيْمَانُ بْنُ صُرَدٍ، قَالَ حَدَّثَنِي جُبَيْرُ بْنُ مُطْعِمٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَمَّا أَنَا فَأُفِيضُ عَلَى رَأْسِي ثَلاَثًا ‏\"‏‏.‏ وَأَشَارَ بِيَدَيْهِ كِلْتَيْهِمَا‏.‏",
+      "hinglishText": "<p>Hazrat Jubair bin Mut'im (رضي الله عنه) riwayat karte hain:</p>\n<ul>\n  <li><strong>Allah ke Rasool (ﷺ) ne farmaya:</strong> \"Jahan tak mera talluq hai, main apne sar par teen (3) martaba paani bahaata hoon.\" Aur aapne apne dono haathon se ishara karke dikhaya.</li>\n</ul>",
+      "englishText": "<p>Narrated Jubair bin Mut'im:</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"As for me, I pour water three times over my head.\" And he indicated with both his hands.</li>\n</ul>",
+      "summaryMessage": "Ghusl ke dauran sar par teen martaba paani bahaana masnoon tareeqa hai jisse baalon ki jado tak paani achhi tarah pohnch jata hai.",
+      "summaryMessageEnglish": "Pouring water thrice over the head ensures comprehensive soaking of the scalp and aligns with prophetic guidance.",
+      "reference": "Sahih al-Bukhari 254",
+      "inBookRef": "Book 5, Hadith 7",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 7"
+    },
+    {
+      "id": 8,
+      "globalNum": 255,
+      "chapterNum": 4,
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin 'Abdullah (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا غُنْدَرٌ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ مِخْوَلِ بْنِ رَاشِدٍ، عَنْ مُحَمَّدِ بْنِ عَلِيٍّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يُفْرِغُ عَلَى رَأْسِهِ ثَلاَثًا‏.‏",
+      "hinglishText": "<p>Hazrat Jabir bin 'Abdullah (رضي الله عنهما) riwayat karte hain:</p>\n<ul>\n  <li><strong>Jabir ne farmaya:</strong> \"Nabi Kareem (ﷺ) ghusl ke waqt apne sar-e-mubarak par teen (3) martaba paani bahaaya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jabir bin 'Abdullah:</p>\n<ul>\n  <li><strong>Jabir said:</strong> \"The Prophet (ﷺ) used to pour water three times over his head during ritual bath.\"</li>\n</ul>",
+      "summaryMessage": "Sar par teen martaba paani daalna ghusl ki kamil sunnaton mein se ek ahem sunnat hai.",
+      "summaryMessageEnglish": "Pouring water three times over the head during Ghusl represents a confirmed Sunnah of the Messenger of Allah ﷺ.",
+      "reference": "Sahih al-Bukhari 255",
+      "inBookRef": "Book 5, Hadith 8",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 8"
+    },
+    {
+      "id": 9,
+      "globalNum": 256,
+      "chapterNum": 4,
+      "narrator": "Riwayat hai: Abu Ja'far (رحمه الله) se:",
+      "narratorEnglish": "Narrated Abu Ja'far (may Allah have mercy on him):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا مَعْمَرُ بْنُ يَحْيَى بْنِ سَامٍ، حَدَّثَنِي أَبُو جَعْفَرٍ، قَالَ قَالَ لِي جَابِرٌ أَتَانِي ابْنُ عَمِّكَ يُعَرِّضُ بِالْحَسَنِ بْنِ مُحَمَّدٍ ابْنِ الْحَنَفِيَّةِ قَالَ كَيْفَ الْغُسْلُ مِنَ الْجَنَابَةِ فَقُلْتُ كَانَ النَّبِيُّ صلى الله عليه وسلم يَأْخُذُ ثَلاَثَةَ أَكُفٍّ وَيُفِيضُهَا عَلَى رَأْسِهِ، ثُمَّ يُفِيضُ عَلَى سَائِرِ جَسَدِهِ‏.‏ فَقَالَ لِي الْحَسَنُ إِنِّي رَجُلٌ كَثِيرُ الشَّعَرِ‏.‏ فَقُلْتُ كَانَ النَّبِيُّ صلى الله عليه وسلم أَكْثَرَ مِنْكَ شَعَرًا‏.‏",
+      "hinglishText": "<p>Abu Ja'far bayaan karte hain ke Hazrat Jabir bin 'Abdullah (رضي الله عنه) ne mujhse farmaya:</p>\n<ul>\n  <li><strong>Hasan bin Muhammad ka sawaal:</strong> \"Tumhare chacha-zaad bhai Hasan bin Muhammad bin Al-Hanafiya mere paas aaye aur Janabat ke ghusl ke baare mein pucha. Maine jawaab diya: 'Nabi (ﷺ) teen chullu paani sar par daalte the aur phir poore jism par paani bahaate the.'\"</li>\n  <li><strong>Hasan ne kaha:</strong> \"'Main toh ghane baalon wala aadmi hoon!'\"</li>\n  <li><strong>Jabir ne farmaya:</strong> \"'Nabi Kareem (ﷺ) ke baal tumse kahin zyada ghane the aur aap tumse behtar the!'\"</li>\n</ul>",
+      "englishText": "<p>Abu Ja'far narrated that Jabir bin 'Abdullah told him:</p>\n<ul>\n  <li><strong>The Inquiry:</strong> \"Your cousin Hasan bin Muhammad bin Al-Hanafiya asked me regarding the bath of Janaba. I told him: 'The Prophet (ﷺ) poured three handfuls of water on his head, then poured water all over his body.'\"</li>\n  <li><strong>Hasan's Hesitation:</strong> \"Al-Hasan said: 'I am a man with very thick hair!'\"</li>\n  <li><strong>Jabir's Reply:</strong> \"Jabir replied: 'The Prophet (ﷺ) possessed thicker hair than yours and was far more devout than you!'\"</li>\n</ul>",
+      "summaryMessage": "Sunnat-e-Nabawi par be-choon-o-chara amal karna chahiye; waswasay ya baalon ki ghanani ki wajah se fuzool paani zaya nahi karna chahiye.",
+      "summaryMessageEnglish": "Adhering strictly to the Sunnah prevents unsubstantiated doubts and eliminates unnecessary water extravagance.",
+      "reference": "Sahih al-Bukhari 256",
+      "inBookRef": "Book 5, Hadith 9",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 9"
+    },
+    {
+      "id": 10,
+      "globalNum": 257,
+      "chapterNum": 5,
+      "narrator": "Riwayat hai: Maymuna (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Maimuna (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا مُوسَى، قَالَ حَدَّثَنَا عَبْدُ الْوَاحِدِ، عَنِ الأَعْمَشِ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَتْ مَيْمُونَةُ وَضَعْتُ لِلنَّبِيِّ صلى الله عليه وسلم مَاءً لِلْغُسْلِ، فَغَسَلَ يَدَيْهِ مَرَّتَيْنِ أَوْ ثَلاَثًا، ثُمَّ أَفْرَغَ عَلَى شِمَالِهِ فَغَسَلَ مَذَاكِيرَهُ، ثُمَّ مَسَحَ يَدَهُ بِالأَرْضِ، ثُمَّ مَضْمَضَ وَاسْتَنْشَقَ وَغَسَلَ وَجْهَهُ وَيَدَيْهِ، ثُمَّ أَفَاضَ عَلَى جَسَدِهِ، ثُمَّ تَحَوَّلَ مِنْ مَكَانِهِ فَغَسَلَ قَدَمَيْهِ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat Maymuna (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>Ghusl ki Tarteeb:</strong> \"Maine Nabi Kareem (ﷺ) ke ghusl ke liye paani rakkha. Aapne do ya teen martaba haath dhoye, phir baayen haath par paani daal kar sharamgaah ko dhoya.\"</li>\n  <li><strong>Zameen par haath ragadna:</strong> \"Phir apne haath ko zameen (mitti) par ragad kar khoob saaf kiya, kulli ki, naak mein paani daal kar saaf kiya, chehra aur dono baazu dhoye aur poore jism par paani bahaaya.\"</li>\n  <li><strong>Paaon dhona:</strong> \"Aakhir mein us jagah se hat kar dono paaon dhoye.\"</li>\n</ul>",
+      "englishText": "<p>Maimuna narrated the exact sequence of the Prophet's bath:</p>\n<ul>\n  <li><strong>Initial Cleansing:</strong> \"I prepared water for the bath of the Prophet. He washed his hands twice or thrice, then poured water with his right hand over his left to wash his private parts.\"</li>\n  <li><strong>Rubbing on Earth:</strong> \"He rubbed his hand against the earth to clean it thoroughly, rinsed his mouth, cleared his nose, washed his face and forearms, and poured water over his body.\"</li>\n  <li><strong>Final Washing of Feet:</strong> \"He then stepped away from the place of bathing and washed both feet.\"</li>\n</ul>",
+      "summaryMessage": "Sharamgaah dhone ke baad haath ko sabun ya saaf mitti se achhi tarah ragad kar dhona aur aakhir mein paaon alag hat kar dhona azeem paakizgi hai.",
+      "summaryMessageEnglish": "Thoroughly cleansing the hand with earth or soap after washing private areas and concluding with foot-washing reflects hygienic excellence.",
+      "reference": "Sahih al-Bukhari 257",
+      "inBookRef": "Book 5, Hadith 10",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 10"
+    },
+    {
+      "id": 11,
+      "globalNum": 258,
+      "chapterNum": 6,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا أَبُو عَاصِمٍ، عَنْ حَنْظَلَةَ، عَنِ الْقَاسِمِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ دَعَا بِشَىْءٍ نَحْوَ الْحِلاَبِ، فَأَخَذَ بِكَفِّهِ، فَبَدَأَ بِشِقِّ رَأْسِهِ الأَيْمَنِ ثُمَّ الأَيْسَرِ، فَقَالَ بِهِمَا عَلَى رَأْسِهِ‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha (رضي الله عنها) riwayat karti hain:</p>\n<ul>\n  <li><strong>Khushboo ka istemaal:</strong> \"Nabi Kareem (ﷺ) jab Janabat ka ghusl farmaate the toh Hilab (ek qisam ki khushboo) ya koi aur atar mangwaate the.\"</li>\n  <li><strong>Sar par lagane ka tareeqa:</strong> \"Aap use haath mein lekar pehle sar ke daayen hisse par, phir baayen hisse par lagaate, aur phir dono haathon se sar ke darmiyani hisse par malte the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>Use of Fragrance:</strong> \"Whenever Allah's Messenger (ﷺ) took the bath of Janaba, he would ask for Hilab or another fragrant oil.\"</li>\n  <li><strong>Application Method:</strong> \"He took it in his palm, massaged it first over the right side of his head, then the left side, and then rubbed the crown of his head with both hands.\"</li>\n</ul>",
+      "summaryMessage": "Ghusl ke waqt sar aur baalon mein khushboo ya tail lagana sunnat hai jisse taazgi aur mahekti paakizgi haasil hoti hai.",
+      "summaryMessageEnglish": "Applying pleasant fragrance or scented oil to the hair during or after Ghusl is a favored prophetic practice.",
+      "reference": "Sahih al-Bukhari 258",
+      "inBookRef": "Book 5, Hadith 11",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 11"
+    },
+    {
+      "id": 12,
+      "globalNum": 259,
+      "chapterNum": 7,
+      "narrator": "Riwayat hai: Maymuna (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Maimuna (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا عُمَرُ بْنُ حَفْصِ بْنِ غِيَاثٍ، قَالَ حَدَّثَنَا أَبِي، حَدَّثَنَا الأَعْمَشُ، قَالَ حَدَّثَنِي سَالِمٌ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ حَدَّثَتْنَا مَيْمُونَةُ، قَالَتْ صَبَبْتُ لِلنَّبِيِّ صلى الله عليه وسلم غُسْلاً، فَأَفْرَغَ بِيَمِينِهِ عَلَى يَسَارِهِ فَغَسَلَهُمَا، ثُمَّ غَسَلَ فَرْجَهُ، ثُمَّ قَالَ بِيَدِهِ الأَرْضَ فَمَسَحَهَا بِالتُّرَابِ، ثُمَّ غَسَلَهَا، ثُمَّ تَمَضْمَضَ وَاسْتَنْشَقَ، ثُمَّ غَسَلَ وَجْهَهُ، وَأَفَاضَ عَلَى رَأْسِهِ، ثُمَّ تَنَحَّى فَغَسَلَ قَدَمَيْهِ، ثُمَّ أُتِيَ بِمِنْدِيلٍ، فَلَمْ يَنْفُضْ بِهَا‏.‏",
+      "hinglishText": "<p>Hazrat Maymuna (رضI الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>Maymuna ne bataya:</strong> \"Maine Nabi (ﷺ) ke ghusl ke liye paani rakkha. Aapne daayen haath se baayen par paani daal kar dhoya, sharamgaah saaf ki aur haath zameen par ragad kar paani se dhoya.\"</li>\n  <li><strong>Wuzu aur Ghusl:</strong> \"Phir kulli ki, naak jhaadi, chehra dhoya, sar par paani bahaaya aur aakhir mein alag hat kar paaon dhoye.\"</li>\n  <li><strong>Tauliya (towel) na lena:</strong> \"Maine aapko ek kapda (tauliya / towel) pesh kiya magar aapne use nahi liya (haathon se hi paani jhaad diya).\"</li>\n</ul>",
+      "englishText": "<p>Narrated Maimuna:</p>\n<ul>\n  <li><strong>Washing Steps:</strong> \"I placed water for the Prophet (ﷺ). He poured water with his right hand over his left, washed his private parts, rubbed his hand on the earth, rinsed his mouth, sniffed water into his nostrils, washed his face, and poured water over his head.\"</li>\n  <li><strong>Feet & Towel:</strong> \"He shifted aside and washed his feet. When I offered him a cloth (towel), he declined to use it, preferring to shake the water off naturally with his hands.\"</li>\n</ul>",
+      "summaryMessage": "Ghusl ke baad tauliya istemaal karna ya chhod dena dono jayaz hain; Nabi ﷺ ne baaz auqaat qudrati taur par paani ko khushk hone diya.",
+      "summaryMessageEnglish": "Using or declining a towel after bathing is entirely optional; the Prophet ﷺ occasionally allowed water droplets to dry naturally.",
+      "reference": "Sahih al-Bukhari 259",
+      "inBookRef": "Book 5, Hadith 12",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 12"
+    },
+    {
+      "id": 13,
+      "globalNum": 260,
+      "chapterNum": 8,
+      "narrator": "Riwayat hai: Maymuna (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Maimuna (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا الْحُمَيْدِيُّ، قَالَ حَدَّثَنَا سُفْيَانُ، قَالَ حَدَّثَنَا الأَعْمَشُ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ، عَنْ مَيْمُونَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم اغْتَسَلَ مِنَ الْجَنَابَةِ، فَغَسَلَ فَرْجَهُ بِيَدِهِ، ثُمَّ دَلَكَ بِهَا الْحَائِطَ ثُمَّ غَسَلَهَا، ثُمَّ تَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ، فَلَمَّا فَرَغَ مِنْ غُسْلِهِ غَسَلَ رِجْلَيْهِ‏.‏",
+      "hinglishText": "<p>Hazrat Maymuna (رضي الله عنها) riwayat karti hain:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ka Ghusl:</strong> \"Nabi Kareem (ﷺ) ne Janabat ka ghusl farmaya. Pehle sharamgaah ko haath se dho kar paak kiya, phir us haath ko deewar ya zameen par ragad kar dho daala.\"</li>\n  <li><strong>Wuzu aur Paaon:</strong> \"Phir namaz jaisa wuzu farmaya aur ghusl ke aakhir mein apne dono paaon dhoye.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Maimuna:</p>\n<ul>\n  <li><strong>Prophetic Bath:</strong> \"The Prophet (ﷺ) took the bath of Janaba. He first cleaned his private parts with his left hand, and then rubbed that hand against the wall/earth and washed it.\"</li>\n  <li><strong>Ablution & Conclusion:</strong> \"Then he performed ablution just like that for prayer, and washed his feet at the conclusion of the bath.\"</li>\n</ul>",
+      "summaryMessage": "Ghusl mein gandagi door karne ke baad haath ko mitti ya sabun se ragad kar saaf karna napaaki ko mukammal khatam karta hai.",
+      "summaryMessageEnglish": "Scrubbing hands against a cleansing surface like earth or soap after washing private areas ensures absolute hygienic purification.",
+      "reference": "Sahih al-Bukhari 260",
+      "inBookRef": "Book 5, Hadith 13",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 13"
+    },
+    {
+      "id": 14,
+      "globalNum": 261,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، أَخْبَرَنَا أَفْلَحُ، عَنِ الْقَاسِمِ، عَنْ عَائِشَةَ، قَالَتْ كُنْتُ أَغْتَسِلُ أَنَا وَالنَّبِيُّ، صلى الله عليه وسلم مِنْ إِنَاءٍ وَاحِدٍ تَخْتَلِفُ أَيْدِينَا فِيهِ‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>'Aisha ne farmaya:</strong> \"Nabi Kareem (ﷺ) aur main ek hi bartan se paani lekar ghusl kiya karte the, aur hum dono ke haath baari baari us bartan mein jaate the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>'Aisha said:</strong> \"The Prophet (ﷺ) and I used to take a bath together from a single pot of water, and our hands would take turns dipping into the container.\"</li>\n</ul>",
+      "summaryMessage": "Ek hi bartan se miyaan-biwi ka ek saath paani lena paakizgi, mohabbat aur khushgawaar azdawaji talluqaat ki azeem daleel hai.",
+      "summaryMessageEnglish": "Spouses dipping into a shared water basin illustrates beautiful marital intimacy and proves the purity of remaining water.",
+      "reference": "Sahih al-Bukhari 261",
+      "inBookRef": "Book 5, Hadith 14",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 14"
+    },
+    {
+      "id": 15,
+      "globalNum": 262,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا حَمَّادٌ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ غَسَلَ يَدَهُ‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha (رضي الله عنها) riwayat karti hain:</p>\n<ul>\n  <li><strong>'Aisha ne farmaya:</strong> \"Nabi Kareem (ﷺ) jab bhi Janabat ka ghusl farmaate the, toh sabse pehle apne dono haathon ko dhoya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>'Aisha said:</strong> \"Whenever Allah's Messenger (ﷺ) took a bath of Janaba, he always washed his hands first.\"</li>\n</ul>",
+      "summaryMessage": "Ghusl shuru karte waqt sabse pehle haathon ko dhona chahiye taake baaqi aaza tak paakizgi kamil tareeqe se pohnche.",
+      "summaryMessageEnglish": "Initiating the ritual bath by thoroughly washing both hands ensures cleanliness before touching other body parts.",
+      "reference": "Sahih al-Bukhari 262",
+      "inBookRef": "Book 5, Hadith 15",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 15"
+    },
+    {
+      "id": 16,
+      "globalNum": 263,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي بَكْرِ بْنِ حَفْصٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ كُنْتُ أَغْتَسِلُ أَنَا وَالنَّبِيُّ، صلى الله عليه وسلم مِنْ إِنَاءٍ وَاحِدٍ مِنْ جَنَابَةٍ‏.‏ وَعَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ عَنْ أَبِيهِ عَنْ عَائِشَةَ مِثْلَهُ‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>'Aisha ne farmaya:</strong> \"Nabi Kareem (ﷺ) aur main Janabat ke baad ek hi bartan ke paani se ghusl kiya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>'Aisha said:</strong> \"The Prophet (ﷺ) and I used to take a bath from a single pot of water after Janaba.\"</li>\n</ul>",
+      "summaryMessage": "Janabat ke baad miyaan-biwi ka mushtarka bartan se ghusl karna shariat mein bilkul jaayez aur mustahab hai.",
+      "summaryMessageEnglish": "Bathing simultaneously from a shared water vessel after marital intimacy is fully permissible and commendable.",
+      "reference": "Sahih al-Bukhari 263",
+      "inBookRef": "Book 5, Hadith 16",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 16"
+    },
+    {
+      "id": 17,
+      "globalNum": 264,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ جَبْرٍ، قَالَ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ كَانَ النَّبِيُّ صلى الله عليه وسلم وَالْمَرْأَةُ مِنْ نِسَائِهِ يَغْتَسِلاَنِ مِنْ إِنَاءٍ وَاحِدٍ‏.‏ زَادَ مُسْلِمٌ وَوَهْبٌ عَنْ شُعْبَةَ مِنَ الْجَنَابَةِ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) riwayat karte hain:</p>\n<ul>\n  <li><strong>Anas ne farmaya:</strong> \"Nabi Kareem (ﷺ) aur aapki azwaaj-e-mutahharat mein se koi ek ahalia ek hi bartan ke paani se Janabat ka ghusl kiya karti theen.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Anas said:</strong> \"The Prophet (ﷺ) and one of his wives used to take a bath from a single container of water after Janaba.\"</li>\n</ul>",
+      "summaryMessage": "Miyaan-biwi ke darmiyan paakizgi aur saadgi ka yeh azeem usool deen-e-Islam ki aasaani ko numayan karta hai.",
+      "summaryMessageEnglish": "Sharing bathing water highlights the ease, practicality, and lack of hardship in Islamic purification.",
+      "reference": "Sahih al-Bukhari 264",
+      "inBookRef": "Book 5, Hadith 17",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 17"
+    },
+    {
+      "id": 18,
+      "globalNum": 265,
+      "chapterNum": 10,
+      "narrator": "Riwayat hai: Maymuna (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Maimuna (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مَحْبُوبٍ، قَالَ حَدَّثَنَا عَبْدُ الْوَاحِدِ، قَالَ حَدَّثَنَا الأَعْمَشُ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ كُرَيْبٍ، مَوْلَى ابْنِ عَبَّاسٍ عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَتْ مَيْمُونَةُ وَضَعْتُ لِرَسُولِ اللَّهِ صلى الله عليه وسلم مَاءً يَغْتَسِلُ بِهِ، فَأَفْرَغَ عَلَى يَدَيْهِ، فَغَسَلَهُمَا مَرَّتَيْنِ مَرَّتَيْنِ أَوْ ثَلاَثًا، ثُمَّ أَفْرَغَ بِيَمِينِهِ عَلَى شِمَالِهِ، فَغَسَلَ مَذَاكِيرَهُ، ثُمَّ دَلَكَ يَدَهُ بِالأَرْضِ، ثُمَّ مَضْمَضَ وَاسْتَنْشَقَ، ثُمَّ غَسَلَ وَجْهَهُ وَيَدَيْهِ ثُمَّ غَسَلَ رَأْسَهُ ثَلاَثًا، ثُمَّ أَفْرَغَ عَلَى جَسَدِهِ، ثُمَّ تَنَحَّى مِنْ مَقَامِهِ فَغَسَلَ قَدَمَيْهِ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat Maymuna (رضي الله عنها) riwayat karti hain:</p>\n<ul>\n  <li><strong>Ghusl ki Tafseel:</strong> \"Maine Nabi Kareem (ﷺ) ke ghusl ke liye paani rakkha. Aapne do ya teen martaba haath dhoye, phir daayen haath se baayen par paani daal kar sharamgaah dhooyi.\"</li>\n  <li><strong>Mitti se safai:</strong> \"Phir haath zameen par ragada, kulli ki, naak jhaadi, chehra aur baazu dhoye aur sar par teen baar paani daala, phir poore jism par paani bahaaya.\"</li>\n  <li><strong>Aakhir mein:</strong> \"Ghusl ki jagah se thoda hat kar dono paaon dhoye.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Maimuna:</p>\n<ul>\n  <li><strong>Detailed Procedure:</strong> \"I placed water for Allah's Messenger (ﷺ). He washed his hands twice or thrice, poured water from his right hand over his left, and cleansed his private parts.\"</li>\n  <li><strong>Rubbing & Washing:</strong> \"He rubbed his hand against the ground, rinsed his mouth, blew his nose, washed his face, arms, and head thrice, and poured water over his whole body.\"</li>\n  <li><strong>Conclusion:</strong> \"He then stepped aside from that spot and washed both his feet.\"</li>\n</ul>",
+      "summaryMessage": "Ghusl ke har hisse ko tarteeb-waar aur ahtimam ke saath mukammal karna rooh aur jism dono ko paak-saaf karta hai.",
+      "summaryMessageEnglish": "Performing each stage of Ghusl in its orderly, Sunnah sequence purifies both the outer vessel and the inner spirit.",
+      "reference": "Sahih al-Bukhari 265",
+      "inBookRef": "Book 5, Hadith 18",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 18"
+    },
+    {
+      "id": 19,
+      "globalNum": 266,
+      "chapterNum": 11,
+      "narrator": "Riwayat hai: Maymuna bint Al-Harith (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Maimuna bint Al-Harith (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ حَدَّثَنَا أَبُو عَوَانَةَ، حَدَّثَنَا الأَعْمَشُ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ كُرَيْبٍ، مَوْلَى ابْنِ عَبَّاسٍ عَنِ ابْنِ عَبَّاسٍ، عَنْ مَيْمُونَةَ بِنْتِ الْحَارِثِ، قَالَتْ وَضَعْتُ لِرَسُولِ اللَّهِ صلى الله عليه وسلم غُسْلاً وَسَتَرْتُهُ، فَصَبَّ عَلَى يَدِهِ، فَغَسَلَهَا مَرَّةً أَوْ مَرَّتَيْنِ ـ قَالَ سُلَيْمَانُ لاَ أَدْرِي أَذَكَرَ الثَّالِثَةَ أَمْ لاَ ـ ثُمَّ أَفْرَغَ بِيَمِينِهِ عَلَى شِمَالِهِ، فَغَسَلَ فَرْجَهُ، ثُمَّ دَلَكَ يَدَهُ بِالأَرْضِ أَوْ بِالْحَائِطِ، ثُمَّ تَمَضْمَضَ وَاسْتَنْشَقَ، وَغَسَلَ وَجْهَهُ وَيَدَيْهِ، وَغَسَلَ رَأْسَهُ، ثُمَّ صَبَّ عَلَى جَسَدِهِ، ثُمَّ تَنَحَّى فَغَسَلَ قَدَمَيْهِ، فَنَاوَلْتُهُ خِرْقَةً، فَقَالَ بِيَدِهِ هَكَذَا، وَلَمْ يُرِدْهَا‏.‏",
+      "hinglishText": "<p>Hazrat Maymuna bint Al-Harith (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>Parda aur Ghusl:</strong> \"Maine Nabi Kareem (ﷺ) ke ghusl ke liye paani rakkha aur parda (screen) taan diya. Aapne haath dhoye, sharamgaah paak ki aur haath ko zameen ya deewar par ragad kar saaf kiya.\"</li>\n  <li><strong>Mukammal Tareeqa:</strong> \"Kulli ki, naak saaf ki, chehra, baazu aur sar dho kar poore jism par paani bahaaya aur aakhir mein alag hat kar paaon dhoye.\"</li>\n  <li><strong>Tauliye par radd-e-amal:</strong> \"Maine aapko tauliya pesh kiya toh aapne haath ke ishaare se mana farma diya aur use nahi liya.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Maimuna bint Al-Harith:</p>\n<ul>\n  <li><strong>Screen & Privacy:</strong> \"I set water for the Prophet (ﷺ) and held up a screen. He washed his hands, cleansed his private parts, and rubbed his hand against the earth or wall.\"</li>\n  <li><strong>Order of Bathing:</strong> \"He rinsed his mouth, cleared his nose, washed his face, forearms, and head, bathed his whole body, and then stepped aside to wash his feet.\"</li>\n  <li><strong>Declining the Towel:</strong> \"I presented a towel to him, but he gestured with his hand declining it, leaving the water to dry on its own.\"</li>\n</ul>",
+      "summaryMessage": "Ghusl ke dauran parde aur privacy ka ahtimam karna aur tauliye ke istemaal mein saadgi ikhtiyar karna pasandeeda amal hai.",
+      "summaryMessageEnglish": "Maintaining privacy through screening while bathing and exhibiting simplicity regarding towels are verified Sunnah virtues.",
+      "reference": "Sahih al-Bukhari 266",
+      "inBookRef": "Book 5, Hadith 19",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 19"
+    },
+    {
+      "id": 20,
+      "globalNum": 267,
+      "chapterNum": 12,
+      "narrator": "Riwayat hai: Muhammad bin Al-Muntathir (رحمه الله) se:",
+      "narratorEnglish": "Narrated Muhammad bin Al-Muntathir (may Allah have mercy on him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، وَيَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ الْمُنْتَشِرِ، عَنْ أَبِيهِ، قَالَ ذَكَرْتُهُ لِعَائِشَةَ فَقَالَتْ يَرْحَمُ اللَّهُ أَبَا عَبْدِ الرَّحْمَنِ، كُنْتُ أُطَيِّبُ رَسُولَ اللَّهِ صلى الله عليه وسلم، فَيَطُوفُ عَلَى نِسَائِهِ، ثُمَّ يُصْبِحُ مُحْرِمًا يَنْضَخُ طِيبًا‏.‏",
+      "hinglishText": "<p>Muhammad bin Al-Muntathir apne walid se riwayat karte hain ke unhone Hazrat 'Aisha (رضي الله عنها) se Ibn 'Umar ke us qaul ke baare mein pucha (jismein unhein Ahram baandhte waqt khushboo ki mehak baaqi rehna na-pasand tha):</p>\n<ul>\n  <li><strong>'Aisha (رضي الله عنها) ne farmaya:</strong> \"Allah Ta'ala Abu 'Abdur-Rahman (Ibn 'Umar) par reham farmaye! Main toh khud Allah ke Rasool (ﷺ) ko khushboo lagaya karti thi, phir aap apni azwaaj ke paas tashreef le jaate the, aur subah ko jab Ahram baandhte the toh aapke jism-e-aqdas se khushboo mahek rahi hoti thi!\"</li>\n</ul>",
+      "englishText": "<p>Muhammad bin Al-Muntathir narrated on the authority of his father who inquired from 'Aisha regarding Ibn 'Umar's view (who disliked the scent persisting into Ihram):</p>\n<ul>\n  <li><strong>'Aisha replied:</strong> \"May Allah have mercy upon Abu 'Abdur-Rahman! I used to apply fragrance to Allah's Messenger (ﷺ) with my own hands; he would then visit his wives, and upon entering Ihram the following morning, the fragrance was still delightfully emanating from his blessed body!\"</li>\n</ul>",
+      "summaryMessage": "Ahram baandhne se pehle jism par azeem khushboo lagana sunnat hai, chahe Ahram ki haalat mein uski khushboo baaqi hi kyun na rahe.",
+      "summaryMessageEnglish": "Applying pleasant fragrance prior to assuming the state of Ihram is a confirmed Sunnah, even if its scent continues to linger afterwards.",
+      "reference": "Sahih al-Bukhari 267",
+      "inBookRef": "Book 5, Hadith 20",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 20"
+    },
+    {
+      "id": 21,
+      "globalNum": 268,
+      "chapterNum": 12,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، قَالَ حَدَّثَنِي أَبِي، عَنْ قَتَادَةَ، قَالَ حَدَّثَنَا أَنَسُ بْنُ مَالِكٍ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَدُورُ عَلَى نِسَائِهِ فِي السَّاعَةِ الْوَاحِدَةِ مِنَ اللَّيْلِ وَالنَّهَارِ، وَهُنَّ إِحْدَى عَشْرَةَ‏.‏ قَالَ قُلْتُ لأَنَسٍ أَوَكَانَ يُطِيقُهُ قَالَ كُنَّا نَتَحَدَّثُ أَنَّهُ أُعْطِيَ قُوَّةَ ثَلاَثِينَ‏.‏ وَقَالَ سَعِيدٌ عَنْ قَتَادَةَ إِنَّ أَنَسًا حَدَّثَهُمْ تِسْعُ نِسْوَةٍ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Anas ne bataya:</strong> \"Nabi Kareem (ﷺ) din ya raat ke ek hi daur mein apni tamam azwaaj-e-mutahharat ke paas tashreef le jaya karte the, aur us waqt unki taadad gyarah (11) thi.\"</li>\n  <li><strong>Qatada ne pucha:</strong> \"Kya Nabi Kareem (ﷺ) mein itni quwwat thi?\"</li>\n  <li><strong>Anas ne farmaya:</strong> \"Hum aapas mein kaha karte the ke Nabi Kareem (ﷺ) ko tees (30) mardon ke barabar quwwat ata ki gayi thi!\" (Aur Sa'id ne Qatada ke hawale se bataya ke us waqt nau (9) azwaaj theen).</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Anas said:</strong> \"The Prophet (ﷺ) used to visit all his wives in a single round during the day or night, and they were eleven at that time.\"</li>\n  <li><strong>Qatada asked:</strong> \"Did the Prophet (ﷺ) possess the physical strength for that?\"</li>\n  <li><strong>Anas replied:</strong> \"We used to say that the Prophet (ﷺ) was endowed with the strength of thirty men!\" (Sa'id added from Qatada that Anas later stated nine wives).</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem ﷺ ko roohani aur jismani dono aitbaar se azeem kamal ata farmaya gaya tha, aur aap har ahalia ke huqooq ko aala tareeqe se poora farmate the.",
+      "summaryMessageEnglish": "The Prophet ﷺ was blessed with exceptional vitality and dutifully fulfilled the conjugal rights and emotional needs of his household.",
+      "reference": "Sahih al-Bukhari 268",
+      "inBookRef": "Book 5, Hadith 21",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 21"
+    },
+    {
+      "id": 22,
+      "globalNum": 269,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: 'Ali bin Abi Talib (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated 'Ali bin Abi Talib (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، قَالَ حَدَّثَنَا زَائِدَةُ، عَنْ أَبِي حَصِينٍ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ عَلِيٍّ، قَالَ كُنْتُ رَجُلاً مَذَّاءً فَأَمَرْتُ رَجُلاً أَنْ يَسْأَلَ النَّبِيَّ صلى الله عليه وسلم لِمَكَانِ ابْنَتِهِ فَسَأَلَ فَقَالَ ‏ \"‏ تَوَضَّأْ وَاغْسِلْ ذَكَرَكَ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Ali (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>'Ali ne farmaya:</strong> \"Mujhe Madhi (pre-seminal prostatic fluid / emotional discharge) kasrat se kharij hoti thi. Choonke main Nabi Kareem (ﷺ) ka damaad tha, isliye mujhe khud daryaft karte hue sharam aayi. Maine ek doosre shakhs (Miqdad) se darkhwast ki ke woh aap se daryaft karein.\"</li>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Apni sharamgaah ko dho lo aur wuzu kar lo (ghusl farz nahi hai, sirf wuzu kaafi hai).\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Ali bin Abi Talib:</p>\n<ul>\n  <li><strong>'Ali explained:</strong> \"I was a man who frequently experienced prostatic fluid discharge (Madhi). Being the son-in-law of the Prophet (ﷺ), I felt shy to ask him directly, so I requested another man (Al-Miqdad) to ask on my behalf.\"</li>\n  <li><strong>The Prophet (ﷺ) instructed:</strong> \"Wash your private parts and perform ablution (a full bath is not required; ablution is sufficient).\"</li>\n</ul>",
+      "summaryMessage": "Madhi (pre-seminal fluid) nikalne se ghusl farz nahi hota balki sirf sharamgaah ko dhona aur wuzu karna zaroori hai. Haya ke maamlaat mein ehtiraam ka dhyan rakhna chahiye.",
+      "summaryMessageEnglish": "Pre-seminal discharge (Madhi) does not necessitate a full bath; washing the area and performing ablution completely restores ritual purity.",
+      "reference": "Sahih al-Bukhari 269",
+      "inBookRef": "Book 5, Hadith 22",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 22"
+    },
+    {
+      "id": 23,
+      "globalNum": 270,
+      "chapterNum": 14,
+      "narrator": "Riwayat hai: Muhammad bin Al-Muntathir (رحمه الله) se:",
+      "narratorEnglish": "Narrated Muhammad bin Al-Muntathir (may Allah have mercy on him):",
+      "arabicText": "حَدَّثَنَا أَبُو النُّعْمَانِ، قَالَ حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ الْمُنْتَشِرِ، عَنْ أَبِيهِ، قَالَ سَأَلْتُ عَائِشَةَ فَذَكَرْتُ لَهَا قَوْلَ ابْنِ عُمَرَ مَا أُحِبُّ أَنْ أُصْبِحَ، مُحْرِمًا أَنْضَخُ طِيبًا‏.‏ فَقَالَتْ عَائِشَةُ أَنَا طَيَّبْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم ثُمَّ طَافَ فِي نِسَائِهِ ثُمَّ أَصْبَحَ مُحْرِمًا‏.‏",
+      "hinglishText": "<p>Muhammad bin Al-Muntathir bayaan karte hain ke unhone Hazrat 'Aisha (رضي الله عنها) se Ibn 'Umar ke is qaul ke baare mein pucha ke woh Ahram mein khushboo ki mehak pasand nahi karte the:</p>\n<ul>\n  <li><strong>'Aisha (رضي الله عنها) ne wazahat ki:</strong> \"Maine khud Allah ke Rasool (ﷺ) ko khushboo lagayi, phir aap apni azwaaj ke paas tashreef le gaye, aur agli subah ghusl karke Ahram baandha jabke khushboo ki mehak baaqi thi.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Muhammad bin Al-Muntathir:</p>\n<ul>\n  <li><strong>'Aisha's Clarification:</strong> \"I scented Allah's Messenger (ﷺ) with my own hands. He then visited his wives, and in the morning he took a bath and entered the state of Ihram while the pleasant fragrance was still lingering.\"</li>\n</ul>",
+      "summaryMessage": "Hajj ya Umrah ka Ahram baandhne se pehle khushboo lagana aur biwi ke paas jana sunnat se saabit hai.",
+      "summaryMessageEnglish": "Applying perfume and spending time with one's spouse before entering the sacred state of Ihram is validated by prophetic practice.",
+      "reference": "Sahih al-Bukhari 270",
+      "inBookRef": "Book 5, Hadith 23",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 23"
+    },
+    {
+      "id": 24,
+      "globalNum": 271,
+      "chapterNum": 14,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ حَدَّثَنَا الْحَكَمُ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ كَأَنِّي أَنْظُرُ إِلَى وَبِيصِ الطِّيبِ فِي مَفْرِقِ النَّبِيِّ صلى الله عليه وسلم وَهْوَ مُحْرِمٌ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>'Aisha ne farmaya:</strong> \"Goya main aaj bhi Nabi Kareem (ﷺ) ke sar-e-mubarak ki maang (parting of hair) mein khushboo ki chamak dekh rahi hoon, jabke aap Ahram ki haalat mein the!\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>'Aisha recalled:</strong> \"It is as if I can still see the glistening radiance of fragrance in the parting of the Prophet's hair while he was in the sacred state of Ihram!\"</li>\n</ul>",
+      "summaryMessage": "Ahram baandhte waqt sar par lagayi gayi khushboo ka asar baad mein chamak ya khushboo ki soorat mein baaqi rehna jaayez aur sunnat hai.",
+      "summaryMessageEnglish": "The visible sheen and fragrance of scent applied prior to donning the Ihram remaining upon the body is completely permissible and praiseworthy.",
+      "reference": "Sahih al-Bukhari 271",
+      "inBookRef": "Book 5, Hadith 24",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 24"
+    },
+    {
+      "id": 25,
+      "globalNum": 272,
+      "chapterNum": 15,
+      "narrator": "Riwayat hai: Hisham bin 'Urwa (رحمه الله) se:",
+      "narratorEnglish": "Narrated Hisham bin 'Urwa (may Allah have mercy on him):",
+      "arabicText": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ غَسَلَ يَدَيْهِ، وَتَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ثُمَّ اغْتَسَلَ، ثُمَّ يُخَلِّلُ بِيَدِهِ شَعَرَهُ، حَتَّى إِذَا ظَنَّ أَنْ قَدْ أَرْوَى بَشَرَتَهُ، أَفَاضَ عَلَيْهِ الْمَاءَ ثَلاَثَ مَرَّاتٍ، ثُمَّ غَسَلَ سَائِرَ جَسَدِهِ‏.‏ وَقَالَتْ كُنْتُ أَغْتَسِلُ أَنَا وَرَسُولُ اللَّهِ، صلى الله عليه وسلم مِنْ إِنَاءٍ وَاحِدٍ نَغْرِفُ مِنْهُ جَمِيعًا‏.‏",
+      "hinglishText": "<p>Hisham bin 'Urwa apne walid se aur woh Hazrat 'Aisha (رضي الله عنها) se riwayat karte hain:</p>\n<ul>\n  <li><strong>'Aisha ne farmaya:</strong> \"Jab bhi Allah ke Rasool (ﷺ) Janabat ka ghusl farmaate the, toh apne haathon ko dho kar namaz jaisa wuzu farmate the, phir ghusl karte the aur apne baalon ka khilaal karte the yahan tak ke mehsoos kar lete ke sar ki poori jild (skin) tar ho chuki hai. Phir teen martaba paani bahaate aur baaqi poore jism ko dhote the.\"</li>\n  <li><strong>Mushtarka Bartan:</strong> \"'Aisha ne aage farmaya: Main aur Allah ke Rasool (ﷺ) ek hi bartan se ghusl karte the aur hum dono ek saath us bartan se paani lete the.\"</li>\n</ul>",
+      "englishText": "<p>Hisham bin 'Urwa narrated from his father that 'Aisha said:</p>\n<ul>\n  <li><strong>'Aisha described:</strong> \"Whenever Allah's Messenger (ﷺ) performed the bath of Janaba, he washed his hands and performed ablution like that for prayer. Then he washed and rubbed his hair until he was certain the skin beneath had become completely wet, then poured water thrice and washed the rest of his body.\"</li>\n  <li><strong>Shared Container:</strong> \"'Aisha added: 'Allah's Messenger (ﷺ) and I used to bathe together from a single water pot, drawing water simultaneously.'\"</li>\n</ul>",
+      "summaryMessage": "Ghusl mein sar ki jild tak paani pohnchana farz hai aur miyaan-biwi ka ek hi bartan se ba-wuzu paani lena sunnat-e-Nabawi hai.",
+      "summaryMessageEnglish": "Ensuring water fully penetrates the scalp to the skin is mandatory during Ghusl, and sharing a water basin with one's spouse is an authentic Sunnah.",
+      "reference": "Sahih al-Bukhari 272",
+      "inBookRef": "Book 5, Hadith 25",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 25"
+    },
+    {
+      "id": 26,
+      "globalNum": 273,
+      "chapterNum": 16,
+      "narrator": "Riwayat hai: Hisham bin 'Urwa (رحمه الله) se:",
+      "narratorEnglish": "Narrated Hisham bin 'Urwa (may Allah have mercy on him):",
+      "arabicText": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ غَسَلَ يَدَيْهِ، وَتَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ثُمَّ اغْتَسَلَ، ثُمَّ يُخَلِّلُ بِيَدِهِ شَعَرَهُ، حَتَّى إِذَا ظَنَّ أَنْ قَدْ أَرْوَى بَشَرَتَهُ، أَفَاضَ عَلَيْهِ الْمَاءَ ثَلاَثَ مَرَّاتٍ، ثُمَّ غَسَلَ سَائِرَ جَسَدِهِ‏.‏ وَقَالَتْ كُنْتُ أَغْتَسِلُ أَنَا وَرَسُولُ اللَّهِ، صلى الله عليه وسلم مِنْ إِنَاءٍ وَاحِدٍ نَغْرِفُ مِنْهُ جَمِيعًا‏.‏",
+      "hinglishText": "<p>Hisham bin 'Urwa apne walid ke zariye Hazrat 'Aisha (رضي الله عنها) se riwayat karte hain:</p>\n<ul>\n  <li><strong>'Aisha ne bayaan kiya:</strong> \"Nabi Kareem (ﷺ) Janabat ke ghusl ke dauran jab aaza-e-wuzu ko dho lete the, toh poore jism par paani bahaate waqt un aaza ko dobara alag se nahi dhote the (ek hi baar ka dhona kaafi ho jata tha).\"</li>\n  <li><strong>Mushtarka paani:</strong> \"Aur hum dono ek hi bartan se be-takalluf paani lete the.\"</li>\n</ul>",
+      "englishText": "<p>Hisham bin 'Urwa narrated on the authority of his father from 'Aisha:</p>\n<ul>\n  <li><strong>Single Washing Sufficiency:</strong> \"When the Prophet (ﷺ) washed the ablution limbs during the bath of Janaba, he did not re-wash those specific parts separately when pouring water over the rest of the body.\"</li>\n  <li><strong>Unified Vessel:</strong> \"And we both scooped water seamlessly from the same vessel.\"</li>\n</ul>",
+      "summaryMessage": "Wuzu ke aaza ko ghusl ke dauran ek martaba dho lena poore ghusl ke liye kaafi ho jata hai, baar baar dohraye baghair shariat aasaani ata karti hai.",
+      "summaryMessageEnglish": "Washing the limbs once during preliminary ablution suffices for the entire Ghusl without redundant repetitions.",
+      "reference": "Sahih al-Bukhari 273",
+      "inBookRef": "Book 5, Hadith 26",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 26"
+    },
+    {
+      "id": 27,
+      "globalNum": 274,
+      "chapterNum": 17,
+      "narrator": "Riwayat hai: Maymuna (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Maimuna (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا يُوسُفُ بْنُ عِيسَى، قَالَ أَخْبَرَنَا الْفَضْلُ بْنُ مُوسَى، قَالَ أَخْبَرَنَا الأَعْمَشُ، عَنْ سَالِمٍ، عَنْ كُرَيْبٍ، مَوْلَى ابْنِ عَبَّاسٍ عَنِ ابْنِ عَبَّاسٍ، عَنْ مَيْمُونَةَ، قَالَتْ وَضَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَضُوءًا لِجَنَابَةٍ فَأَكْفَأَ بِيَمِينِهِ عَلَى شِمَالِهِ مَرَّتَيْنِ، أَوْ ثَلاَثًا، ثُمَّ غَسَلَ فَرْجَهُ، ثُمَّ ضَرَبَ يَدَهُ بِالأَرْضِ ـ أَوِ الْحَائِطِ ـ مَرَّتَيْنِ أَوْ ثَلاَثًا، ثُمَّ مَضْمَضَ وَاسْتَنْشَقَ، وَغَسَلَ وَجْهَهُ وَذِرَاعَيْهِ، ثُمَّ أَفَاضَ عَلَى رَأْسِهِ الْمَاءَ، ثُمَّ غَسَلَ جَسَدَهُ، ثُمَّ تَنَحَّى فَغَسَلَ رِجْلَيْهِ‏.‏ قَالَتْ فَأَتَيْتُهُ بِخِرْقَةٍ، فَلَمْ يُرِدْهَا، فَجَعَلَ يَنْفُضُ بِيَدِهِ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat Maymuna (رضي الله عنها) riwayat karti hain:</p>\n<ul>\n  <li><strong>Ghusl ki Tarteeb:</strong> \"Maine Allah ke Rasool (ﷺ) ke Janabat ke ghusl ke liye paani rakkha. Aapne daayen haath se baayen par do ya teen martaba paani daal kar sharamgaah dhooyi, phir haath zameen ya deewar par do-teen baar ragad kar dho daala.\"</li>\n  <li><strong>Wuzu aur Paaon:</strong> \"Kulli ki, naak jhaadi, chehra aur baazu dhoye, sar par paani bahaaya aur poore jism ko dhoya. Phir jagah badal kar dono paaon dhoye.\"</li>\n  <li><strong>Haath se paani jhaadna:</strong> \"Maine kapda pesh kiya magar aapne use nahi liya aur apne haathon hi se jism se paani ke qatray jhaadte hue bahar tashreef laaye.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Maimuna:</p>\n<ul>\n  <li><strong>Washing Steps:</strong> \"Water was arranged for the bath of Allah's Messenger (ﷺ). He poured water from his right hand onto his left two or three times, washed his private parts, and scrubbed his hand against the ground or wall.\"</li>\n  <li><strong>Ablution & Body:</strong> \"He rinsed his mouth, cleared his nose, washed his face and forearms, poured water over his head, and bathed his whole body. Then he shifted to wash his feet.\"</li>\n  <li><strong>Shaking Water Off:</strong> \"I offered a cloth, but he waved it away and gently shook the water off his body with his hands.\"</li>\n</ul>",
+      "summaryMessage": "Sharamgaah dhone ke baad haath ko ragad kar saaf karna aur aakhir mein paaon dho kar haath se paani jhaadna sunnat ka noorani tareeqa hai.",
+      "summaryMessageEnglish": "Scrubbing hands thoroughly after washing private parts, relocating to clean feet, and shaking off water reflect pristine Sunnah etiquette.",
+      "reference": "Sahih al-Bukhari 274",
+      "inBookRef": "Book 5, Hadith 27",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 27"
+    },
+    {
+      "id": 28,
+      "globalNum": 275,
+      "chapterNum": 18,
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا عُثْمَانُ بْنُ عُمَرَ، قَالَ أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ أُقِيمَتِ الصَّلاَةُ، وَعُدِّلَتِ الصُّفُوفُ قِيَامًا، فَخَرَجَ إِلَيْنَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَلَمَّا قَامَ فِي مُصَلاَّهُ ذَكَرَ أَنَّهُ جُنُبٌ فَقَالَ لَنَا ‏:‏ ‏ \"‏ مَكَانَكُمْ ‏\"‏‏.‏ ثُمَّ رَجَعَ فَاغْتَسَلَ، ثُمَّ خَرَجَ إِلَيْنَا وَرَأْسُهُ يَقْطُرُ، فَكَبَّرَ فَصَلَّيْنَا مَعَهُ‏.‏ تَابَعَهُ عَبْدُ الأَعْلَى عَنْ مَعْمَرٍ عَنِ الزُّهْرِيِّ‏.‏ وَرَوَاهُ الأَوْزَاعِيُّ عَنِ الزُّهْرِيِّ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Huraira (رضي الله عنه) bayaan karte hain ek azeem waqia:</p>\n<ul>\n  <li><strong>Saf-bandi ke baad:</strong> \"Ek martaba namaz ki iqamat ho chuki thi aur tamaam safein seedhi ho gayi theen. Allah ke Rasool (ﷺ) bahar tashreef laaye aur jab apne Musallay par khade hue, toh aapko achanak yaad aaya ke aap Junubi hain (aap par ghusl baaqi tha)!\"</li>\n  <li><strong>Nabi (ﷺ) ki hidayat:</strong> \"Aapne farmaya: 'Tum log apni apni jagah khade raho!' Phir aap wapas apne ghar tashreef le gaye aur ghusl farmaya.\"</li>\n  <li><strong>Wapasi:</strong> \"Jab aap wapas tashreef laaye toh aapke sar-e-mubarak se paani ke qatray tapak rahe the. Aapne takbeer (Allahu Akbar) kahi aur hum sab ne aapke peeche namaz ada ki!\"</li>\n</ul>",
+      "englishText": "<p>Abu Huraira narrated a remarkable incident of prophetic honesty:</p>\n<ul>\n  <li><strong>At the Prayer Niche:</strong> \"Once the Iqamah was called and the congregational rows were straightened. Allah's Messenger (ﷺ) stepped forward to his prayer niche, but suddenly remembered he was in a state of Janaba (requiring Ghusl).\"</li>\n  <li><strong>Instruction to Congregation:</strong> \"He said to the companions: 'Stay in your positions!' He then returned to his house and performed a bath.\"</li>\n  <li><strong>Return & Prayer:</strong> \"He returned with water droplets still glistening from his hair, proclaimed 'Allahu Akbar', and led us all in prayer.\"</li>\n</ul>",
+      "summaryMessage": "Imam ko agar achanak napaaki yaad aa jaye toh foran sach bol kar ghusl ke liye jana chahiye; deeni ahkaam mein sharam ya hichkichahat nahi honi chahiye.",
+      "summaryMessageEnglish": "Immediate transparency and compliance with divine purification overrides personal embarrassment, demonstrating profound moral integrity.",
+      "reference": "Sahih al-Bukhari 275",
+      "inBookRef": "Book 5, Hadith 28",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 28"
+    },
+    {
+      "id": 29,
+      "globalNum": 276,
+      "chapterNum": 19,
+      "narrator": "Riwayat hai: Maymuna (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Maimuna (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا أَبُو حَمْزَةَ، قَالَ سَمِعْتُ الأَعْمَشَ، عَنْ سَالِمٍ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَتْ مَيْمُونَةُ وَضَعْتُ لِلنَّبِيِّ صلى الله عليه وسلم غُسْلاً، فَسَتَرْتُهُ بِثَوْبٍ، وَصَبَّ عَلَى يَدَيْهِ فَغَسَلَهُمَا، ثُمَّ صَبَّ بِيَمِينِهِ عَلَى شِمَالِهِ، فَغَسَلَ فَرْجَهُ، فَضَرَبَ بِيَدِهِ الأَرْضَ فَمَسَحَهَا، ثُمَّ غَسَلَهَا فَمَضْمَضَ، وَاسْتَنْشَقَ، وَغَسَلَ وَجْهَهُ وَذِرَاعَيْهِ، ثُمَّ صَبَّ عَلَى رَأْسِهِ، وَأَفَاضَ عَلَى جَسَدِهِ، ثُمَّ تَنَحَّى فَغَسَلَ قَدَمَيْهِ، فَنَاوَلْتُهُ ثَوْبًا فَلَمْ يَأْخُذْهُ، فَانْطَلَقَ وَهْوَ يَنْفُضُ يَدَيْهِ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat Maymuna (رضي الله عنها) riwayat karti hain:</p>\n<ul>\n  <li><strong>Parde ka ahtimam:</strong> \"Maine Nabi Kareem (ﷺ) ke ghusl ke liye paani rakkha aur kapde se parda kar diya. Aapne dono haathon ko dhoya, phir daayen haath se baayen par paani daal kar sharamgaah dhooyi.\"</li>\n  <li><strong>Mitti aur Safai:</strong> \"Haath ko mitti par ragad kar paani se dhoya, kulli ki, naak jhaadi, chehra aur dono baazu dhoye aur sar aur jism par paani bahaaya. Phir thoda hat kar dono paaon dhoye.\"</li>\n  <li><strong>Haath se jhaadna:</strong> \"Maine tauliya diya magar aapne nahi liya aur dono haathon se jism ka paani jhaadte hue bahar tashreef laaye.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Maimuna:</p>\n<ul>\n  <li><strong>Screened Privacy:</strong> \"I placed water for the bath of the Prophet (ﷺ) and screened him with a cloth. He washed both hands, poured water from right to left, and washed his private parts.\"</li>\n  <li><strong>Cleansing Process:</strong> \"He cleansed his hand with earth, rinsed his mouth, cleared his nose, washed his face and forearms, poured water over his head and body, and shifted to wash his feet.\"</li>\n  <li><strong>Declining the Towel:</strong> \"I handed him a cloth, but he did not take it and came out shaking the water from his body with both hands.\"</li>\n</ul>",
+      "summaryMessage": "Ghusl ke waqt mukammal parda qayam rakhna aur paani ke qatron ko qudrati taur par jhaad lena afzal o masnoon hai.",
+      "summaryMessageEnglish": "Ensuring proper visual screening during bathing and naturally shedding water with the hands are established Sunnah practices.",
+      "reference": "Sahih al-Bukhari 276",
+      "inBookRef": "Book 5, Hadith 29",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 29"
+    },
+    {
+      "id": 30,
+      "globalNum": 277,
+      "chapterNum": 20,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا خَلاَّدُ بْنُ يَحْيَى، قَالَ حَدَّثَنَا إِبْرَاهِيمُ بْنُ نَافِعٍ، عَنِ الْحَسَنِ بْنِ مُسْلِمٍ، عَنْ صَفِيَّةَ بِنْتِ شَيْبَةَ، عَنْ عَائِشَةَ، قَالَتْ كُنَّا إِذَا أَصَابَتْ إِحْدَانَا جَنَابَةٌ، أَخَذَتْ بِيَدَيْهَا ثَلاَثًا فَوْقَ رَأْسِهَا، ثُمَّ تَأْخُذُ بِيَدِهَا عَلَى شِقِّهَا الأَيْمَنِ، وَبِيَدِهَا الأُخْرَى عَلَى شِقِّهَا الأَيْسَرِ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>'Aisha ne farmaya:</strong> \"Jab hum (azwaaj) mein se koi Janabat ki haalat mein hoti, toh woh apne dono haathon se teen baar sar par paani daalti, phir ek haath se sar ke daayen hisse ka aur doosre haath se sar ke baayen hisse ka achhi tarah masah aur khilaal karti theen.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>'Aisha explained:</strong> \"Whenever any one of us was in a state of Janaba, she would pour water over her head three times using both hands, and then rub the right side of her head with one hand and the left side with the other.\"</li>\n</ul>",
+      "summaryMessage": "Khawateen ke ghusl mein baalon ki jadon tak paani pohnchane ke liye dono haathon se sar ke daayen aur baayen hisson ko achhi tarah malna chahiye.",
+      "summaryMessageEnglish": "Rubbing both sides of the head thoroughly with both hands guarantees that water saturates the roots during a woman's ritual bath.",
+      "reference": "Sahih al-Bukhari 277",
+      "inBookRef": "Book 5, Hadith 30",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 30"
+    },
+    {
+      "id": 31,
+      "globalNum": 278,
+      "chapterNum": 20,
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا إِسْحَاقُ بْنُ نَصْرٍ، قَالَ حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ هَمَّامِ بْنِ مُنَبِّهٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ كَانَتْ بَنُو إِسْرَائِيلَ يَغْتَسِلُونَ عُرَاةً، يَنْظُرُ بَعْضُهُمْ إِلَى بَعْضٍ، وَكَانَ مُوسَى يَغْتَسِلُ وَحْدَهُ، فَقَالُوا وَاللَّهِ مَا يَمْنَعُ مُوسَى أَنْ يَغْتَسِلَ مَعَنَا إِلاَّ أَنَّهُ آدَرُ، فَذَهَبَ مَرَّةً يَغْتَسِلُ، فَوَضَعَ ثَوْبَهُ عَلَى حَجَرٍ، فَفَرَّ الْحَجَرُ بِثَوْبِهِ، فَخَرَجَ مُوسَى فِي إِثْرِهِ يَقُولُ ثَوْبِي يَا حَجَرُ‏.‏ حَتَّى نَظَرَتْ بَنُو إِسْرَائِيلَ إِلَى مُوسَى، فَقَالُوا وَاللَّهِ مَا بِمُوسَى مِنْ بَأْسٍ‏.‏ وَأَخَذَ ثَوْبَهُ، فَطَفِقَ بِالْحَجَرِ ضَرْبًا ‏\"‏‏.‏ فَقَالَ أَبُو هُرَيْرَةَ وَاللَّهِ إِنَّهُ لَنَدَبٌ بِالْحَجَرِ سِتَّةٌ أَوْ سَبْعَةٌ ضَرْبًا بِالْحَجَرِ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Huraira (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Bani Israel ka tareeqa:</strong> \"Bani Israel ke log ek doosre ko dekhte hue barhana (nange) nahaya karte the, magar Hazrat Musa (عليه السلام) akele tanhaai mein parda karke nahaate the.\"</li>\n  <li><strong>Tohmat:</strong> \"Bani Israel ne bad-gumani karte hue kaha: 'Allah ki qasam! Musa sirf is wajah se humare saath nahi nahate ke unke jism mein koi aib (hernia ya beemari) hai!'\"</li>\n  <li><strong>Allah ka Mojiza:</strong> \"Ek baar Hazrat Musa akele nahane gaye aur apne kapde ek patthar par rakh diye. Woh patthar unke kapde lekar bhaagne laga! Hazrat Musa pukaarte hue uske peeche daude: 'Aye patthar! Mere kapde de! Aye patthar! Mere kapde de!' Yahan tak ke Bani Israel ne unhein be-aib aur khoobsurat jism ke saath dekh liya aur bole: 'Allah ki qasam! Musa ke jism mein koi aib nahi hai!'\"</li>\n  <li><strong>Patthar par nishanaat:</strong> \"Hazrat Musa ne apne kapde liye aur us patthar par lathi se chotein lagayein — Abu Huraira ne farmaya ke us patthar par aaj bhi chhe ya saat nishaan baaqi hain!\"</li>\n</ul>",
+      "englishText": "<p>Abu Huraira narrated that the Prophet (ﷺ) said:</p>\n<ul>\n  <li><strong>Bani Israel's Habit:</strong> \"The people of Bani Israel used to bathe completely naked together, looking at each other, whereas Prophet Moses (ﷺ) always bathed in secluded privacy.\"</li>\n  <li><strong>False Accusation:</strong> \"The Israelites claimed: 'By Allah, nothing prevents Moses from bathing with us except that he possesses a scrotal hernia or bodily defect!'\"</li>\n  <li><strong>Divine Vindication:</strong> \"Once Moses went to bathe in seclusion and placed his clothes upon a stone. The stone fled carrying his clothes! Moses ran after it saying: 'My clothes, O stone! My clothes, O stone!' until the Israelites saw his body entirely pristine and exclaimed: 'By Allah, Moses has no defect whatsoever!'\"</li>\n  <li><strong>Marks on the Stone:</strong> \"Moses retrieved his garments and struck the stone with his staff. Abu Huraira added: 'By Allah, six or seven impact marks remain visible on that stone to this day!'\"</li>\n</ul>",
+      "summaryMessage": "Tanhaai mein bhi parde aur sharam-o-haya ka ahtimam karna Ambiya-e-Kiram ka azeem kirdar hai. Allah apne nek bandon ko har tohmat se paak saabit karta hai.",
+      "summaryMessageEnglish": "Absolute modesty in seclusion is the hallmark of the Prophets; Allah miraculously vindicates His righteous servants against groundless slander.",
+      "reference": "Sahih al-Bukhari 278",
+      "inBookRef": "Book 5, Hadith 31",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 31"
+    },
+    {
+      "id": 32,
+      "globalNum": 279,
+      "chapterNum": 21,
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "arabicText": "وَعَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ بَيْنَا أَيُّوبُ يَغْتَسِلُ عُرْيَانًا فَخَرَّ عَلَيْهِ جَرَادٌ مِنْ ذَهَبٍ، فَجَعَلَ أَيُّوبُ يَحْتَثِي فِي ثَوْبِهِ، فَنَادَاهُ رَبُّهُ يَا أَيُّوبُ، أَلَمْ أَكُنْ أَغْنَيْتُكَ عَمَّا تَرَى قَالَ بَلَى وَعِزَّتِكَ وَلَكِنْ لاَ غِنَى بِي عَنْ بَرَكَتِكَ ‏\"‏‏.‏ وَرَوَاهُ إِبْرَاهِيمُ عَنْ مُوسَى بْنِ عُقْبَةَ عَنْ صَفْوَانَ عَنْ عَطَاءِ بْنِ يَسَارٍ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ بَيْنَا أَيُّوبُ يَغْتَسِلُ عُرْيَانًا ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Huraira (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Hazrat Ayyub (عليه السلام) ka waqia:</strong> \"Hazrat Ayyub (عليه السلام) jab tanhaai mein barhana naha rahe the, toh achanak un par sone ki tiddiyan (golden locusts) barasne lageen!\"</li>\n  <li><strong>Ayyub ka amal:</strong> \"Hazrat Ayyub apne kapde mein unhein sametne aur jama karne lage.\"</li>\n  <li><strong>Allah Ta'ala ka nida:</strong> \"Unke Rab ne unhein pukaar kar farmaya: 'Aye Ayyub! Kya Maine tumhe itna ghani aur be-niyaz nahi kar diya tha ke tumhe inki zaroorat na rahe?'\"</li>\n  <li><strong>Hazrat Ayyub (عليه السلام) ka azeem jawaab:</strong> \"Hazrat Ayyub ne arz kiya: 'Kyun nahi, Teri izzat ki qasam! Magar main Teri barkat aur nematon se be-niyaz nahi ho sakta!'\"</li>\n</ul>",
+      "englishText": "<p>Abu Huraira narrated that the Prophet (ﷺ) said:</p>\n<ul>\n  <li><strong>Prophet Job's Trial & Relief:</strong> \"While Prophet Job (Aiyub) was taking a bath in seclusion, a shower of golden locusts descended upon him.\"</li>\n  <li><strong>Gathering Blessings:</strong> \"Job immediately began gathering them into his garments.\"</li>\n  <li><strong>The Divine Call:</strong> \"His Lord called unto him: 'O Job! Did I not enrich you enough that you have no need of these?'\"</li>\n  <li><strong>Job's Humble Reply:</strong> \"Job replied: 'Indeed, by Your Honor and Majesty! But I can never have enough of Your divine blessings!'\"</li>\n</ul>",
+      "summaryMessage": "Allah ki taraf se aane wali halaal barkat aur nematon ki qadr karni chahiye; Allah ki rehmat se koi bhi banda be-parwah nahi ho sakta.",
+      "summaryMessageEnglish": "Cherishing divine blessings is an act of deep gratitude; no righteous servant can ever consider themselves self-sufficient against Allah's grace.",
+      "reference": "Sahih al-Bukhari 279",
+      "inBookRef": "Book 5, Hadith 32",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 32"
+    },
+    {
+      "id": 33,
+      "globalNum": 280,
+      "chapterNum": 21,
+      "narrator": "Riwayat hai: Umm Hani bint Abi Talib (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Um Hani bint Abi Talib (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ أَبِي النَّضْرِ، مَوْلَى عُمَرَ بْنِ عُبَيْدِ اللَّهِ أَنَّ أَبَا مُرَّةَ، مَوْلَى أُمِّ هَانِئٍ بِنْتِ أَبِي طَالِبٍ أَخْبَرَهُ أَنَّهُ، سَمِعَ أُمَّ هَانِئٍ بِنْتَ أَبِي طَالِبٍ، تَقُولُ ذَهَبْتُ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم عَامَ الْفَتْحِ، فَوَجَدْتُهُ يَغْتَسِلُ وَفَاطِمَةُ تَسْتُرُهُ فَقَالَ ‏ \"‏ مَنْ هَذِهِ ‏\"‏‏.‏ فَقُلْتُ أَنَا أُمُّ هَانِئٍ‏.‏",
+      "hinglishText": "<p>Hazrat Umm Hani bint Abi Talib (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>Fatah-e-Makkah ke din:</strong> \"Fatah-e-Makkah ke saal main Allah ke Rasool (ﷺ) ki khidmat mein hazir hui toh dekha ke aap ghusl farma rahe the aur Hazrat Fatima (رضي الله عنها) kapde se parda kiye hue khadi theen.\"</li>\n  <li><strong>Nabi (ﷺ) ne daryaft kiya:</strong> \"Yeh kaun hai?\"</li>\n  <li><strong>Jawaab:</strong> \"Maine arz kiya: 'Main Umm Hani hoon!'\"</li>\n</ul>",
+      "englishText": "<p>Um Hani bint Abi Talib narrated:</p>\n<ul>\n  <li><strong>The Day of the Conquest:</strong> \"In the year of the Conquest of Mecca, I visited Allah's Messenger (ﷺ) and found him taking a bath while his daughter Fatima was screening him with a garment.\"</li>\n  <li><strong>The Prophet's Inquiry:</strong> \"The Prophet (ﷺ) asked: 'Who is there?'\"</li>\n  <li><strong>Identification:</strong> \"I replied: 'I am Um Hani.'\"</li>\n</ul>",
+      "summaryMessage": "Ghusl ke dauran ghar ke afrad ka parda taan kar haya ka ahtimam karna ek pasandeeda aur aala islami tahzeeb hai.",
+      "summaryMessageEnglish": "Assisting family members in maintaining modest privacy while bathing reflects elevated Islamic social courtesy.",
+      "reference": "Sahih al-Bukhari 280",
+      "inBookRef": "Book 5, Hadith 33",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 33"
+    },
+    {
+      "id": 34,
+      "globalNum": 281,
+      "chapterNum": 22,
+      "narrator": "Riwayat hai: Maymuna (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Maimuna (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ، عَنْ مَيْمُونَةَ، قَالَتْ سَتَرْتُ النَّبِيَّ صلى الله عليه وسلم وَهُوَ يَغْتَسِلُ مِنَ الْجَنَابَةِ، فَغَسَلَ يَدَيْهِ ثُمَّ صَبَّ بِيَمِينِهِ عَلَى شِمَالِهِ، فَغَسَلَ فَرْجَهُ، وَمَا أَصَابَهُ، ثُمَّ مَسَحَ بِيَدِهِ عَلَى الْحَائِطِ أَوِ الأَرْضِ، ثُمَّ تَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ، غَيْرَ رِجْلَيْهِ، ثُمَّ أَفَاضَ عَلَى جَسَدِهِ الْمَاءَ، ثُمَّ تَنَحَّى فَغَسَلَ قَدَمَيْهِ‏.‏ تَابَعَهُ أَبُو عَوَانَةَ وَابْنُ فُضَيْلٍ فِي السَّتْرِ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat Maymuna (رضي الله عنها) riwayat karti hain:</p>\n<ul>\n  <li><strong>Parda aur Safai:</strong> \"Maine Nabi Kareem (ﷺ) ke Janabat ke ghusl ke dauran parda taana. Aapne pehle dono haath dhoye, daayen haath se baayen par paani daal kar sharamgaah dhooyi, phir haath deewar ya zameen par ragad kar dho daala.\"</li>\n  <li><strong>Wuzu aur Ghusl:</strong> \"Phir namaz jaisa wuzu farmaya magar paaon nahi dhoye. Uske baad poore jism par paani bahaaya, phir thoda aage hat kar dono paaon dhoye.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Maimuna:</p>\n<ul>\n  <li><strong>Screened Cleansing:</strong> \"I screened the Prophet (ﷺ) while he was taking the bath of Janaba. He washed his hands, poured water from his right hand over his left, washed his private parts, and rubbed his hand on the earth or wall.\"</li>\n  <li><strong>Order of Bathing:</strong> \"He then performed ablution like that for prayer except washing his feet. Next, he poured water over his whole body, shifted away from the wet spot, and washed both feet.\"</li>\n</ul>",
+      "summaryMessage": "Ghusl ke aakhir mein mustam'al (used) paani ki jagah se thoda hat kar paaon dhona taharat aur safai ka kamil tareeqa hai.",
+      "summaryMessageEnglish": "Relocating slightly away from used bathwater to wash the feet concludes the bath with complete hygienic perfection.",
+      "reference": "Sahih al-Bukhari 281",
+      "inBookRef": "Book 5, Hadith 34",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 34"
+    },
+    {
+      "id": 35,
+      "globalNum": 282,
+      "chapterNum": 23,
+      "narrator": "Riwayat hai: Umm Salama (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Um Salama (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ زَيْنَبَ بِنْتِ أَبِي سَلَمَةَ، عَنْ أُمِّ سَلَمَةَ أُمِّ الْمُؤْمِنِينَ، أَنَّهَا قَالَتْ جَاءَتْ أُمُّ سُلَيْمٍ امْرَأَةُ أَبِي طَلْحَةَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَتْ يَا رَسُولَ اللَّهِ، إِنَّ اللَّهَ لاَ يَسْتَحْيِي مِنَ الْحَقِّ، هَلْ عَلَى الْمَرْأَةِ مِنْ غُسْلٍ إِذَا هِيَ احْتَلَمَتْ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ نَعَمْ إِذَا رَأَتِ الْمَاءَ ‏\"‏‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat Umm Salama (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>Umm Sulaim ka sawaal:</strong> \"Abu Talha ki ahalia Hazrat Umm Sulaim (رضي الله عنها) Allah ke Rasool (ﷺ) ki khidmat mein aayin aur arz kiya: 'Aye Allah ke Rasool! Beshak Allah Ta'ala haq baat bayaan karne mein sharam mehsoos nahi farmata. Kya aurat par bhi ghusl farz hota hai jab use ehtilaam (wet dream / nocturnal sexual discharge) ho jaye?'\"</li>\n  <li><strong>Nabi Kareem (ﷺ) ka farman:</strong> \"Aapne farmaya: 'Haan! Jab woh (apne kapde ya jism par) paani ya rutoobat (discharge / fluid) ke asraat dekhe!'\"</li>\n</ul>",
+      "englishText": "<p>Um Salama (Mother of the Believers) narrated:</p>\n<ul>\n  <li><strong>Umm Sulaim's Candid Question:</strong> \"Um Sulaim, the wife of Abu Talha, came to Allah's Messenger (ﷺ) and said: 'O Messenger of Allah! Indeed Allah is not shy of the truth. Is it obligatory for a woman to perform Ghusl if she experiences a wet dream?'\"</li>\n  <li><strong>The Prophet's Clarification:</strong> \"The Prophet (ﷺ) replied: 'Yes, if she observes wetness or discharge (fluid) upon waking!'\"</li>\n</ul>",
+      "summaryMessage": "Deen aur taharat ke masayal sikhne mein kisi qisam ki jhijhak ya sharam nahi honi chahiye; khawateen ko bhi ehtilaam ke baad rutoobat dekhne par ghusl farz hota hai.",
+      "summaryMessageEnglish": "Seeking clarity on essential religious purification should never be impeded by bashfulness; wet dreams necessitate Ghusl for women when fluid is observed.",
+      "reference": "Sahih al-Bukhari 282",
+      "inBookRef": "Book 5, Hadith 35",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 35"
+    },
+    {
+      "id": 36,
+      "globalNum": 283,
+      "chapterNum": 24,
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا يَحْيَى، قَالَ حَدَّثَنَا حُمَيْدٌ، قَالَ حَدَّثَنَا بَكْرٌ، عَنْ أَبِي رَافِعٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم لَقِيَهُ فِي بَعْضِ طَرِيقِ الْمَدِينَةِ وَهْوَ جُنُبٌ، فَانْخَنَسْتُ مِنْهُ، فَذَهَبَ فَاغْتَسَلَ، ثُمَّ جَاءَ فَقَالَ ‏\"‏ أَيْنَ كُنْتَ يَا أَبَا هُرَيْرَةَ ‏\"‏‏.‏ قَالَ كُنْتُ جُنُبًا، فَكَرِهْتُ أَنْ أُجَالِسَكَ وَأَنَا عَلَى غَيْرِ طَهَارَةٍ‏.‏ فَقَالَ ‏\"‏ سُبْحَانَ اللَّهِ، إِنَّ الْمُؤْمِنَ لاَ يَنْجُسُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Huraira (رضي الله عنه) riwayat karte hain ek nihayat sabaq-aamooz waqia:</p>\n<ul>\n  <li><strong>Mulaqaat:</strong> \"Madinah Munawwarah ke ek raaste mein Nabi Kareem (ﷺ) se meri achanak mulaqaat hui, aur us waqt main Junubi tha (mujhe ghusl ki zaroorat thi). Mujhe sharam mehsoos hui aur main chupke se wahan se khisak gaya aur jakar ghusl kiya.\"</li>\n  <li><strong>Nabi (ﷺ) ka sawaal:</strong> \"Jab main wapas aaya toh aapne daryaft farmaya: 'Aye Abu Huraira! Tum kahan chale gaye the?'\"</li>\n  <li><strong>Abu Huraira ka arz:</strong> \"Maine arz kiya: 'Main Junubi tha, isliye mujhe yeh na-pasand hua ke main napaaki ki haalat mein aapki mehfil mein baithoon.'\"</li>\n  <li><strong>Nabi Kareem (ﷺ) ka azeem farman:</strong> \"Aapne farmaya: 'Subhan Allah! Beshak Momin kabhi napaak (impure) nahi hota!'\"</li>\n</ul>",
+      "englishText": "<p>Abu Huraira narrated an insightful foundational encounter:</p>\n<ul>\n  <li><strong>Encounter:</strong> \"The Prophet (ﷺ) met me in one of the streets of Medina while I was in a state of Janaba. Feeling uncomfortable, I quietly slipped away and took a bath.\"</li>\n  <li><strong>The Inquiry:</strong> \"When I returned, the Prophet (ﷺ) asked: 'Where were you, O Abu Huraira?'\"</li>\n  <li><strong>Abu Huraira's Reason:</strong> \"I replied: 'I was in a state of Janaba, and disliked sitting in your noble presence while ritually impure.'\"</li>\n  <li><strong>The Prophetic Declaration:</strong> \"He exclaimed: 'Subhan Allah! Indeed, a believer never becomes ritually impure (untouchable)!'\"</li>\n</ul>",
+      "summaryMessage": "Momin zaati aur roohani taur par hamesha paak hota hai. Janabat mahaz ek arzi shara'i haalat hai jo insaan ko aam mel-jol ya musafaha karne se nahi rokti.",
+      "summaryMessageEnglish": "A believer retains inherent dignity and spiritual purity; ritual impurity is merely a formal state that does not make a person physically defiled or untouchable.",
+      "reference": "Sahih al-Bukhari 283",
+      "inBookRef": "Book 5, Hadith 36",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 36"
+    },
+    {
+      "id": 37,
+      "globalNum": 284,
+      "chapterNum": 24,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ الأَعْلَى بْنُ حَمَّادٍ، قَالَ حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، قَالَ حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، أَنَّ أَنَسَ بْنَ مَالِكٍ، حَدَّثَهُمْ أَنَّ نَبِيَّ اللَّهِ صلى الله عليه وسلم كَانَ يَطُوفُ عَلَى نِسَائِهِ فِي اللَّيْلَةِ الْوَاحِدَةِ، وَلَهُ يَوْمَئِذٍ تِسْعُ نِسْوَةٍ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Anas ne farmaya:</strong> \"Nabi Kareem (ﷺ) ek hi raat mein apni tamaam azwaaj-e-mutahharat ke paas tashreef le jaya karte the, aur us waqt aapki nau (9) azwaaj theen.\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik:</p>\n<ul>\n  <li><strong>Anas said:</strong> \"The Prophet (ﷺ) used to visit all his wives in a single night, and he had nine wives at that time.\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem ﷺ apni tamaam azwaaj ke huqooq ko behtareen tareeqe se poora farmate the aur har ek ke saath husn-e-muashirat ka aala namoona the.",
+      "summaryMessageEnglish": "The Prophet ﷺ fulfilled marital commitments with unmatched fairness, dignity, and personal warmth toward all members of his household.",
+      "reference": "Sahih al-Bukhari 284",
+      "inBookRef": "Book 5, Hadith 37",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 37"
+    },
+    {
+      "id": 38,
+      "globalNum": 285,
+      "chapterNum": 25,
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَيَّاشٌ، قَالَ حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا حُمَيْدٌ، عَنْ بَكْرٍ، عَنْ أَبِي رَافِعٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ لَقِيَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم وَأَنَا جُنُبٌ، فَأَخَذَ بِيَدِي، فَمَشَيْتُ مَعَهُ حَتَّى قَعَدَ فَانْسَلَلْتُ، فَأَتَيْتُ الرَّحْلَ، فَاغْتَسَلْتُ ثُمَّ جِئْتُ وَهْوَ قَاعِدٌ فَقَالَ ‏\"‏ أَيْنَ كُنْتَ يَا أَبَا هِرٍّ ‏\"‏ فَقُلْتُ لَهُ‏.‏ فَقَالَ ‏\"‏ سُبْحَانَ اللَّهِ يَا أَبَا هِرٍّ إِنَّ الْمُؤْمِنَ لاَ يَنْجُسُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Huraira (رضي الله عنه) riwayat karte hain:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ka haath pakadna:</strong> \"Allah ke Rasool (ﷺ) se meri mulaqaat hui jabke main Junubi tha. Aapne mera haath pakad liya aur main aapke saath chalta raha yahan tak ke aap baith gaye. Main chupke se khisak gaya, ghar jakar ghusl kiya aur wapas aaya toh aap wahin baithe the.\"</li>\n  <li><strong>Nabi (ﷺ) ka farman:</strong> \"Aapne pucha: 'Abu Huraira kahan the?' Maine saara maajra bata diya. Aapne farmaya: 'Subhan Allah! Aye Abu Huraira! Momin kabhi napaak nahi hota!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Huraira:</p>\n<ul>\n  <li><strong>Walking Together:</strong> \"Allah's Messenger (ﷺ) met me while I was Junub. He took my hand and I walked alongside him until he sat down. I quietly slipped away, went home, took a bath, and returned while he was still seated.\"</li>\n  <li><strong>Prophetic Affirmation:</strong> \"He asked where I had gone, and upon hearing my explanation, he proclaimed: 'Subhan Allah! O Abu Huraira, a believer never becomes impure!'\"</li>\n</ul>",
+      "summaryMessage": "Janabat ki haalat mein bhi musafaha karna, saath chalna aur guftagu karna bila jhijhak jaayez hai kyunki momin ki zaat paak hai.",
+      "summaryMessageEnglish": "Holding hands, walking together, and conversing are entirely lawful while ritually impure because a believer's person is fundamentally pure.",
+      "reference": "Sahih al-Bukhari 285",
+      "inBookRef": "Book 5, Hadith 38",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 38"
+    },
+    {
+      "id": 39,
+      "globalNum": 286,
+      "chapterNum": 26,
+      "narrator": "Riwayat hai: Abu Salama (رحمه الله) se:",
+      "narratorEnglish": "Narrated Abu Salama (may Allah have mercy on him):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا هِشَامٌ، وَشَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، قَالَ سَأَلْتُ عَائِشَةَ أَكَانَ النَّبِيُّ صلى الله عليه وسلم يَرْقُدُ وَهْوَ جُنُبٌ قَالَتْ نَعَمْ وَيَتَوَضَّأُ‏.‏",
+      "hinglishText": "<p>Abu Salama bayaan karte hain ke maine Hazrat 'Aisha (رضي الله عنها) se daryaft kiya:</p>\n<ul>\n  <li><strong>Sawaal:</strong> \"Kya Nabi Kareem (ﷺ) Janabat ki haalat mein so jaya karte the?\"</li>\n  <li><strong>'Aisha (رضي الله عنها) ka jawaab:</strong> \"Haan! Magar aap sone se pehle wuzu zaroor farma liya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Abu Salama narrated:</p>\n<ul>\n  <li><strong>Inquiry:</strong> \"I asked 'Aisha: 'Did the Prophet (ﷺ) use to sleep while in a state of Janaba?'\"</li>\n  <li><strong>'Aisha's Response:</strong> \"She replied: 'Yes, but he would always perform ablution (wudu) before retiring to sleep.'\"</li>\n</ul>",
+      "summaryMessage": "Agar Janabat ke baad foran ghusl karna mushkil ho, toh sone se pehle wuzu kar lena masnoon aur nihayat ahem adab hai.",
+      "summaryMessageEnglish": "If delaying the full bath until morning, performing ablution prior to sleeping is strongly recommended prophetic etiquette.",
+      "reference": "Sahih al-Bukhari 286",
+      "inBookRef": "Book 5, Hadith 39",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 39"
+    },
+    {
+      "id": 40,
+      "globalNum": 287,
+      "chapterNum": 27,
+      "narrator": "Riwayat hai: 'Umar bin Al-Khattab (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated 'Umar bin Al-Khattab (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، سَأَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم أَيَرْقُدُ أَحَدُنَا وَهْوَ جُنُبٌ قَالَ ‏ \"‏ نَعَمْ إِذَا تَوَضَّأَ أَحَدُكُمْ فَلْيَرْقُدْ وَهُوَ جُنُبٌ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Umar bin Al-Khattab (رضي الله عنه) riwayat karte hain:</p>\n<ul>\n  <li><strong>'Umar ka sawaal:</strong> \"Maine Allah ke Rasool (ﷺ) se arz kiya: 'Kya hum mein se koi shakhs Janabat ki haalat mein so sakta hai?'\"</li>\n  <li><strong>Nabi (ﷺ) ka farman:</strong> \"Aapne farmaya: 'Haan! Jab woh wuzu kar le, toh woh Janabat ki haalat mein so sakta hai.'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Umar bin Al-Khattab:</p>\n<ul>\n  <li><strong>'Umar's Question:</strong> \"I asked Allah's Messenger (ﷺ): 'Can any of us go to sleep while in a state of Janaba?'\"</li>\n  <li><strong>The Prophet's Answer:</strong> \"He replied: 'Yes, once he performs ablution, he may sleep while in a state of Janaba.'\"</li>\n</ul>",
+      "summaryMessage": "Janabat ki haalat mein be-wuzu sone ke bajaye wuzu karke sona roohani hifazat aur sukoon deta hai.",
+      "summaryMessageEnglish": "Performing ablution before sleeping while in a state of Janaba lightens the impurity and secures spiritual peace.",
+      "reference": "Sahih al-Bukhari 287",
+      "inBookRef": "Book 5, Hadith 40",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 40"
+    },
+    {
+      "id": 41,
+      "globalNum": 288,
+      "chapterNum": 27,
+      "narrator": "Riwayat hai: 'Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي جَعْفَرٍ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَرَادَ أَنْ يَنَامَ وَهْوَ جُنُبٌ، غَسَلَ فَرْجَهُ، وَتَوَضَّأَ لِلصَّلاَةِ‏.‏",
+      "hinglishText": "<p>(Momino ki Maa) Hazrat 'Aisha (رضي الله عنها) bayaan karti hain:</p>\n<ul>\n  <li><strong>'Aisha ne farmaya:</strong> \"Nabi Kareem (ﷺ) jab Janabat ki haalat mein sone ka irada farmaate, toh pehle apni sharamgaah ko dhote the aur phir namaz jaisa mukammal wuzu farma liya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha:</p>\n<ul>\n  <li><strong>'Aisha said:</strong> \"Whenever the Prophet (ﷺ) intended to sleep while in a state of Janaba, he would first wash his private parts and then perform ablution just like that for prayer.\"</li>\n</ul>",
+      "summaryMessage": "Raat ko aaraam karne se pehle sharamgaah ko dhona aur wuzu kar lena napaaki ko kam karta hai aur farishton ki aman deta hai.",
+      "summaryMessageEnglish": "Washing the private parts and performing complete ablution before nocturnal rest exemplifies high hygienic and spiritual mindfulness.",
+      "reference": "Sahih al-Bukhari 288",
+      "inBookRef": "Book 5, Hadith 41",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 41"
+    },
+    {
+      "id": 42,
+      "globalNum": 289,
+      "chapterNum": 27,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ حَدَّثَنَا جُوَيْرِيَةُ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ، قَالَ اسْتَفْتَى عُمَرُ النَّبِيَّ صلى الله عليه وسلم أَيَنَامُ أَحَدُنَا وَهْوَ جُنُبٌ قَالَ ‏ \"‏ نَعَمْ، إِذَا تَوَضَّأَ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) riwayat karte hain:</p>\n<ul>\n  <li><strong>'Umar ka sawaal:</strong> \"Hazrat 'Umar (رضي الله عنه) ne Nabi Kareem (ﷺ) se pucha: 'Kya hum mein se koi shakhs Janabat ki haalat mein so sakta hai?'\"</li>\n  <li><strong>Nabi (ﷺ) ka jawaab:</strong> \"Aapne farmaya: 'Haan! Jab woh wuzu kar le.'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar:</p>\n<ul>\n  <li><strong>'Umar's Inquiry:</strong> \"'Umar asked the Prophet (ﷺ): 'Can anyone of us sleep while in a state of Janaba?'\"</li>\n  <li><strong>Prophetic Guidance:</strong> \"He replied: 'Yes, provided he performs ablution.'\"</li>\n</ul>",
+      "summaryMessage": "Janabat ke dauran wuzu napaaki ki shiddat ko halka kar deta hai aur neend ke dauran paakizgi ka ehsaas baaqi rakhta hai.",
+      "summaryMessageEnglish": "Ablution mitigates major ritual impurity, allowing restful sleep accompanied by angelic protection.",
+      "reference": "Sahih al-Bukhari 289",
+      "inBookRef": "Book 5, Hadith 42",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 42"
+    },
+    {
+      "id": 43,
+      "globalNum": 290,
+      "chapterNum": 27,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ ذَكَرَ عُمَرُ بْنُ الْخَطَّابِ لِرَسُولِ اللَّهِ صلى الله عليه وسلم أَنَّهُ تُصِيبُهُ الْجَنَابَةُ مِنَ اللَّيْلِ، فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ تَوَضَّأْ وَاغْسِلْ ذَكَرَكَ ثُمَّ نَمْ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) bayaan karte hain:</p>\n<ul>\n  <li><strong>'Umar ka maamla:</strong> \"Hazrat 'Umar bin Al-Khattab (رضي الله عنه) ne Allah ke Rasool (ﷺ) ko bataya ke raat ke waqt mujhe Janabat laahaq ho gayi.\"</li>\n  <li><strong>Nabi (ﷺ) ki naseehat:</strong> \"Allah ke Rasool (ﷺ) ne farmaya: 'Apni sharamgaah ko dho lo, phir wuzu karo aur so jao (ghusl subah kar lena).'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar:</p>\n<ul>\n  <li><strong>'Umar's Dilemma:</strong> \"'Umar bin Al-Khattab mentioned to Allah's Messenger (ﷺ): 'I became Junub during the night.'\"</li>\n  <li><strong>Prophetic Counsel:</strong> \"Allah's Messenger (ﷺ) advised: 'Wash your private parts, perform ablution, and then go to sleep.'\"</li>\n</ul>",
+      "summaryMessage": "Sardi ya takleef ki soorat mein raat ke waqt ghusl ko subah tak moakhar karna aur sirf wuzu karke so jana shariat ki azeem sahulat hai.",
+      "summaryMessageEnglish": "Postponing the complete bath until morning while purifying oneself through ablution reflects the immense practicality of Islamic law.",
+      "reference": "Sahih al-Bukhari 290",
+      "inBookRef": "Book 5, Hadith 43",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 43"
+    },
+    {
+      "id": 44,
+      "globalNum": 291,
+      "chapterNum": 28,
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُعَاذُ بْنُ فَضَالَةَ، قَالَ حَدَّثَنَا هِشَامٌ، ح وَحَدَّثَنَا أَبُو نُعَيْمٍ، عَنْ هِشَامٍ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ أَبِي رَافِعٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا جَلَسَ بَيْنَ شُعَبِهَا الأَرْبَعِ ثُمَّ جَهَدَهَا، فَقَدْ وَجَبَ الْغَسْلُ ‏\"‏‏.‏ تَابَعَهُ عَمْرُو بْنُ مَرْزُوقٍ عَنْ شُعْبَةَ مِثْلَهُ‏.‏ وَقَالَ مُوسَى حَدَّثَنَا أَبَانُ قَالَ حَدَّثَنَا قَتَادَةُ أَخْبَرَنَا الْحَسَنُ مِثْلَهُ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Huraira (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ka qat'i hukum:</strong> \"Jab mard aurat ke chaaron hisson (haath aur paaon) ke darmiyan baith jaye aur uske saath sohbat (intercourse / jinsi milaap) kare — toh ghusl farz ho jata hai (chahe inzaal / ejaculation hua ho ya na hua ho)!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Huraira:</p>\n<ul>\n  <li><strong>The Prophet's Decisive Injunction:</strong> \"The Prophet (ﷺ) said: 'When a man positions himself between the four limbs of a woman and penetrates her (engages in intercourse), the ritual bath (Ghusl) becomes strictly obligatory (regardless of whether ejaculation occurs or not)!'\"</li>\n</ul>",
+      "summaryMessage": "Miyaan-biwi ke jinsi milaap se ghusl bila shart farz ho jata hai; inzaal (discharge) ka hona ya na hona shart nahi hai.",
+      "summaryMessageEnglish": "Physical intimacy and penetration alone make Ghusl definitively mandatory upon both spouses, regardless of ejaculation.",
+      "reference": "Sahih al-Bukhari 291",
+      "inBookRef": "Book 5, Hadith 44",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 44"
+    },
+    {
+      "id": 45,
+      "globalNum": 292,
+      "chapterNum": 29,
+      "narrator": "Riwayat hai: Zaid bin Khalid Al-Juhani (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Zaid bin Khalid Al-Juhani (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو مَعْمَرٍ، حَدَّثَنَا عَبْدُ الْوَارِثِ، عَنِ الْحُسَيْنِ، قَالَ يَحْيَى وَأَخْبَرَنِي أَبُو سَلَمَةَ، أَنَّ عَطَاءَ بْنَ يَسَارٍ، أَخْبَرَهُ أَنَّ زَيْدَ بْنَ خَالِدٍ الْجُهَنِيَّ أَخْبَرَهُ أَنَّهُ، سَأَلَ عُثْمَانَ بْنَ عَفَّانَ فَقَالَ أَرَأَيْتَ إِذَا جَامَعَ الرَّجُلُ امْرَأَتَهُ فَلَمْ يُمْنِ‏.‏ قَالَ عُثْمَانُ يَتَوَضَّأُ كَمَا يَتَوَضَّأُ لِلصَّلاَةِ، وَيَغْسِلُ ذَكَرَهُ‏.‏ قَالَ عُثْمَانُ سَمِعْتُهُ مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏ فَسَأَلْتُ عَنْ ذَلِكَ عَلِيَّ بْنَ أَبِي طَالِبٍ وَالزُّبَيْرَ بْنَ الْعَوَّامِ وَطَلْحَةَ بْنَ عُبَيْدِ اللَّهِ وَأُبَىَّ بْنَ كَعْبٍ ـ رضى الله عنهم ـ فَأَمَرُوهُ بِذَلِكَ‏.‏ قَالَ يَحْيَى وَأَخْبَرَنِي أَبُو سَلَمَةَ أَنَّ عُرْوَةَ بْنَ الزُّبَيْرِ أَخْبَرَهُ أَنَّ أَبَا أَيُّوبَ أَخْبَرَهُ أَنَّهُ سَمِعَ ذَلِكَ مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏",
+      "hinglishText": "<p>Zaid bin Khalid Al-Juhani bayaan karte hain ke maine Hazrat 'Uthman bin 'Affan (رضي الله عنه) se us shakhs ke baare mein daryaft kiya jisne apni biwi se sohbat ki magar inzaal (ejaculation) nahi hua:</p>\n<ul>\n  <li><strong>'Uthman ka qadeem fatwa:</strong> \"Unhone farmaya: 'Woh apni sharamgaah ko dho le aur namaz jaisa wuzu kar le — maine yeh baat Allah ke Rasool (ﷺ) se suni thi.' Zaid ne bataya ke maine Hazrat 'Ali, Zubair bin Awwam, Talha aur Ubai bin Ka'b se bhi pucha toh unhone bhi yahi jawaab diya.\"</li>\n  <li><strong>Shara'i Wazahath (Hukm Mansookh):</strong> (Yeh hukum Islam ke shuruati daur ka tha jise baad mein mansookh / cancel kar diya gaya; aakhri aur mustahiq hukum yeh hai ke milaap hote hi ghusl farz ho jata hai, jaisa ke Hadith 291 mein wazeh hai).</li>\n</ul>",
+      "englishText": "<p>Zaid bin Khalid Al-Juhani narrated that he asked 'Uthman bin 'Affan regarding a man who had intimacy with his wife without ejaculating:</p>\n<ul>\n  <li><strong>'Uthman's Early Verdict:</strong> \"'Uthman replied: 'He should wash his private parts and perform ablution like that for prayer; I heard this from Allah's Messenger (ﷺ).' Zaid added that 'Ali, Az-Zubair, Talha, and Ubai bin Ka'b gave the identical verdict.\"</li>\n  <li><strong>Juridical Context (Abrogation):</strong> (This concession applied in the early days of Islam and was subsequently abrogated by the definitive ruling in Hadith 291, where intercourse itself necessitates Ghusl).</li>\n</ul>",
+      "summaryMessage": "Ahkaam-e-shariat mein naseekh aur mansookh ko samajhna ahem hai; aakhri qat'i faisla yeh hai ke jinsi milaap se har soorat ghusl farz hota hai.",
+      "summaryMessageEnglish": "Understanding the abrogation of earlier rulings confirms the final jurisprudential consensus: intimacy itself renders Ghusl mandatory.",
+      "reference": "Sahih al-Bukhari 292",
+      "inBookRef": "Book 5, Hadith 45",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 45"
+    },
+    {
+      "id": 46,
+      "globalNum": 293,
+      "chapterNum": 29,
+      "narrator": "Riwayat hai: Ubai bin Ka'b (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Ubai bin Ka'b (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَحْيَى، عَنْ هِشَامِ بْنِ عُرْوَةَ، قَالَ أَخْبَرَنِي أَبِي قَالَ، أَخْبَرَنِي أَبُو أَيُّوبَ، قَالَ أَخْبَرَنِي أُبَىُّ بْنُ كَعْبٍ، أَنَّهُ قَالَ يَا رَسُولَ اللَّهِ إِذَا جَامَعَ الرَّجُلُ الْمَرْأَةَ فَلَمْ يُنْزِلْ قَالَ ‏ \"‏ يَغْسِلُ مَا مَسَّ الْمَرْأَةَ مِنْهُ، ثُمَّ يَتَوَضَّأُ وَيُصَلِّي ‏\"‏‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ الْغَسْلُ أَحْوَطُ، وَذَاكَ الآخِرُ، وَإِنَّمَا بَيَّنَّا لاِخْتِلاَفِهِمْ‏.‏",
+      "hinglishText": "<p>Hazrat Ubai bin Ka'b (رضي الله عنه) riwayat karte hain:</p>\n<ul>\n  <li><strong>Ubai ka sawaal:</strong> \"Maine Allah ke Rasool (ﷺ) se us shakhs ke baare mein daryaft kiya jo biwi se milaap kare magar inzaal na ho.\"</li>\n  <li><strong>Ibtedai Hukum:</strong> \"Aapne farmaya: 'Woh us hisse ko dho le jo aurat ki sharamgaah se laga ho, phir wuzu kare aur namaz padhe.'\"</li>\n  <li><strong>Imam Bukhari ki Tashreeh:</strong> (Imam Bukhari farmate hain: Ghusl karna sabse zyada mehfooz aur aakhri qat'i hukum hai, aur yahi shariat ka mustaqil faisla hai).</li>\n</ul>",
+      "englishText": "<p>Narrated Ubai bin Ka'b:</p>\n<ul>\n  <li><strong>Ubai's Inquiry:</strong> \"I asked Allah's Messenger (ﷺ) about a man who engages in sexual intercourse with his wife but does not ejaculate.\"</li>\n  <li><strong>Initial Ruling:</strong> \"He replied: 'He should wash the parts that touched the woman, perform ablution, and offer prayer.'\"</li>\n  <li><strong>Imam Bukhari's Clarification:</strong> \"(Imam Bukhari noted: Taking a full bath is safer and represents the final abrogating prophetic command).\"</li>\n</ul>",
+      "summaryMessage": "Ghusl-e-Janabat ka qat'i aur aakhri hukum yahi hai ke milaap ke baad poora ghusl kiya jaye, taake bandah mukammal paakizgi ke saath ibadat kare.",
+      "summaryMessageEnglish": "The final, enduring prophetic ruling establishes that complete Ghusl is strictly required after intimacy to ensure total purification for worship.",
+      "reference": "Sahih al-Bukhari 293",
+      "inBookRef": "Book 5, Hadith 46",
+      "uscMsaRef": "Vol. 1, Book 5, Hadith 46"
+    }
+  ]
+}

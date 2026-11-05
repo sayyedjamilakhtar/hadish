@@ -1,0 +1,1347 @@
+{
+  "bookNum": 11,
+  "title": "Friday Prayer",
+  "arabicTitle": "كتاب الجمعة",
+  "hinglishTitle": "Juma Ki Namaz",
+  "chapters": [
+    {
+      "num": 1,
+      "title": "The prescription of Friday [Salat-ul-Jumu'ah (Jumu'ah prayer)] and Khutba (religious talk) according to the Statement of Allah تعالى: \"When the call is proclaimed for the Salat (prayer) of Friday (Jumu'ah prayer) come to the remembrance of Allah [Jumu'ah religious talk (Khutba) and Salat (prayer)] and leave off business (and every other thing).\" (V.62:9)",
+      "arabicTitle": "باب فَرْضِ الْجُمُعَةِ لِقَوْلِ اللَّهِ تَعَالَى: {إِذَا نُودِيَ لِلصَّلاَةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَى ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ ذَلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ}.",
+      "hadithNums": [
+        876
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The superiority of taking a bath on friday",
+      "arabicTitle": "باب فَضْلِ الْغُسْلِ يَوْمَ الْجُمُعَةِ، وَهَلْ عَلَى الصَّبِيِّ شُهُودُ يَوْمِ الْجُمُعَةِ أَوْ عَلَى النِّسَاءِ",
+      "hadithNums": [
+        877,
+        878,
+        879
+      ]
+    },
+    {
+      "num": 3,
+      "title": "To perfume before going for the Friday (prayer)",
+      "arabicTitle": "باب الطِّيبِ لِلْجُمُعَةِ",
+      "hadithNums": [
+        880
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The superiority of Jumu'ah (prayer and Khutba)",
+      "arabicTitle": "باب فَضْلِ الْجُمُعَةِ",
+      "hadithNums": [
+        881
+      ]
+    },
+    {
+      "num": 5,
+      "title": "Ablution for the Friday prayer",
+      "arabicTitle": "باب الْوُضُوءِ يَوْمَ الْجُمُعَةِ",
+      "hadithNums": [
+        882
+      ]
+    },
+    {
+      "num": 6,
+      "title": "To use (hair) oil for the Friday prayer",
+      "arabicTitle": "باب الدُّهْنِ لِلْجُمُعَةِ",
+      "hadithNums": [
+        883,
+        884,
+        885
+      ]
+    },
+    {
+      "num": 7,
+      "title": "To wear the best clothes (for the Jumu'ah prayer)",
+      "arabicTitle": "باب يَلْبَسُ أَحْسَنَ مَا يَجِدُ",
+      "hadithNums": [
+        886
+      ]
+    },
+    {
+      "num": 8,
+      "title": "To clean the teeth with Siwak on Friday",
+      "arabicTitle": "باب السِّوَاكِ يَوْمَ الْجُمُعَةِ",
+      "introEnglish": "And Abu Sa'id said that the Prophet ﷺ used to clean his teeth. ​​",
+      "hadithNums": [
+        887,
+        888,
+        889
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Whoever cleans his teeth with Siwak",
+      "arabicTitle": "باب مَنْ تَسَوَّكَ بِسِوَاكِ غَيْرِهِ",
+      "hadithNums": [
+        890
+      ]
+    },
+    {
+      "num": 10,
+      "title": "What should be recited in the Fajr prayer on Friday",
+      "arabicTitle": "باب مَا يُقْرَأُ فِي صَلاَةِ الْفَجْرِ يَوْمَ الْجُمُعَةِ",
+      "hadithNums": [
+        891
+      ]
+    },
+    {
+      "num": 11,
+      "title": "To offer Jumu'ah prayer and Khutba in villages and towns",
+      "arabicTitle": "باب الْجُمُعَةِ فِي الْقُرَى وَالْمُدْنِ",
+      "hadithNums": [
+        892,
+        893
+      ]
+    },
+    {
+      "num": 12,
+      "title": "Is the bath necessary for those who do not present themselves for the Jumu'ah prayer",
+      "arabicTitle": "باب هَلْ عَلَى مَنْ لَمْ يَشْهَدِ الْجُمُعَةَ غُسْلٌ مِنَ النِّسَاءِ وَالصِّبْيَانِ وَغَيْرِهِمْ",
+      "introEnglish": "And Ibn 'Umar said, \"A bath is compulsory for those on whom the Jumu'ah (prayer) is obligatory.\" ​​",
+      "hadithNums": [
+        894,
+        895,
+        897,
+        898
+      ]
+    },
+    {
+      "num": 13,
+      "title": "Permission for women to go to the mosques for Friday and night prayers",
+      "arabicTitle": "باب إِذْنِ النِّسَاءِ لِلْخُرُوجِ إِلَى الْمَسَاجِدِ",
+      "hadithNums": [
+        899,
+        900
+      ]
+    },
+    {
+      "num": 14,
+      "title": "Not to attend the Jumu'ah (prayer) if it is raining.",
+      "arabicTitle": "باب الرُّخْصَةِ إِنْ لَمْ يَحْضُرِ الْجُمُعَةَ فِي الْمَطَرِ",
+      "hadithNums": [
+        901
+      ]
+    },
+    {
+      "num": 15,
+      "title": "For whom is the Jumu'ah (prayer) compulsory?",
+      "arabicTitle": "بَابُ مِنْ أَيْنَ تُؤْتَى الْجُمُعَةُ، وَعَلَى مَنْ تَجِبُ؟",
+      "introEnglish": "(What judgment is inferred from) the Statement of Allah جل جلاله:\r\n\r\n\"...When the call is proclaimed for the Salat (prayer) on Friday (Jumu'ah prayer), come to the remembrance of Allah [Jumu'ah religious talk (Khutba) and Salat (prayer)].\" (V.62:9)\r\n\r\nAnd 'Ata said, \"If you are in a village and the Adhan is pronounced for the Salat-ul-Jumu'ah (Jumu'ah prayer), it is obligatory for you to present yourself for the Jumu'ah (prayer) whether you hear the Adhan or not. And at times, Anas used to establish the Salat-ul-Jumu'ah (Jumu'ah prayer) at his palace and sometimes he did not, while he was at a place called Az-Zawiya, situated at a distance of two parasangs (about six miles from Basrah).\"",
+      "hadithNums": [
+        902
+      ]
+    },
+    {
+      "num": 16,
+      "title": "The time for the Jumu'ah (prayer) is due when the sun declines (i.e. just after mid-day)",
+      "arabicTitle": "باب وَقْتُ الْجُمُعَةِ إِذَا زَالَتِ الشَّمْسُ",
+      "introEnglish": "The same was said by 'Umar, 'Ali, An-Nu'man bin Bashir, and 'Amr bin Huraith رضي الله عنهم. ​​",
+      "hadithNums": [
+        903,
+        904,
+        905
+      ]
+    },
+    {
+      "num": 17,
+      "title": "If it becomes very hot on Fridays",
+      "arabicTitle": "باب إِذَا اشْتَدَّ الْحَرُّ يَوْمَ الْجُمُعَةِ",
+      "hadithNums": [
+        906
+      ]
+    },
+    {
+      "num": 18,
+      "title": "To go walking unhurriedly",
+      "arabicTitle": "باب الْمَشْىِ إِلَى الْجُمُعَةِ",
+      "introEnglish": "And the Statement of Allah تعالى: \"...Come to the remembrance of Allah [Jumu'ah religious talk (Khutba) and Salat (prayer)]\" (V.62:9) and whoever said that the meaning of \"come\" is \"to prepare and go for the Salat (prayer)\" as is inferred from the Statement of Allah تعالى: \"And strives for it, with the necessary effort due for it...\" (V.17:19)\r\n\r\nAnd Ibn 'Abbas رضي الله عنهما said: \"Selling is forbidden at that time.\" And 'Ata' said, \"All types of work are forbidden [at the time of the Salat (prayer)].\" And narrated Az-Zuhri: If the Adhan is pronounced by the Mu'adh-dhin on Friday [for Salat-ul-Jumu'ah (Jumu'ah prayer)], anyone on a journey should attend the Salat (prayer).",
+      "hadithNums": [
+        907,
+        908,
+        909
+      ]
+    },
+    {
+      "num": 19,
+      "title": "One should not separate two persons on Fridays",
+      "arabicTitle": "باب لاَ يُفَرَّقُ بَيْنَ اثْنَيْنِ يَوْمَ الْجُمُعَةِ",
+      "hadithNums": [
+        910
+      ]
+    },
+    {
+      "num": 20,
+      "title": "A man should not make his brother get up to sit in his place",
+      "arabicTitle": "باب لاَ يُقِيمُ الرَّجُلُ أَخَاهُ يَوْمَ الْجُمُعَةِ وَيَقْعُدُ فِي مَكَانِهِ",
+      "hadithNums": [
+        911
+      ]
+    },
+    {
+      "num": 21,
+      "title": "Adhan on Friday (for the Jumu'ah prayer)",
+      "arabicTitle": "باب الأَذَانِ يَوْمَ الْجُمُعَةِ",
+      "hadithNums": [
+        912
+      ]
+    },
+    {
+      "num": 22,
+      "title": "One Mu'adh-dhin on Friday",
+      "arabicTitle": "باب الْمُؤَذِّنِ الْوَاحِدِ يَوْمَ الْجُمُعَةِ",
+      "hadithNums": [
+        913
+      ]
+    },
+    {
+      "num": 23,
+      "title": "The Imam repeats the wordings of the Adhan when he hears it",
+      "arabicTitle": "باب يُؤَذِّنُ الإِمَامُ عَلَى الْمِنْبَرِ إِذَا سَمِعَ النِّدَاءَ",
+      "hadithNums": [
+        914
+      ]
+    },
+    {
+      "num": 24,
+      "title": "To sit on the pulpit while Adhan is pronounced",
+      "arabicTitle": "باب الْجُلُوسِ عَلَى الْمِنْبَرِ عِنْدَ التَّأْذِينِ",
+      "hadithNums": [
+        915
+      ]
+    },
+    {
+      "num": 25,
+      "title": "Adhan before delivering the Khutba",
+      "arabicTitle": "باب التَّأْذِينِ عِنْدَ الْخُطْبَةِ",
+      "hadithNums": [
+        916
+      ]
+    },
+    {
+      "num": 26,
+      "title": "(To deliver) the Khutba on the pulpit",
+      "arabicTitle": "باب الْخُطْبَةِ عَلَى الْمِنْبَرِ",
+      "introEnglish": "And Anas رضي الله عنه said: \"The Prophet ﷺ delivered the Khutba on the pulpit.\" ​​",
+      "hadithNums": [
+        917,
+        918,
+        919
+      ]
+    },
+    {
+      "num": 27,
+      "title": "To deliver the Khutba while standing",
+      "arabicTitle": "باب الْخُطْبَةِ قَائِمًا",
+      "introEnglish": "And Anas رضي الله عنه said: \"While the Prophet ﷺ was delivering the Khutba (religious talk) standing...\"",
+      "hadithNums": [
+        920
+      ]
+    },
+    {
+      "num": 28,
+      "title": "The facing of the Imam towards the people",
+      "arabicTitle": "باب يَسْتَقْبِلُ الإِمَامُ الْقَوْمَ وَاسْتِقْبَالِ النَّاسِ الإِمَامَ إِذَا خَطَبَ",
+      "introEnglish": "And Ibn 'Umar and Anas رضي الله عنهم faced the Imam. ​​",
+      "hadithNums": [
+        921
+      ]
+    },
+    {
+      "num": 29,
+      "title": "Saying \"Ammaba'du\" in the Khutba",
+      "arabicTitle": "باب مَنْ قَالَ فِي الْخُطْبَةِ بَعْدَ الثَّنَاءِ أَمَّا بَعْدُ",
+      "introEnglish": "Ibn 'Abbas quoted this from the Prophet ﷺ. ​​",
+      "hadithNums": [
+        922,
+        923,
+        924,
+        925,
+        926,
+        927
+      ]
+    },
+    {
+      "num": 30,
+      "title": "To sit in between the two Khutba",
+      "arabicTitle": "باب الْقَعْدَةِ بَيْنَ الْخُطْبَتَيْنِ يَوْمَ الْجُمُعَةِ",
+      "hadithNums": [
+        928
+      ]
+    },
+    {
+      "num": 31,
+      "title": "To listen to the Khutba (religious talk) on Friday",
+      "arabicTitle": "باب الاِسْتِمَاعِ إِلَى الْخُطْبَةِ",
+      "hadithNums": [
+        929
+      ]
+    },
+    {
+      "num": 32,
+      "title": "During the Khutba, two Rak'a Salat before sitting (Tahayyat-ul-Masjid)",
+      "arabicTitle": "باب إِذَا رَأَى الإِمَامُ رَجُلاً جَاءَ وَهْوَ يَخْطُبُ أَمَرَهُ أَنْ يُصَلِّيَ رَكْعَتَيْنِ",
+      "hadithNums": [
+        930
+      ]
+    },
+    {
+      "num": 33,
+      "title": "When the Imam is delivering the Khutba, a light two Rak'a Salat (prayer) (Tahayyat-ul Masjid)",
+      "arabicTitle": "باب مَنْ جَاءَ وَالإِمَامُ يَخْطُبُ صَلَّى رَكْعَتَيْنِ خَفِيفَتَيْنِ",
+      "hadithNums": [
+        931
+      ]
+    },
+    {
+      "num": 34,
+      "title": "To raise hands during the Khutba (religious talk)",
+      "arabicTitle": "باب رَفْعِ الْيَدَيْنِ فِي الْخُطْبَةِ",
+      "hadithNums": [
+        932
+      ]
+    },
+    {
+      "num": 35,
+      "title": "Istisqa' in the Khutba on Friday",
+      "arabicTitle": "باب الاِسْتِسْقَاءِ فِي الْخُطْبَةِ يَوْمَ الْجُمُعَةِ",
+      "hadithNums": [
+        933
+      ]
+    },
+    {
+      "num": 36,
+      "title": "One should keep quiet and listen while the Imam is delivering the Khutba",
+      "arabicTitle": "باب الإِنْصَاتِ يَوْمَ الْجُمُعَةِ وَالإِمَامُ يَخْطُبُ",
+      "introEnglish": "And if a person says to his companion: \"Be quiet and listen,\" even then he is doing something wrong (which will reduce his reward). Narrated Salman: The Prophet ﷺ said, \"Whenever the Imam is delivering the Khutba (religious talk), it is essential for the audience to keep quiet and listen.\" ​​",
+      "hadithNums": [
+        934
+      ]
+    },
+    {
+      "num": 37,
+      "title": "An hour (opportune-lucky time) on Friday",
+      "arabicTitle": "باب السَّاعَةِ الَّتِي فِي يَوْمِ الْجُمُعَةِ",
+      "hadithNums": [
+        935
+      ]
+    },
+    {
+      "num": 38,
+      "title": "If some people leave while the Imam during the Salat-ul-Jumu'ah",
+      "arabicTitle": "باب إِذَا نَفَرَ النَّاسُ عَنِ الإِمَامِ فِي صَلاَةِ الْجُمُعَةِ فَصَلاَةُ الإِمَامِ وَمَنْ بَقِيَ جَائِزَةٌ",
+      "hadithNums": [
+        936
+      ]
+    },
+    {
+      "num": 39,
+      "title": "To offer Salat before and after the Jumu'ah prayer",
+      "arabicTitle": "باب الصَّلاَةِ بَعْدَ الْجُمُعَةِ وَقَبْلَهَا",
+      "hadithNums": [
+        937
+      ]
+    },
+    {
+      "num": 40,
+      "title": "When the Salat is ended, you may disperse through the land, and seek of the Bounty of Allah",
+      "arabicTitle": "بَابُ قَوْلِ اللَّهِ تَعَالَى: {فَإِذَا قُضِيَتِ الصَّلاَةُ فَانْتَشِرُوا فِي الأَرْضِ وَابْتَغُوا مِنْ فَضْلِ اللَّهِ}",
+      "hadithNums": [
+        938,
+        939
+      ]
+    },
+    {
+      "num": 41,
+      "title": "The afternoon nap after the Jumu'ah (prayer)",
+      "arabicTitle": "باب الْقَائِلَةِ بَعْدَ الْجُمُعَةِ",
+      "hadithNums": [
+        940,
+        941
+      ]
+    }
+  ],
+  "hadiths": [
+    {
+      "id": 1,
+      "globalNum": 876,
+      "chapterNum": 1,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، قَالَ حَدَّثَنَا أَبُو الزِّنَادِ، أَنَّ عَبْدَ الرَّحْمَنِ بْنَ هُرْمُزَ الأَعْرَجَ، مَوْلَى رَبِيعَةَ بْنِ الْحَارِثِ حَدَّثَهُ أَنَّهُ، سَمِعَ أَبَا هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ نَحْنُ الآخِرُونَ السَّابِقُونَ يَوْمَ الْقِيَامَةِ، بَيْدَ أَنَّهُمْ أُوتُوا الْكِتَابَ مِنْ قَبْلِنَا، ثُمَّ هَذَا يَوْمُهُمُ الَّذِي فُرِضَ عَلَيْهِمْ فَاخْتَلَفُوا فِيهِ، فَهَدَانَا اللَّهُ، فَالنَّاسُ لَنَا فِيهِ تَبَعٌ، الْيَهُودُ غَدًا وَالنَّصَارَى بَعْدَ غَدٍ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke unhone Rasoolullah (ﷺ) ko farmate suna:</p>\n<ul>\n  <li><strong>Duniya Mein Aakhir Aur Qayamat Mein Awwal:</strong> \"'Hum duniya mein aane ke aitebar se aakhri ummat hain, lekin Qayamat ke din sabse aage (pehla hisab paane wale) honge! Farq sirf yeh hai ke pichli ummaton ko Kitab humse pehle di gayi thi aur humein unke baad di gayi.'\"</li>\n  <li><strong>Juma Ka Muqaddas Din:</strong> \"'Yeh Juma ka din wahi mubarak din hai jo un par farz kiya gaya tha, lekin woh isme ikhtilaf karke bhatak gaye; aur Allah Ta'ala ne humein iski hidayat ata farmaayi! Pas tamaam log is maamle mein humare peeche hain: Yahood ka din agla (Saturday/Hafta) hai aur Esaaiyon ka din uske baad (Sunday/Itwar) hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that he heard the Messenger of Allah (ﷺ) saying:</p>\n<ul>\n  <li><strong>Last in History, Foremost on Resurrection Day:</strong> \"'We are the last nation in worldly chronological appearance, but we will be the foremost on the Day of Resurrection, even though previous nations received the Scripture before us!'\"</li>\n  <li><strong>The Sacred Designation of Friday:</strong> \"'This Friday was the very day ordained upon them for weekly assembly, yet they differed and strayed concerning it; but Allah guided us directly to it! Thus all nations follow us: the Jews on the following day (Saturday), and the Christians on the day thereafter (Sunday)!'\"</li>\n</ul>",
+      "summaryMessage": "Juma ka din aalam-e-Islam ka azeem tareen roohani aur tawheedi tehwar hai; Allah Ta'ala ne is ummat ko tamam dunya par fazilat bakhshi hai.",
+      "summaryMessageEnglish": "Friday is the paramount weekly festival of monotheistic worship, marking the distinct spiritual preeminence of the Muslim community.",
+      "reference": "Sahih al-Bukhari 876",
+      "inBookRef": "Book 11, Hadith 1",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 1"
+    },
+    {
+      "id": 2,
+      "globalNum": 877,
+      "chapterNum": 2,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا جَاءَ أَحَدُكُمُ الْجُمُعَةَ فَلْيَغْتَسِلْ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Juma Ke Ghusl Ka Hukum:</strong> \"'Jab tum mein se koi shakhs Juma ki namaz ke liye aaye, toh use chahiye ke woh ghusl (bath) zaroor kare!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar that the Messenger of Allah (ﷺ) commanded:</p>\n<ul>\n  <li><strong>Ablution of the Body for Friday:</strong> \"'Whenever any of you intends to attend the Friday prayer, let him take a bath (Ghusl) without fail!'\"</li>\n</ul>",
+      "summaryMessage": "Juma ke din namaz se pehle naha-dhokar aana shariat ka ahem tareen hukum aur paakeezgi ka nishan hai.",
+      "summaryMessageEnglish": "Taking a full ritual bath before attending Friday congregational prayer is an emphatic prophetic obligation.",
+      "reference": "Sahih al-Bukhari 877",
+      "inBookRef": "Book 11, Hadith 2",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 2"
+    },
+    {
+      "id": 3,
+      "globalNum": 878,
+      "chapterNum": 2,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ أَسْمَاءَ، قَالَ أَخْبَرَنَا جُوَيْرِيَةُ، عَنْ مَالِكٍ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ بْنِ عُمَرَ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ عُمَرَ بْنَ الْخَطَّابِ، بَيْنَمَا هُوَ قَائِمٌ فِي الْخُطْبَةِ يَوْمَ الْجُمُعَةِ إِذْ دَخَلَ رَجُلٌ مِنَ الْمُهَاجِرِينَ الأَوَّلِينَ مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم فَنَادَاهُ عُمَرُ أَيَّةُ سَاعَةٍ هَذِهِ قَالَ إِنِّي شُغِلْتُ فَلَمْ أَنْقَلِبْ إِلَى أَهْلِي حَتَّى سَمِعْتُ التَّأْذِينَ، فَلَمْ أَزِدْ أَنْ تَوَضَّأْتُ‏.‏ فَقَالَ وَالْوُضُوءُ أَيْضًا وَقَدْ عَلِمْتَ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَأْمُرُ بِالْغُسْلِ‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Umar (رضي الله عنهما) bayaan karte hain:</p>\n<ul>\n  <li><strong>Hazrat 'Umar Ka Khutba Aur 'Uthman Ka Dakhila:</strong> \"Ameer-ul-Momineen Hazrat 'Umar bin Al-Khattab (رضي الله عنه) Juma ke din khutba de rahe the ke Sahaba-e-Awwaleen mein se ek Sahabi (Hazrat 'Uthman bin 'Affan) masjid mein daakhil hue. Hazrat 'Umar ne khutba rokk kar farmaya: 'Yeh kaun sa waqt hai aane ka?!'\"</li>\n  <li><strong>Hazrat 'Uthman Ka Jawaab:</strong> \"Unhone arz kiya: 'Main bazaar mein masroof tha, azaan sunte hi wapsi ki aur wudu karne ke siwa kuch zyada nahi kar saka!' Hazrat 'Umar ne farmaya: 'Sirf wudu par iktifa kiya?! Halaanke aap achhi tarah jaante hain ke Rasoolullah (ﷺ) ne Juma ke din ghusl karne ka taakeedi hukum farmaya tha!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar:</p>\n<ul>\n  <li><strong>'Umar's Admonition During the Sermon:</strong> \"While 'Umar bin Al-Khattab was standing delivering the Friday sermon, one of the earliest foremost Companions ('Uthman bin 'Affan) entered the mosque. 'Umar addressed him from the pulpit: 'What hour of arrival is this?!'\"</li>\n  <li><strong>'Uthman's Apology:</strong> \"He replied: 'I was occupied in the market until I heard the Adhan, whereupon I had no time to do more than perform ablution (Wudu)!' 'Umar rebuked gently: 'Ablution only?! While you well know that Allah's Messenger (ﷺ) explicitly commanded taking a full bath on Friday!'\"</li>\n</ul>",
+      "summaryMessage": "Juma ke liye waqt par aana aur ghusl ka ehtemaam karna azeem buzurgon ka mamool tha; barmala naseehat deen ki bhalayi ke liye hoti hai.",
+      "summaryMessageEnglish": "Punctuality and bathing for Friday prayer are vital obligations; public counsel among leaders fosters accountability and righteousness.",
+      "reference": "Sahih al-Bukhari 878",
+      "inBookRef": "Book 11, Hadith 3",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 3"
+    },
+    {
+      "id": 4,
+      "globalNum": 879,
+      "chapterNum": 2,
+      "narrator": "Riwayat hai: Abu Sa'eed Al-Khudri (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Sa'eed Al-Khudri (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ صَفْوَانَ بْنِ سُلَيْمٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ غُسْلُ يَوْمِ الْجُمُعَةِ وَاجِبٌ عَلَى كُلِّ مُحْتَلِمٍ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Sa'eed Al-Khudri (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Baaligh Musalman Par Ghusl:</strong> \"'Juma ke din har baaligh (mature) shakhs par ghusl karna wajib/taakeedi haq hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Sa'eed Al-Khudri that Allah's Messenger (ﷺ) decreed:</p>\n<ul>\n  <li><strong>Obligation upon Every Mature Person:</strong> \"'Taking a bath on Friday is an emphatic obligation upon every mature, adult believer!'\"</li>\n</ul>",
+      "summaryMessage": "Juma ka din aam dino jaisa nahi hai; is din mukammal taharat aur naha kar masjid aana baise sawab hai.",
+      "summaryMessageEnglish": "Friday stands apart from ordinary days; thorough bodily purification before congregation is strongly mandated.",
+      "reference": "Sahih al-Bukhari 879",
+      "inBookRef": "Book 11, Hadith 4",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 4"
+    },
+    {
+      "id": 5,
+      "globalNum": 880,
+      "chapterNum": 3,
+      "narrator": "Riwayat hai: Abu Sa'eed Al-Khudri (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Sa'eed Al-Khudri (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَلِيٌّ، قَالَ حَدَّثَنَا حَرَمِيُّ بْنُ عُمَارَةَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي بَكْرِ بْنِ الْمُنْكَدِرِ، قَالَ حَدَّثَنِي عَمْرُو بْنُ سُلَيْمٍ الأَنْصَارِيُّ، قَالَ أَشْهَدُ عَلَى أَبِي سَعِيدٍ قَالَ أَشْهَدُ عَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ الْغُسْلُ يَوْمَ الْجُمُعَةِ وَاجِبٌ عَلَى كُلِّ مُحْتَلِمٍ، وَأَنْ يَسْتَنَّ وَأَنْ يَمَسَّ طِيبًا إِنْ وَجَدَ ‏\"‏‏.‏ قَالَ عَمْرٌو أَمَّا الْغُسْلُ فَأَشْهَدُ أَنَّهُ وَاجِبٌ، وَأَمَّا الاِسْتِنَانُ وَالطِّيبُ فَاللَّهُ أَعْلَمُ أَوَاجِبٌ هُوَ أَمْ لاَ، وَلَكِنْ هَكَذَا فِي الْحَدِيثِ‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ هُوَ أَخُو مُحَمَّدِ بْنِ الْمُنْكَدِرِ وَلَمْ يُسَمَّ أَبُو بَكْرٍ هَذَا‏.‏ رَوَاهُ عَنْهُ بُكَيْرُ بْنُ الأَشَجِّ وَسَعِيدُ بْنُ أَبِي هِلاَلٍ وَعِدَّةٌ‏.‏ وَكَانَ مُحَمَّدُ بْنُ الْمُنْكَدِرِ يُكْنَى بِأَبِي بَكْرٍ وَأَبِي عَبْدِ اللَّهِ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Sa'eed (رضي الله عنه) gawahi dete hue bayaan karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Juma Ke Teen Aadaab:</strong> \"'Har baaligh shakhs par Juma ke din ghusl karna, miswak (teeth cleaning) karna, aur agar mayassar ho toh khushboo (perfume) lagana laazim hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Sa'eed Al-Khudri testifying that the Messenger of Allah (ﷺ) instructed:</p>\n<ul>\n  <li><strong>Three Friday Etiquettes:</strong> \"'It is incumbent upon every mature person on Friday to take a bath, clean his teeth with Siwak, and apply perfume if it is available!'\"</li>\n</ul>",
+      "summaryMessage": "Ghusl, miswak aur itar (khushboo) Juma ki teen buniyadi sunnatein hain jo musalman ko zeenat aur paakeezgi bakhshti hain.",
+      "summaryMessageEnglish": "Bathing, cleaning teeth with Siwak, and applying fragrance represent the core triad of Friday sunnah preparations.",
+      "reference": "Sahih al-Bukhari 880",
+      "inBookRef": "Book 11, Hadith 5",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 5"
+    },
+    {
+      "id": 6,
+      "globalNum": 881,
+      "chapterNum": 4,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ سُمَىٍّ، مَوْلَى أَبِي بَكْرِ بْنِ عَبْدِ الرَّحْمَنِ عَنْ أَبِي صَالِحٍ السَّمَّانِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنِ اغْتَسَلَ يَوْمَ الْجُمُعَةِ غُسْلَ الْجَنَابَةِ ثُمَّ رَاحَ فَكَأَنَّمَا قَرَّبَ بَدَنَةً، وَمَنْ رَاحَ فِي السَّاعَةِ الثَّانِيَةِ فَكَأَنَّمَا قَرَّبَ بَقَرَةً، وَمَنْ رَاحَ فِي السَّاعَةِ الثَّالِثَةِ فَكَأَنَّمَا قَرَّبَ كَبْشًا أَقْرَنَ، وَمَنْ رَاحَ فِي السَّاعَةِ الرَّابِعَةِ فَكَأَنَّمَا قَرَّبَ دَجَاجَةً، وَمَنْ رَاحَ فِي السَّاعَةِ الْخَامِسَةِ فَكَأَنَّمَا قَرَّبَ بَيْضَةً، فَإِذَا خَرَجَ الإِمَامُ حَضَرَتِ الْمَلاَئِكَةُ يَسْتَمِعُونَ الذِّكْرَ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Pehli Sa'at Mein Aana (Oont Ka Sadqa):</strong> \"'Jo shakhs Juma ke din ghusl-e-janabat jaisa kamil ghusl kare aur pehli ghadi (first hour) mein masjid jaye, toh goya usne Allah ki raah mein ek oont (camel) qurban kiya!'\"</li>\n  <li><strong>Doosri Sa'at (Gaye Ka Sadqa):</strong> \"'Jo doosri ghadi mein jaye, toh goya usne gaye (cow) ki qurbani di!'\"</li>\n  <li><strong>Teesri Sa'at (Menndhe Ka Sadqa):</strong> \"'Jo teesri ghadi mein jaye, toh goya usne seengon wala mendha (horned ram) sadqa kiya!'\"</li>\n  <li><strong>Chauthi Sa'at (Murghee Ka Sadqa):</strong> \"'Jo chauthi ghadi mein jaye, toh goya usne murghee (hen) sadqa ki!'\"</li>\n  <li><strong>Paanchwin Sa'at (Anday Ka Sadqa):</strong> \"'Aur jo paanchwin ghadi mein jaye, toh goya usne anda (egg) sadqa kiya!'\"</li>\n  <li><strong>Imam Ke Aane Par Register Band:</strong> \"'Phir jab Imam khutba ke liye nikal aata hai, toh farishte apne register lapet kar khutba aur zikr sunne ke liye baith jaate hain!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Messenger of Allah (ﷺ) announced:</p>\n<ul>\n  <li><strong>First Hour (Sacrifice of a Camel):</strong> \"'Whoever takes a comprehensive bath on Friday like that for Janabah and proceeds in the first hour, it is as though he sacrificed a camel for Allah's sake!'\"</li>\n  <li><strong>Second Hour (Sacrifice of a Cow):</strong> \"'Whoever departs in the second hour, it is as though he sacrificed a cow!'\"</li>\n  <li><strong>Third Hour (Sacrifice of a Ram):</strong> \"'Whoever departs in the third hour, it is as though he offered a horned ram!'\"</li>\n  <li><strong>Fourth Hour (Charity of a Hen):</strong> \"'Whoever departs in the fourth hour, it is as though he gave a hen in charity!'\"</li>\n  <li><strong>Fifth Hour (Charity of an Egg):</strong> \"'And whoever departs in the fifth hour, it is as though he gave an egg in charity!'\"</li>\n  <li><strong>Closing of Angelic Registers:</strong> \"'Then, when the Imam steps out for the Khutbah, the angels fold their scrolls and sit down to listen to the sermon and divine remembrance!'\"</li>\n</ul>",
+      "summaryMessage": "Juma ke din jitna jaldi masjid jayenge utna azeem sawab likha jayega; khutba shuru hone ke baad aane walon ka naam farishton ke khaas register mein darj nahi hota.",
+      "summaryMessageEnglish": "Arriving early on Friday yields immense celestial rewards likened to major sacrifices; once the sermon begins, special angelic registration ceases.",
+      "reference": "Sahih al-Bukhari 881",
+      "inBookRef": "Book 11, Hadith 6",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 6"
+    },
+    {
+      "id": 7,
+      "globalNum": 882,
+      "chapterNum": 5,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ عُمَرَ ـ رضى الله عنه ـ بَيْنَمَا هُوَ يَخْطُبُ يَوْمَ الْجُمُعَةِ إِذْ دَخَلَ رَجُلٌ فَقَالَ عُمَرُ لِمَ تَحْتَبِسُونَ عَنِ الصَّلاَةِ فَقَالَ الرَّجُلُ مَا هُوَ إِلاَّ سَمِعْتُ النِّدَاءَ تَوَضَّأْتُ‏.‏ فَقَالَ أَلَمْ تَسْمَعُوا النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا رَاحَ أَحَدُكُمْ إِلَى الْجُمُعَةِ فَلْيَغْتَسِلْ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah riwayat karte hain ke Hazrat 'Umar khutba de rahe the ke ek shakhs daakhil hua. Hazrat 'Umar ne pucha: 'Kyun late hue?' Usne arz kiya ke bazaar mein tha azaan sun kar sirf wudu kar saka. Hazrat 'Umar ne farmaya: 'Sirf wudu?! Halaanke Nabi (ﷺ) ne ghusl ka hukum diya tha!'</p>",
+      "englishText": "<p>Narrated Abu Hurairah that while 'Umar was delivering the sermon, a companion entered having only performed Wudu due to market business. 'Umar firmly reminded him of the prophetic mandate for Friday Ghusl.</p>",
+      "summaryMessage": "Juma ke din wudu kafi hai lekin ghusl karna afzal aur sunnat-e-muakkadah hai.",
+      "summaryMessageEnglish": "While ablution suffices legally, taking a full bath remains the highly rewarded and emphatic sunnah.",
+      "reference": "Sahih al-Bukhari 882",
+      "inBookRef": "Book 11, Hadith 7",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 7"
+    },
+    {
+      "id": 8,
+      "globalNum": 883,
+      "chapterNum": 6,
+      "narrator": "Riwayat hai: Salman Al-Farsi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Salman Al-Farsi (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنْ سَعِيدٍ الْمَقْبُرِيِّ، قَالَ أَخْبَرَنِي أَبِي، عَنِ ابْنِ وَدِيعَةَ، عَنْ سَلْمَانَ الْفَارِسِيِّ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ لاَ يَغْتَسِلُ رَجُلٌ يَوْمَ الْجُمُعَةِ، وَيَتَطَهَّرُ مَا اسْتَطَاعَ مِنْ طُهْرٍ، وَيَدَّهِنُ مِنْ دُهْنِهِ، أَوْ يَمَسُّ مِنْ طِيبِ بَيْتِهِ ثُمَّ يَخْرُجُ، فَلاَ يُفَرِّقُ بَيْنَ اثْنَيْنِ، ثُمَّ يُصَلِّي مَا كُتِبَ لَهُ، ثُمَّ يُنْصِتُ إِذَا تَكَلَّمَ الإِمَامُ، إِلاَّ غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الأُخْرَى ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Salman Al-Farsi (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Dus Dino Ke Gunahon Ki Bakhshish:</strong> \"'Jo shakhs Juma ke din ghusl kare, jahan tak mumkin ho safaayi aur paakeezgi haasil kare, apne tel (oil) ya ghar ki khushboo lagaye, phir masjid ki taraf nikle aur do namaziyon ke darmiyan phalang kar na ghusay (bheed na cheere), phir jitni nafal namaz uski qismat mein ho ada kare, aur phir jab Imam khutba de toh khamoshi se sune—toh uske is Juma se lekar pichle Juma tak ke tamaam gunah maaf kar diye jaate hain!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Salman Al-Farsi that the Prophet (ﷺ) promised:</p>\n<ul>\n  <li><strong>Expiation for Sins:</strong> \"'Whoever takes a bath on Friday, purifies himself thoroughly, grooms his hair with oil or applies household perfume, proceeds to the mosque without separating two people, offers whatever voluntary prayers are decreed for him, and then listens in rapt silence when the Imam speaks—his minor sins between this Friday and the previous one are completely forgiven!'\"</li>\n</ul>",
+      "summaryMessage": "Ghusl, khushboo, safon ko na phalangna aur khutba khamoshi se sunna guzashta haftay ke tamam gunahon ka kaffara ban jata hai.",
+      "summaryMessageEnglish": "Bathing, fragrance, respecting congregational seating, and silent listening expiate all minor sins accrued over the preceding week.",
+      "reference": "Sahih al-Bukhari 883",
+      "inBookRef": "Book 11, Hadith 8",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 8"
+    },
+    {
+      "id": 9,
+      "globalNum": 884,
+      "chapterNum": 6,
+      "narrator": "Riwayat hai: Tawus (رحمه الله) se:",
+      "narratorEnglish": "Narrated Tawus (may Allah have mercy upon him):",
+      "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ طَاوُسٌ قُلْتُ لاِبْنِ عَبَّاسٍ ذَكَرُوا أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ اغْتَسِلُوا يَوْمَ الْجُمُعَةِ وَاغْسِلُوا رُءُوسَكُمْ وَإِنْ لَمْ تَكُونُوا جُنُبًا، وَأَصِيبُوا مِنَ الطِّيبِ ‏\"‏‏.‏ قَالَ ابْنُ عَبَّاسٍ أَمَّا الْغُسْلُ فَنَعَمْ، وَأَمَّا الطِّيبُ فَلاَ أَدْرِي‏.‏",
+      "hinglishText": "<p>Tawus bayaan karte hain ke maine Hazrat Ibn 'Abbas (رضي الله عنهما) se arz kiya: 'Log riwayat karte hain ke Nabi (ﷺ) ne farmaya: Juma ke din ghusl karo aur sar dho kar saaf karo aur agar ahal-o-ayaal ke paas khushboo ho toh lagao!' Ibn 'Abbas ne farmaya: 'Ghusl ke baare mein toh yaqeenan sach hai, aur khushboo ke baare mein mujhe theek se nahi maloom.'</p>",
+      "englishText": "<p>Narrated Tawus that he questioned Ibn 'Abbas regarding narrations enjoining Friday bath, washing the head, and applying household perfume. Ibn 'Abbas confirmed: 'As for the bath, it is certain; but as for perfume, I cannot affirm with certainty.'</p>",
+      "summaryMessage": "Sahaba-e-Kiram hadith bayaan karne mein intehaai ehtiyat aur deen-daari barat-te the.",
+      "summaryMessageEnglish": "The Companions exercised meticulous caution and rigorous honesty in transmitting prophetic directives.",
+      "reference": "Sahih al-Bukhari 884",
+      "inBookRef": "Book 11, Hadith 9",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 9"
+    },
+    {
+      "id": 10,
+      "globalNum": 885,
+      "chapterNum": 6,
+      "narrator": "Riwayat hai: Tawus (رحمه الله) se:",
+      "narratorEnglish": "Narrated Tawus (may Allah have mercy upon him):",
+      "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُوسَى، قَالَ أَخْبَرَنَا هِشَامٌ، أَنَّ ابْنَ جُرَيْجٍ، أَخْبَرَهُمْ قَالَ أَخْبَرَنِي إِبْرَاهِيمُ بْنُ مَيْسَرَةَ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ أَنَّهُ ذَكَرَ قَوْلَ النَّبِيِّ صلى الله عليه وسلم فِي الْغُسْلِ يَوْمَ الْجُمُعَةِ فَقُلْتُ لاِبْنِ عَبَّاسٍ أَيَمَسُّ طِيبًا أَوْ دُهْنًا إِنْ كَانَ عِنْدَ أَهْلِهِ فَقَالَ لاَ أَعْلَمُهُ‏.‏",
+      "hinglishText": "<p>Tawus riwayat karte hain ke Hazrat Ibn 'Abbas ne Nabi (ﷺ) ke Juma ke ghusl ke farman ka zikr kiya, maine pucha: 'Kya khushboo aur tel bhi lagana chahiye?' Farmaya: 'Main nahi jaanta.'</p>",
+      "englishText": "<p>Narrated Tawus that Ibn 'Abbas cited the Prophet's directive on Friday bath, and when asked about oil and perfume, stated he possessed no definitive transmission.</p>",
+      "summaryMessage": "La-ilmi par 'main nahi jaanta' kehna aalim ki sachhi shaan hai.",
+      "summaryMessageEnglish": "Confessing 'I do not know' when uncertain exemplifies true scholarly integrity.",
+      "reference": "Sahih al-Bukhari 885",
+      "inBookRef": "Book 11, Hadith 10",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 10"
+    },
+    {
+      "id": 11,
+      "globalNum": 886,
+      "chapterNum": 7,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، رَأَى حُلَّةَ سِيَرَاءَ عِنْدَ باب الْمَسْجِدِ فَقَالَ يَا رَسُولَ اللَّهِ، لَوِ اشْتَرَيْتَ هَذِهِ فَلَبِسْتَهَا يَوْمَ الْجُمُعَةِ وَلِلْوَفْدِ إِذَا قَدِمُوا عَلَيْكَ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِنَّمَا يَلْبَسُ هَذِهِ مَنْ لاَ خَلاَقَ لَهُ فِي الآخِرَةِ ‏\"‏‏.‏ ثُمَّ جَاءَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم مِنْهَا حُلَلٌ، فَأَعْطَى عُمَرَ بْنَ الْخَطَّابِ ـ رضى الله عنه ـ مِنْهَا حُلَّةً فَقَالَ عُمَرُ يَا رَسُولَ اللَّهِ، كَسَوْتَنِيهَا وَقَدْ قُلْتَ فِي حُلَّةِ عُطَارِدٍ مَا قُلْتَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِنِّي لَمْ أَكْسُكَهَا لِتَلْبَسَهَا ‏\"‏‏.‏ فَكَسَاهَا عُمَرُ بْنُ الْخَطَّابِ ـ رضى الله عنه ـ أَخًا لَهُ بِمَكَّةَ مُشْرِكًا‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) bayaan karte hain ke Hazrat 'Umar ne masjid ke darwaze par reshmi jora (Utarid ka bikaau reshmi libaas) bikte dekha toh arz kiya: 'Aye Allah ke Rasool! Kaash aap ise khareed lein aur Juma ke din aur bahar se aane wale wafdon (delegations) ke saamne zeenat ke taur par pehna karein!' Nabi (ﷺ) ne farmaya: 'Ise toh sirf wahi shakhs pehanta hai jiska aakhirat mein koi hissa nahi (kyunke mardon ke liye resham haraam hai)!'</p>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar that 'Umar observed a fine silken cloak being sold at the mosque gate and suggested: 'O Messenger of Allah, purchase this to wear on Fridays and when receiving foreign delegations!' The Prophet replied: 'This is only worn in this world by one who has no portion in the hereafter (for pure silk is forbidden for men)!'\"</p>",
+      "summaryMessage": "Juma ke din behtareen aur saaf libaas pehanna sunnat hai, lekin mardon ke liye resham pehanna haraam hai.",
+      "summaryMessageEnglish": "Adorning oneself in one's finest clean garments on Friday is commendable sunnah, though pure silk is forbidden for men.",
+      "reference": "Sahih al-Bukhari 886",
+      "inBookRef": "Book 11, Hadith 11",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 11"
+    },
+    {
+      "id": 12,
+      "globalNum": 887,
+      "chapterNum": 8,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي ـ أَوْ عَلَى النَّاسِ ـ لأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلاَةٍ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Miswak Ki Ahmiyat:</strong> \"'Agar mujhe apni ummat par mashaqqat (hardship) ka andesha na hota, toh main unhein har namaz ke waqt miswak karne ka hukum (farz) farma deta!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Messenger of Allah (ﷺ) declared:</p>\n<ul>\n  <li><strong>Importance of the Siwak:</strong> \"'Were it not that I would place undue hardship upon my community, I would have made it mandatory upon them to use the Siwak at every prayer!'\"</li>\n</ul>",
+      "summaryMessage": "Miswak karna munh ki safaayi aur Allah Ta'ala ki khushnudi ka azeem zariya hai; namaz se pehle miswak karna sunnat-e-muakkadah hai.",
+      "summaryMessageEnglish": "Cleaning the mouth with Siwak purifies the breath and earns the pleasure of Allah; it is an emphasized sunnah before worship.",
+      "reference": "Sahih al-Bukhari 887",
+      "inBookRef": "Book 11, Hadith 12",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 12"
+    },
+    {
+      "id": 13,
+      "globalNum": 888,
+      "chapterNum": 8,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو مَعْمَرٍ، قَالَ حَدَّثَنَا عَبْدُ الْوَارِثِ، قَالَ حَدَّثَنَا شُعَيْبُ بْنُ الْحَبْحَابِ، حَدَّثَنَا أَنَسٌ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَكْثَرْتُ عَلَيْكُمْ فِي السِّوَاكِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Anas (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya: 'Maine tumhein miswak ke baare mein baar baar takeed farmayi hai (isliye iski hifazat karo)!'</p>",
+      "englishText": "<p>Narrated Anas that Allah's Messenger (ﷺ) affirmed: 'I have repeatedly exhorted you concerning the diligent use of the Siwak!'</p>",
+      "summaryMessage": "Nabi Kareem (ﷺ) ne miswak par kasrat se zor diya taake maashra paak-saaf rahe.",
+      "summaryMessageEnglish": "The Prophet repeatedly urged the use of the tooth-stick to maintain communal hygiene and health.",
+      "reference": "Sahih al-Bukhari 888",
+      "inBookRef": "Book 11, Hadith 13",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 13"
+    },
+    {
+      "id": 14,
+      "globalNum": 889,
+      "chapterNum": 8,
+      "narrator": "Riwayat hai: Hudhaifa bin Al-Yaman (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Hudhaifa bin Al-Yaman (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، قَالَ أَخْبَرَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، وَحُصَيْنٍ، عَنْ أَبِي وَائِلٍ، عَنْ حُذَيْفَةَ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا قَامَ مِنَ اللَّيْلِ يَشُوصُ فَاهُ‏.‏",
+      "hinglishText": "<p>Hazrat Hudhaifa (رضي الله عنه) farmate hain ke Nabi Kareem (ﷺ) jab raat ko tahajjud ke liye uthte the, toh apne munh ko miswak se khoob saaf farmate the.</p>",
+      "englishText": "<p>Narrated Hudhaifa that whenever the Prophet rose at night for Tahajjud prayer, he cleaned his mouth thoroughly with the Siwak.</p>",
+      "summaryMessage": "Neend se bedar hokar ibadat se pehle miswak karna sunnat-e-nabawi hai.",
+      "summaryMessageEnglish": "Cleansing the mouth with Siwak upon awakening before standing in night prayer is an established sunnah.",
+      "reference": "Sahih al-Bukhari 889",
+      "inBookRef": "Book 11, Hadith 14",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 14"
+    },
+    {
+      "id": 15,
+      "globalNum": 890,
+      "chapterNum": 9,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنِي سُلَيْمَانُ بْنُ بِلاَلٍ، قَالَ قَالَ هِشَامُ بْنُ عُرْوَةَ أَخْبَرَنِي أَبِي، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ دَخَلَ عَبْدُ الرَّحْمَنِ بْنُ أَبِي بَكْرٍ، وَمَعَهُ سِوَاكٌ يَسْتَنُّ بِهِ، فَنَظَرَ إِلَيْهِ رَسُولُ اللَّهِ صلى الله عليه وسلم فَقُلْتُ لَهُ أَعْطِنِي هَذَا السِّوَاكَ يَا عَبْدَ الرَّحْمَنِ‏.‏ فَأَعْطَانِيهِ فَقَصَمْتُهُ ثُمَّ مَضَغْتُهُ، فَأَعْطَيْتُهُ رَسُولَ اللَّهِ صلى الله عليه وسلم فَاسْتَنَّ بِهِ وَهْوَ مُسْتَسْنِدٌ إِلَى صَدْرِي‏.‏",
+      "hinglishText": "<p>Ummul Momineen Hazrat 'Aisha (رضي الله عنها) wisaal-e-nabawi ka riqqat-angez manzar bayaan karti hain ke 'Abdur Rahman bin Abi Bakr haath mein taaza miswak liye daakhil hue. Nabi (ﷺ) ne unki miswak ki taraf gaur se dekha:</p>\n<ul>\n  <li><strong>Aakhri Ghadiyon Mein Miswak:</strong> \"Maine poocha: 'Kya main aapke liye yeh miswak le loon?' Aapne sar ke ishare se farmaya: 'Haan!' Maine miswak li, use daanton se chaba kar narm kiya aur Nabi (ﷺ) ko pesh ki. Aapne aakhri waqt mein aisi behtareen miswak ki jaisi maine pehle kabhi nahi dekhi thi, phir aapka dast-e-mubarak gir gaya aur aap Allah se ja mile!\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Aisha describing the poignant final moments of the Prophet's life:</p>\n<ul>\n  <li><strong>The Final Act of Purification:</strong> \"'Abdur-Rahman entered holding a fresh Siwak, and the Prophet's gaze lingered upon it. I asked: 'Shall I soften it for you?' He nodded affirmatively. I chewed it to soften the bristles and handed it to him. He cleaned his teeth with unmatched diligence, then raised his hand uttering his final words to the Highest Companion on High!\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) ka aakhri dunya-wi amal miswak karna tha; yeh sunnat ki azeem qadr-o-manzilat ka saboot hai.",
+      "summaryMessageEnglish": "The final conscious worldly action of the Prophet (ﷺ) was using the Siwak, demonstrating its supreme spiritual status.",
+      "reference": "Sahih al-Bukhari 890",
+      "inBookRef": "Book 11, Hadith 15",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 15"
+    },
+    {
+      "id": 16,
+      "globalNum": 891,
+      "chapterNum": 10,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، عَنْ عَبْدِ الرَّحْمَنِ ـ هُوَ ابْنُ هُرْمُزَ ـ عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقْرَأُ فِي الْجُمُعَةِ فِي صَلاَةِ الْفَجْرِ ‏{‏الم * تَنْزِيلُ‏}‏ السَّجْدَةَ وَ‏{‏هَلْ أَتَى عَلَى الإِنْسَانِ‏}‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) Juma ke din Fajr ki namaz mein pehli rakat mein Surah Al-Sajdah (Alif-Lam-Meem Tanzeel) aur doosri rakat mein Surah Al-Insan (Hal ata 'alal-insan) tilawat farmate the.</p>",
+      "englishText": "<p>Narrated Abu Hurairah that the Prophet (ﷺ) used to recite Surah As-Sajdah in the first rak'a and Surah Al-Insan in the second rak'a during the dawn prayer on Friday.</p>",
+      "summaryMessage": "Juma ki Fajr mein Surah Sajdah aur Surah Dahr (Insan) padhna sunnat hai kyunke inme insaan ki takhleeq aur qayamat ka zikr hai.",
+      "summaryMessageEnglish": "Reciting Surah As-Sajdah and Surah Al-Insan in Friday Fajr mirrors the prophetic routine, contemplating creation and resurrection.",
+      "reference": "Sahih al-Bukhari 891",
+      "inBookRef": "Book 11, Hadith 16",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 16"
+    },
+    {
+      "id": 17,
+      "globalNum": 892,
+      "chapterNum": 11,
+      "narrator": "Riwayat hai: Ibn 'Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Ibn 'Abbas (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ، قَالَ حَدَّثَنَا إِبْرَاهِيمُ بْنُ طَهْمَانَ، عَنْ أَبِي جَمْرَةَ الضُّبَعِيِّ، عَنِ ابْنِ عَبَّاسٍ، أَنَّهُ قَالَ إِنَّ أَوَّلَ جُمُعَةٍ جُمِّعَتْ بَعْدَ جُمُعَةٍ فِي مَسْجِدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي مَسْجِدِ عَبْدِ الْقَيْسِ بِجُوَاثَى مِنَ الْبَحْرَيْنِ‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Abbas (رضي الله عنهما) bayaan karte hain ke Masjid-e-Nabawi ke baad Islam mein sabse pehla Juma Bahrain ke ilaqe Juwatha mein Qabeela 'Abdul Qais ki masjid mein qayam kiya gaya tha!</p>",
+      "englishText": "<p>Narrated Ibn 'Abbas that the very first Friday prayer offered in Islam after the congregation in the Prophet's Mosque in Medina was held in the village of Juwatha in Bahrain, in the mosque of the tribe of 'Abdul Qais!</p>",
+      "summaryMessage": "Gaon aur qasbon mein bhi ahl-e-imaan ka Juma qayam karna sahaba ke daur se mustanad taur par jaiz aur saabit hai.",
+      "summaryMessageEnglish": "Establishing Friday prayer in regional townships and villages outside major capitals is historically validated by early Muslim practice.",
+      "reference": "Sahih al-Bukhari 892",
+      "inBookRef": "Book 11, Hadith 17",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 17"
+    },
+    {
+      "id": 18,
+      "globalNum": 893,
+      "chapterNum": 11,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا بِشْرُ بْنُ مُحَمَّدٍ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنَا سَالِمُ بْنُ عَبْدِ اللَّهِ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ كُلُّكُمْ رَاعٍ ‏\"‏‏.‏ وَزَادَ اللَّيْثُ قَالَ يُونُسُ كَتَبَ رُزَيْقُ بْنُ حُكَيْمٍ إِلَى ابْنِ شِهَابٍ ـ وَأَنَا مَعَهُ يَوْمَئِذٍ بِوَادِي الْقُرَى ـ هَلْ تَرَى أَنْ أُجَمِّعَ‏.‏ وَرُزَيْقٌ عَامِلٌ عَلَى أَرْضٍ يَعْمَلُهَا، وَفِيهَا جَمَاعَةٌ مِنَ السُّودَانِ وَغَيْرِهِمْ، وَرُزَيْقٌ يَوْمَئِذٍ عَلَى أَيْلَةَ، فَكَتَبَ ابْنُ شِهَابٍ ـ وَأَنَا أَسْمَعُ ـ يَأْمُرُهُ أَنْ يُجَمِّعَ، يُخْبِرُهُ أَنَّ سَالِمًا حَدَّثَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ، الإِمَامُ رَاعٍ وَمَسْئُولٌ عَنْ رَعِيَّتِهِ، وَالرَّجُلُ رَاعٍ فِي أَهْلِهِ وَهْوَ مَسْئُولٌ عَنْ رَعِيَّتِهِ، وَالْمَرْأَةُ رَاعِيَةٌ فِي بَيْتِ زَوْجِهَا وَمَسْئُولَةٌ عَنْ رَعِيَّتِهَا، وَالْخَادِمُ رَاعٍ فِي مَالِ سَيِّدِهِ وَمَسْئُولٌ عَنْ رَعِيَّتِهِ ـ قَالَ وَحَسِبْتُ أَنْ قَدْ قَالَ ـ وَالرَّجُلُ رَاعٍ فِي مَالِ أَبِيهِ وَمَسْئُولٌ عَنْ رَعِيَّتِهِ وَكُلُّكُمْ رَاعٍ وَمَسْئُولٌ عَنْ رَعِيَّتِهِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) riwayat karte hain ke unhone Rasoolullah (ﷺ) ko farmate suna:</p>\n<ul>\n  <li><strong>Kullukum Ra'in (Har Shakhs Zimmedar Hai):</strong> \"'Tum mein se har shakhs nigehban (shepherd / guardian) hai aur har ek se uski ri'aya (underlings/family) ke baare mein sawal kiya jayega:'\"</li>\n  <li><strong>1. Hukmaran:</strong> \"Imam/Hukmaran nigehban hai aur usse uski awam ke baare mein poocha jayega.\"</li>\n  <li><strong>2. Mard:</strong> \"Mard apne ghar walon ka nigehban hai aur usse uske ahal-o-ayaal ke baare mein poocha jayega.\"</li>\n  <li><strong>3. Aurat:</strong> \"Aurat apne shohar ke ghar aur bachon ki nigehban hai aur usse uski zimmedari ke baare mein poocha jayega.\"</li>\n  <li><strong>4. Ghulam/Khadim:</strong> \"Khadim apne malik ke maal ka nigehban hai aur usse uske mutalliq poocha jayega. Khabardar! Tum mein se har shakhs zimmedar hai!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar that he heard the Messenger of Allah (ﷺ) proclaiming:</p>\n<ul>\n  <li><strong>Universal Moral Responsibility:</strong> \"'Every single one of you is a guardian, and every one of you will be held accountable for his charges:'\"</li>\n  <li><strong>1. The Ruler:</strong> \"The leader is a guardian over his people and will be questioned regarding his stewardship.\"</li>\n  <li><strong>2. The Man:</strong> \"A man is a guardian over his household and will be questioned regarding his family.\"</li>\n  <li><strong>3. The Woman:</strong> \"A woman is a guardian over her husband's home and children and will be questioned regarding her custody.\"</li>\n  <li><strong>4. The Servant:</strong> \"A servant is a guardian over his master's property and will be questioned regarding its trust. Beware, every one of you is a shepherd and answerable for his flock!'\"</li>\n</ul>",
+      "summaryMessage": "Har musalman par deeni aur maashrati zimmedari aaid hoti hai; Juma ki jama'at mein ahal-o-ayaal ki nigehbani ka ehsas zinda kiya jata hai.",
+      "summaryMessageEnglish": "Every individual bears moral stewardship; Friday assembly reinforces communal responsibility and mutual accountability before God.",
+      "reference": "Sahih al-Bukhari 893",
+      "inBookRef": "Book 11, Hadith 18",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 18"
+    },
+    {
+      "id": 19,
+      "globalNum": 894,
+      "chapterNum": 12,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ حَدَّثَنِي سَالِمُ بْنُ عَبْدِ اللَّهِ، أَنَّهُ سَمِعَ عَبْدَ اللَّهِ بْنَ عُمَرَ ـ رضى الله عنهما ـ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَنْ جَاءَ مِنْكُمُ الْجُمُعَةَ فَلْيَغْتَسِلْ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Umar bayaan karte hain ke Rasoolullah (ﷺ) ne farmaya: 'Tum mein se jo shakhs Juma ke liye aaye, woh zaroor ghusl kare!'</p>",
+      "englishText": "<p>Narrated Ibn 'Umar that the Messenger of Allah (ﷺ) affirmed: 'Whoever among you attends the Friday prayer must take a bath!'</p>",
+      "summaryMessage": "Juma ke ghusl ki takeed har musalman ke liye hai.",
+      "summaryMessageEnglish": "Friday bath is an emphasized duty for all attendees.",
+      "reference": "Sahih al-Bukhari 894",
+      "inBookRef": "Book 11, Hadith 19",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 19"
+    },
+    {
+      "id": 20,
+      "globalNum": 895,
+      "chapterNum": 12,
+      "narrator": "Riwayat hai: Abu Sa'eed Al-Khudri (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Sa'eed Al-Khudri (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ صَفْوَانَ بْنِ سُلَيْمٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ غُسْلُ يَوْمِ الْجُمُعَةِ وَاجِبٌ عَلَى كُلِّ مُحْتَلِمٍ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Sa'eed Al-Khudri riwayat karte hain ke Nabi (ﷺ) ne farmaya: 'Juma ke din har baaligh par ghusl wajib hai.'</p>",
+      "englishText": "<p>Narrated Abu Sa'eed Al-Khudri that the Prophet stated taking a bath on Friday is an emphatic obligation upon every mature Muslim.</p>",
+      "summaryMessage": "Taharat aur paki Juma ki namaz ki shaan hai.",
+      "summaryMessageEnglish": "Purity and physical cleanliness honor the majesty of Friday.",
+      "reference": "Sahih al-Bukhari 895",
+      "inBookRef": "Book 11, Hadith 20",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 20"
+    },
+    {
+      "id": 21,
+      "globalNum": 897,
+      "chapterNum": 12,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا وُهَيْبٌ، قَالَ حَدَّثَنَا ابْنُ طَاوُسٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ نَحْنُ الآخِرُونَ السَّابِقُونَ يَوْمَ الْقِيَامَةِ، أُوتُوا الْكِتَابَ مِنْ قَبْلِنَا، وَأُوتِينَاهُ مِنْ بَعْدِهِمْ، فَهَذَا الْيَوْمُ الَّذِي اخْتَلَفُوا فِيهِ فَهَدَانَا اللَّهُ، فَغَدًا لِلْيَهُودِ وَبَعْدَ غَدٍ لِلنَّصَارَى ‏\"‏‏.‏ فَسَكَتَ‏.‏ ثُمَّ قَالَ ‏\"‏ حَقٌّ عَلَى كُلِّ مُسْلِمٍ أَنْ يَغْتَسِلَ فِي كُلِّ سَبْعَةِ أَيَّامٍ يَوْمًا يَغْسِلُ فِيهِ رَأْسَهُ وَجَسَدَهُ ‏\"‏‏.‏\tثُمَّ قَالَ ‏\"‏ حَقٌّ عَلَى كُلِّ مُسْلِمٍ أَنْ يَغْتَسِلَ فِي كُلِّ سَبْعَةِ أَيَّامٍ يَوْمًا يَغْسِلُ فِيهِ رَأْسَهُ وَجَسَدَهُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya ke hum aakhir mein aane wali ummat hain lekin Qayamat ke din sabse aage honge, aur Juma ka din Allah ne humare liye makhsoos kiya hai.</p>",
+      "englishText": "<p>Narrated Abu Hurairah that the Prophet affirmed Muslims are chronologically the last nation but foremost on the Day of Judgment, gifted with Friday.</p>",
+      "summaryMessage": "Ummat-e-Muhammadiya ko Juma ki nemat ke sath sarbulandi bakhshi gayi hai.",
+      "summaryMessageEnglish": "The gift of Friday signifies divine elevation granted to this Ummah.",
+      "reference": "Sahih al-Bukhari 897",
+      "inBookRef": "Book 11, Hadith 21",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 21"
+    },
+    {
+      "id": 22,
+      "globalNum": 898,
+      "chapterNum": 12,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "رَوَاهُ أَبَانُ بْنُ صَالِحٍ عَنْ مُجَاهِدٍ، عَنْ طَاوُسٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ لِلَّهِ تَعَالَى عَلَى كُلِّ مُسْلِمٍ حَقٌّ أَنْ يَغْتَسِلَ فِي كُلِّ سَبْعَةِ أَيَّامٍ يَوْمًا ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah riwayat karte hain ke Nabi (ﷺ) ne farmaya: 'Allah Ta'ala ne har musalman par har saat din mein ek din (Juma) ghusl karna aur sar aur jism ko dhona laazim farmaya hai!'</p>",
+      "englishText": "<p>Narrated Abu Hurairah that the Prophet (ﷺ) declared: 'It is a duty upon every Muslim to wash his head and body at least once every seven days (on Friday)!'</p>",
+      "summaryMessage": "Haftay mein kam az kam ek din poore jism aur sar ka ghusl karna deen ka farman hai.",
+      "summaryMessageEnglish": "Washing the head and body at least once weekly on Friday is a core sanitary injunction of Islam.",
+      "reference": "Sahih al-Bukhari 898",
+      "inBookRef": "Book 11, Hadith 22",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 22"
+    },
+    {
+      "id": 23,
+      "globalNum": 899,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، حَدَّثَنَا شَبَابَةُ، حَدَّثَنَا وَرْقَاءُ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ ائْذَنُوا لِلنِّسَاءِ بِاللَّيْلِ إِلَى الْمَسَاجِدِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Umar riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Auraton Ko Masjid Aane Ki Ijazat:</strong> \"'Jab tumhari auratain raat ke waqt masjid jaane ki ijazat maangein toh unhein ijazat de diya karo!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Ibn 'Umar that the Prophet (ﷺ) instructed:</p>\n<ul>\n  <li><strong>Permission for Mosques:</strong> \"'Allow women to attend the mosques at night when they request permission!'\"</li>\n</ul>",
+      "summaryMessage": "Parde ke shar'i ehtemaam ke sath khawateen ko masjid aane se nahi rokna chahiye.",
+      "summaryMessageEnglish": "Women observing modest parameters should not be barred from congregational worship.",
+      "reference": "Sahih al-Bukhari 899",
+      "inBookRef": "Book 11, Hadith 23",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 23"
+    },
+    {
+      "id": 24,
+      "globalNum": 900,
+      "chapterNum": 13,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا يُوسُفُ بْنُ مُوسَى، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَتِ امْرَأَةٌ لِعُمَرَ تَشْهَدُ صَلاَةَ الصُّبْحِ وَالْعِشَاءِ فِي الْجَمَاعَةِ فِي الْمَسْجِدِ، فَقِيلَ لَهَا لِمَ تَخْرُجِينَ وَقَدْ تَعْلَمِينَ أَنَّ عُمَرَ يَكْرَهُ ذَلِكَ وَيَغَارُ قَالَتْ وَمَا يَمْنَعُهُ أَنْ يَنْهَانِي قَالَ يَمْنَعُهُ قَوْلُ رَسُولِ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ تَمْنَعُوا إِمَاءَ اللَّهِ مَسَاجِدَ اللَّهِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Umar bayaan karte hain ke Hazrat 'Umar bin Al-Khattab ki zauja (Hazrat 'Atika bint Zaid) Fajr aur 'Isha ki namaz Masjid-e-Nabawi mein ba-jama'at ada kiya karti theen. Unse kaha gaya: 'Aap kyun aati hain jabke aap jaanti hain ke 'Umar ghairat-mand hain?' Unhone farmaya: 'Toh phir woh mujhe mana kyun nahi kar dete?' Kaha gaya: 'Nabi Kareem (ﷺ) ka yeh farman unhein rokta hai: Allah ki bandiyon ko Allah ki masjido se mat roko!'</p>",
+      "englishText": "<p>Narrated Ibn 'Umar that 'Umar's wife ('Atika) used to attend Fajr and 'Isha in congregation. When asked why she attended knowing 'Umar's protective jealousy, she replied: 'Why then does he not forbid me?' They replied: 'The Prophet's prohibition restrains him: Do not forbid the maidservants of Allah from the mosques of Allah!'\"</p>",
+      "summaryMessage": "Sunnat-e-Rasool ke aage Sahaba apni zaati pasand-na-pasand ko qurban kar dete the.",
+      "summaryMessageEnglish": "The Companions subordinated personal preferences completely to authentic prophetic commands.",
+      "reference": "Sahih al-Bukhari 900",
+      "inBookRef": "Book 11, Hadith 24",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 24"
+    },
+    {
+      "id": 25,
+      "globalNum": 901,
+      "chapterNum": 14,
+      "narrator": "Riwayat hai: Muhammad bin Seereen (رحمه الله) se:",
+      "narratorEnglish": "Narrated Muhammad bin Seereen (may Allah have mercy upon him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا إِسْمَاعِيلُ، قَالَ أَخْبَرَنِي عَبْدُ الْحَمِيدِ، صَاحِبُ الزِّيَادِيِّ قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْحَارِثِ ابْنُ عَمِّ، مُحَمَّدِ بْنِ سِيرِينَ قَالَ ابْنُ عَبَّاسٍ لِمُؤَذِّنِهِ فِي يَوْمٍ مَطِيرٍ إِذَا قُلْتَ أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ‏.‏ فَلاَ تَقُلْ حَىَّ عَلَى الصَّلاَةِ‏.‏ قُلْ صَلُّوا فِي بُيُوتِكُمْ‏.‏ فَكَأَنَّ النَّاسَ اسْتَنْكَرُوا، قَالَ فَعَلَهُ مَنْ هُوَ خَيْرٌ مِنِّي، إِنَّ الْجُمُعَةَ عَزْمَةٌ، وَإِنِّي كَرِهْتُ أَنْ أُخْرِجَكُمْ، فَتَمْشُونَ فِي الطِّينِ وَالدَّحْضِ‏.‏",
+      "hinglishText": "<p>Ibn Seereen riwayat karte hain ke baarish ke din Hazrat Ibn 'Abbas (رضي الله عنهما) ne apne muazzin ko hukum diya ke woh azaan mein kahe: 'Sallu fee buyootikum' (Apne gharon mein namaz padho). Logon ne ta'ajjub kiya toh farmaya: 'Yeh mujhse behtar shakhs (Rasoolullah ﷺ) ne kiya tha; beshak Juma farz hai lekin main tumhe keechad aur phislan mein nikaalna pasand nahi karta!'</p>",
+      "englishText": "<p>Narrated Ibn Seereen that on a rainy Friday Ibn 'Abbas directed his caller to announce: 'Offer prayers in your homes.' Seeing their surprise, he asserted that one far superior to him (the Prophet) had done so, removing muddy hardship.</p>",
+      "summaryMessage": "Shadeed baarish mein Juma ke bajaye gharon mein Zuhr ki namaz padhne ki shari'at ijazat deti hai.",
+      "summaryMessageEnglish": "Torrential downpours legitimately exempt believers from Friday congregation, substituting Zuhr at home.",
+      "reference": "Sahih al-Bukhari 901",
+      "inBookRef": "Book 11, Hadith 25",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 25"
+    },
+    {
+      "id": 26,
+      "globalNum": 902,
+      "chapterNum": 15,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا أَحْمَدُ، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، قَالَ أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي جَعْفَرٍ، أَنَّ مُحَمَّدَ بْنَ جَعْفَرِ بْنِ الزُّبَيْرِ، حَدَّثَهُ عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم قَالَتْ كَانَ النَّاسُ يَنْتَابُونَ يَوْمَ الْجُمُعَةِ مِنْ مَنَازِلِهِمْ وَالْعَوَالِي، فَيَأْتُونَ فِي الْغُبَارِ، يُصِيبُهُمُ الْغُبَارُ وَالْعَرَقُ، فَيَخْرُجُ مِنْهُمُ الْعَرَقُ، فَأَتَى رَسُولَ اللَّهِ صلى الله عليه وسلم إِنْسَانٌ مِنْهُمْ وَهْوَ عِنْدِي، فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ لَوْ أَنَّكُمْ تَطَهَّرْتُمْ لِيَوْمِكُمْ هَذَا ‏\"‏‏.‏",
+      "hinglishText": "<p>Ummul Momineen Hazrat 'Aisha (رضي الله عنها) bayaan karti hain ke log apne gharon aur Madina ke baalaai ilaqon (Al-'Awali) se Juma ke liye aate the. Woh gard-o-ghubaar mein aate the aur unke ooni libaas se paseene ki boo aati thi. Ek martaba Nabi (ﷺ) ke paas aise log aaye toh aap (ﷺ) ne farmaya: 'Kaash tum is din (Juma) ke liye achhi tarah ghusl karke aate!'</p>",
+      "englishText": "<p>Narrated 'Aisha that people used to walk from their distant farms in Al-'Awali for Friday prayer, arriving dusty and perspiring in woolen cloaks. The Prophet (ﷺ) remarked gently: 'Would that you bathed thoroughly for this blessed day!'\"</p>",
+      "summaryMessage": "Masjid aane se pehle paseene aur badboo ko dhona aur ghusl karna sunnat-e-nabawi ka maqsad hai.",
+      "summaryMessageEnglish": "Washing away sweat and body odor through bathing before gathering in the mosque embodies prophetic wisdom.",
+      "reference": "Sahih al-Bukhari 902",
+      "inBookRef": "Book 11, Hadith 26",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 26"
+    },
+    {
+      "id": 27,
+      "globalNum": 903,
+      "chapterNum": 16,
+      "narrator": "Riwayat hai: Yahya bin Sa'eed (رحمه الله) se:",
+      "narratorEnglish": "Narrated Yahya bin Sa'eed (may Allah have mercy upon him):",
+      "arabicText": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا يَحْيَى بْنُ سَعِيدٍ، أَنَّهُ سَأَلَ عَمْرَةَ عَنِ الْغُسْلِ، يَوْمَ الْجُمُعَةِ فَقَالَتْ قَالَتْ عَائِشَةُ ـ رضى الله عنها ـ كَانَ النَّاسُ مَهَنَةَ أَنْفُسِهِمْ، وَكَانُوا إِذَا رَاحُوا إِلَى الْجُمُعَةِ رَاحُوا فِي هَيْئَتِهِمْ فَقِيلَ لَهُمْ لَوِ اغْتَسَلْتُمْ‏.‏",
+      "hinglishText": "<p>Yahya bin Sa'eed farmate hain ke maine 'Amrah bint 'Abdir Rahman se Juma ke ghusl ke baare mein pucha, toh unhone farmaya ke Hazrat 'Aisha ne bataya ke log mehnat-mazdoori karte the aur unke jism se paseena aata tha, isliye Nabi (ﷺ) ne unhein Juma ke din ghusl karne ka hukum diya.</p>",
+      "englishText": "<p>Narrated Yahya bin Sa'eed that 'Amrah related from 'Aisha that laborers working manual shifts perspired heavily, prompting the Prophet to command bathing on Fridays.</p>",
+      "summaryMessage": "Mehnatkash logon ko jama'at se pehle naha-dho kar taro-taaza hona chahiye.",
+      "summaryMessageEnglish": "Manual laborers must refresh themselves with a full bath before entering the public sanctuary.",
+      "reference": "Sahih al-Bukhari 903",
+      "inBookRef": "Book 11, Hadith 27",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 27"
+    },
+    {
+      "id": 28,
+      "globalNum": 904,
+      "chapterNum": 16,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا سُرَيْجُ بْنُ النُّعْمَانِ، قَالَ حَدَّثَنَا فُلَيْحُ بْنُ سُلَيْمَانَ، عَنْ عُثْمَانَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عُثْمَانَ التَّيْمِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، رضى الله عنه أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يُصَلِّي الْجُمُعَةَ حِينَ تَمِيلُ الشَّمْسُ‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) bayaan karte hain ke Rasoolullah (ﷺ) Juma ki namaz theek zawaal (suraj dhalne) ke foran baad awwal waqt mein ada farmate the!</p>",
+      "englishText": "<p>Narrated Anas bin Malik that the Prophet (ﷺ) used to offer the Friday prayer immediately after the sun declined past its zenith (midday)!</p>",
+      "summaryMessage": "Juma ki namaz dopahar dhalne ke foran baad pehle waqt par parhna sunnat hai.",
+      "summaryMessageEnglish": "Offering the Friday prayer promptly at the inception of midday is the authentic sunnah.",
+      "reference": "Sahih al-Bukhari 904",
+      "inBookRef": "Book 11, Hadith 28",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 28"
+    },
+    {
+      "id": 29,
+      "globalNum": 905,
+      "chapterNum": 16,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا حُمَيْدٌ، عَنْ أَنَسٍ، قَالَ كُنَّا نُبَكِّرُ بِالْجُمُعَةِ، وَنَقِيلُ بَعْدَ الْجُمُعَةِ‏.‏",
+      "hinglishText": "<p>Hazrat Anas (رضي الله عنه) farmate hain: 'Hum Juma ki namaz pehle waqt mein ada karte the aur uske baad qayloolah (dopahar ka aaraam) kiya karte the!'</p>",
+      "englishText": "<p>Narrated Anas: 'We used to offer the Friday prayer early, and only afterwards would we take our afternoon nap (Qailula)!'</p>",
+      "summaryMessage": "Aam dino mein qayloolah namaz se pehle hota tha lekin Juma ke din namaz itni jaldi hoti thi ke qayloolah namaz ke baad hota tha.",
+      "summaryMessageEnglish": "Unlike ordinary days, Friday prayer was expedited so early that afternoon rest occurred only after congregation.",
+      "reference": "Sahih al-Bukhari 905",
+      "inBookRef": "Book 11, Hadith 29",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 29"
+    },
+    {
+      "id": 30,
+      "globalNum": 906,
+      "chapterNum": 17,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي بَكْرٍ الْمُقَدَّمِيُّ، قَالَ حَدَّثَنَا حَرَمِيُّ بْنُ عُمَارَةَ، قَالَ حَدَّثَنَا أَبُو خَلْدَةَ ـ هُوَ خَالِدُ بْنُ دِينَارٍ ـ قَالَ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا اشْتَدَّ الْبَرْدُ بَكَّرَ بِالصَّلاَةِ، وَإِذَا اشْتَدَّ الْحَرُّ أَبْرَدَ بِالصَّلاَةِ، يَعْنِي الْجُمُعَةَ‏.‏ قَالَ يُونُسُ بْنُ بُكَيْرٍ أَخْبَرَنَا أَبُو خَلْدَةَ فَقَالَ بِالصَّلاَةِ، وَلَمْ يَذْكُرِ الْجُمُعَةَ‏.‏ وَقَالَ بِشْرُ بْنُ ثَابِتٍ حَدَّثَنَا أَبُو خَلْدَةَ قَالَ صَلَّى بِنَا أَمِيرٌ الْجُمُعَةَ ثُمَّ قَالَ لأَنَسٍ ـ رضى الله عنه ـ كَيْفَ كَانَ النَّبِيُّ صلى الله عليه وسلم يُصَلِّي الظُّهْرَ",
+      "hinglishText": "<p>Hazrat Anas farmate hain ke jab sardi hoti toh Nabi (ﷺ) namaz jaldi padha dete, aur jab garmi shadeed hoti toh thanda karke padhate the.</p>",
+      "englishText": "<p>Narrated Anas that in cold weather the Prophet expedited prayer early, and in severe heat he delayed until temperatures moderated.</p>",
+      "summaryMessage": "Mausam ke lehaaz se namaz ke waqt mein narmi baratna deen ki aasaani hai.",
+      "summaryMessageEnglish": "Adjusting congregational timing according to climatic extremes illustrates prophetic mercy.",
+      "reference": "Sahih al-Bukhari 906",
+      "inBookRef": "Book 11, Hadith 30",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 30"
+    },
+    {
+      "id": 31,
+      "globalNum": 907,
+      "chapterNum": 18,
+      "narrator": "Riwayat hai: Abu 'Abs (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu 'Abs (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، قَالَ حَدَّثَنَا يَزِيدُ بْنُ أَبِي مَرْيَمَ، قَالَ حَدَّثَنَا عَبَايَةُ بْنُ رِفَاعَةَ، قَالَ أَدْرَكَنِي أَبُو عَبْسٍ وَأَنَا أَذْهَبُ، إِلَى الْجُمُعَةِ فَقَالَ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَنِ اغْبَرَّتْ قَدَمَاهُ فِي سَبِيلِ اللَّهِ حَرَّمَهُ اللَّهُ عَلَى النَّارِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu 'Abs (رضي الله عنه) farmate hain ke maine Rasoolullah (ﷺ) ko farmate suna: 'Jis shakhs ke paaon Allah ki raah mein (namaz ya jihad ke liye) gard-aaloode (covered with dust) ho gaye, Allah Ta'ala uspar Jahannam ki aag ko haraam farma deta hai!'</p>",
+      "englishText": "<p>Narrated Abu 'Abs that he heard Allah's Messenger (ﷺ) proclaiming: 'Anyone whose feet become dusty in the path of Allah (walking to prayer or striving for His cause), Allah has strictly forbidden the Fire of Hell upon him!'</p>",
+      "summaryMessage": "Juma ki namaz ke liye paidal chalna gunahon se paaki aur Jahannam ki aag se azaadi ka parwana hai.",
+      "summaryMessageEnglish": "Walking on foot toward Friday congregation divinely shields the believer against the Fire of Hell.",
+      "reference": "Sahih al-Bukhari 907",
+      "inBookRef": "Book 11, Hadith 31",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 31"
+    },
+    {
+      "id": 32,
+      "globalNum": 908,
+      "chapterNum": 18,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، قَالَ الزُّهْرِيُّ عَنْ سَعِيدٍ، وَأَبِي، سَلَمَةَ عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ وَحَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ، أَنَّ أَبَا هُرَيْرَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ إِذَا أُقِيمَتِ الصَّلاَةُ فَلاَ تَأْتُوهَا تَسْعَوْنَ، وَأْتُوهَا تَمْشُونَ عَلَيْكُمُ السَّكِينَةُ، فَمَا أَدْرَكْتُمْ فَصَلُّوا، وَمَا فَاتَكُمْ فَأَتِمُّوا ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya: 'Jab namaz khadi ho jaye toh daudte hue mat aao, balki itminaan aur waqar ke saath chalo; jo hissa mil jaye use padho aur jo reh jaye use mukammal karo!'</p>",
+      "englishText": "<p>Narrated Abu Hurairah that Allah's Messenger (ﷺ) instructed: 'When prayer has commenced, do not rush running, but walk with serene dignity; whatever you catch, pray it, and whatever you missed, complete it!'</p>",
+      "summaryMessage": "Masjid ki taraf aate waqt pur-waqar chalna namaz ki roohaniyat ka hissa hai.",
+      "summaryMessageEnglish": "Approaching prayer with serene composure rather than hurried running preserves sacred decorum.",
+      "reference": "Sahih al-Bukhari 908",
+      "inBookRef": "Book 11, Hadith 32",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 32"
+    },
+    {
+      "id": 33,
+      "globalNum": 909,
+      "chapterNum": 18,
+      "narrator": "Riwayat hai: 'Abdullah bin Abi Qatada (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin Abi Qatada (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ حَدَّثَنِي أَبُو قُتَيْبَةَ، قَالَ حَدَّثَنَا عَلِيُّ بْنُ الْمُبَارَكِ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ ـ لاَ أَعْلَمُهُ إِلاَّ عَنْ أَبِيهِ ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ تَقُومُوا حَتَّى تَرَوْنِي، وَعَلَيْكُمُ السَّكِينَةُ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Qatada (رضي الله عنه) farmate hain ke Nabi Kareem (ﷺ) ne farmaya: 'Jab tak tum mujhe masjid mein aate na dekh lo, tab tak namaz ke liye mat khade ho, aur itminaan ikhtiyar karo!'</p>",
+      "englishText": "<p>Narrated Abu Qatada that the Prophet (ﷺ) said: 'Do not stand up for prayer until you see me approaching, and maintain serene tranquility!'</p>",
+      "summaryMessage": "Safon mein be-chaini ke bajaye imam ke aane par pur-sukoon khade hona sunnat hai.",
+      "summaryMessageEnglish": "Waiting with dignified composure until the Imam emerges maintains orderly worship.",
+      "reference": "Sahih al-Bukhari 909",
+      "inBookRef": "Book 11, Hadith 33",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 33"
+    },
+    {
+      "id": 34,
+      "globalNum": 910,
+      "chapterNum": 19,
+      "narrator": "Riwayat hai: Salman Al-Farsi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Salman Al-Farsi (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا ابْنُ أَبِي ذِئْبٍ، عَنْ سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِيهِ، عَنِ ابْنِ وَدِيعَةَ، عَنْ سَلْمَانَ الْفَارِسِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنِ اغْتَسَلَ يَوْمَ الْجُمُعَةِ، وَتَطَهَّرَ بِمَا اسْتَطَاعَ مِنْ طُهْرٍ، ثُمَّ ادَّهَنَ أَوْ مَسَّ مِنْ طِيبٍ، ثُمَّ رَاحَ فَلَمْ يُفَرِّقْ بَيْنَ اثْنَيْنِ، فَصَلَّى مَا كُتِبَ لَهُ، ثُمَّ إِذَا خَرَجَ الإِمَامُ أَنْصَتَ، غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الأُخْرَى ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Salman Al-Farsi (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Juma Ke Paanch Sunehray Aadaab:</strong> \"'Jo shakhs Juma ke din ghusl kare, khoob paakeezgi haasil kare, apne tel ya khushboo lagaye, phir masjid jakar do namaziyon ke darmiyan phalang kar na ghusay, jitni namaz naseeb ho padhe, aur Imam ke khutba ko khamoshi se sune—toh uske is Juma se pichle Juma tak ke gunah maaf kar diye jaate hain!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Salman Al-Farsi that Allah's Messenger (ﷺ) affirmed:</p>\n<ul>\n  <li><strong>Five Golden Friday Etiquettes:</strong> \"'Whoever takes a bath on Friday, purifies himself thoroughly, uses oil or applies fragrance, proceeds to the mosque without separating two sitting persons, offers whatever voluntary prayers are decreed, and listens in respectful silence to the sermon—his minor sins between this and the preceding Friday are thoroughly expiated!'\"</li>\n</ul>",
+      "summaryMessage": "Juma ke din naha-dho kar, khushboo laga kar aana aur logon ko phalang kar aage na ghusna aadaab-e-masjid ka ahem tareen rukan hai.",
+      "summaryMessageEnglish": "Purifying oneself, wearing fragrance, and respecting the seating order of fellow congregants without stepping over them are cardinal etiquettes of Friday.",
+      "reference": "Sahih al-Bukhari 910",
+      "inBookRef": "Book 11, Hadith 34",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 34"
+    },
+    {
+      "id": 35,
+      "globalNum": 911,
+      "chapterNum": 20,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدٌ، قَالَ أَخْبَرَنَا مَخْلَدُ بْنُ يَزِيدَ، قَالَ أَخْبَرَنَا ابْنُ جُرَيْجٍ، قَالَ سَمِعْتُ نَافِعًا، يَقُولُ سَمِعْتُ ابْنَ عُمَرَ ـ رضى الله عنهما ـ يَقُولُ نَهَى النَّبِيُّ صلى الله عليه وسلم أَنْ يُقِيمَ الرَّجُلُ أَخَاهُ مِنْ مَقْعَدِهِ وَيَجْلِسَ فِيهِ‏.‏ قُلْتُ لِنَافِعٍ الْجُمُعَةَ قَالَ الْجُمُعَةَ وَغَيْرَهَا‏.‏",
+      "hinglishText": "<p>Hazrat 'Abdullah bin 'Umar (رضي الله عنهما) bayaan karte hain ke Rasoolullah (ﷺ) ne is baat se sakhti se mana farmaya:</p>\n<ul>\n  <li><strong>Kisi Ko Utha Kar Uski Jagah Baithne Ki Mumani'at:</strong> \"'Koi shakhs apne kisi musalman bhai ko uski baithne ki jagah se utha kar khud uski jagah par hargiz na baithe!'\"</li>\n  <li><strong>Sahaba Ka Tareeqa:</strong> \"Hazrat Ibn 'Umar se jab koi shakhs adab ki wajah se apni jagah chhod kar uth khada hota, toh Ibn 'Umar uski chodi hui jagah par hargiz nahi baithte the!\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Abdullah bin 'Umar that the Prophet (ﷺ) strictly prohibited:</p>\n<ul>\n  <li><strong>Prohibition of Displacing Others:</strong> \"'Let not a man make his brother rise from his seat and then sit in his place!'\"</li>\n  <li><strong>Ibn 'Umar's High Standard:</strong> \"If a person stood up out of deference to offer his seat to Ibn 'Umar, Ibn 'Umar would steadfastly refuse to occupy his vacated place!\"</li>\n</ul>",
+      "summaryMessage": "Masjid ya kisi bhi majlis mein pehle aane wale ka jagah par haq hota hai; kisi ko utha kar khud baithna takabbur aur zulm hai.",
+      "summaryMessageEnglish": "Whoever arrives first has rightful claim to his seat; displacing another person manifests arrogance and injustice.",
+      "reference": "Sahih al-Bukhari 911",
+      "inBookRef": "Book 11, Hadith 35",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 35"
+    },
+    {
+      "id": 36,
+      "globalNum": 912,
+      "chapterNum": 21,
+      "narrator": "Riwayat hai: As-Sa'ib bin Yazid (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated As-Sa'ib bin Yazid (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنِ الزُّهْرِيِّ، عَنِ السَّائِبِ بْنِ يَزِيدَ، قَالَ كَانَ النِّدَاءُ يَوْمَ الْجُمُعَةِ أَوَّلُهُ إِذَا جَلَسَ الإِمَامُ عَلَى الْمِنْبَرِ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم وَأَبِي بَكْرٍ وَعُمَرَ ـ رضى الله عنهما ـ فَلَمَّا كَانَ عُثْمَانُ ـ رضى الله عنه ـ وَكَثُرَ النَّاسُ زَادَ النِّدَاءَ الثَّالِثَ عَلَى الزَّوْرَاءِ‏.‏",
+      "hinglishText": "<p>Hazrat As-Sa'ib bin Yazid (رضي الله عنه) bayaan karte hain:</p>\n<ul>\n  <li><strong>Juma Ki Azaan Ka Tareeqi Nizam:</strong> \"Rasoolullah (ﷺ), Hazrat Abu Bakr (رضي الله عنه) aur Hazrat 'Umar (رضي الله عنه) ke mubarak zamane mein Juma ki azaan sirf us waqt hoti thi jab Imam mimbar par baith jaata tha!\"</li>\n</ul>",
+      "englishText": "<p>Narrated As-Sa'ib bin Yazid:</p>\n<ul>\n  <li><strong>Historical Timing of the Friday Call:</strong> \"During the lifetime of the Prophet (ﷺ), Abu Bakr, and 'Umar, the Adhan for Friday prayer was proclaimed solely at the moment the Imam sat upon the pulpit!\"</li>\n</ul>",
+      "summaryMessage": "Ahad-e-Risalat mein Juma ki ek hi azaan mimbar par imam ke baithte hi hoti thi jo khutba se muttasil thi.",
+      "summaryMessageEnglish": "In the prophetic era, the single Friday Adhan was proclaimed directly upon the Imam ascending the pulpit.",
+      "reference": "Sahih al-Bukhari 912",
+      "inBookRef": "Book 11, Hadith 36",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 36"
+    },
+    {
+      "id": 37,
+      "globalNum": 913,
+      "chapterNum": 22,
+      "narrator": "Riwayat hai: As-Sa'ib bin Yazid (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated As-Sa'ib bin Yazid (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي سَلَمَةَ الْمَاجِشُونُ، عَنِ الزُّهْرِيِّ، عَنِ السَّائِبِ بْنِ يَزِيدَ، أَنَّ الَّذِي، زَادَ التَّأْذِينَ الثَّالِثَ يَوْمَ الْجُمُعَةِ عُثْمَانُ بْنُ عَفَّانَ ـ رضى الله عنه ـ حِينَ كَثُرَ أَهْلُ الْمَدِينَةِ، وَلَمْ يَكُنْ لِلنَّبِيِّ صلى الله عليه وسلم مُؤَذِّنٌ غَيْرَ وَاحِدٍ، وَكَانَ التَّأْذِينُ يَوْمَ الْجُمُعَةِ حِينَ يَجْلِسُ الإِمَامُ، يَعْنِي عَلَى الْمِنْبَرِ‏.‏",
+      "hinglishText": "<p>Hazrat As-Sa'ib bin Yazid riwayat karte hain ke Ameer-ul-Momineen Hazrat 'Uthman bin 'Affan (رضي الله عنه) ne Juma ki azaan mein ek aur azaan (pehli azaan) ka azafa farmaya jab Madina Munawwarah ki abadi bohat zyada phail gayi!</p>",
+      "englishText": "<p>Narrated As-Sa'ib bin Yazid that 'Uthman bin 'Affan introduced the additional early Adhan for Friday prayer when the population of Medina expanded significantly.</p>",
+      "summaryMessage": "Khulafa-e-Rashideen ki sunnat deeni maslahat ke tehat jaari hoti hai aur ummat ke liye hidayat hai.",
+      "summaryMessageEnglish": "Legislative adaptations by the Rightly Guided Caliphs serving genuine communal needs carry binding validity.",
+      "reference": "Sahih al-Bukhari 913",
+      "inBookRef": "Book 11, Hadith 37",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 37"
+    },
+    {
+      "id": 38,
+      "globalNum": 914,
+      "chapterNum": 23,
+      "narrator": "Riwayat hai: Abu Umamah bin Sahl (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Umamah bin Sahl (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا ابْنُ مُقَاتِلٍ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا أَبُو بَكْرِ بْنُ عُثْمَانَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، قَالَ سَمِعْتُ مُعَاوِيَةَ بْنَ أَبِي سُفْيَانَ،، وَهُوَ جَالِسٌ عَلَى الْمِنْبَرِ، أَذَّنَ الْمُؤَذِّنُ قَالَ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ‏.‏ قَالَ مُعَاوِيَةُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ‏.‏ قَالَ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ‏.‏ فَقَالَ مُعَاوِيَةُ وَأَنَا‏.‏ فَقَالَ أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ‏.‏ فَقَالَ مُعَاوِيَةُ وَأَنَا‏.‏ فَلَمَّا أَنْ قَضَى التَّأْذِينَ قَالَ يَا أَيُّهَا النَّاسُ إِنِّي سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَلَى هَذَا الْمَجْلِسِ حِينَ أَذَّنَ الْمُؤَذِّنُ يَقُولُ مَا سَمِعْتُمْ مِنِّي مِنْ مَقَالَتِي‏.‏",
+      "hinglishText": "<p>Abu Umamah riwayat karte hain ke unhone Hazrat Mu'awiyah bin Abi Sufyan (رضي الله عنه) ko dekha: jab muazzin ne mimbar par baithe hue azaan di toh Hazrat Mu'awiyah ne uske har kalmay ka lafz ba lafz jawaab diya aur aakhir mein farmaya ke maine Nabi (ﷺ) ko aise hi karte suna tha.</p>",
+      "englishText": "<p>Narrated Abu Umamah that he witnessed Mu'awiyah repeating every phrase of the Adhan while seated on the pulpit, attributing the practice directly to the Messenger of Allah (ﷺ).</p>",
+      "summaryMessage": "Khateeb ya imam ko bhi azaan ka jawaab sunnat ke mutabiq ada karna chahiye.",
+      "summaryMessageEnglish": "Even the preacher seated upon the pulpit should reverently echo the words of the Adhan.",
+      "reference": "Sahih al-Bukhari 914",
+      "inBookRef": "Book 11, Hadith 38",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 38"
+    },
+    {
+      "id": 39,
+      "globalNum": 915,
+      "chapterNum": 24,
+      "narrator": "Riwayat hai: As-Sa'ib bin Yazid (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated As-Sa'ib bin Yazid (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ السَّائِبَ بْنَ يَزِيدَ، أَخْبَرَهُ أَنَّ التَّأْذِينَ الثَّانِيَ يَوْمَ الْجُمُعَةِ أَمَرَ بِهِ عُثْمَانُ حِينَ كَثُرَ أَهْلُ الْمَسْجِدِ، وَكَانَ التَّأْذِينُ يَوْمَ الْجُمُعَةِ حِينَ يَجْلِسُ الإِمَامُ‏.‏",
+      "hinglishText": "<p>Hazrat As-Sa'ib bayaan karte hain ke Hazrat 'Uthman ne Madina ke bazaar mein 'Az-Zawra' (bazaar ki buland imaarat) par azaan dilwayi taake door daraz ke tijarati log azaan sun kar namaz ke liye tayyar ho sakein.</p>",
+      "englishText": "<p>Narrated As-Sa'ib that 'Uthman instituted the early market Adhan at Az-Zawra' so distant merchants and citizens could prepare for Friday worship.</p>",
+      "summaryMessage": "Logon ko namaz se mutanabbih karne ke liye bazaar mein pehli azaan dilwana Hazrat Usman ki baseerat thi.",
+      "summaryMessageEnglish": "'Uthman's early market call ensured economic trade halted smoothly in preparation for sacred Friday assembly.",
+      "reference": "Sahih al-Bukhari 915",
+      "inBookRef": "Book 11, Hadith 39",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 39"
+    },
+    {
+      "id": 40,
+      "globalNum": 916,
+      "chapterNum": 25,
+      "narrator": "Riwayat hai: As-Sa'ib bin Yazid (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated As-Sa'ib bin Yazid (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، قَالَ سَمِعْتُ السَّائِبَ بْنَ يَزِيدَ، يَقُولُ إِنَّ الأَذَانَ يَوْمَ الْجُمُعَةِ كَانَ أَوَّلُهُ حِينَ يَجْلِسُ الإِمَامُ يَوْمَ الْجُمُعَةِ عَلَى الْمِنْبَرِ فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم وَأَبِي بَكْرٍ وَعُمَرَ ـ رضى الله عنهما ـ فَلَمَّا كَانَ فِي خِلاَفَةِ عُثْمَانَ ـ رضى الله عنه ـ وَكَثُرُوا، أَمَرَ عُثْمَانُ يَوْمَ الْجُمُعَةِ بِالأَذَانِ الثَّالِثِ، فَأُذِّنَ بِهِ عَلَى الزَّوْرَاءِ، فَثَبَتَ الأَمْرُ عَلَى ذَلِكَ‏.‏",
+      "hinglishText": "<p>Hazrat As-Sa'ib farmate hain ke Nabi (ﷺ) ke zamane mein sirf ek muazzin azaan deta tha jab aap mimbar par baithte the, aur iqamat namaz ke waqt hoti thi.</p>",
+      "englishText": "<p>Narrated As-Sa'ib confirming that during the Prophet's lifetime, a single caller announced the Adhan when the Prophet sat on the pulpit, followed by Iqama.</p>",
+      "summaryMessage": "Asal sunnat mimbar ke aage azaan dena aur iqamat par namaz shuru karna hai.",
+      "summaryMessageEnglish": "The pristine sunnah comprised the single call before the sermon and the final call to prayer.",
+      "reference": "Sahih al-Bukhari 916",
+      "inBookRef": "Book 11, Hadith 40",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 40"
+    },
+    {
+      "id": 41,
+      "globalNum": 917,
+      "chapterNum": 26,
+      "narrator": "Riwayat hai: Sahl bin Sa'd As-Sa'idi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Sahl bin Sa'd As-Sa'idi (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قَالَ حَدَّثَنَا يَعْقُوبُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ مُحَمَّدِ بْنِ عَبْدِ اللَّهِ بْنِ عَبْدٍ الْقَارِيُّ الْقُرَشِيُّ الإِسْكَنْدَرَانِيُّ، قَالَ حَدَّثَنَا أَبُو حَازِمِ بْنُ دِينَارٍ، أَنَّ رِجَالاً، أَتَوْا سَهْلَ بْنَ سَعْدٍ السَّاعِدِيَّ، وَقَدِ امْتَرَوْا فِي الْمِنْبَرِ مِمَّ عُودُهُ فَسَأَلُوهُ عَنْ ذَلِكَ فَقَالَ وَاللَّهِ إِنِّي لأَعْرِفُ مِمَّا هُوَ، وَلَقَدْ رَأَيْتُهُ أَوَّلَ يَوْمٍ وُضِعَ، وَأَوَّلَ يَوْمٍ جَلَسَ عَلَيْهِ رَسُولُ اللَّهِ صلى الله عليه وسلم أَرْسَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِلَى فُلاَنَةَ ـ امْرَأَةٍ قَدْ سَمَّاهَا سَهْلٌ ـ ‏\"‏ مُرِي غُلاَمَكِ النَّجَّارَ أَنْ يَعْمَلَ لِي أَعْوَادًا أَجْلِسُ عَلَيْهِنَّ إِذَا كَلَّمْتُ النَّاسَ ‏\"‏‏.‏ فَأَمَرَتْهُ فَعَمِلَهَا مِنْ طَرْفَاءِ الْغَابَةِ ثُمَّ جَاءَ بِهَا، فَأَرْسَلَتْ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَأَمَرَ بِهَا فَوُضِعَتْ هَا هُنَا، ثُمَّ رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم صَلَّى عَلَيْهَا، وَكَبَّرَ وَهْوَ عَلَيْهَا، ثُمَّ رَكَعَ وَهْوَ عَلَيْهَا، ثُمَّ نَزَلَ الْقَهْقَرَى فَسَجَدَ فِي أَصْلِ الْمِنْبَرِ ثُمَّ عَادَ، فَلَمَّا فَرَغَ أَقْبَلَ عَلَى النَّاسِ فَقَالَ ‏\"‏ أَيُّهَا النَّاسُ إِنَّمَا صَنَعْتُ هَذَا لِتَأْتَمُّوا وَلِتَعَلَّمُوا صَلاَتِي ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Sahl bin Sa'd (رضي الله عنه) se logon ne pucha ke Nabi Kareem (ﷺ) ka mimbar kis cheez ka bana tha? Unhone farmaya: 'Allah ki qasam! Main khoob jaanta hoon ke woh Al-Ghaba ke jhao (tamarisk tree) ki lakdi ka bana tha. Rasoolullah (ﷺ) ne ek aurat ke najaar (carpenter) ghulam ko hukum diya tha aur usne teen seedhiyon (three steps) ka mimbar banaya tha!'</p>",
+      "englishText": "<p>Narrated Sahl bin Sa'd when questioned about the Prophet's pulpit: 'By Allah, I know its timber well; it was crafted from tamarisk wood of Al-Ghaba by the carpenter slave of an Ansari woman, fashioned with three steps!'</p>",
+      "summaryMessage": "Mimbar par khade hokar khutba dena taake aawaz door tak jaye aur chehra nazar aaye sunnat-e-nabawi hai.",
+      "summaryMessageEnglish": "Delivering the sermon from an elevated three-tiered pulpit ensures visual presence and audible projection.",
+      "reference": "Sahih al-Bukhari 917",
+      "inBookRef": "Book 11, Hadith 41",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 41"
+    },
+    {
+      "id": 42,
+      "globalNum": 918,
+      "chapterNum": 26,
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin 'Abdullah (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ أَخْبَرَنِي يَحْيَى بْنُ سَعِيدٍ، قَالَ أَخْبَرَنِي ابْنُ أَنَسٍ، أَنَّهُ سَمِعَ جَابِرَ بْنَ عَبْدِ اللَّهِ، قَالَ كَانَ جِذْعٌ يَقُومُ إِلَيْهِ النَّبِيُّ صلى الله عليه وسلم فَلَمَّا وُضِعَ لَهُ الْمِنْبَرُ سَمِعْنَا لِلْجِذْعِ مِثْلَ أَصْوَاتِ الْعِشَارِ حَتَّى نَزَلَ النَّبِيُّ صلى الله عليه وسلم فَوَضَعَ يَدَهُ عَلَيْهِ‏.‏ قَالَ سُلَيْمَانُ عَنْ يَحْيَى أَخْبَرَنِي حَفْصُ بْنُ عُبَيْدِ اللَّهِ بْنِ أَنَسٍ أَنَّهُ سَمِعَ جَابِرًا‏.‏",
+      "hinglishText": "<p>Hazrat Jabir bin 'Abdullah (رضي الله عنهما) ek nihayat pur-asar maujiza bayaan karte hain:</p>\n<ul>\n  <li><strong>Khajoor Ke Sookhe Tane Ka Rona (Haneen-ul-Jidh'):</strong> \"Nabi Kareem (ﷺ) mimbar banne se pehle khajoor ke ek sookhe tane (date-palm trunk) se tek laga kar khutba diya karte the. Phir jab aapke liye lakdi ka mimbar ban gaya aur aap us par tashreef le gaye, toh us khajoor ke tane se gham ke mare aisi dardnak cheekh aur aah-o-bukaa nikalne lagi jaise koi chota bachha ya das maheene ki oontni ro rahi ho!\"</li>\n  <li><strong>Nabi (ﷺ) Ka Gale Lagana:</strong> \"Nabi Kareem (ﷺ) mimbar se neeche utar aaye aur us sookhe tane ko apne seene se laga liya! Woh phoot phoot kar siskiyan lene laga jaise koi rota hua bacha chup karaye jaane par sisakta hai! Nabi (ﷺ) ne farmaya: 'Yeh us Zikr-e-Ilahi ke chhoot jaane par ro raha tha jo yeh har Juma mujhse sunta tha!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jabir bin 'Abdullah regarding the profound miracle of the weeping palm trunk:</p>\n<ul>\n  <li><strong>The Wailing of the Palm Trunk (Haneen al-Jidh'):</strong> \"Before the pulpit was erected, the Prophet (ﷺ) used to lean against a dry date-palm trunk while preaching. When the new pulpit was placed and he mounted it, the severed palm trunk began weeping and wailing with agonizing groans like a mourning child or pregnant she-camel!\"</li>\n  <li><strong>The Prophet's Tender Embrace:</strong> \"Hearing its agony, Allah's Messenger (ﷺ) descended from the pulpit and embraced the weeping wood tightly to his chest! It whimpered softly like a soothed infant until pacified. The Prophet declared: 'It wept because of the loss of the Divine Remembrance it used to hear up close!'\"</li>\n</ul>",
+      "summaryMessage": "Be-jaan lakdi bhi Rasoolullah (ﷺ) ke firaq aur Zikr-e-Ilahi ke chhootne par ro padi; momin ke dil mein Nabi ki mohabbat is lakdi se kahin zyada honi chahiye.",
+      "summaryMessageEnglish": "Inanimate timber wept agonizingly over separation from the Prophet's sacred presence; a true believer's heart must burn with far deeper devotion.",
+      "reference": "Sahih al-Bukhari 918",
+      "inBookRef": "Book 11, Hadith 42",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 42"
+    },
+    {
+      "id": 43,
+      "globalNum": 919,
+      "chapterNum": 26,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَخْطُبُ عَلَى الْمِنْبَرِ فَقَالَ ‏ \"‏ مَنْ جَاءَ إِلَى الْجُمُعَةِ فَلْيَغْتَسِلْ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Umar bayaan karte hain ke maine Nabi (ﷺ) ko mimbar par khutba dete suna: 'Tum mein se jo shakhs Juma ke liye aaye woh ghusl kare!'</p>",
+      "englishText": "<p>Narrated Ibn 'Umar that he heard the Prophet delivering the sermon upon the pulpit saying: 'Whoever attends Friday prayer must take a bath!'\"</p>",
+      "summaryMessage": "Khutbay ke doran deen ke zaroori ahkaam sikhana sunnat hai.",
+      "summaryMessageEnglish": "Reinforcing fundamental religious obligations from the pulpit fulfills the primary purpose of the Friday sermon.",
+      "reference": "Sahih al-Bukhari 919",
+      "inBookRef": "Book 11, Hadith 43",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 43"
+    },
+    {
+      "id": 44,
+      "globalNum": 920,
+      "chapterNum": 27,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ الْقَوَارِيرِيُّ، قَالَ حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَخْطُبُ قَائِمًا ثُمَّ يَقْعُدُ ثُمَّ يَقُومُ، كَمَا تَفْعَلُونَ الآنَ‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Umar riwayat karte hain ke Nabi Kareem (ﷺ) khade hokar khutba dete the, phir dono khutbon ke darmiyan thodi dair baithte the, phir khade hokar doosra khutba dete the jaise aaj tum karte ho.</p>",
+      "englishText": "<p>Narrated Ibn 'Umar that the Prophet (ﷺ) used to deliver the sermon standing, then sit for a brief interval, and then stand to deliver the second sermon, just as practiced today.</p>",
+      "summaryMessage": "Juma ke do khutbe khade hokar dena aur darmiyan mein thodi dair baithna (Jalsa-e-Istirahat) sunnat-e-lazma hai.",
+      "summaryMessageEnglish": "Delivering two sermons while standing with a seated pause between them is an essential sunnah.",
+      "reference": "Sahih al-Bukhari 920",
+      "inBookRef": "Book 11, Hadith 44",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 44"
+    },
+    {
+      "id": 45,
+      "globalNum": 921,
+      "chapterNum": 28,
+      "narrator": "Riwayat hai: Abu Sa'eed Al-Khudri (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Sa'eed Al-Khudri (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُعَاذُ بْنُ فَضَالَةَ، قَالَ حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى، عَنْ هِلاَلِ بْنِ أَبِي مَيْمُونَةَ، حَدَّثَنَا عَطَاءُ بْنُ يَسَارٍ، أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ، قَالَ إِنَّ النَّبِيَّ صلى الله عليه وسلم جَلَسَ ذَاتَ يَوْمٍ عَلَى الْمِنْبَرِ وَجَلَسْنَا حَوْلَهُ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Sa'eed Al-Khudri (رضي الله عنه) bayaan karte hain ke ek din Nabi Kareem (ﷺ) mimbar par baithe aur hum aapke ird-gird baith gaye aur aapne humein dunya ki zeenat aur aazmaishon se aagah farmaya.</p>",
+      "englishText": "<p>Narrated Abu Sa'eed Al-Khudri that the Prophet sat upon the pulpit while the Companions gathered reverently around him, receiving profound warnings regarding worldly temptations.</p>",
+      "summaryMessage": "Imam ke gird baith kar adab se wa'az sunna sahaba ka mamool tha.",
+      "summaryMessageEnglish": "Sitting attentive and close around the spiritual guide fosters transformative learning.",
+      "reference": "Sahih al-Bukhari 921",
+      "inBookRef": "Book 11, Hadith 45",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 45"
+    },
+    {
+      "id": 46,
+      "globalNum": 922,
+      "chapterNum": 29,
+      "narrator": "Riwayat hai: Fatima bint Al-Mundhir (رحمها الله) se:",
+      "narratorEnglish": "Narrated Fatima bint Al-Mundhir (may Allah have mercy upon her):",
+      "arabicText": "وَقَالَ مَحْمُودٌ حَدَّثَنَا أَبُو أُسَامَةَ، قَالَ حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، قَالَ أَخْبَرَتْنِي فَاطِمَةُ بِنْتُ الْمُنْذِرِ، عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، قَالَتْ دَخَلْتُ عَلَى عَائِشَةَ ـ رضى الله عنها ـ وَالنَّاسُ يُصَلُّونَ قُلْتُ مَا شَأْنُ النَّاسِ فَأَشَارَتْ بِرَأْسِهَا إِلَى السَّمَاءِ‏.‏ فَقُلْتُ آيَةٌ فَأَشَارَتْ بِرَأْسِهَا أَىْ نَعَمْ‏.‏ قَالَتْ فَأَطَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم جِدًّا حَتَّى تَجَلاَّنِي الْغَشْىُ وَإِلَى جَنْبِي قِرْبَةٌ فِيهَا مَاءٌ فَفَتَحْتُهَا فَجَعَلْتُ أَصُبُّ مِنْهَا عَلَى رَأْسِي، فَانْصَرَفَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَقَدْ تَجَلَّتِ الشَّمْسُ، فَخَطَبَ النَّاسَ، وَحَمِدَ اللَّهَ بِمَا هُوَ أَهْلُهُ ثُمَّ قَالَ ‏\"‏ أَمَّا بَعْدُ ‏\"‏‏.‏ قَالَتْ وَلَغِطَ نِسْوَةٌ مِنَ الأَنْصَارِ، فَانْكَفَأْتُ إِلَيْهِنَّ لأُسَكِّتَهُنَّ فَقُلْتُ لِعَائِشَةَ مَا قَالَ قَالَتْ قَالَ ‏\"‏ مَا مِنْ شَىْءٍ لَمْ أَكُنْ أُرِيتُهُ إِلاَّ قَدْ رَأَيْتُهُ فِي مَقَامِي هَذَا حَتَّى الْجَنَّةَ وَالنَّارَ، وَإِنَّهُ قَدْ أُوحِيَ إِلَىَّ أَنَّكُمْ تُفْتَنُونَ فِي الْقُبُورِ مِثْلَ ـ أَوْ قَرِيبَ مِنْ ـ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، يُؤْتَى أَحَدُكُمْ، فَيُقَالُ لَهُ مَا عِلْمُكَ بِهَذَا الرَّجُلِ فَأَمَّا الْمُؤْمِنُ ـ أَوْ قَالَ الْمُوقِنُ شَكَّ هِشَامٌ ـ فَيَقُولُ هُوَ رَسُولُ اللَّهِ، هُوَ مُحَمَّدٌ صلى الله عليه وسلم جَاءَنَا بِالْبَيِّنَاتِ وَالْهُدَى فَآمَنَّا وَأَجَبْنَا وَاتَّبَعْنَا وَصَدَّقْنَا‏.‏ فَيُقَالُ لَهُ نَمْ صَالِحًا، قَدْ كُنَّا نَعْلَمُ إِنْ كُنْتَ لَتُؤْمِنُ بِهِ‏.‏ وَأَمَّا الْمُنَافِقُ ـ أَوْ قَالَ الْمُرْتَابُ شَكَّ هِشَامٌ ـ فَيُقَالُ لَهُ مَا عِلْمُكَ بِهَذَا الرَّجُلِ فَيَقُولُ لاَ أَدْرِي، سَمِعْتُ النَّاسَ يَقُولُونَ شَيْئًا فَقُلْتُهُ ‏\"‏‏.‏ قَالَ هِشَامٌ فَلَقَدْ قَالَتْ لِي فَاطِمَةُ فَأَوْعَيْتُهُ، غَيْرَ أَنَّهَا ذَكَرَتْ مَا يُغَلِّظُ عَلَيْهِ‏.‏",
+      "hinglishText": "<p>Fatima riwayat karti hain ke Hazrat Asma' bint Abi Bakr (رضي الله عنها) ne bataya: 'Main Hazrat 'Aisha ke paas gayi aur log namaz mein the, maine pucha logon ko kya hua? Unhone asmaan ki taraf ishara kiya toh maine dekha suraj grahan tha, phir Nabi (ﷺ) ne lamba khutba diya aur Allah ki hamd bayaan ki.'</p>",
+      "englishText": "<p>Narrated Fatima from Asma' bint Abi Bakr describing the eclipse gathering where the Prophet delivered an inspiring sermon after prolonged prayer.</p>",
+      "summaryMessage": "Qudrat ke azeem manazir par khutba aur naseehat farmaana sunnat hai.",
+      "summaryMessageEnglish": "Delivering spiritual reminders upon witnessing celestial events is authentic sunnah.",
+      "reference": "Sahih al-Bukhari 922",
+      "inBookRef": "Book 11, Hadith 46",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 46"
+    },
+    {
+      "id": 47,
+      "globalNum": 923,
+      "chapterNum": 29,
+      "narrator": "Riwayat hai: 'Amr bin Taghlib (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated 'Amr bin Taghlib (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مَعْمَرٍ، قَالَ حَدَّثَنَا أَبُو عَاصِمٍ، عَنْ جَرِيرِ بْنِ حَازِمٍ، قَالَ سَمِعْتُ الْحَسَنَ، يَقُولُ حَدَّثَنَا عَمْرُو بْنُ تَغْلِبَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أُتِيَ بِمَالٍ أَوْ سَبْىٍ فَقَسَمَهُ، فَأَعْطَى رِجَالاً وَتَرَكَ رِجَالاً فَبَلَغَهُ أَنَّ الَّذِينَ تَرَكَ عَتَبُوا، فَحَمِدَ اللَّهَ ثُمَّ أَثْنَى عَلَيْهِ، ثُمَّ قَالَ ‏ \"‏ أَمَّا بَعْدُ، فَوَاللَّهِ إِنِّي لأُعْطِي الرَّجُلَ، وَأَدَعُ الرَّجُلَ، وَالَّذِي أَدَعُ أَحَبُّ إِلَىَّ مِنَ الَّذِي أُعْطِي وَلَكِنْ أُعْطِي أَقْوَامًا لِمَا أَرَى فِي قُلُوبِهِمْ مِنَ الْجَزَعِ وَالْهَلَعِ، وَأَكِلُ أَقْوَامًا إِلَى مَا جَعَلَ اللَّهُ فِي قُلُوبِهِمْ مِنَ الْغِنَى وَالْخَيْرِ، فِيهِمْ عَمْرُو بْنُ تَغْلِبَ ‏\"‏‏.‏ فَوَاللَّهِ مَا أُحِبُّ أَنَّ لِي بِكَلِمَةِ رَسُولِ اللَّهِ صلى الله عليه وسلم حُمْرَ النَّعَمِ‏.‏ تَابَعَهُ يُونُسُ‏.‏",
+      "hinglishText": "<p>Hazrat 'Amr bin Taghlib (رضي الله عنه) bayaan karte hain ke Rasoolullah (ﷺ) ke paas maal aaya toh aapne use taqseem farmaya; kuch logon ko diya aur kuch ko chhod diya. Jinhein chhod diya unke dilon mein malal hua toh Nabi (ﷺ) ne khutba diya:</p>\n<ul>\n  <li><strong>Iman Par Bharosa:</strong> \"'Allah ki qasam! Main kisi ko deta hoon aur kisi ko chhod deta hoon; jise chhod deta hoon woh mujhe us shakhs se zyada pyara hota hai jise main deta hoon! Main sirf un logon ko deta hoon jinke dilon mein kamzori aur be-sabri dekhta hoon taake unka imaan bacha rahe, aur jin logon ke dilon mein Allah ne qana'at aur imaan ki daulat rakhi hai unhein unke imaan ke hawale kar deta hoon!'\"</li>\n  <li><strong>'Amr Ka Fakhar:</strong> \"'Amr ne farmaya: 'Nabi (ﷺ) ke is farman ke badle agar mujhe surkh oont bhi milte toh mujhe itni khushi na hoti!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated 'Amr bin Taghlib that when spoils arrived, the Prophet distributed them to some and withheld from others. Sensing dissatisfaction among those bypassed, he stood to preach:</p>\n<ul>\n  <li><strong>Trust in True Faith:</strong> \"'By Allah, I grant to one and withhold from another; yet the one from whom I withhold is dearer to me than the one to whom I give! I give solely to those whose hearts suffer weakness and anxiety fearing they might stumble, while I entrust those whom Allah endowed with richness of heart and faith to their internal conviction!'\"</li>\n  <li><strong>Enduring Joy:</strong> \"'Amr remarked: 'I would not trade the Prophet's tribute to our faith for herds of red camels!'\"</li>\n</ul>",
+      "summaryMessage": "Asal daulat maal-o-zar nahi balki dil ki be-niyazi aur imaan ki pukhtagi hai; Nabi Kareem mukhlis momino ke imaan par fakhar farmate the.",
+      "summaryMessageEnglish": "True richness resides in the contentment of faith; the Prophet placed supreme confidence in the steadfast convictions of sincere believers.",
+      "reference": "Sahih al-Bukhari 923",
+      "inBookRef": "Book 11, Hadith 47",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 47"
+    },
+    {
+      "id": 48,
+      "globalNum": 924,
+      "chapterNum": 29,
+      "narrator": "Riwayat hai: 'Aisha Siddiqa (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated 'Aisha Siddiqa (may Allah be pleased with her):",
+      "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، قَالَ أَخْبَرَنِي عُرْوَةُ، أَنَّ عَائِشَةَ، أَخْبَرَتْهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم خَرَجَ ذَاتَ لَيْلَةٍ مِنْ جَوْفِ اللَّيْلِ، فَصَلَّى فِي الْمَسْجِدِ، فَصَلَّى رِجَالٌ بِصَلاَتِهِ فَأَصْبَحَ النَّاسُ فَتَحَدَّثُوا، فَاجْتَمَعَ أَكْثَرُ مِنْهُمْ فَصَلَّوْا مَعَهُ، فَأَصْبَحَ النَّاسُ فَتَحَدَّثُوا فَكَثُرَ أَهْلُ الْمَسْجِدِ مِنَ اللَّيْلَةِ الثَّالِثَةِ، فَخَرَجَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَصَلَّوْا بِصَلاَتِهِ، فَلَمَّا كَانَتِ اللَّيْلَةُ الرَّابِعَةُ عَجَزَ الْمَسْجِدُ عَنْ أَهْلِهِ حَتَّى خَرَجَ لِصَلاَةِ الصُّبْحِ، فَلَمَّا قَضَى الْفَجْرَ أَقْبَلَ عَلَى النَّاسِ، فَتَشَهَّدَ ثُمَّ قَالَ ‏ \"‏ أَمَّا بَعْدُ فَإِنَّهُ لَمْ يَخْفَ عَلَىَّ مَكَانُكُمْ، لَكِنِّي خَشِيتُ أَنْ تُفْرَضَ عَلَيْكُمْ فَتَعْجِزُوا عَنْهَا ‏\"‏‏.‏ تَابَعَهُ يُونُسُ‏.‏",
+      "hinglishText": "<p>Hazrat 'Aisha bayaan karti hain ke Nabi Kareem (ﷺ) ne masjid mein raat ko namaz padhi aur log jama ho gaye, agle din mazeed badhe. Teesre ya chauthe din aap bahar nahi nikle aur subah farmaya: 'Maine tumhara shauq dekh liya tha, lekin main is dar se bahar nahi aaya ke kahin yeh namaz (tahajjud/tarawih) tum par farz na kardi jaye!'</p>",
+      "englishText": "<p>Narrated 'Aisha that the Prophet offered night prayers in the mosque and crowds multiplied over successive nights. He refrained from emerging on the fourth night, explaining: 'I perceived your zeal, but stayed inside fearing this prayer might be made obligatory upon you!'\"</p>",
+      "summaryMessage": "Nabi Kareem (ﷺ) apni ummat par hamesha rehmat aur takhfeef chahte the taake woh mashaqqat mein na padein.",
+      "summaryMessageEnglish": "The Prophet consistently prioritized communal mercy, preventing voluntary devotions from hardening into burdensome mandates.",
+      "reference": "Sahih al-Bukhari 924",
+      "inBookRef": "Book 11, Hadith 48",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 48"
+    },
+    {
+      "id": 49,
+      "globalNum": 925,
+      "chapterNum": 29,
+      "narrator": "Riwayat hai: Abu Humaid As-Sa'idi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Humaid As-Sa'idi (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي عُرْوَةُ، عَنْ أَبِي حُمَيْدٍ السَّاعِدِيِّ، أَنَّهُ أَخْبَرَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَامَ عَشِيَّةً بَعْدَ الصَّلاَةِ، فَتَشَهَّدَ وَأَثْنَى عَلَى اللَّهِ بِمَا هُوَ أَهْلُهُ ثُمَّ قَالَ ‏\"‏ أَمَّا بَعْدُ ‏\"‏‏.‏ تَابَعَهُ أَبُو مُعَاوِيَةَ وَأَبُو أُسَامَةَ عَنْ هِشَامٍ عَنْ أَبِيهِ عَنْ أَبِي حُمَيْدٍ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ أَمَّا بَعْدُ ‏\"‏‏.‏ تَابَعَهُ الْعَدَنِيُّ عَنْ سُفْيَانَ فِي أَمَّا بَعْدُ‏.‏",
+      "hinglishText": "<p>Hazrat Abu Humaid As-Sa'idi (رضي الله عنه) bayaan karte hain ke Rasoolullah (ﷺ) ne namaz ke baad khade hokar Tashahhud padha, phir 'Amma Ba'du' farmaya aur us amil (tax collector) par sakht tanbih farmaayi jisne kaha tha ke yeh sarkari maal hai aur yeh mujhe tohfe (gifts) mein mila hai:</p>\n<ul>\n  <li><strong>Tohfe Ki Haqeeqat:</strong> \"Nabi (ﷺ) ne farmaya: 'Woh shakhs apne baap ya maa ke ghar mein baith kar kyun na dekh leta ke kya usko yeh tohfe milte hain ya nahi?! Qasam hai us Zaat ki jiske haath mein meri jaan hai! Tum mein se jo shakhs bhi haraam maal lega, woh Qayamat ke din use apni gardan par uthaye hue aayega—khwah woh bilbilaata oont ho, dakarne wali gaye ho ya mimiati bakri ho!' Phir aapne dono haath utha kar farmaya: 'Aye Allah! Kya maine tera paigham pahuncha diya?!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Humaid As-Sa'idi that the Prophet (ﷺ) stood following prayer, recited Tashahhud, and declared 'Amma Ba'du,' delivering a powerful rebuke to an official who accepted personal gifts while collecting public revenues:</p>\n<ul>\n  <li><strong>The Test of Office:</strong> \"'Why did he not remain seated in his mother's or father's home to see whether gifts would be presented to him?! By Him in Whose Hand rests my soul! Whoever among you misappropriates anything unlawfully will carry it upon his neck on the Day of Resurrection—be it a braying camel, a lowing cow, or a bleating goat!' Raising his hands high he prayed: 'O Allah, have I not conveyed the Truth?!'\"</li>\n</ul>",
+      "summaryMessage": "Sarkari aur qaumi ohde par rehte hue rishwat ya tohfe lena haraam-e-mutlaq aur aakhirat mein azeem ruswaai hai.",
+      "summaryMessageEnglish": "Accepting private gifts while serving in public office is corruption and theft, resulting in humiliating public exposure on Judgment Day.",
+      "reference": "Sahih al-Bukhari 925",
+      "inBookRef": "Book 11, Hadith 49",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 49"
+    },
+    {
+      "id": 50,
+      "globalNum": 926,
+      "chapterNum": 29,
+      "narrator": "Riwayat hai: Al-Miswar bin Makhrama (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Al-Miswar bin Makhrama (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ حَدَّثَنِي عَلِيُّ بْنُ حُسَيْنٍ، عَنِ الْمِسْوَرِ بْنِ مَخْرَمَةَ، قَالَ قَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَسَمِعْتُهُ حِينَ تَشَهَّدَ يَقُولُ ‏ \"‏ أَمَّا بَعْدُ ‏\"‏‏.‏ تَابَعَهُ الزُّبَيْدِيُّ عَنِ الزُّهْرِيِّ‏.‏",
+      "hinglishText": "<p>Hazrat Al-Miswar bin Makhrama (رضي الله عنه) bayaan karte hain ke Rasoolullah (ﷺ) ne mimbar par khade hokar khutba diya aur Tashahhud ke baad 'Amma Ba'du' farmaya aur Sayyida Fatima (رضي الله عنها) ke baare mein farmaya: 'Fatima mere jigar ka tukda hai (Fatima bid'atun minnee), jisko usne takleef di usne mujhe takleef di!'</p>",
+      "englishText": "<p>Narrated Al-Miswar bin Makhrama that the Prophet (ﷺ) delivered a sermon upon the pulpit uttering Tashahhud and 'Amma Ba'du,' declaring concerning Lady Fatimah: 'Fatimah is a part of me; whoever hurts her hurts me!'</p>",
+      "summaryMessage": "Ahle Bait-e-At-har aur Sayyida Fatima Az-Zahra ki azmat-o-mohabbat imaan ka hissa hai.",
+      "summaryMessageEnglish": "Loving and honoring the Prophet's noble household and Lady Fatimah is an inseparable component of true faith.",
+      "reference": "Sahih al-Bukhari 926",
+      "inBookRef": "Book 11, Hadith 50",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 50"
+    },
+    {
+      "id": 51,
+      "globalNum": 927,
+      "chapterNum": 29,
+      "narrator": "Riwayat hai: Ibn 'Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Ibn 'Abbas (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبَانَ، قَالَ حَدَّثَنَا ابْنُ الْغَسِيلِ، قَالَ حَدَّثَنَا عِكْرِمَةُ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ صَعِدَ النَّبِيُّ صلى الله عليه وسلم الْمِنْبَرَ وَكَانَ آخِرَ مَجْلِسٍ جَلَسَهُ مُتَعَطِّفًا مِلْحَفَةً عَلَى مَنْكِبَيْهِ، قَدْ عَصَبَ رَأْسَهُ بِعِصَابَةٍ دَسِمَةٍ، فَحَمِدَ اللَّهَ وَأَثْنَى عَلَيْهِ ثُمَّ قَالَ ‏\"‏ أَيُّهَا النَّاسُ إِلَىَّ ‏\"‏‏.‏ فَثَابُوا إِلَيْهِ ثُمَّ قَالَ ‏\"‏ أَمَّا بَعْدُ، فَإِنَّ هَذَا الْحَىَّ مِنَ الأَنْصَارِ يَقِلُّونَ، وَيَكْثُرُ النَّاسُ، فَمَنْ وَلِيَ شَيْئًا مِنْ أُمَّةِ مُحَمَّدٍ صلى الله عليه وسلم فَاسْتَطَاعَ أَنْ يَضُرَّ فِيهِ أَحَدًا أَوْ يَنْفَعَ فِيهِ أَحَدًا، فَلْيَقْبَلْ مِنْ مُحْسِنِهِمْ، وَيَتَجَاوَزْ عَنْ مُسِيِّهِمْ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Abbas (رضي الله عنهما) bayaan karte hain ke Rasoolullah (ﷺ) apne sar-e-mubarak par patti baandhe hue aakhri martaba mimbar par tashreef laaye. Aapne Allah ki hamd-o-sana ke baad Ansar ke baare mein naseehat farmaayi: 'Log badhte jayenge lekin Ansar kam hote jayenge yahan tak ke khane mein namak ke barabar reh jayenge! Pas jo shakhs ummat ka ameer bane woh Ansar ke nek kaamo ki qadr kare aur unki kotahiyon se dar-guzar kare!'</p>",
+      "englishText": "<p>Narrated Ibn 'Abbas that the Prophet ascended the pulpit in his final public assembly with a cloth wound around his head. Praising Allah, he bequeathed: 'The Muslim populace will multiply while the Ansar will dwindle until they are like salt in food! Whoever holds authority over this Ummah, let him honor the good among them and overlook their shortcomings!'\"</p>",
+      "summaryMessage": "Ansar-e-Madina ki azeem qurbaniyon ki qadr karna aur unse mohabbat rakhna imaan ki nishani hai.",
+      "summaryMessageEnglish": "Cherishing the unmatched sacrifices of the Ansar and honoring their memory is a timeless hallmark of sincere faith.",
+      "reference": "Sahih al-Bukhari 927",
+      "inBookRef": "Book 11, Hadith 51",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 51"
+    },
+    {
+      "id": 52,
+      "globalNum": 928,
+      "chapterNum": 30,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا بِشْرُ بْنُ الْمُفَضَّلِ، قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَخْطُبُ خُطْبَتَيْنِ يَقْعُدُ بَيْنَهُمَا‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Umar riwayat karte hain ke Nabi Kareem (ﷺ) Juma ke din do khutbe dete the aur dono ke darmiyan thodi dair baithte the.</p>",
+      "englishText": "<p>Narrated Ibn 'Umar that the Prophet delivered two sermons on Friday, pausing in a brief seated rest between them.</p>",
+      "summaryMessage": "Do khutbon ke darmiyan baithna sunnat hai.",
+      "summaryMessageEnglish": "Pausing seated between the two sermons is the established sunnah.",
+      "reference": "Sahih al-Bukhari 928",
+      "inBookRef": "Book 11, Hadith 52",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 52"
+    },
+    {
+      "id": 53,
+      "globalNum": 929,
+      "chapterNum": 31,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي عَبْدِ اللَّهِ الأَغَرِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ إِذَا كَانَ يَوْمُ الْجُمُعَةِ، وَقَفَتِ الْمَلاَئِكَةُ عَلَى باب الْمَسْجِدِ يَكْتُبُونَ الأَوَّلَ فَالأَوَّلَ، وَمَثَلُ الْمُهَجِّرِ كَمَثَلِ الَّذِي يُهْدِي بَدَنَةً، ثُمَّ كَالَّذِي يُهْدِي بَقَرَةً، ثُمَّ كَبْشًا، ثُمَّ دَجَاجَةً، ثُمَّ بَيْضَةً، فَإِذَا خَرَجَ الإِمَامُ طَوَوْا صُحُفَهُمْ، وَيَسْتَمِعُونَ الذِّكْرَ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Darwaze Par Farishte:</strong> \"'Jab Juma ka din aata hai toh farishte masjid ke har darwaze par khade ho jaate hain aur sabse pehle aane wale ka naam pehle likhte hain (pehla darja oont, doosra gaye, teesra mendha, chautha murghee, paanchwa anda).'\"</li>\n  <li><strong>Khutba Shuru Hote Hi Register Band:</strong> \"'Phir jab Imam khutba dene ke liye bahar nikalta hai, toh farishte apne aamaal-naamay (scrolls) lapet kar khutba aur zikr-e-Ilahi sunne ke liye baith jaate hain!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Prophet (ﷺ) revealed:</p>\n<ul>\n  <li><strong>Angels at the Portals:</strong> \"'On Friday, angels stand at every gateway of the mosque writing down arrivals in precise sequence (the earliest earning reward like sacrificing a camel, then a cow, a ram, a hen, and an egg).'\"</li>\n  <li><strong>Closing the Rolls:</strong> \"'When the Imam emerges for the Khutbah, the angels fold their registration scrolls and sit listening attentively to the sermon and divine remembrance!'\"</li>\n</ul>",
+      "summaryMessage": "Khutba shuru hone se pehle masjid mein daakhil hona farishton ke khaas inam-yafta register mein naam darj karwata hai.",
+      "summaryMessageEnglish": "Arriving before the sermon commences secures inclusion in the angels' elite register of honors.",
+      "reference": "Sahih al-Bukhari 929",
+      "inBookRef": "Book 11, Hadith 53",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 53"
+    },
+    {
+      "id": 54,
+      "globalNum": 930,
+      "chapterNum": 32,
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin 'Abdullah (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا أَبُو النُّعْمَانِ، قَالَ حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ جَاءَ رَجُلٌ وَالنَّبِيُّ صلى الله عليه وسلم يَخْطُبُ النَّاسَ يَوْمَ الْجُمُعَةِ فَقَالَ ‏\"‏ أَصَلَّيْتَ يَا فُلاَنُ ‏\"‏‏.‏ قَالَ لاَ‏.‏ قَالَ ‏\"‏ قُمْ فَارْكَعْ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Jabir (رضي الله عنه) bayaan karte hain ke ek shakhs (Hazrat Sulaik Al-Ghatafani) Juma ke din masjid mein daakhil hua jabke Nabi (ﷺ) khutba de rahe the. Woh sunte hi baith gaya. Nabi Kareem (ﷺ) ne khutba ke doran usse pucha:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) Ka Sawal:</strong> \"'Aye falan! Kya tumne do rakat namaz padhi?'\"</li>\n  <li><strong>Jawaab:</strong> \"Usne arz kiya: 'Nahi!'\"</li>\n  <li><strong>Hukum:</strong> \"Aap (ﷺ) ne farmaya: 'Utho aur do rakat (Tahiyyat-ul-Masjid) halki ada karo!'\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jabir bin 'Abdullah:</p>\n<ul>\n  <li><strong>Arrival During Sermon:</strong> \"A man (Sulaik Al-Ghatafani) entered the mosque on Friday while the Prophet was preaching and sat down immediately. The Prophet interrupted his address asking:\"</li>\n  <li><strong>The Inquiry:</strong> \"'O so-and-so! Have you offered two rak'at?'\"</li>\n  <li><strong>The Answer:</strong> \"He replied: 'No!'\"</li>\n  <li><strong>The Injunction:</strong> \"The Prophet instructed: 'Stand up and pray two brief rak'at (Tahiyyat al-Masjid) before sitting!'\"</li>\n</ul>",
+      "summaryMessage": "Khutba chal raha ho tab bhi masjid mein aane wale ko do halki rakat (Tahiyyat-ul-Masjid) padh kar baithna sunnat-e-muakkadah hai.",
+      "summaryMessageEnglish": "Offering two concise rak'at of greeting (Tahiyyat al-Masjid) upon entering the mosque—even during the sermon—is firmly mandated.",
+      "reference": "Sahih al-Bukhari 930",
+      "inBookRef": "Book 11, Hadith 54",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 54"
+    },
+    {
+      "id": 55,
+      "globalNum": 931,
+      "chapterNum": 33,
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin 'Abdullah (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، سَمِعَ جَابِرًا، قَالَ دَخَلَ رَجُلٌ يَوْمَ الْجُمُعَةِ وَالنَّبِيُّ صلى الله عليه وسلم يَخْطُبُ فَقَالَ ‏\"‏ أَصَلَّيْتَ ‏\"‏‏.‏ قَالَ لاَ‏.‏ قَالَ ‏\"‏ فَصَلِّ رَكْعَتَيْنِ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Jabir riwayat karte hain ke Nabi (ﷺ) ne khutba ke doran aane wale shakhs ko do rakat padhne ka hukum farmaya.</p>",
+      "englishText": "<p>Narrated Jabir that the Prophet commanded an entering worshipper to offer two rak'at while the Khutbah was underway.</p>",
+      "summaryMessage": "Tahiyyat-ul-Masjid ka chhodna munasib nahi hai.",
+      "summaryMessageEnglish": "Tahiyyat al-Masjid remains essential even during active preaching.",
+      "reference": "Sahih al-Bukhari 931",
+      "inBookRef": "Book 11, Hadith 55",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 55"
+    },
+    {
+      "id": 56,
+      "globalNum": 932,
+      "chapterNum": 34,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَبْدِ الْعَزِيزِ، عَنْ أَنَسٍ،‏.‏ وَعَنْ يُونُسَ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ بَيْنَمَا النَّبِيُّ صلى الله عليه وسلم يَخْطُبُ يَوْمَ الْجُمُعَةِ إِذْ قَامَ رَجُلٌ فَقَالَ يَا رَسُولَ اللَّهِ، هَلَكَ الْكُرَاعُ، وَهَلَكَ الشَّاءُ، فَادْعُ اللَّهَ أَنْ يَسْقِيَنَا‏.‏ فَمَدَّ يَدَيْهِ وَدَعَا‏.‏",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضI الله عنه) ek hairat-angez waqia bayaan karte hain:</p>\n<ul>\n  <li><strong>Khutba Ke Doran Baarish Ki Dua:</strong> \"Juma ke din Nabi Kareem (ﷺ) khutba de rahe the ke ek dehaati (bedouin) darwaze se daakhil hua aur arz kiya: 'Aye Allah ke Rasool! Qahat-saali (drought) ki wajah se janwar mar gaye aur raaste band ho gaye, Allah se dua kijiye ke hum par baarish barsaye!'\"</li>\n  <li><strong>Nabi (ﷺ) Ne Haath Uthaye:</strong> \"Nabi Kareem (ﷺ) ne fauran dono haath uthaye aur dua farmaayi: 'Allahumma agithna, Allahumma agithna!' (Aye Allah! Hum par baarish barsa!) Anas farmate hain: Allah ki qasam! Asmaan par baadal ka ek tukda bhi nahi tha, lekin achanak pahadi ke peeche se dhaal jaisa baadal utha aur dekhte hi dekhte poore asmaan par phail gaya aur aisi moosladhaar baarish shuru hui ke agle Juma tak suraj nazar nahi aaya!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik regarding a miraculous Friday supplication:</p>\n<ul>\n  <li><strong>Supplication for Rain During the Khutbah:</strong> \"While the Prophet was preaching on Friday, a bedouin entered crying: 'O Messenger of Allah! Livestock have perished and routes are cut off due to drought; pray to Allah to send us rain!'\"</li>\n  <li><strong>The Miracle of Instant Rain:</strong> \"The Prophet immediately raised his hands supplicating: 'O Allah, shower us with rain! O Allah, shower us with rain!' Anas swore: 'By Allah, there was not a trace of cloud in the sky; then suddenly clouds surged from behind the mountain, enveloping the sky, and torrential rain poured continuously until the following Friday without a glimpse of the sun!'\"</li>\n</ul>",
+      "summaryMessage": "Juma ke khutba mein aafat aur qahat ke waqt haath utha kar dua-e-istisqa karna nabi kareem ka be-misaal maujiza aur sunnat hai.",
+      "summaryMessageEnglish": "Invoking divine relief for rain during the Friday sermon is established sunnah, manifesting miraculous divine response.",
+      "reference": "Sahih al-Bukhari 932",
+      "inBookRef": "Book 11, Hadith 56",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 56"
+    },
+    {
+      "id": 57,
+      "globalNum": 933,
+      "chapterNum": 35,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ، قَالَ حَدَّثَنَا الْوَلِيدُ، قَالَ حَدَّثَنَا أَبُو عَمْرٍو، قَالَ حَدَّثَنِي إِسْحَاقُ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ أَصَابَتِ النَّاسَ سَنَةٌ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم فَبَيْنَا النَّبِيُّ صلى الله عليه وسلم يَخْطُبُ فِي يَوْمِ جُمُعَةٍ قَامَ أَعْرَابِيٌّ فَقَالَ يَا رَسُولَ اللَّهِ هَلَكَ الْمَالُ وَجَاعَ الْعِيَالُ، فَادْعُ اللَّهَ لَنَا‏.‏ فَرَفَعَ يَدَيْهِ، وَمَا نَرَى فِي السَّمَاءِ قَزَعَةً، فَوَالَّذِي نَفْسِي بِيَدِهِ مَا وَضَعَهَا حَتَّى ثَارَ السَّحَابُ أَمْثَالَ الْجِبَالِ، ثُمَّ لَمْ يَنْزِلْ عَنْ مِنْبَرِهِ حَتَّى رَأَيْتُ الْمَطَرَ يَتَحَادَرُ عَلَى لِحْيَتِهِ صلى الله عليه وسلم فَمُطِرْنَا يَوْمَنَا ذَلِكَ، وَمِنَ الْغَدِ، وَبَعْدَ الْغَدِ وَالَّذِي يَلِيهِ، حَتَّى الْجُمُعَةِ الأُخْرَى، وَقَامَ ذَلِكَ الأَعْرَابِيُّ ـ أَوْ قَالَ غَيْرُهُ ـ فَقَالَ يَا رَسُولَ اللَّهِ، تَهَدَّمَ الْبِنَاءُ وَغَرِقَ الْمَالُ، فَادْعُ اللَّهَ لَنَا‏.‏ فَرَفَعَ يَدَيْهِ، فَقَالَ ‏ \"‏ اللَّهُمَّ حَوَالَيْنَا، وَلاَ عَلَيْنَا ‏\"‏‏.‏ فَمَا يُشِيرُ بِيَدِهِ إِلَى نَاحِيَةٍ مِنَ السَّحَابِ إِلاَّ انْفَرَجَتْ، وَصَارَتِ الْمَدِينَةُ مِثْلَ الْجَوْبَةِ، وَسَالَ الْوَادِي قَنَاةُ شَهْرًا، وَلَمْ يَجِئْ أَحَدٌ مِنْ نَاحِيَةٍ إِلاَّ حَدَّثَ بِالْجَوْدِ‏.‏",
+      "hinglishText": "<p>Hazrat Anas (رضي الله عنه) riwayat karte hain ke hafte bhar ki musalsal baarish ke baad agle Juma wahi shakhs dobara daakhil hua aur arz kiya: 'Aye Allah ke Rasool! Makaan gir gaye aur raaste doob gaye, ab baarish rokne ki dua kijiye!'</p>\n<ul>\n  <li><strong>Baarish Ka Rukh Modne Ki Dua:</strong> \"Nabi Kareem (ﷺ) muskuraye aur haath utha kar farmaya: 'Allahumma hawalayna wa la 'alayna!' (Aye Allah! Humare ird-gird ke teelon, pahadon aur wadiyon par barsa, humare oopar nahi!) Aap jis taraf haath ka ishara karte baadal wahan se chhat jaate aur Madina ke oopar asmaan bilkul saaf ho gaya jaise pyaala ho!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Anas bin Malik that following seven continuous days of rain, the man returned the next Friday pleading: 'O Messenger of Allah, dwellings are collapsing and roads are submerged; pray to Allah to withhold the deluge!'</p>\n<ul>\n  <li><strong>Diverting the Clouds:</strong> \"The Prophet smiled and raised his hands praying: 'O Allah, around us and not upon us! Rain upon the hillocks, mountains, and valleys!' Whichever direction he pointed his hand, the clouds dissipated, leaving the sky over Medina crystal clear like a crowned basin!\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) ki mustajab-ud-dawaat shakhsiyat aur rehmat ka azeem mushahida; dua aafat ko dafa' karne ka sabse bada hathyar hai.",
+      "summaryMessageEnglish": "The Prophet's supplications commanded miraculous obedience from celestial elements, illustrating that heartfelt prayer averts catastrophe.",
+      "reference": "Sahih al-Bukhari 933",
+      "inBookRef": "Book 11, Hadith 57",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 57"
+    },
+    {
+      "id": 58,
+      "globalNum": 934,
+      "chapterNum": 36,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، قَالَ أَخْبَرَنِي سَعِيدُ بْنُ الْمُسَيَّبِ، أَنَّ أَبَا هُرَيْرَةَ، أَخْبَرَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا قُلْتَ لِصَاحِبِكَ يَوْمَ الْجُمُعَةِ أَنْصِتْ‏.‏ وَالإِمَامُ يَخْطُبُ فَقَدْ لَغَوْتَ ‏\"‏‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) riwayat karte hain ke Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Khutba Ke Doran 'Chup Raho' Kehna Bhi Laghw Hai:</strong> \"'Jab Imam Juma ka khutba de raha ho aur tum us waqt apne paas baithe shakhs se kaho: 'Chup raho' (Keep quiet), toh yaqeenan tumne bhi laghw (bekaar/fasid) baat ki (aur tumhara Juma ka ajar zaya ho gaya)!'</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that the Messenger of Allah (ﷺ) warned sternly:</p>\n<ul>\n  <li><strong>Even Saying 'Be Quiet' Voids Reward:</strong> \"'If you say to your companion on Friday while the Imam is delivering the sermon: 'Be quiet,' you have engaged in idle speech (Lagha) and voided the special reward of your Friday!'\"</li>\n</ul>",
+      "summaryMessage": "Khutba-e-Juma ke doran mukammal khamoshi wajib hai; doosre ko chup karana bhi mana hai, sirf dil se tawajjuh sunna zaroori hai.",
+      "summaryMessageEnglish": "Absolute silence during the Friday sermon is mandatory; even commanding another to be quiet constitutes illicit disruption that forfeits reward.",
+      "reference": "Sahih al-Bukhari 934",
+      "inBookRef": "Book 11, Hadith 58",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 58"
+    },
+    {
+      "id": 59,
+      "globalNum": 935,
+      "chapterNum": 37,
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم ذَكَرَ يَوْمَ الْجُمُعَةِ فَقَالَ ‏ \"‏ فِيهِ سَاعَةٌ لاَ يُوَافِقُهَا عَبْدٌ مُسْلِمٌ، وَهْوَ قَائِمٌ يُصَلِّي، يَسْأَلُ اللَّهَ تَعَالَى شَيْئًا إِلاَّ أَعْطَاهُ إِيَّاهُ ‏\"‏‏.‏ وَأَشَارَ بِيَدِهِ يُقَلِّلُهَا‏.‏",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) bayaan karte hain ke Rasoolullah (ﷺ) ne Juma ke din ka zikr farmaya aur farmaya:</p>\n<ul>\n  <li><strong>Sa'at-e-Ijabah (Qabooliyat Ki Ghadi):</strong> \"'Is mubarak din mein ek aisi ghadi (hour/moment) aati hai ke koi musalman banda us waqt namaz mein khada hokar Allah se jo bhi bhalayi maangta hai, Allah Ta'ala use zaroor ata farmata hai!' Aur aap (ﷺ) ne apne haath se ishara karke bataya ke woh waqt intehaai mukhtasar (short) hota hai!\"</li>\n</ul>",
+      "englishText": "<p>Narrated Abu Hurairah that Allah's Messenger (ﷺ) spoke of Friday and revealed:</p>\n<ul>\n  <li><strong>The Hour of Divine Acceptance (Sa'at al-Ijabah):</strong> \"'There is on this day a specific hour wherein no Muslim servant stands offering prayer and petitioning Allah for any good except that Allah unfailingly grants it to him!' And he gestured with his hand to indicate how remarkably brief this golden window is!\"</li>\n</ul>",
+      "summaryMessage": "Juma ke din qabooliyat-e-dua ki ek khaas ghadi posheeda hai (khutba se namaz ke darmiyan ya 'Asr se Maghrib ke aakhri lamhaat); is din kasrat se dua mangni chahiye.",
+      "summaryMessageEnglish": "A golden hour of answered prayer is hidden within Friday; continuous devotion between Asr and sunset captures this divine gift.",
+      "reference": "Sahih al-Bukhari 935",
+      "inBookRef": "Book 11, Hadith 59",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 59"
+    },
+    {
+      "id": 60,
+      "globalNum": 936,
+      "chapterNum": 38,
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin 'Abdullah (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا مُعَاوِيَةُ بْنُ عَمْرٍو، قَالَ حَدَّثَنَا زَائِدَةُ، عَنْ حُصَيْنٍ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، قَالَ حَدَّثَنَا جَابِرُ بْنُ عَبْدِ اللَّهِ، قَالَ بَيْنَمَا نَحْنُ نُصَلِّي مَعَ النَّبِيِّ صلى الله عليه وسلم إِذْ أَقْبَلَتْ عِيرٌ تَحْمِلُ طَعَامًا، فَالْتَفَتُوا إِلَيْهَا حَتَّى مَا بَقِيَ مَعَ النَّبِيِّ صلى الله عليه وسلم إِلاَّ اثْنَا عَشَرَ رَجُلاً، فَنَزَلَتْ هَذِهِ الآيَةُ ‏{‏وَإِذَا رَأَوْا تِجَارَةً أَوْ لَهْوًا انْفَضُّوا إِلَيْهَا وَتَرَكُوكَ قَائِمًا‏}‏",
+      "hinglishText": "<p>Hazrat Jabir bin 'Abdullah (رضي الله عنهما) bayaan karte hain ke hum Nabi Kareem (ﷺ) ke saath Juma ki namaz aur khutba mein the ke Shaam se ghallay (food caravan) ka ek qafila dhol bajata hua daakhil hua. Log saste anaj ke shauq mein daud pade aur sirf baarah (12) sahaba Rasoolullah (ﷺ) ke paas baaqi reh gaye! Is par Allah Ta'ala ne yeh aayat naazil farmaayi:</p>\n<ul>\n  <li><strong>Quran Ki Aayat:</strong> \"'Aur jab unhone tijarat ya tamasha dekha toh uski taraf daud pade aur aapko khada chhod diya! Aap keh dijiye ke jo kuch Allah ke paas hai woh tijarat aur khel-tamashay se kahin behtar hai, aur Allah behtareen rizq dene wala hai!' (Surah Al-Jumu'ah: 11).\"</li>\n</ul>",
+      "englishText": "<p>Narrated Jabir bin 'Abdullah that while the Prophet was preaching on Friday, a caravan bearing food arrived from Syria beating drums. Eager for provisions, worshippers rushed toward the market leaving only twelve Companions steadfast with the Prophet. Thereupon Allah revealed:</p>\n<ul>\n  <li><strong>The Qur'anic Reproof:</strong> \"'And when they see some merchandise or amusement, they rush to it and leave you standing! Say: That which Allah has is better than amusement and merchandise, and Allah is the best of providers!' (62:11).\"</li>\n</ul>",
+      "summaryMessage": "Dunya ki tijarat aur lazzaton par Zikr-e-Ilahi aur Khutba-e-Juma ko tarjeeh dena momin ki shaan hai.",
+      "summaryMessageEnglish": "Spiritual remembrance during the Friday assembly infinitely surpasses all transient worldly wealth and commercial gain.",
+      "reference": "Sahih al-Bukhari 936",
+      "inBookRef": "Book 11, Hadith 60",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 60"
+    },
+    {
+      "id": 61,
+      "globalNum": 937,
+      "chapterNum": 39,
+      "narrator": "Riwayat hai: 'Abdullah bin 'Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated 'Abdullah bin 'Umar (may Allah be pleased with both of them):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يُصَلِّي قَبْلَ الظُّهْرِ رَكْعَتَيْنِ، وَبَعْدَهَا رَكْعَتَيْنِ، وَبَعْدَ الْمَغْرِبِ رَكْعَتَيْنِ فِي بَيْتِهِ، وَبَعْدَ الْعِشَاءِ رَكْعَتَيْنِ وَكَانَ لاَ يُصَلِّي بَعْدَ الْجُمُعَةِ حَتَّى يَنْصَرِفَ فَيُصَلِّي رَكْعَتَيْنِ‏.‏",
+      "hinglishText": "<p>Hazrat Ibn 'Umar riwayat karte hain ke Rasoolullah (ﷺ) Zuhr se pehle do rakat aur baad mein do rakat padhte the, Maghrib ke baad do rakat apne ghar mein padhte the, 'Isha ke baad do rakat ghar mein padhte the, aur Juma ke farz ke baad jab tak ghar wapas na laut-te koi namaz nahi padhte the; ghar jakar do rakat nafal ada farmate the!</p>",
+      "englishText": "<p>Narrated Ibn 'Umar that the Prophet offered two rak'at before Zuhr, two after it, two after Maghrib at home, two after 'Isha at home; and after Friday prayer he offered no prayer until returning home, where he performed two voluntary rak'at!</p>",
+      "summaryMessage": "Juma ke farz ke baad ghar wapas jakar do rakat sunnat padhna Rasoolullah (ﷺ) ka aam mamool tha.",
+      "summaryMessageEnglish": "Performing two voluntary sunnah rak'at at home following the Friday prayer represents the authentic prophetic custom.",
+      "reference": "Sahih al-Bukhari 937",
+      "inBookRef": "Book 11, Hadith 61",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 61"
+    },
+    {
+      "id": 62,
+      "globalNum": 938,
+      "chapterNum": 40,
+      "narrator": "Riwayat hai: Sahl bin Sa'd (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Sahl bin Sa'd (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، قَالَ حَدَّثَنَا أَبُو غَسَّانَ، قَالَ حَدَّثَنِي أَبُو حَازِمٍ، عَنْ سَهْلٍ، قَالَ كَانَتْ فِينَا امْرَأَةٌ تَجْعَلُ عَلَى أَرْبِعَاءَ فِي مَزْرَعَةٍ لَهَا سِلْقًا، فَكَانَتْ إِذَا كَانَ يَوْمُ جُمُعَةٍ تَنْزِعُ أُصُولَ السِّلْقِ فَتَجْعَلُهُ فِي قِدْرٍ، ثُمَّ تَجْعَلُ عَلَيْهِ قَبْضَةً مِنْ شَعِيرٍ تَطْحَنُهَا، فَتَكُونُ أُصُولُ السِّلْقِ عَرْقَهُ، وَكُنَّا نَنْصَرِفُ مِنْ صَلاَةِ الْجُمُعَةِ فَنُسَلِّمُ عَلَيْهَا، فَتُقَرِّبُ ذَلِكَ الطَّعَامَ إِلَيْنَا فَنَلْعَقُهُ، وَكُنَّا نَتَمَنَّى يَوْمَ الْجُمُعَةِ لِطَعَامِهَا ذَلِكَ‏.‏",
+      "hinglishText": "<p>Hazrat Sahl bin Sa'd (رضي الله عنه) farmate hain ke humare darmiyan ek nek buzurg aurat theen jinka Madina ke naalon par khait tha. Woh chukandar (Silq/beetroots) ugati theen aur Juma ke din jau (barley) ke aatay ke sath paka kar shandar khana tayyar karti theen. Hum Juma ki namaz ke baad unke paas salam karne jaate toh woh humein yeh khana pesh karti theen, aur hum Juma ke din is khane ki wajah se bohat khush hote the!</p>",
+      "englishText": "<p>Narrated Sahl bin Sa'd that an elderly pious woman grew beetroots by irrigation streams. On Fridays she ground barley and prepared a hearty stew with beetroots. Following Friday prayer, they would greet her and enjoy her nourishing hospitality, eagerly looking forward to Fridays for her blessed meal!</p>",
+      "summaryMessage": "Juma ke din ek doosre ki mehmaan-nawazi karna aur nek auraton ka ahtaram karna azeem sunnat hai.",
+      "summaryMessageEnglish": "Mutual hospitality, joyful fellowship, and honoring pious matriarchs on Friday reflect the communal warmth of the early Muslims.",
+      "reference": "Sahih al-Bukhari 938",
+      "inBookRef": "Book 11, Hadith 62",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 62"
+    },
+    {
+      "id": 63,
+      "globalNum": 939,
+      "chapterNum": 40,
+      "narrator": "Riwayat hai: Sahl bin Sa'd (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Sahl bin Sa'd (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، قَالَ حَدَّثَنَا ابْنُ أَبِي حَازِمٍ، عَنْ أَبِيهِ، عَنْ سَهْلٍ، بِهَذَا وَقَالَ مَا كُنَّا نَقِيلُ وَلاَ نَتَغَدَّى إِلاَّ بَعْدَ الْجُمُعَةِ‏.‏",
+      "hinglishText": "<p>Hazrat Sahl farmate hain: 'Hum Juma ke din na qayloolah (afternoon nap) karte the aur na dopahar ka khana khate the magar Juma ki namaz ada karne ke baad hi khana khate the aur aaraam karte the!'</p>",
+      "englishText": "<p>Narrated Sahl: 'We never took an afternoon nap nor ate our midday meal on Fridays except after offering the Friday congregational prayer!'</p>",
+      "summaryMessage": "Juma ke din tamam dunya-wi kamo aur khane par namaz ko muqaddam rakhna sahaba ka tareeqa tha.",
+      "summaryMessageEnglish": "Prioritizing the Friday congregation above dining and sleep was the established ethos of the Companions.",
+      "reference": "Sahih al-Bukhari 939",
+      "inBookRef": "Book 11, Hadith 63",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 63"
+    },
+    {
+      "id": 64,
+      "globalNum": 940,
+      "chapterNum": 41,
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ عُقْبَةَ الشَّيْبَانِيُّ، قَالَ حَدَّثَنَا أَبُو إِسْحَاقَ الْفَزَارِيُّ، عَنْ حُمَيْدٍ، قَالَ سَمِعْتُ أَنَسًا، يَقُولُ كُنَّا نُبَكِّرُ إِلَى الْجُمُعَةِ ثُمَّ نَقِيلُ‏.‏",
+      "hinglishText": "<p>Hazrat Anas (رضي الله عنه) riwayat karte hain ke hum Juma ki namaz pehle waqt mein ada karte the aur phir uske baad qayloolah (afternoon rest) kiya karte the.</p>",
+      "englishText": "<p>Narrated Anas that they offered the Friday prayer early, and only afterwards indulged in their afternoon rest.</p>",
+      "summaryMessage": "Juma ki namaz dopahar ke shuruati lamhaat mein ada karni chahiye.",
+      "summaryMessageEnglish": "Friday prayer is ideally observed at the earliest inception of its time.",
+      "reference": "Sahih al-Bukhari 940",
+      "inBookRef": "Book 11, Hadith 64",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 64"
+    },
+    {
+      "id": 65,
+      "globalNum": 941,
+      "chapterNum": 41,
+      "narrator": "Riwayat hai: Sahl bin Sa'd (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Sahl bin Sa'd (may Allah be pleased with him):",
+      "arabicText": "حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، قَالَ حَدَّثَنَا أَبُو غَسَّانَ، قَالَ حَدَّثَنِي أَبُو حَازِمٍ، عَنْ سَهْلٍ، قَالَ كُنَّا نُصَلِّي مَعَ النَّبِيِّ صلى الله عليه وسلم الْجُمُعَةَ ثُمَّ تَكُونُ الْقَائِلَةُ‏.‏",
+      "hinglishText": "<p>Hazrat Sahl (رضي الله عنه) farmate hain ke hum Rasoolullah (ﷺ) ke saath Juma ki namaz padhte the, phir uske baad qayloolah (dopahar ka aaraam) aur khana khana hota tha!</p>",
+      "englishText": "<p>Narrated Sahl that they offered the Friday prayer alongside the Prophet (ﷺ), after which followed their midday meal and restful nap!</p>",
+      "summaryMessage": "Juma ka din ahl-e-imaan ke liye ibadat, barkat aur khushi ka azeem din hai; iske aadaab par musalsal amal karna dunya aur aakhirat ko roshan karta hai.",
+      "summaryMessageEnglish": "Friday is the supreme weekly festival of monotheistic light, unity, and celebration for the believers; observing its etiquettes enriches life and the hereafter.",
+      "reference": "Sahih al-Bukhari 941",
+      "inBookRef": "Book 11, Hadith 65",
+      "uscMsaRef": "Vol. 1, Book 11, Hadith 65"
+    }
+  ]
+}
