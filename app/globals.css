@@ -1,38 +1,136 @@
 @import "tailwindcss";
 
+@theme {
+  --color-mint-white: #FFFFFF;
+  --color-mint-black: #000000;
+  --color-mint-brown: #5E3B28;
+  --color-mint-blue: #0000EE;
+  --color-mint-dark: #53542F;
+  --color-mint-olive: #6C6E3D;
+  --color-mint-cream: #F9F2EA;
+
+  --font-serif: var(--font-instrument-serif), "Instrument Serif", "Times New Roman", serif;
+  --font-sans: var(--font-inter), Roboto, Inter, sans-serif;
+  --font-arabic: var(--font-amiri), "Scheherazade New", "Noto Naskh Arabic", serif;
+
+  --radius-sm: 4.50281% / 28.3418%;
+  --radius-md: 4.50281% / 24.5585%;
+  --radius-10: 10px;
+  --radius-11: 11px;
+  --radius-16: 16px;
+  --radius-24: 24px;
+  --radius-arch: 32px 32px 0px 0px;
+  --radius-pill: 999px;
+
+  --shadow-mint-sm: rgb(0, 0, 0) 0px 0px 0px 1px inset;
+  --shadow-mint-md: rgba(0, 0, 0, 0.17) 0px 0.602187px 1.56569px -1.5px, rgba(0, 0, 0, 0.14) 0px 2.28853px 5.95019px -3px, rgba(0, 0, 0, 0.02) 0px 10px 26px -4.5px;
+  --shadow-mint-lg: rgba(0, 0, 0, 0.12) 0px 1px 2px 0px, rgba(0, 0, 0, 0.08) 0px 2px 6px 0px, rgba(0, 0, 0, 0.06) 0px 6px 16px 0px;
+}
+
 :root {
-  --color-primary: #15803d;       /* emerald-700 */
-  --color-primary-dark: #166534;  /* emerald-800 */
-  --color-gold: #b45309;          /* amber-700 */
-  --color-gold-light: #fef3c7;    /* amber-50 */
+  /* Mint Design System Tokens */
+  --color-1: #000000; /* Text Primary */
+  --color-2: #5E3B28; /* Text Primary / Accent */
+  --color-3: #0000EE; /* Text Primary / Link Accent */
+  --color-4: #53542F; /* Background Dark */
+  --color-5: #6C6E3D; /* Background Dark / Olive */
+  --color-6: #F9F2EA; /* Text Light / Cream Background */
+  --color-7: #FFFFFF; /* Background */
+
+  /* Shadows */
+  --shadow-sm: rgb(0, 0, 0) 0px 0px 0px 1px inset;
+  --shadow-md: rgba(0, 0, 0, 0.17) 0px 0.602187px 1.56569px -1.5px, rgba(0, 0, 0, 0.14) 0px 2.28853px 5.95019px -3px, rgba(0, 0, 0, 0.02) 0px 10px 26px -4.5px;
+  --shadow-lg: rgba(0, 0, 0, 0.12) 0px 1px 2px 0px, rgba(0, 0, 0, 0.08) 0px 2px 6px 0px, rgba(0, 0, 0, 0.06) 0px 6px 16px 0px;
+
+  /* Motion */
+  --duration-fast: all 0.2s ease;
 }
 
-/* Arabic font */
-.font-arabic {
-  font-family: var(--font-amiri), "Scheherazade New", "Noto Naskh Arabic", serif;
-  direction: rtl;
-  line-height: 2;
-  font-size: 1.25rem;
-}
-
-/* Smooth scrolling */
+/* Global resets & typography */
 html {
   scroll-behavior: smooth;
+  background-color: var(--color-7);
+  color: var(--color-1);
 }
 
-/* Hadith card subtle hover */
-.hadith-card {
-  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-7);
+  color: var(--color-1);
+  -webkit-font-smoothing: antialiased;
 }
 
-.hadith-card:hover {
-  border-color: #cbd5e1;
+/* Arabic typography */
+.font-arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  line-height: 2;
+  font-size: 1.35rem;
 }
 
-/* Rich Hadith Content Styling */
+/* Editorial headings */
+.font-serif-mint {
+  font-family: var(--font-serif);
+}
+
+/* Mint specific typography scale */
+.text-mint-xs {
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.text-mint-sm {
+  font-size: 14px;
+  line-height: 19.2px;
+}
+
+.text-mint-base {
+  font-size: 16px;
+  line-height: 21.6px;
+}
+
+.text-mint-lg {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.text-mint-xl {
+  font-size: 32px;
+  line-height: 40px;
+}
+
+.text-mint-2xl {
+  font-size: 40px;
+  line-height: 48px;
+}
+
+.text-mint-3xl {
+  font-size: 60px;
+  line-height: 64px;
+}
+
+.text-mint-4xl {
+  font-size: 64px;
+  line-height: 72px;
+}
+
+/* Focus visibility for accessibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-3);
+  outline-offset: 2px;
+}
+
+/* Transition utilities */
+.transition-mint {
+  transition: var(--duration-fast);
+}
+
+/* Hadith Content Styling adhering to Mint palette */
 .hadith-content p {
-  margin-bottom: 0.75rem;
+  margin-bottom: 12px;
   line-height: 1.7;
+  color: var(--color-1);
 }
 
 .hadith-content p:last-child {
@@ -41,29 +139,29 @@ html {
 
 .hadith-content ul {
   list-style-type: disc;
-  padding-left: 1.35rem;
-  margin-top: 0.5rem;
-  margin-bottom: 0.85rem;
+  padding-left: 20px;
+  margin-top: 8px;
+  margin-bottom: 12px;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 8px;
 }
 
 .hadith-content li {
   line-height: 1.65;
-  color: #1f2937;
+  color: var(--color-1);
 }
 
 .hadith-content li::marker {
-  color: #047857; /* emerald-700 bullet color */
+  color: var(--color-4);
 }
 
 .hadith-content strong {
-  color: #064e3b; /* emerald-900 for who said */
-  font-weight: 700;
+  color: var(--color-2);
+  font-weight: 600;
 }
 
 .hadith-content em {
-  color: #374151;
+  color: var(--color-2);
   font-style: italic;
 }

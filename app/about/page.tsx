@@ -1,64 +1,56 @@
 export default function AboutPage() {
   return (
-    <div className="max-w-2xl mx-auto">
-      <h1 className="text-3xl font-bold text-gray-900 mb-6">
-        Hamare Baare Mein
-      </h1>
+    <div className="max-w-3xl mx-auto space-y-8">
+      <div>
+        <h1 className="font-serif-mint text-4xl text-[#000000] font-normal mb-2">
+          Hamare baare mein
+        </h1>
+        <p className="text-mint-base text-[#5E3B28]">
+          Sahih al-Bukhari ko aasaan zabaan mein har musalman tak pahunchane ka maqsad.
+        </p>
+      </div>
 
-      <div className="space-y-6 text-gray-700 leading-relaxed">
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-6">
-          <h2 className="text-xl font-bold text-emerald-800 mb-3">
-            🕌 Maqsad
+      <div className="space-y-6">
+        {/* Card 1: Purpose */}
+        <div className="bg-[#F9F2EA] border border-[#53542F]/20 rounded-[16px] p-6 sm:p-8">
+          <h2 className="font-serif-mint text-mint-xl text-[#53542F] mb-3 font-normal">
+            Hamara maqsad
           </h2>
-          <p>
-            Yeh website isliye banayi gayi hai taake Sahih al-Bukhari ke
-            hadiths ko aasaan Hinglish mein parh sakein. Bahut se log — khas
-            kar bacche — Arabic ya mushkil English nahi samajh paate. Humara
-            maqsad hai ke har Muslim — chahe woh baccha ho ya buzurg — Nabi
-            (ﷺ) ke farmaan ko seedhi zabaan mein samjhe aur apni zindagi mein
-            laaye.
+          <p className="text-mint-base text-[#000000] leading-relaxed">
+            Yeh platform isliye banaya gaya hai taake Sahih al-Bukhari ke authentic hadiths ko aasaan Hinglish (Roman Urdu) mein padha ja sake. Bahut se log — khaas kar nayi nasal aur bacchay — Arabic ya pechida English nahi samajh paate. Hamara maqsad hai ke har shakhs Nabi Kareem (ﷺ) ke farmaan ko seedhi zabaan mein samjhe aur apni amli zindagi me shamil kare.
           </p>
         </div>
 
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6">
-          <h2 className="text-xl font-bold text-amber-800 mb-3">
-            📖 Sahih al-Bukhari Kya Hai?
+        {/* Card 2: About Bukhari */}
+        <div className="bg-[#FFFFFF] border border-[#53542F]/20 rounded-[16px] p-6 sm:p-8 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
+          <h2 className="font-serif-mint text-mint-xl text-[#5E3B28] mb-3 font-normal">
+            Sahih al-Bukhari kya hai?
           </h2>
-          <p>
-            Sahih al-Bukhari Imam Muhammad ibn Ismail al-Bukhari (194-256
-            Hijri) ki likhi hui kitab hai. Yeh Nabi Muhammad (ﷺ) ki zindagi
-            ke farmaan aur kaamon ka sabse mukammal aur sahih collection hai.
-            Isme{" "}
-            <strong>94 kitabein</strong> aur{" "}
-            <strong>7563 se zyaada hadiths</strong> hain. Imam Bukhari ne
-            sirf wahi hadiths rakkhi hain jinki chain bilkul pakki thi.
+          <p className="text-mint-base text-[#000000] leading-relaxed">
+            Sahih al-Bukhari Imam Muhammad ibn Ismail al-Bukhari (194–256 Hijri) ki murattab karda azeem kitaab hai. Yeh Nabi Muhammad (ﷺ) ki sunnat aur aqwaal ka sab se mutanawwi aur saheeh tareen majmua hai. Isme <strong>94 kitabein</strong> aur <strong>7,563 se zyaada hadiths</strong> darj hain. Imam Bukhari ne sirf wahi hadiths shaamil ki hain jinki sanad nihayat pukhta aur mustanad thi.
           </p>
         </div>
 
-        <div className="bg-blue-50 border border-blue-200 rounded-2xl p-6">
-          <h2 className="text-xl font-bold text-blue-800 mb-3">
-            🌐 Hinglish Kyun?
+        {/* Card 3: Why Hinglish */}
+        <div className="bg-[#F9F2EA] border border-[#6C6E3D]/30 rounded-[16px] p-6 sm:p-8">
+          <h2 className="font-serif-mint text-mint-xl text-[#53542F] mb-3 font-normal">
+            Hinglish kyun?
           </h2>
-          <p>
-            Hinglish matlab Hindi aur English ka milaap. Pakistan, India,
-            Bangladesh aur duniya bhar mein karoron log isi zabaan mein baat
-            karte hain. Humne yahi sochi ke yeh zabaan sabse zyaada logon tak
-            pahuche — khas kar woh jo Urdu ya English ek saath padhte hain.
+          <p className="text-mint-base text-[#000000] leading-relaxed">
+            Hinglish (Roman Urdu/Hindi) aam bol-chaal ki aisi zabaan hai jisme junoobi Asia aur dunya bhar me karoron log rozmarrah guftagu karte hain. Humne is asloob ko isliye chuna taake deeni ta'leemat har fard tak bila-jijhak aur aasaani se pohnch sakein. Har hadith ke sath mukammal English tarjuma bhi faraham kiya gaya hai.
           </p>
         </div>
 
-        <div className="text-center py-4">
-          <p className="text-gray-500 text-sm">
-            اللَّهُمَّ اجْعَلْنَا مِنَ الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ
-            فَيَتَّبِعُونَ أَحْسَنَهُ
+        {/* Closing Prayer */}
+        <div className="text-center py-6 border-t border-[#53542F]/15">
+          <p className="font-arabic text-xl text-[#53542F] mb-2 font-bold" dir="rtl">
+            اللَّهُمَّ اجْعَلْنَا مِنَ الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ
           </p>
-          <p className="text-gray-400 text-xs mt-1">
-            &ldquo;Ya Allah, hamen un logon mein shaamil kar jo baat suntein
-            aur behtar ka peecha karte hain.&rdquo;
+          <p className="text-mint-sm text-[#5E3B28] italic">
+            &ldquo;Ya Allah, hume un logon mein shaamil farma jo baat ko ghaur se sunte hain aur behtareen amal ki pairwi karte hain.&rdquo;
           </p>
         </div>
       </div>
     </div>
   );
 }
-

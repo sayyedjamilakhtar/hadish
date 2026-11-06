@@ -10,10 +10,11 @@ export interface Chapter {
   num: number;
   title: string;
   arabicTitle: string;
+  hinglishTitle?: string;
   introArabic?: string;
   introHinglish?: string;
   introEnglish?: string;
-  hadithNums: number[];
+  hadithNums?: number[];
 }
 
 export interface Hadith {

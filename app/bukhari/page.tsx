@@ -10,25 +10,29 @@ export default function BukhariPage() {
   const books = getAllBooks();
 
   return (
-    <div>
-      {/* Header */}
-      <div className="mb-8">
-        <div className="flex items-center gap-2 text-sm text-gray-500 mb-3">
-          <Link href="/" className="hover:text-emerald-700 transition-colors">
+    <div className="space-y-6 max-w-5xl mx-auto">
+      {/* Header & Breadcrumb */}
+      <div>
+        <nav className="flex items-center gap-2 text-mint-sm text-[#5E3B28] mb-2" aria-label="Breadcrumb">
+          <Link
+            href="/"
+            className="hover:text-[#0000EE] transition-colors focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-1"
+          >
             Home
           </Link>
           <span>/</span>
-          <span className="text-gray-900 font-medium">Sahih al-Bukhari</span>
-        </div>
-        <h1 className="text-3xl sm:text-4xl font-bold text-gray-900">
+          <span className="text-[#000000] font-medium">Sahih al-Bukhari</span>
+        </nav>
+
+        <h1 className="font-serif-mint text-3xl sm:text-4xl text-[#000000] font-normal">
           Sahih al-Bukhari
         </h1>
-        <div className="text-2xl font-amiri text-emerald-800 mt-1" dir="rtl">
+        <div className="font-arabic text-xl sm:text-2xl text-[#5E3B28] mt-0.5 font-bold" dir="rtl">
           صحيح البخاري
         </div>
-        <p className="text-gray-600 mt-3 leading-relaxed max-w-2xl">
+        <p className="text-mint-base text-[#000000]/80 mt-2 leading-relaxed max-w-3xl">
           Imam Muhammad al-Bukhari (رحمه الله) ki mukammal kitaab. Isme{" "}
-          <strong>{books.length} sections / mauzuaat</strong> hain aur lagbhag{" "}
+          <strong>{books.length} kitabein (sections)</strong> hain aur lagbhag{" "}
           <strong>
             {books.reduce((s, b) => s + b.hadithCount, 0).toLocaleString()}{" "}
             hadiths
@@ -37,39 +41,45 @@ export default function BukhariPage() {
         </p>
       </div>
 
-      {/* Sections list */}
-      <div className="space-y-2">
+      {/* Slim & Aligned Sections List */}
+      <div className="space-y-2.5">
         {books.map((book) => (
           <Link
             key={book.num}
             href={`/bukhari/${book.num}`}
-            className="book-item flex items-center gap-4 bg-white hover:bg-emerald-50/70 border border-gray-200 hover:border-emerald-300 rounded-xl px-4 py-3 transition-all group shadow-2xs"
+            className="flex items-center justify-between gap-4 bg-[#FFFFFF] hover:bg-[#F9F2EA] border border-[#53542F]/15 hover:border-[#53542F] rounded-[16px] px-4 sm:px-5 py-2.5 sm:py-3 transition-all group shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
           >
-            {/* Section number badge */}
-            <div className="book-num w-10 h-10 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-sm flex-shrink-0 transition-colors">
-              {book.num}
+            {/* Left: Number Badge + Stacked English/Hinglish Text */}
+            <div className="flex items-center gap-3.5 min-w-0">
+              {/* Section number badge */}
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-[10px] bg-[#53542F] text-[#F9F2EA] flex items-center justify-center font-bold text-mint-sm flex-shrink-0 transition-colors shadow-xs">
+                {book.num}
+              </div>
+
+              {/* Title & Subtitle block */}
+              <div className="min-w-0">
+                <div className="flex items-center gap-2 flex-wrap">
+                  <span className="font-serif-mint text-xl sm:text-2xl text-[#000000] group-hover:text-[#53542F] transition-colors font-normal leading-tight">
+                    {book.title}
+                  </span>
+                  <span className="text-mint-xs text-[#53542F] bg-[#F9F2EA] border border-[#53542F]/20 px-2 py-0.5 rounded-[999px] font-medium leading-none">
+                    {book.hadithCount} hadiths
+                  </span>
+                </div>
+                <div className="text-[#5E3B28] text-mint-xs sm:text-mint-sm truncate mt-2 leading-snug">
+                  {book.hinglishTitle}
+                </div>
+              </div>
             </div>
 
-            {/* Section info */}
-            <div className="flex-1 min-w-0">
-              <div className="flex items-baseline gap-2 flex-wrap">
-                <span className="font-semibold text-gray-900 group-hover:text-emerald-800 transition-colors">
-                  {book.title}
-                </span>
-                <span className="text-xs text-gray-500 bg-gray-100 px-2 py-0.5 rounded-full">
-                  {book.hadithCount} Hadiths
-                </span>
-              </div>
-              <div className="text-emerald-800 font-amiri text-base leading-tight mt-0.5" dir="rtl">
+            {/* Right: Arabic Title & Arrow vertically centered */}
+            <div className="flex items-center gap-3 sm:gap-4 flex-shrink-0">
+              <div className="font-arabic text-lg sm:text-xl text-[#5E3B28] font-bold leading-none text-right" dir="rtl">
                 {book.arabicTitle}
               </div>
-              <div className="text-gray-500 text-sm mt-0.5">
-                {book.hinglishTitle}
+              <div className="text-[#0000EE] text-lg sm:text-xl group-hover:translate-x-1 transition-transform">
+                →
               </div>
-            </div>
-
-            <div className="text-gray-400 group-hover:text-emerald-600 transition-colors text-lg">
-              →
             </div>
           </Link>
         ))}

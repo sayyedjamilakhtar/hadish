@@ -12,6 +12,16 @@ export default function Navbar() {
     if (saved === "english" || saved === "urdu") {
       setLang(saved);
     }
+
+    const handleLangChange = (e: Event) => {
+      const customEvent = e as CustomEvent<"urdu" | "english">;
+      if (customEvent.detail) {
+        setLang(customEvent.detail);
+      }
+    };
+
+    window.addEventListener("hadish_lang_change", handleLangChange);
+    return () => window.removeEventListener("hadish_lang_change", handleLangChange);
   }, []);
 
   const switchLanguage = (newLang: "urdu" | "english") => {
@@ -21,89 +31,102 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="bg-emerald-800 text-white shadow-lg sticky top-0 z-50">
+    <header className="bg-[#53542F] text-[#F9F2EA] border-b border-[#6C6E3D] sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center text-white font-bold text-lg shadow">
+          <Link
+            href="/"
+            className="flex items-center gap-3 group focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px]"
+          >
+            <div className="w-10 h-10 rounded-[50%] bg-[#F9F2EA] text-[#53542F] flex items-center justify-center font-bold text-lg shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
               ح
             </div>
             <div>
-              <span className="text-xl font-bold tracking-wide">Hadish</span>
-              <span className="hidden sm:block text-xs text-emerald-300">
-                Sahih al-Bukhari &bull; Sunnah.com Sequence
+              <span className="font-serif-mint text-2xl tracking-wide text-[#F9F2EA]">
+                Hadish
+              </span>
+              <span className="hidden sm:block text-mint-xs text-[#F9F2EA]/80 font-normal">
+                Sahih al-Bukhari &bull; Authentic traditions
               </span>
             </div>
           </Link>
 
-          {/* Desktop nav + Language Switcher */}
-          <div className="hidden md:flex items-center gap-6 text-sm font-medium">
+          {/* Desktop nav + Language switcher */}
+          <nav className="hidden md:flex items-center gap-6 text-mint-sm font-medium">
             <Link
               href="/bukhari"
-              className="hover:text-amber-300 transition-colors"
+              className="text-[#F9F2EA] hover:text-[#FFFFFF] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-2 py-1"
             >
-              📖 Sahih al-Bukhari
+              Sahih al-Bukhari
             </Link>
             <Link
               href="/about"
-              className="hover:text-amber-300 transition-colors"
+              className="text-[#F9F2EA] hover:text-[#FFFFFF] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-2 py-1"
             >
-              ℹ️ Hamare Baare Mein
+              About Us
             </Link>
 
-            {/* Language Switcher Button Group */}
-            <div className="flex items-center bg-emerald-950/60 p-1 rounded-xl border border-emerald-700/50">
+            {/* Language Switcher Pill */}
+            <div
+              className="flex items-center bg-[#53542F] p-[2px] rounded-[999px] border border-[#6C6E3D]"
+              role="group"
+              aria-label="Language selection"
+            >
               <button
+                type="button"
                 onClick={() => switchLanguage("urdu")}
-                className={`px-3 py-1 text-xs font-semibold rounded-lg transition-all ${
-                  lang === "urdu"
-                    ? "bg-amber-500 text-white shadow-sm"
-                    : "text-emerald-200 hover:text-white"
-                }`}
-                title="Hinglish / Roman Urdu"
+                className={`px-3 py-1 text-mint-xs font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 ${lang === "urdu"
+                  ? "bg-[#F9F2EA] text-[#53542F] shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]"
+                  : "text-[#F9F2EA]/90 hover:text-[#FFFFFF]"
+                  }`}
               >
                 Urdu (Hinglish)
               </button>
               <button
+                type="button"
                 onClick={() => switchLanguage("english")}
-                className={`px-3 py-1 text-xs font-semibold rounded-lg transition-all ${
-                  lang === "english"
-                    ? "bg-amber-500 text-white shadow-sm"
-                    : "text-emerald-200 hover:text-white"
-                }`}
-                title="English Translation"
+                className={`px-3 py-1 text-mint-xs font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 ${lang === "english"
+                  ? "bg-[#F9F2EA] text-[#53542F] shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]"
+                  : "text-[#F9F2EA]/90 hover:text-[#FFFFFF]"
+                  }`}
               >
                 English
               </button>
             </div>
-          </div>
+          </nav>
 
           {/* Mobile hamburger + mini switch */}
           <div className="flex items-center gap-2 md:hidden">
-            <div className="flex items-center bg-emerald-950/60 p-0.5 rounded-lg border border-emerald-700/50 text-xs">
+            <div className="flex items-center bg-[#53542F] p-[2px] rounded-[999px] border border-[#6C6E3D] text-mint-xs">
               <button
+                type="button"
                 onClick={() => switchLanguage("urdu")}
-                className={`px-2 py-1 rounded font-medium ${
-                  lang === "urdu" ? "bg-amber-500 text-white" : "text-emerald-200"
-                }`}
+                className={`px-2 py-1 rounded-[999px] font-medium transition-all ${lang === "urdu"
+                  ? "bg-[#F9F2EA] text-[#53542F]"
+                  : "text-[#F9F2EA]"
+                  }`}
               >
                 Urdu
               </button>
               <button
+                type="button"
                 onClick={() => switchLanguage("english")}
-                className={`px-2 py-1 rounded font-medium ${
-                  lang === "english" ? "bg-amber-500 text-white" : "text-emerald-200"
-                }`}
+                className={`px-2 py-1 rounded-[999px] font-medium transition-all ${lang === "english"
+                  ? "bg-[#F9F2EA] text-[#53542F]"
+                  : "text-[#F9F2EA]"
+                  }`}
               >
                 EN
               </button>
             </div>
 
             <button
+              type="button"
               onClick={() => setMenuOpen(!menuOpen)}
-              className="p-2 rounded-lg hover:bg-emerald-700 transition-colors"
-              aria-label="Menu"
+              className="p-2 rounded-[10px] text-[#F9F2EA] hover:bg-[#6C6E3D] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
+              aria-label="Navigation menu"
+              aria-expanded={menuOpen}
             >
               <svg
                 className="w-6 h-6"
@@ -133,24 +156,27 @@ export default function Navbar() {
 
         {/* Mobile menu */}
         {menuOpen && (
-          <div className="md:hidden border-t border-emerald-700 py-3 space-y-2">
+          <nav
+            className="md:hidden border-t border-[#6C6E3D] py-3 space-y-2"
+            aria-label="Mobile navigation"
+          >
             <Link
               href="/bukhari"
               onClick={() => setMenuOpen(false)}
-              className="block px-4 py-2 hover:bg-emerald-700 rounded-lg transition-colors"
+              className="block px-4 py-2 hover:bg-[#6C6E3D] rounded-[10px] text-[#F9F2EA] transition-all text-mint-sm"
             >
-              📖 Sahih al-Bukhari
+              Sahih al-Bukhari
             </Link>
             <Link
               href="/about"
               onClick={() => setMenuOpen(false)}
-              className="block px-4 py-2 hover:bg-emerald-700 rounded-lg transition-colors"
+              className="block px-4 py-2 hover:bg-[#6C6E3D] rounded-[10px] text-[#F9F2EA] transition-all text-mint-sm"
             >
-              ℹ️ Hamare Baare Mein
+              Hamare baare mein
             </Link>
-          </div>
+          </nav>
         )}
       </div>
-    </nav>
+    </header>
   );
 }

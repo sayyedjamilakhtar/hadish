@@ -39,42 +39,54 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
   const isUrdu = lang === "urdu";
 
   return (
-    <div className="space-y-6 max-w-5xl mx-auto">
+    <div className="space-y-8 max-w-5xl mx-auto">
       {/* Top Breadcrumb & In-page Language Toggle */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <nav className="flex items-center gap-2 text-xs sm:text-sm text-gray-500">
-          <Link href="/" className="hover:text-emerald-700 transition-colors">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <nav className="flex items-center gap-2 text-mint-xs sm:text-mint-sm text-[#5E3B28]" aria-label="Breadcrumb">
+          <Link
+            href="/"
+            className="hover:text-[#0000EE] transition-colors focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-1"
+          >
             Home
           </Link>
           <span>/</span>
-          <Link href="/bukhari" className="hover:text-emerald-700 transition-colors">
+          <Link
+            href="/bukhari"
+            className="hover:text-[#0000EE] transition-colors focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-1"
+          >
             Sahih al-Bukhari
           </Link>
           <span>/</span>
-          <span className="text-gray-900 font-medium">
+          <span className="text-[#000000] font-medium truncate max-w-[200px] sm:max-w-md">
             {data.title}
           </span>
         </nav>
 
         {/* Floating Language Selector Pill */}
-        <div className="inline-flex items-center bg-white border border-gray-300 rounded-xl p-1 shadow-2xs text-xs">
-          <span className="text-gray-400 px-2 font-medium">Language:</span>
+        <div
+          className="inline-flex items-center bg-[#F9F2EA] border border-[#53542F]/20 rounded-[999px] p-[2px] shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] text-mint-xs"
+          role="group"
+          aria-label="Language selection"
+        >
+          <span className="text-[#5E3B28] px-2 font-medium">Zabaan:</span>
           <button
+            type="button"
             onClick={() => switchLanguage("urdu")}
-            className={`px-3 py-1 font-semibold rounded-lg transition-all ${
+            className={`px-3 py-1 font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 ${
               isUrdu
-                ? "bg-emerald-700 text-white shadow-xs"
-                : "text-gray-600 hover:text-gray-900"
+                ? "bg-[#53542F] text-[#F9F2EA] shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]"
+                : "text-[#000000]/75 hover:text-[#000000]"
             }`}
           >
             Urdu (Hinglish)
           </button>
           <button
+            type="button"
             onClick={() => switchLanguage("english")}
-            className={`px-3 py-1 font-semibold rounded-lg transition-all ${
+            className={`px-3 py-1 font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 ${
               !isUrdu
-                ? "bg-emerald-700 text-white shadow-xs"
-                : "text-gray-600 hover:text-gray-900"
+                ? "bg-[#53542F] text-[#F9F2EA] shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]"
+                : "text-[#000000]/75 hover:text-[#000000]"
             }`}
           >
             English
@@ -83,60 +95,62 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
       </div>
 
       {/* Section Title Banner */}
-      <div className="bg-white border border-gray-200/90 rounded-2xl p-5 sm:p-6 shadow-xs">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-gray-100 pb-4">
+      <div className="bg-[#F9F2EA] border border-[#53542F]/20 rounded-[24px] p-6 sm:p-8 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-[#53542F]/15 pb-5">
           <div>
-            <div className="text-xs uppercase font-bold text-emerald-800 tracking-wider">
-              Sahih al-Bukhari &bull; {isUrdu ? "Section" : "Section"} {data.bookNum}
+            <div className="text-mint-xs uppercase font-semibold text-[#53542F] tracking-wider">
+              Sahih al-Bukhari &bull; Section {data.bookNum}
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 mt-1">
+            <h1 className="font-serif-mint text-3xl sm:text-4xl text-[#000000] font-normal mt-1">
               {data.title}
             </h1>
-            <div className="text-sm text-gray-600 mt-0.5">
-              {isUrdu ? data.hinglishTitle : "The Book / Section of Revelation"}
+            <div className="text-mint-base text-[#5E3B28] mt-1 font-medium">
+              {isUrdu ? data.hinglishTitle : data.title}
             </div>
           </div>
-          <div className="text-2xl sm:text-3xl font-amiri text-emerald-900 self-start sm:self-auto" dir="rtl">
+          <div className="font-arabic text-3xl sm:text-4xl text-[#53542F] self-start sm:self-auto font-bold" dir="rtl">
             {data.arabicTitle}
           </div>
         </div>
 
-        <div className="mt-3 flex items-center justify-between text-xs text-gray-500">
-          <span>{data.chapters.length} Chapters (Baab)</span>
-          <span>{data.hadiths.length} Hadiths</span>
+        <div className="mt-4 flex items-center justify-between text-mint-xs text-[#5E3B28]">
+          <span>{data.chapters.length} chapters (Baab)</span>
+          <span>{data.hadiths.length} hadiths</span>
         </div>
       </div>
 
       {/* Chapters & Hadiths List */}
-      <div className="space-y-8">
+      <div className="space-y-10">
         {data.chapters.map((chapter) => {
           const chapterHadiths = data.hadiths.filter((h) => h.chapterNum === chapter.num);
 
           return (
-            <section key={chapter.num} className="space-y-4">
-              {/* Chapter Header Box (matching Sunnah.com layout & styling) */}
-              <div className="bg-[#fafaf8] border border-gray-200/90 rounded-xl p-4 sm:p-5 shadow-2xs space-y-3">
-                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
-                  <div className="text-sm sm:text-base font-semibold text-gray-900 leading-snug">
-                    <span className="text-gray-500 mr-1.5 font-bold">({chapter.num})</span>
-                    <span>Chapter: {chapter.title}</span>
+            <section key={chapter.num} className="space-y-5">
+              {/* Chapter Header Box */}
+              <div className="bg-[#FFFFFF] border border-[#53542F]/15 rounded-[16px] p-5 sm:p-6 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] space-y-3">
+                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
+                  <div className="text-mint-base font-medium text-[#000000] leading-snug">
+                    <span className="text-[#53542F] mr-2 font-bold">({chapter.num})</span>
+                    <span className="font-serif-mint text-xl font-normal">
+                      {isUrdu && chapter.hinglishTitle ? chapter.hinglishTitle : chapter.title}
+                    </span>
                   </div>
                   {chapter.arabicTitle && (
-                    <div className="font-amiri text-base sm:text-lg text-gray-900 font-bold sm:text-right shrink-0" dir="rtl">
+                    <div className="font-arabic text-lg sm:text-xl text-[#5E3B28] font-bold sm:text-right shrink-0" dir="rtl">
                       {chapter.arabicTitle}
                     </div>
                   )}
                 </div>
 
                 {(chapter.introArabic || chapter.introEnglish || chapter.introHinglish) && (
-                  <div className="space-y-1.5 text-xs sm:text-sm pt-1">
+                  <div className="space-y-2 text-mint-sm pt-2 border-t border-[#53542F]/10">
                     {chapter.introArabic && (
-                      <div className="font-amiri text-right text-gray-900 leading-relaxed font-semibold text-sm sm:text-base" dir="rtl">
+                      <div className="font-arabic text-right text-[#000000] leading-relaxed font-semibold text-base sm:text-lg" dir="rtl">
                         {chapter.introArabic}
                       </div>
                     )}
                     {(isUrdu ? (chapter.introHinglish || chapter.introEnglish) : (chapter.introEnglish || chapter.introHinglish)) && (
-                      <div className="text-gray-600 italic font-medium leading-relaxed">
+                      <div className="text-[#5E3B28] italic font-medium leading-relaxed">
                         {isUrdu
                           ? (chapter.introHinglish || chapter.introEnglish)
                           : (chapter.introEnglish || chapter.introHinglish)}
@@ -147,25 +161,25 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
               </div>
 
               {/* Hadith Cards */}
-              <div className="space-y-5">
+              <div className="space-y-6">
                 {chapterHadiths.map((hadith) => (
                   <article
                     key={hadith.id}
                     id={`hadith-${hadith.globalNum}`}
-                    className="bg-[#fafaf7] border border-[#e6e5dd] rounded-xl p-5 sm:p-7 shadow-xs relative"
+                    className="bg-[#FFFFFF] border border-[#53542F]/15 rounded-[16px] p-6 sm:p-8 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] relative hover:border-[#53542F]/40 transition-all"
                   >
-                    <div className="flex items-start gap-3">
-                      {/* Sunnah.com floral icon badge */}
-                      <div className="mt-0.5 text-emerald-700/70 select-none hidden sm:block flex-shrink-0">
+                    <div className="flex items-start gap-4">
+                      {/* Decorative medallion */}
+                      <div className="mt-1 text-[#53542F] select-none hidden sm:block flex-shrink-0">
                         <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                           <circle cx="12" cy="12" r="3" />
-                          <path d="M12 2L14 7L19 5L17 10L22 12L17 14L19 19L14 17L12 22L10 17L5 19L7 14L2 12L7 10L5 5L10 7Z" fillOpacity="0.4" />
+                          <path d="M12 2L14 7L19 5L17 10L22 12L17 14L19 19L14 17L12 22L10 17L5 19L7 14L2 12L7 10L5 5L10 7Z" fillOpacity="0.35" />
                         </svg>
                       </div>
 
-                      <div className="flex-1 space-y-4 min-w-0">
+                      <div className="flex-1 space-y-5 min-w-0">
                         {/* Narrator line (Bold) */}
-                        <div className="font-bold text-gray-900 text-sm sm:text-base">
+                        <div className="font-bold text-[#000000] text-mint-sm sm:text-mint-base">
                           {isUrdu
                             ? hadith.narrator
                             : hadith.narratorEnglish || hadith.narrator}
@@ -173,7 +187,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
 
                         {/* Arabic Matan */}
                         <div
-                          className="font-arabic text-right text-gray-900 text-xl sm:text-2xl leading-loose border-b border-[#e8e7e1] pb-4"
+                          className="font-arabic text-right text-[#000000] text-xl sm:text-2xl leading-loose border-b border-[#53542F]/15 pb-5"
                           dir="rtl"
                         >
                           {hadith.arabicText}
@@ -181,47 +195,47 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
 
                         {/* Translated text */}
                         <div
-                          className="hadith-content text-gray-800 text-sm sm:text-base leading-relaxed"
+                          className="hadith-content text-[#000000] text-mint-base leading-relaxed"
                           dangerouslySetInnerHTML={{
                             __html: isUrdu ? hadith.hinglishText : hadith.englishText,
                           }}
                         />
 
                         {/* Summary Message / Takeaway Box */}
-                        <div className="bg-[#fef9ee] border-l-3 border-amber-500 rounded-r-lg p-3.5 my-3 shadow-2xs">
-                          <div className="text-xs font-bold uppercase tracking-wide text-amber-900 flex items-center gap-1.5 mb-1">
+                        <div className="bg-[#F9F2EA] border-l-4 border-[#5E3B28] rounded-r-[10px] p-4 my-4 shadow-xs">
+                          <div className="text-mint-xs font-bold uppercase tracking-wide text-[#5E3B28] flex items-center gap-1.5 mb-1.5">
                             <span>💡</span>
                             <span>
                               {isUrdu
-                                ? "Is Hadith Se Humne Kya Seekha (Summary):"
-                                : "Key Lesson & Takeaway from this Hadith:"}
+                                ? "Is hadith se humne kya seekha (Khulasa):"
+                                : "Key lesson and takeaway from this hadith:"}
                             </span>
                           </div>
-                          <p className="text-xs sm:text-sm text-amber-950 leading-relaxed font-medium">
+                          <p className="text-mint-sm text-[#000000] leading-relaxed font-medium">
                             {isUrdu
                               ? hadith.summaryMessage
                               : hadith.summaryMessageEnglish || hadith.summaryMessage}
                           </p>
                         </div>
 
-                        {/* Sunnah.com Metadata box */}
-                        <div className="pt-4 border-t border-[#e8e7e1] text-xs space-y-1 text-gray-600">
+                        {/* Reference metadata box */}
+                        <div className="pt-4 border-t border-[#53542F]/15 text-mint-xs space-y-1 text-[#5E3B28]">
                           <div className="flex flex-wrap items-baseline gap-x-2">
-                            <span className="font-bold text-gray-800">Reference</span>
+                            <span className="font-bold text-[#000000]">Reference</span>
                             <span>:</span>
-                            <span className="text-emerald-800 font-medium">
+                            <span className="text-[#53542F] font-semibold">
                               {hadith.reference}
                             </span>
                           </div>
 
                           <div className="flex flex-wrap items-baseline gap-x-2">
-                            <span className="font-bold text-gray-800">In-book reference</span>
+                            <span className="font-bold text-[#000000]">In-book reference</span>
                             <span>:</span>
                             <span>{hadith.inBookRef}</span>
                           </div>
 
                           {hadith.uscMsaRef && (
-                            <div className="flex flex-wrap items-baseline gap-x-2 text-gray-500">
+                            <div className="flex flex-wrap items-baseline gap-x-2 text-[#5E3B28]/80">
                               <span>USC-MSA web (English) reference</span>
                               <span>:</span>
                               <span>{hadith.uscMsaRef}</span>
@@ -239,16 +253,16 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
       </div>
 
       {/* Prev / Next Footer (Section based navigation) */}
-      <footer className="pt-6 flex justify-between gap-4 border-t border-gray-200">
+      <footer className="pt-8 flex justify-between gap-4 border-t border-[#53542F]/15">
         {prevBook ? (
           <Link
             href={`/bukhari/${prevBook.num}`}
-            className="bg-white border border-gray-200 hover:border-emerald-600 hover:bg-emerald-50/40 rounded-xl px-4 py-3 transition-all text-left shadow-xs"
+            className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-left shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 max-w-[48%]"
           >
-            <div className="text-xs text-gray-500">
-              {isUrdu ? "← Pichla Section" : "← Previous Section"}
+            <div className="text-mint-xs text-[#5E3B28]">
+              {isUrdu ? "← Pichla section" : "← Previous section"}
             </div>
-            <div className="font-semibold text-gray-800 text-sm truncate">
+            <div className="font-serif-mint font-normal text-[#000000] text-mint-base sm:text-mint-lg truncate mt-0.5">
               {prevBook.num}. {prevBook.title}
             </div>
           </Link>
@@ -259,12 +273,12 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
         {nextBook ? (
           <Link
             href={`/bukhari/${nextBook.num}`}
-            className="bg-white border border-gray-200 hover:border-emerald-600 hover:bg-emerald-50/40 rounded-xl px-4 py-3 transition-all text-right shadow-xs"
+            className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-right shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 max-w-[48%]"
           >
-            <div className="text-xs text-gray-500">
-              {isUrdu ? "Agla Section →" : "Next Section →"}
+            <div className="text-mint-xs text-[#5E3B28]">
+              {isUrdu ? "Agla section →" : "Next section →"}
             </div>
-            <div className="font-semibold text-gray-800 text-sm truncate">
+            <div className="font-serif-mint font-normal text-[#000000] text-mint-base sm:text-mint-lg truncate mt-0.5">
               {nextBook.num}. {nextBook.title}
             </div>
           </Link>

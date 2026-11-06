@@ -32,22 +32,24 @@ export default async function BookPage({ params }: Props) {
     const book = allBooks.find((b) => b.num === num);
     if (!book) notFound();
     return (
-      <div className="text-center py-20 bg-white rounded-2xl border border-gray-200">
-        <div className="text-5xl mb-3">📖</div>
-        <h1 className="text-2xl font-bold text-gray-800 mb-1">
+      <div className="text-center py-20 bg-[#F9F2EA] rounded-[24px] border border-[#53542F]/20 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
+        <div className="w-12 h-12 rounded-[50%] bg-[#53542F] text-[#F9F2EA] mx-auto flex items-center justify-center font-bold text-xl mb-3">
+          📖
+        </div>
+        <h1 className="font-serif-mint text-mint-xl text-[#000000] mb-1 font-normal">
           Book {num}: {book.title}
         </h1>
-        <div className="text-xl font-amiri text-emerald-800 mb-4" dir="rtl">
+        <div className="font-arabic text-xl text-[#5E3B28] mb-4" dir="rtl">
           {book.arabicTitle}
         </div>
-        <p className="text-gray-500 max-w-md mx-auto text-sm leading-relaxed">
-          Yeh kitab jald hi Sunnah.com ke exact sequence ke mutabiq Urdu aur English mein jodi jayegi — Inshallah!
+        <p className="text-mint-sm text-[#000000]/80 max-w-md mx-auto leading-relaxed">
+          Yeh kitaab jald hi Sunnah.com ke exact sequence ke mutabiq Urdu aur English mein shamil ki jayegi — Insha-Allah!
         </p>
         <Link
           href="/bukhari"
-          className="mt-6 inline-block text-emerald-700 hover:text-emerald-800 font-semibold text-sm underline"
+          className="mt-6 inline-block text-[#0000EE] hover:underline font-semibold text-mint-sm focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-2 py-1"
         >
-          ← Tamam Kitabon ki List
+          ← Tamam kitabon ki list
         </Link>
       </div>
     );

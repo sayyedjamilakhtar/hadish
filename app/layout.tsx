@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Amiri } from "next/font/google";
+import { Amiri, Instrument_Serif, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 
@@ -7,6 +7,18 @@ const amiri = Amiri({
   subsets: ["arabic", "latin"],
   weight: ["400", "700"],
   variable: "--font-amiri",
+});
+
+const instrumentSerif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-instrument-serif",
+});
+
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "600"],
+  variable: "--font-inter",
 });
 
 export const metadata: Metadata = {
@@ -22,19 +34,24 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="hi" className={amiri.variable}>
-      <body className="min-h-screen bg-gray-50 text-gray-900 antialiased">
+    <html
+      lang="hi"
+      className={`${amiri.variable} ${instrumentSerif.variable} ${inter.variable}`}
+    >
+      <body className="min-h-screen bg-[#FFFFFF] text-[#000000] antialiased selection:bg-[#5E3B28] selection:text-[#FFFFFF]">
         <Navbar />
-        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           {children}
         </main>
-        <footer className="mt-16 border-t border-gray-200 bg-white py-8 text-center text-sm text-gray-500">
-          <p className="font-amiri text-lg text-emerald-700 mb-1">
+        <footer className="mt-16 border-t border-[#53542F]/20 bg-[#F9F2EA] py-10 text-center">
+          <p className="font-arabic text-xl text-[#53542F] mb-2 font-bold" dir="rtl">
             بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
           </p>
-          <p>
-            Hadish — Sahih al-Bukhari Hinglish Edition &bull; Sirf Allah ki
-            raza ke liye
+          <p className="text-mint-sm text-[#5E3B28] font-medium">
+            Hadish — Sahih al-Bukhari Hinglish edition &bull; Sirf Allah ki raza ke liye
+          </p>
+          <p className="font-arabic text-xl text-[#53542F] mb-2 font-bold">
+            Created by Sayyed Rahil
           </p>
         </footer>
       </body>
