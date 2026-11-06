@@ -11,7 +11,9 @@
       "introEnglish": "And Allah تعالى said; “Verily! We have sent it (this Qur’an) down in the night of Al-Qadr (Decree). And what will make you know what the night of Qadr is...” ... till the end of the Surah. (V.97:1,2)",
       "hadithNums": [
         2014
-      ]
+      ],
+      "titleHinglish": "Lailat-ul-Qadr (Shab-e-Qadr) ki azeem fazilat",
+      "introHinglish": "Allah Ta'ala ka farman hai: 'Beshak Humne is (Quran) ko Shab-e-Qadr me naazil farmaya. Aur aap kya jaanein ke Shab-e-Qadr kya hai? Shab-e-Qadr hazaar maheenon se behtar hai...' poori Surah Al-Qadr tak."
     },
     {
       "num": 2,
@@ -20,7 +22,8 @@
       "hadithNums": [
         2015,
         2016
-      ]
+      ],
+      "titleHinglish": "Ramadan ki aakhri saat raaton me Shab-e-Qadr ki talaash"
     },
     {
       "num": 3,
@@ -34,7 +37,9 @@
         2020,
         2021,
         2022
-      ]
+      ],
+      "titleHinglish": "Aakhri ashray ki taaq (odd) raaton me Shab-e-Qadr ko dhoondna",
+      "introHinglish": "Ye riwayat Ubadah bin As-Samit ne Nabi Kareem (ﷺ) se bayan farmayi hai."
     },
     {
       "num": 4,
@@ -42,7 +47,8 @@
       "arabicTitle": "باب رَفْعِ مَعْرِفَةِ لَيْلَةِ الْقَدْرِ لِتَلاَحِي النَّاسِ",
       "hadithNums": [
         2023
-      ]
+      ],
+      "titleHinglish": "Aapas ke ladai jhagde ki wajah se Shab-e-Qadr ki mutayyan tareekh ka utha liya jana"
     },
     {
       "num": 5,
@@ -50,7 +56,8 @@
       "arabicTitle": "باب الْعَمَلِ فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ",
       "hadithNums": [
         2024
-      ]
+      ],
+      "titleHinglish": "Ramadan ke aakhri das dino me ibadat o shab-bedari ka ahtamam"
     }
   ],
   "hadiths": [
@@ -58,13 +65,13 @@
       "id": 1,
       "globalNum": 2014,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا سُفْيَانُ، قَالَ حَفِظْنَاهُ وَإِنَّمَا حَفِظَ مِنَ الزُّهْرِيِّ عَنْ أَبِي سَلَمَةَ عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ، وَمَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ ‏\"‏‏.‏ تَابَعَهُ سُلَيْمَانُ بْنُ كَثِيرٍ عَنِ الزُّهْرِيِّ‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Whoever fasted Ramadan ka mahina out of sincere Imaan (i.e. Imaan) and hoping for a reward from Allah, then all his past gunaahon will be forgiven, and whoever stood for the namazein in the night of Qadr out of sincere Imaan and hoping for a reward from Allah, then all his previous gunaahon will be forgiven\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Whoever fasted the month of Ramadan out of sincere Faith (i.e. belief) and hoping for a reward from Allah, then all his past sins will be forgiven, and whoever stood for the prayers in the night of Qadr out of sincere Faith and hoping for a reward from Allah, then all his previous sins will be forgiven\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Jisne Ramadan ke roze imaan aur sawaab ki ummeed ke saath rakhe, uske guzishta tamaam gunaah maaf kar diye jaate hain; aur jisne Shab-e-Qadr me imaan aur sawaab ki niyyat ke saath qiyam kiya, uske pichle tamaam gunaah maaf kar diye jaate hain.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) said:</p>\n<ul>\n  <li><strong>He (ﷺ) said:</strong> \"Whoever observes the fasts of Ramadan out of sincere faith and seeking Allah's reward, all his past sins will be forgiven; and whoever stands in prayer on the Night of Qadr out of sincere faith and seeking Allah's reward, all his past sins will be forgiven.\"</li>\n</ul>",
+      "summaryMessage": "Shab-e-Qadr me sachche imaan aur ikhlaas se ki gayi ibadat insaan ki rooh ko pichle tamam gunaahon se paak kar deti hai.",
+      "summaryMessageEnglish": "Vigil on Laylat al-Qadr observed with unwavering faith and earnest hope for divine reward cleanses the soul of all past transgressions.",
       "reference": "Sahih al-Bukhari 2014",
       "inBookRef": "Book 32, Hadith 1",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 1"
@@ -73,13 +80,13 @@
       "id": 2,
       "globalNum": 2015,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin 'Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ رِجَالاً، مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم أُرُوا لَيْلَةَ الْقَدْرِ فِي الْمَنَامِ فِي السَّبْعِ الأَوَاخِرِ، فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَرَى رُؤْيَاكُمْ قَدْ تَوَاطَأَتْ فِي السَّبْعِ الأَوَاخِرِ، فَمَنْ كَانَ مُتَحَرِّيَهَا فَلْيَتَحَرَّهَا فِي السَّبْعِ الأَوَاخِرِ ‏\"‏‏.‏",
-      "hinglishText": "<p>Some men amongst the sahaba of Nabi (ﷺ) were shown in their dreams that the night of Qadr was in the last seven nights of Ramadan.  Allah ke Rasool (ﷺ) said, \"It seems that all your dreams agree that (the Night of Qadr) is in the last seven nights, and whoever wants to search for it (i.e.</p>\n<p>the Night of Qadr) should search in the last seven (nights of Ramadan)</p>",
-      "englishText": "<p>Some men amongst the companions of the Prophet (ﷺ) were shown in their dreams that the night of Qadr was in the last seven nights of Ramadan.</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"It seems that all your dreams agree that (the Night of Qadr) is in the last seven nights, and whoever wants to search for it (i.e. the Night of Qadr) should search in the last seven (nights of Ramadan)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ke kuch sahaba ko khwab me dikhaya gaya ke Shab-e-Qadr Ramadan ki aakhri saat raaton me hai.</p>\n<ul>\n  <li><strong>Rasoolullah (ﷺ) ne farmaya:</strong> \"Main dekh raha hoon ke tum sab ke khwab aakhri saat raaton par muttafiq ho gaye hain; pas jo shakhs Shab-e-Qadr ki talaash kare wo use aakhri saat raaton me talaash kare.\"</li>\n</ul>",
+      "englishText": "<p>Some companions of the Prophet (ﷺ) were shown in dreams that the Night of Qadr was within the last seven nights of Ramadan.</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"I see that your dreams concur regarding the last seven nights; so whoever seeks it, let him seek it within the last seven nights.\"</li>\n</ul>",
+      "summaryMessage": "Ramadan ke aakhri ashray ki taaq raatein aur khaas kar aakhri saat raatein Shab-e-Qadr ki talaash ka makhsoos waqt hain.",
+      "summaryMessageEnglish": "The odd nights of the final ten days, particularly the concluding seven nights, represent the prime period for seeking Laylat al-Qadr.",
       "reference": "Sahih al-Bukhari 2015",
       "inBookRef": "Book 32, Hadith 2",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 2"
@@ -88,13 +95,13 @@
       "id": 3,
       "globalNum": 2016,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Abu Salama (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Salama (رحمه الله) se ke Abu Sa'id Al-Khudri (رضي الله عنه) ne bayan farmaya:",
       "narratorEnglish": "Narrated Abu Salama (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُعَاذُ بْنُ فَضَالَةَ، حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، قَالَ سَأَلْتُ أَبَا سَعِيدٍ وَكَانَ لِي صَدِيقًا فَقَالَ اعْتَكَفْنَا مَعَ النَّبِيِّ صلى الله عليه وسلم الْعَشْرَ الأَوْسَطَ مِنْ رَمَضَانَ، فَخَرَجَ صَبِيحَةَ عِشْرِينَ، فَخَطَبَنَا وَقَالَ ‏ \"‏ إِنِّي أُرِيتُ لَيْلَةَ الْقَدْرِ، ثُمَّ أُنْسِيتُهَا أَوْ نُسِّيتُهَا، فَالْتَمِسُوهَا فِي الْعَشْرِ الأَوَاخِرِ فِي الْوَتْرِ، وَإِنِّي رَأَيْتُ أَنِّي أَسْجُدُ فِي مَاءٍ وَطِينٍ، فَمَنْ كَانَ اعْتَكَفَ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَلْيَرْجِعْ ‏\"‏‏.‏ فَرَجَعْنَا وَمَا نَرَى فِي السَّمَاءِ قَزَعَةً، فَجَاءَتْ سَحَابَةٌ فَمَطَرَتْ حَتَّى سَالَ سَقْفُ الْمَسْجِدِ وَكَانَ مِنْ جَرِيدِ النَّخْلِ، وَأُقِيمَتِ الصَّلاَةُ، فَرَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَسْجُدُ فِي الْمَاءِ وَالطِّينِ، حَتَّى رَأَيْتُ أَثَرَ الطِّينِ فِي جَبْهَتِهِ‏.‏",
-      "hinglishText": "<p>Maine pucha Abu Sa`id, and he was a friend of mine, (about the Night of Qadr) and</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"We practiced I`tikaf (seclusion in the Masjid) in the middle third of Ramadan ka mahina with Nabi (ﷺ) . In the morning of the 20th of Ramadan, Nabi (ﷺ) came and addressed us and said, 'I was informed of (the date of the Night of Qadr) but I was caused to forget it; so search for it in the odd nights of the last ten nights of Ramadan ka mahina. (In the dream) I saw myself prostrating in mud and water (as a sign). So, whoever was in I`tikaf with me should return to it with me (for another 10-day's period)', and we returned. At that time there was no sign of clouds in the sky but suddenly a cloud came and it rained till rainwater started leaking through the roof of the Masjid which was made of date-palm leaf stalks. Then the namaz was established and I saw Allah ke Rasool (ﷺ) prostrating in mud and water and I saw the traces of mud on his forehead\"</li>\n</ul>",
-      "englishText": "<p>I asked Abu Sa`id, and he was a friend of mine, (about the Night of Qadr) and</p>\n<ul>\n  <li><strong>he said:</strong> \"We practiced I`tikaf (seclusion in the mosque) in the middle third of the month of Ramadan with the Prophet (ﷺ) . In the morning of the 20th of Ramadan, the Prophet (ﷺ) came and addressed us and said, 'I was informed of (the date of the Night of Qadr) but I was caused to forget it; so search for it in the odd nights of the last ten nights of the month of Ramadan. (In the dream) I saw myself prostrating in mud and water (as a sign). So, whoever was in I`tikaf with me should return to it with me (for another 10-day's period)', and we returned. At that time there was no sign of clouds in the sky but suddenly a cloud came and it rained till rainwater started leaking through the roof of the mosque which was made of date-palm leaf stalks. Then the prayer was established and I saw Allah's Messenger (ﷺ) prostrating in mud and water and I saw the traces of mud on his forehead\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Maine Abu Sa'id Al-Khudri (رضي الله عنه) se daryaft kiya to unhone bayan kiya: \"Humne Rasoolullah (ﷺ) ke saath Ramadan ke darmiyani ashray (11 se 20 Ramadan) me aitekaaf kiya.\"</p>\n<ul>\n  <li><strong>20 Ramadan ki subah:</strong> Rasoolullah (ﷺ) 20 tareekh ki subah bahar tashreef laye aur khutba diya: \"Mujhe Shab-e-Qadr dikhayi gayi thi phir use bhulwa diya gaya (ya main bhool gaya); pas tum use aakhri ashray ki taaq (odd) raaton me talaash karo.\"</li>\n  <li><strong>Aap (ﷺ) ne nishani bayan farmayi:</strong> \"Maine khwab me dekha ke main keechad aur paani me sajda kar raha hoon; pas jisne mere saath aitekaaf kiya ho wo wapas lout aaye.\"</li>\n  <li><strong>Baarish aur sajda:</strong> Chunanche 21ween raat aasmaan par baadal chha gaye aur aisi baarish hui ke masjid ki chhat (jo khajoor ki shaakhon se bani thi) tapakne lagi. Phir 21 tareekh ki subah maine apni aankhon se dekha ke Rasoolullah (ﷺ) ki peshani-e-mubarak aur naak par geeli mitti aur paani ke aasaar the.</li>\n</ul>",
+      "englishText": "<p>Abu Salama reported that Abu Sa'id Al-Khudri (رضي الله عنه) related: \"We observed I'tikaf with Allah's Messenger (ﷺ) during the middle ten days of Ramadan.\"</p>\n<ul>\n  <li><strong>Morning of the 20th:</strong> Allah's Messenger (ﷺ) emerged on the morning of the 20th and addressed us: \"I was shown the Night of Qadr, then caused to forget it; so seek it in the odd nights of the final ten days.\"</li>\n  <li><strong>The prophetic sign:</strong> \"I saw myself in a dream prostrating in mud and water; so whoever commenced I'tikaf with me should return.\"</li>\n  <li><strong>The rain and prostration:</strong> That 21st night the sky gathered clouds and it rained until the roof (made of date branches) leaked onto the prayer area. On the morning of the 21st, I saw with my own eyes wet mud and water upon the Prophet's forehead and nose.</li>\n</ul>",
+      "summaryMessage": "Rasoolullah (ﷺ) ki paishgoi bilkul sach saabit hui; Shab-e-Qadr ki talaash me aitekaaf aur ibadat me lage rehna azeem sa'adat hai.",
+      "summaryMessageEnglish": "The Prophet's vision was miraculously fulfilled; dedicating oneself to I'tikaf and nightly worship secures this blessed night.",
       "reference": "Sahih al-Bukhari 2016",
       "inBookRef": "Book 32, Hadith 3",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 3"
@@ -103,13 +110,13 @@
       "id": 4,
       "globalNum": 2017,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، حَدَّثَنَا أَبُو سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْوِتْرِ مِنَ الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"Search for the Night of Qadr in the odd nights of the last ten days of Ramadan</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Search for the Night of Qadr in the odd nights of the last ten days of Ramadan\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Shab-e-Qadr ko Ramadan ke aakhri ashray ki taaq raaton (21, 23, 25, 27 aur 29) me talaash karo.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) said:</p>\n<ul>\n  <li><strong>He (ﷺ) said:</strong> \"Search for the Night of Qadr in the odd nights of the last ten days of Ramadan.\"</li>\n</ul>",
+      "summaryMessage": "Aakhri ashray ki taaq raatein azeem qadr o manzilat rakhti hain; inme be-dariyari se ibadat karna sunnat-e-nabawi hai.",
+      "summaryMessageEnglish": "The odd nights of the final ten days possess supreme spiritual value; actively pursuing worship during them honors the Sunnah.",
       "reference": "Sahih al-Bukhari 2017",
       "inBookRef": "Book 32, Hadith 4",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 4"
@@ -118,13 +125,13 @@
       "id": 5,
       "globalNum": 2018,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Abu Sa`id Al-Khudri (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Sa'id Al-Khudri (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Sa`id Al-Khudri (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ حَمْزَةَ، قَالَ حَدَّثَنِي ابْنُ أَبِي حَازِمٍ، وَالدَّرَاوَرْدِيُّ، عَنْ يَزِيدَ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ ـ رضى الله عنه ـ‏.‏ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُجَاوِرُ فِي رَمَضَانَ الْعَشْرَ الَّتِي فِي وَسَطِ الشَّهْرِ، فَإِذَا كَانَ حِينَ يُمْسِي مِنْ عِشْرِينَ لَيْلَةً تَمْضِي، وَيَسْتَقْبِلُ إِحْدَى وَعِشْرِينَ، رَجَعَ إِلَى مَسْكَنِهِ وَرَجَعَ مَنْ كَانَ يُجَاوِرُ مَعَهُ‏.‏ وَأَنَّهُ أَقَامَ فِي شَهْرٍ جَاوَرَ فِيهِ اللَّيْلَةَ الَّتِي كَانَ يَرْجِعُ فِيهَا، فَخَطَبَ النَّاسَ، فَأَمَرَهُمْ مَا شَاءَ اللَّهُ، ثُمَّ قَالَ ‏ \"‏ كُنْتُ أُجَاوِرُ هَذِهِ الْعَشْرَ، ثُمَّ قَدْ بَدَا لِي أَنْ أُجَاوِرَ هَذِهِ الْعَشْرَ الأَوَاخِرَ، فَمَنْ كَانَ اعْتَكَفَ مَعِي فَلْيَثْبُتْ فِي مُعْتَكَفِهِ، وَقَدْ أُرِيتُ هَذِهِ اللَّيْلَةَ ثُمَّ أُنْسِيتُهَا فَابْتَغُوهَا فِي الْعَشْرِ الأَوَاخِرِ وَابْتَغُوهَا فِي كُلِّ وِتْرٍ، وَقَدْ رَأَيْتُنِي أَسْجُدُ فِي مَاءٍ وَطِينٍ ‏\"‏‏.‏ فَاسْتَهَلَّتِ السَّمَاءُ فِي تِلْكَ اللَّيْلَةِ، فَأَمْطَرَتْ، فَوَكَفَ الْمَسْجِدُ فِي مُصَلَّى النَّبِيِّ صلى الله عليه وسلم لَيْلَةَ إِحْدَى وَعِشْرِينَ، فَبَصُرَتْ عَيْنِي رَسُولَ اللَّهِ صلى الله عليه وسلم وَنَظَرْتُ إِلَيْهِ انْصَرَفَ مِنَ الصُّبْحِ، وَوَجْهُهُ مُمْتَلِئٌ طِينًا وَمَاءً‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) used to practice I`tikaf (in the Masjid) in the middle third of Ramadan and after passing the twenty nights he used to go back to his house on the 21st, and the people who were in I`tikaf with him also used to go back to their houses.  Once in Ramadan, in which he practiced I`tikaf, he established the night namazein at the night in which he used to return home, and then he addressed the people and ordered them whatever Allah wished him to order and said, \"I used to practice I`tikaf for these ten days (i.e.  the middle third but now I intend to stay in I`tikaf for the last ten days (of the month); so whoever was in I`tikaf with me should stay at his place of seclusion.  I have verily been shown (the date of) this Night (of Qadr) but I have forgotten it.</p>\n<p>So search for it in the odd nights of the last ten days (of this month).  I also saw myself (in the dream) prostrating in mud and water.\" On the night of the 21st, the sky was covered with clouds and it rained, and the rainwater started leaking through the roof of the Masjid at the praying place of Nabi (ﷺ) .  I saw with my own eyes Nabi (ﷺ) at the completion of the morning namaz leaving with his face covered with mud and water</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) used to practice I`tikaf (in the mosque) in the middle third of Ramadan and after passing the twenty nights he used to go back to his house on the 21st, and the people who were in I`tikaf with him also used to go back to their houses.  Once in Ramadan, in which he practiced I`tikaf, he established the night prayers at the night in which he used to return home, and then he addressed the people and ordered them whatever Allah wished him to order and said, \"I used to practice I`tikaf for these ten days (i.e.  the middle third but now I intend to stay in I`tikaf for the last ten days (of the month); so whoever was in I`tikaf with me should stay at his place of seclusion.  I have verily been shown (the date of) this Night (of Qadr) but I have forgotten it.</p>\n<p>So search for it in the odd nights of the last ten days (of this month).  I also saw myself (in the dream) prostrating in mud and water.\" On the night of the 21st, the sky was covered with clouds and it rained, and the rainwater started leaking through the roof of the mosque at the praying place of the Prophet (ﷺ) .  I saw with my own eyes the Prophet at the completion of the morning prayer leaving with his face covered with mud and water</p>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) Ramadan ke darmiyani ashray me aitekaaf farmaya karte the. 20 raatein guzarne ke baad 21ween subah aap apne ghar lout-te aur sath aitekaaf karne wale bhi lout jaate the.</p>\n<ul>\n  <li><strong>Aakhri ashray me aitekaaf ka aaghaz:</strong> Ek martaba aapne khutba diya aur farmaya: \"Main darmiyani ashray me aitekaaf karta tha, phir mujhe bayan kiya gaya ke Shab-e-Qadr aakhri ashray me hai; pas jisne mere saath aitekaaf kiya hai wo apne aitekaaf ki jagah thehra rahe.\"</li>\n  <li><strong>Nishan-e-mubarak:</strong> \"Mujhe ye raat dikhayi gayi phir bhulwa di gayi; maine dekha ke main subah geeli mitti aur paani me sajda kar raha hoon. Pas use aakhri ashray ki har taaq raat me talaash karo.\" Chunanche usi raat baarish hui aur Fajr ke waqt aapki peshani par mitti aur paani numayan tha.</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) used to practice I'tikaf during the middle ten days of Ramadan. After passing twenty nights, he would return home on the 21st morning along with those in seclusion with him.</p>\n<ul>\n  <li><strong>Shift to the final ten days:</strong> Once he addressed the people saying: \"I used to observe I'tikaf during the middle ten days, but it was conveyed to me that the Night of Qadr is in the final ten; so whoever has observed I'tikaf with me should remain in his place of retreat.\"</li>\n  <li><strong>The revealed sign:</strong> \"I was shown this night and then caused to forget it; I saw myself prostrating in wet clay and water. So seek it in every odd night of the last ten days.\" It rained that very night, and at dawn prayer wet mud and water were clearly visible on his forehead.</li>\n</ul>",
+      "summaryMessage": "Shab-e-Qadr ki azeem fazilat ki wajah se aitekaaf ko maheene ke aakhri ashray me muntaqil farmaya gaya.",
+      "summaryMessageEnglish": "Because of the unparalleled sanctity of Laylat al-Qadr, I'tikaf was permanently established in the final ten days.",
       "reference": "Sahih al-Bukhari 2018",
       "inBookRef": "Book 32, Hadith 5",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 5"
@@ -133,13 +140,13 @@
       "id": 6,
       "globalNum": 2019,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا يَحْيَى، عَنْ هِشَامٍ، قَالَ أَخْبَرَنِي أَبِي، عَنْ عَائِشَةَ ـ رضى الله عنها ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ الْتَمِسُوا ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Look for (the Night of Qadr)\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Look for (the Night of Qadr)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Shab-e-Qadr ko Ramadan ke aakhri ashray ki taaq raaton me talaash karo.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) said:</p>\n<ul>\n  <li><strong>He (ﷺ) said:</strong> \"Seek the Night of Qadr in the odd nights of the last ten days of Ramadan.\"</li>\n</ul>",
+      "summaryMessage": "Aakhri ashray ki taaq raaton me qiyam aur zikr ki pabandi aakhirat me azeem kamyabi ka sabab hai.",
+      "summaryMessageEnglish": "Steadfast worship and remembrance on the odd nights of the final ten days secure tremendous spiritual triumph.",
       "reference": "Sahih al-Bukhari 2019",
       "inBookRef": "Book 32, Hadith 6",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 6"
@@ -148,13 +155,13 @@
       "id": 7,
       "globalNum": 2020,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنِي مُحَمَّدٌ، أَخْبَرَنَا عَبْدَةُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُجَاوِرُ فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ، وَيَقُولُ ‏ \"‏ تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) used to practice I`tikaf in the last ten nights of Ramadan and used to say, \"Look for the Night of Qadr in the last ten nights of Ramadan ka mahina</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) used to practice I`tikaf in the last ten nights of Ramadan and used to say, \"Look for the Night of Qadr in the last ten nights of the month of Ramadan</p>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) Ramadan ke aakhri das dino me masjid me aitekaaf farmaya karte the aur farmate the:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ka irshad:</strong> \"Ramadan ke aakhri ashray me Shab-e-Qadr ko talaash karo.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) used to practice I'tikaf in the mosque during the last ten days of Ramadan and would say:</p>\n<ul>\n  <li><strong>His instruction:</strong> \"Search for the Night of Qadr in the last ten nights of the month of Ramadan.\"</li>\n</ul>",
+      "summaryMessage": "Aitekaaf dunya ke jhanjhaton se kat kar apne Rab se lau lagane aur Shab-e-Qadr paane ka sab se mu'assar rasta hai.",
+      "summaryMessageEnglish": "I'tikaf offers a dedicated sanctuary from worldly distractions to draw near to Allah and attain the Night of Qadr.",
       "reference": "Sahih al-Bukhari 2020",
       "inBookRef": "Book 32, Hadith 7",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 7"
@@ -163,13 +170,13 @@
       "id": 8,
       "globalNum": 2021,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin 'Abbas (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا أَيُّوبُ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ الْتَمِسُوهَا فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ لَيْلَةَ الْقَدْرِ فِي تَاسِعَةٍ تَبْقَى، فِي سَابِعَةٍ تَبْقَى، فِي خَامِسَةٍ تَبْقَى ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Look for the Night of Qadr in the last ten nights of Ramadan ,' on the night when nine or seven or five nights remain out of the last ten nights of Ramadan (i.e. 21, 23, 25, respectively)\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Look for the Night of Qadr in the last ten nights of Ramadan ,' on the night when nine or seven or five nights remain out of the last ten nights of Ramadan (i.e. 21, 23, 25, respectively)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Shab-e-Qadr ko Ramadan ke aakhri ashray me talaash karo: jab 9 raatein baaqi hon (21ween raat), ya jab 7 raatein baaqi hon (23ween ya 27ween raat), ya jab 5 raatein baaqi hon (25ween raat).\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) said:</p>\n<ul>\n  <li><strong>He (ﷺ) said:</strong> \"Seek the Night of Qadr in the last ten nights of Ramadan: when nine nights remain, when seven remain, or when five remain (the odd nights).\"</li>\n</ul>",
+      "summaryMessage": "Aakhri ashray ki har taaq raat me ba-dastoor shab-bedari karni chahiye taake ye mubarak raat hath se na nikal jaye.",
+      "summaryMessageEnglish": "Vigilance across every odd night ensures that one does not miss the incomparable blessings of Laylat al-Qadr.",
       "reference": "Sahih al-Bukhari 2021",
       "inBookRef": "Book 32, Hadith 8",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 8"
@@ -178,13 +185,13 @@
       "id": 9,
       "globalNum": 2022,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin 'Abbas (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ أَبِي الأَسْوَدِ، حَدَّثَنَا عَبْدُ الْوَاحِدِ، حَدَّثَنَا عَاصِمٌ، عَنْ أَبِي مِجْلَزٍ، وَعِكْرِمَةَ، قَالَ ابْنُ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ هِيَ فِي الْعَشْرِ، هِيَ فِي تِسْعٍ يَمْضِينَ أَوْ فِي سَبْعٍ يَبْقَيْنَ ‏\"‏‏.‏ يَعْنِي لَيْلَةَ الْقَدْرِ‏.‏ قَالَ عَبْدُ الْوَهَّابِ عَنْ أَيُّوبَ‏.‏ وَعَنْ خَالِدٍ عَنْ عِكْرِمَةَ عَنِ ابْنِ عَبَّاسٍ الْتَمِسُوا فِي أَرْبَعٍ وَعِشْرِينَ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"The Night of Qadr is in the last ten nights of the month (Ramadan), either on the first nine or in the last (remaining) seven nights (of Ramadan).\" Ibn `Abbas added, \"Search for it on the twenty-fourth (of Ramadan)</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"The Night of Qadr is in the last ten nights of the month (Ramadan), either on the first nine or in the last (remaining) seven nights (of Ramadan).\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Shab-e-Qadr aakhri ashray me hai; chahe pehli nau raaton me ho ya aakhri baaqi reh jane wali saat raaton me.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) said:</p>\n<ul>\n  <li><strong>He (ﷺ) said:</strong> \"The Night of Qadr is within the last ten nights, whether among the first nine or within the remaining seven nights.\"</li>\n</ul>",
+      "summaryMessage": "Shab-e-Qadr ki taaeen makhfi rakhne me hikmat ye hai ke banda har raat ibadat me sar-garm rahe.",
+      "summaryMessageEnglish": "The exact date of Laylat al-Qadr remains concealed so that believers remain devoted throughout the entire final third.",
       "reference": "Sahih al-Bukhari 2022",
       "inBookRef": "Book 32, Hadith 9",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 9"
@@ -193,13 +200,13 @@
       "id": 10,
       "globalNum": 2023,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: 'Ubada bin As-Samit (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: 'Ubadah bin As-Samit (رضي الله عنه) se:",
       "narratorEnglish": "Narrated 'Ubada bin As-Samit (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، حَدَّثَنَا حُمَيْدٌ، حَدَّثَنَا أَنَسٌ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، قَالَ خَرَجَ النَّبِيُّ صلى الله عليه وسلم لِيُخْبِرَنَا بِلَيْلَةِ الْقَدْرِ، فَتَلاَحَى رَجُلاَنِ مِنَ الْمُسْلِمِينَ، فَقَالَ ‏ \"‏ خَرَجْتُ لأُخْبِرَكُمْ بِلَيْلَةِ الْقَدْرِ، فَتَلاَحَى فُلاَنٌ وَفُلاَنٌ، فَرُفِعَتْ، وَعَسَى أَنْ يَكُونَ خَيْرًا لَكُمْ، فَالْتَمِسُوهَا فِي التَّاسِعَةِ وَالسَّابِعَةِ وَالْخَامِسَةِ ‏\"‏‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) came out to inform us about the Night of Qadr but two Muslims were quarreling with each other. So,</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"I came out to inform you about the Night of Qadr but such-and-such persons were quarreling, so the news about it had been taken away; yet that might be for your own good, so search for it on the 29th, 27th and 25th (of Ramadan)\"</li>\n</ul>",
-      "englishText": "<p>The Prophet (ﷺ) came out to inform us about the Night of Qadr but two Muslims were quarreling with each other. So,</p>\n<ul>\n  <li><strong>the Prophet (ﷺ) said:</strong> \"I came out to inform you about the Night of Qadr but such-and-such persons were quarreling, so the news about it had been taken away; yet that might be for your own good, so search for it on the 29th, 27th and 25th (of Ramadan)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) bahar tashreef laye taake hume Shab-e-Qadr ki qatee tareekh batayein, lekin do musalman aapas me lad jhagad rahe the.</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Main to isliye bahar aaya tha ke tumhe Shab-e-Qadr ki mutayyan khabar doon, lekin falaan aur falaan aapas me jhagad pade to iska ilm utha liya gaya; aur ho sakta hai ke yehi tumhare haq me behtar ho!\"</li>\n  <li><strong>Aap (ﷺ) ne hidayat farmayi:</strong> \"Pas ab tum ise aakhri ashray ki nauween, saatween aur paanchween (yani 29, 27 aur 25ween) raat me talaash karo.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) came out to inform us of the precise night of Qadr, but two Muslim men were disputing and quarreling with one another.</p>\n<ul>\n  <li><strong>He (ﷺ) said:</strong> \"I came out intending to inform you of the exact night of Qadr, but so-and-so were quarreling, so its specific knowledge was lifted; and perhaps that is better for you!\"</li>\n  <li><strong>He (ﷺ) directed:</strong> \"So seek it in the ninth, the seventh, and the fifth remaining nights of the final ten.\"</li>\n</ul>",
+      "summaryMessage": "Aapas ki ladai aur jhagde barkat aur ilm ko chheen lete hain; aapas me sulah aur ittehad deeni rehmaton ka sabab hai.",
+      "summaryMessageEnglish": "Interpersonal conflict and discord strip away divine blessings; communal peace fosters spiritual elevation and grace.",
       "reference": "Sahih al-Bukhari 2023",
       "inBookRef": "Book 32, Hadith 10",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 10"
@@ -208,13 +215,13 @@
       "id": 11,
       "globalNum": 2024,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي يَعْفُورٍ، عَنْ أَبِي الضُّحَى، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا دَخَلَ الْعَشْرُ شَدَّ مِئْزَرَهُ، وَأَحْيَا لَيْلَهُ، وَأَيْقَظَ أَهْلَهُ‏.‏",
-      "hinglishText": "<p>With the start of the last ten days of Ramadan, Nabi (ﷺ) used to tighten his waist belt (i.e. work hard) and used to pray all the night, and used to keep his family awake for the namazein</p>",
-      "englishText": "<p>With the start of the last ten days of Ramadan, the Prophet (ﷺ) used to tighten his waist belt (i.e. work hard) and used to pray all the night, and used to keep his family awake for the prayers</p>",
-      "summaryMessage": "Is hadith se humein Shab-e-Qadr Ki Fazeelat ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Virtues of the Night of Qadr.",
+      "hinglishText": "<p>Jab Ramadan ka aakhri ashra (aakhri das din) shuru hota to Nabi Kareem (ﷺ) ka azeem mamool ye tha:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ka ahtamam:</strong> \"Aap apni kamar kass lete the (yani ibadat ke liye poori himmat baandhte the), saari raat shab-bedari farmate the, aur apne ahl-o-ayaal ko bhi ibadat ke liye jagate the.\"</li>\n</ul>",
+      "englishText": "<p>When the final ten days of Ramadan commenced, the Prophet's practice was extraordinarily dedicated:</p>\n<ul>\n  <li><strong>His intense devotion:</strong> \"He tightened his waist belt (exerting maximum devotion), kept vigil all night, and awakened his household for worship.\"</li>\n</ul>",
+      "summaryMessage": "Aakhri ashray me susti chhod kar poore gharane ko ibadat me shamil karna sunnat-e-nabawi ka aala namoona hai.",
+      "summaryMessageEnglish": "Forsaking sluggishness to awaken one's entire household for nightly devotion exemplifies the consummate prophetic way.",
       "reference": "Sahih al-Bukhari 2024",
       "inBookRef": "Book 32, Hadith 11",
       "uscMsaRef": "Vol. 1, Book 32, Hadith 11"

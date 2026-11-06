@@ -1,7 +1,7 @@
 {
   "bookNum": 53,
-  "title": "Conditions",
-  "arabicTitle": "كتاب الشروط",
+  "title": "Peacemaking (As-Sulh)",
+  "arabicTitle": "كتاب الصلح",
   "hinglishTitle": "Shart Lagana",
   "chapters": [
     {
@@ -12,7 +12,9 @@
       "hadithNums": [
         2690,
         2691
-      ]
+      ],
+      "titleHinglish": "Logon Ke Darmiyan Sulah Karane Ka Bayan Aur Uski Fazilat",
+      "introHinglish": "Allah Jal-la Jalaaluhu ka farman: 'Unki aksar khufiya mashwaron me koi khair nahi, siwaye us shakhs ke jo sadqe ka, ya kisi nek kaam ka, ya logon ke darmiyan sulah o aashti karane ka hukm de; aur jo shakhs Allah ki raza ke liye aisa karega, Hum use azeem ajar ataa farmayenge.' (Surah An-Nisa: 114). Aur hakim ka apne saathiyon ke sath ja kar jhagde ki jagah logon me sulah karwana."
     },
     {
       "num": 2,
@@ -20,7 +22,8 @@
       "arabicTitle": "باب لَيْسَ الْكَاذِبُ الَّذِي يُصْلِحُ بَيْنَ النَّاسِ",
       "hadithNums": [
         2692
-      ]
+      ],
+      "titleHinglish": "Logon Me Sulah Karane Wala Jhoota Nahi Hota"
     },
     {
       "num": 3,
@@ -28,7 +31,8 @@
       "arabicTitle": "باب قَوْلِ الإِمَامِ لأَصْحَابِهِ اذْهَبُوا بِنَا نُصْلِحُ",
       "hadithNums": [
         2693
-      ]
+      ],
+      "titleHinglish": "Imam Ka Kehna: 'Chalo Hamare Sath Taake Hum Sulah Karwayein'"
     },
     {
       "num": 4,
@@ -36,7 +40,8 @@
       "arabicTitle": "بَابُ قَوْلِ اللَّهِ تَعَالَى: {أَنْ يَصَّالَحَا بَيْنَهُمَا صُلْحًا وَالصُّلْحُ خَيْرٌ}",
       "hadithNums": [
         2694
-      ]
+      ],
+      "titleHinglish": "Allah Ta'ala Ka Farman: 'Agar Dono Aapas Me Sulah Kar Lein To Sulah Behtar Hai'"
     },
     {
       "num": 5,
@@ -45,7 +50,8 @@
       "hadithNums": [
         2695,
         2697
-      ]
+      ],
+      "titleHinglish": "Agar Ghair-Shar'i Bunyaad Par Sulah Ki Jaye To Wo Radd Hogi"
     },
     {
       "num": 6,
@@ -54,7 +60,8 @@
       "hadithNums": [
         2698,
         2699
-      ]
+      ],
+      "titleHinglish": "Sulah-nama (Muahida) Kaise Likha Jaye?"
     },
     {
       "num": 7,
@@ -65,7 +72,9 @@
         2700,
         2701,
         2702
-      ]
+      ],
+      "titleHinglish": "Mushrikeen Se Sulah Aur Muahida Karna",
+      "introHinglish": "Is baab me Abu Sufyan ki riwayat shaamil hai. Aur Hazrat Auf bin Malik (رضي الله عنه) se riwayat hai ke Nabi Kareem ﷺ ne farmaya: 'Tumhare aur Bani Al-Asfar (Roomi/Isayi) ke darmiyan sulah ka muahida hoga.'"
     },
     {
       "num": 8,
@@ -73,7 +82,8 @@
       "arabicTitle": "باب الصُّلْحِ فِي الدِّيَةِ",
       "hadithNums": [
         2703
-      ]
+      ],
+      "titleHinglish": "Diyat (Khoon-Baha) Aur Qisas Me Sulah Ka Bayan"
     },
     {
       "num": 9,
@@ -82,7 +92,9 @@
       "introEnglish": "And the Statement of Allah تعالى: \"… Then make peace between them both…\" (V.49:9)",
       "hadithNums": [
         2704
-      ]
+      ],
+      "titleHinglish": "Nabi ﷺ Ka Hazrat Hasan (رضي الله عنه) Ke Mutalliq Farman: 'Mera Ye Beta Sayyid Hai'",
+      "introHinglish": "Aur Allah Ta'ala ka farman: '...To un dono musalman girohon ke darmiyan sulah karwa do...' (Surah Al-Hujurat: 9)"
     },
     {
       "num": 10,
@@ -91,7 +103,8 @@
       "hadithNums": [
         2705,
         2706
-      ]
+      ],
+      "titleHinglish": "Kya Hakim/Qazi Sulah Ka Mashwara De Sakta Hai?"
     },
     {
       "num": 11,
@@ -99,7 +112,8 @@
       "arabicTitle": "باب فَضْلِ الإِصْلاَحِ بَيْنَ النَّاسِ وَالْعَدْلِ بَيْنَهُمْ",
       "hadithNums": [
         2707
-      ]
+      ],
+      "titleHinglish": "Logon Me Sulah Karane Aur Insaaf Karne Ki Azeem Fazilat"
     },
     {
       "num": 12,
@@ -107,7 +121,8 @@
       "arabicTitle": "باب إِذَا أَشَارَ الإِمَامُ بِالصُّلْحِ فَأَبَى حَكَمَ عَلَيْهِ بِالْحُكْمِ الْبَيِّنِ",
       "hadithNums": [
         2708
-      ]
+      ],
+      "titleHinglish": "Jab Hakim Sulah Ka Mashwara De Aur Koi Fariq Na Maane To Qata'i Faisla Karna"
     },
     {
       "num": 13,
@@ -116,7 +131,9 @@
       "introEnglish": "Ibn ‘Abbas said, “There is no harm if two partners agree that one of them takes the debts and the other takes the assets, but if the property of any of them is ruined the loser has no right to claim it from the other partner.”",
       "hadithNums": [
         2709
-      ]
+      ],
+      "titleHinglish": "Qarz-khwahan Aur Warisaan Ke Darmiyan Sulah Karana",
+      "introHinglish": "Hazrat Ibn Abbas (رضي الله عنهما) ne farmaya: 'Isme koi haraj nahi ke do shareek is baat par sulah kar lein ke ek shakhs wasool hone wale qarz le le aur doosra maujood maal le le; agar kisi ek ka maal zaya ho jaye to use doosre shareek se mutaliba karne ka haq nahi hoga.'"
     },
     {
       "num": 14,
@@ -124,7 +141,8 @@
       "arabicTitle": "باب الصُّلْحِ بِالدَّيْنِ وَالْعَيْنِ",
       "hadithNums": [
         2710
-      ]
+      ],
+      "titleHinglish": "Qarz Ke Jhagde Me Aadhi Raqam Maaf Karwa Kar Sulah Karana"
     }
   ],
   "hadiths": [
@@ -132,13 +150,13 @@
       "id": 1,
       "globalNum": 2690,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Sahl bin Sa`d (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Sahl bin Sa'd (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Sahl bin Sa`d (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، حَدَّثَنَا أَبُو غَسَّانَ، قَالَ حَدَّثَنِي أَبُو حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ ـ رضى الله عنه أَنَّ أُنَاسًا، مِنْ بَنِي عَمْرِو بْنِ عَوْفٍ كَانَ بَيْنَهُمْ شَىْءٌ، فَخَرَجَ إِلَيْهِمُ النَّبِيُّ صلى الله عليه وسلم فِي أُنَاسٍ مِنْ أَصْحَابِهِ يُصْلِحُ بَيْنَهُمْ، فَحَضَرَتِ الصَّلاَةُ، وَلَمْ يَأْتِ النَّبِيُّ صلى الله عليه وسلم، فَجَاءَ بِلاَلٌ، فَأَذَّنَ بِلاَلٌ بِالصَّلاَةِ، وَلَمْ يَأْتِ النَّبِيُّ صلى الله عليه وسلم فَجَاءَ إِلَى أَبِي بَكْرٍ فَقَالَ إِنَّ النَّبِيَّ صلى الله عليه وسلم حُبِسَ، وَقَدْ حَضَرَتِ الصَّلاَةُ فَهَلْ لَكَ أَنْ تَؤُمَّ النَّاسَ فَقَالَ نَعَمْ إِنْ شِئْتَ‏.‏ فَأَقَامَ الصَّلاَةَ فَتَقَدَّمَ أَبُو بَكْرٍ، ثُمَّ جَاءَ النَّبِيُّ صلى الله عليه وسلم يَمْشِي فِي الصُّفُوفِ، حَتَّى قَامَ فِي الصَّفِّ الأَوَّلِ، فَأَخَذَ النَّاسُ بِالتَّصْفِيحِ حَتَّى أَكْثَرُوا، وَكَانَ أَبُو بَكْرٍ لاَ يَكَادُ يَلْتَفِتُ فِي الصَّلاَةِ، فَالْتَفَتَ فَإِذَا هُوَ بِالنَّبِيِّ صلى الله عليه وسلم وَرَاءَهُ فَأَشَارَ إِلَيْهِ بِيَدِهِ، فَأَمَرَهُ يُصَلِّي كَمَا هُوَ، فَرَفَعَ أَبُو بَكْرٍ يَدَهُ، فَحَمِدَ اللَّهَ، ثُمَّ رَجَعَ الْقَهْقَرَى وَرَاءَهُ حَتَّى دَخَلَ فِي الصَّفِّ، وَتَقَدَّمَ النَّبِيُّ صلى الله عليه وسلم فَصَلَّى بِالنَّاسِ، فَلَمَّا فَرَغَ أَقْبَلَ عَلَى النَّاسِ فَقَالَ ‏ \"‏ يَا أَيُّهَا النَّاسُ مَا لَكُمْ إِذَا نَابَكُمْ شَىْءٌ فِي صَلاَتِكُمْ أَخَذْتُمْ بِالتَّصْفِيحِ، إِنَّمَا التَّصْفِيحُ لِلنِّسَاءِ، مَنْ نَابَهُ شَىْءٌ فِي صَلاَتِهِ فَلْيَقُلْ سُبْحَانَ اللَّهِ، فَإِنَّهُ لا يَسْمَعُهُ أَحَدٌ إِلاَّ الْتَفَتَ، يَا أَبَا بَكْرٍ مَا مَنَعَكَ حِينَ أَشَرْتُ إِلَيْكَ لَمْ تُصَلِّ بِالنَّاسِ ‏\"‏‏.‏ فَقَالَ مَا كَانَ يَنْبَغِي لاِبْنِ أَبِي قُحَافَةَ أَنْ يُصَلِّيَ بَيْنَ يَدَىِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>There was a dispute amongst the people of the tribe of Bani `Amr bin `Auf.  Nabi (ﷺ) went to them along with some of his sahaba in order to make peace between them.  The time for the namaz became due but Nabi (ﷺ) did not turn up; Bilal pronounced the Adhan (i.e.  call) for the namaz but Nabi (ﷺ) did not turn up, so Bilal went to Abu Bakr and said, \"The time for the namaz is due and Nabi (ﷺ) is detained, would you lead the people in the namaz?\" Abu Bakr replied, \"Yes, if you wish.\" So, Bilal pronounced the Iqama of the namaz and Abu Bakr went ahead (to lead the namaz), but Nabi (ﷺ) came walking among the rows till he joined the first row.  The people started clapping and they clapped too much, and Abu Bakr used not to look hither and thither in the namaz, but he turned round and saw Nabi (ﷺ) standing behind him.  Nabi (ﷺ) beckoned him with his hand to keep on praying where he was.  Abu Bakr raised his hand and praised Allah and then retreated till he came in the (first) row, and Nabi (ﷺ) went ahead and lead the people in the namaz.</p>\n<p>When Nabi (ﷺ) finished the namaz, he turned towards the people and said, \"O people!  When something happens to you during the namaz, you start clapping.  Really clapping is (permissible) for women only.  If something happens to one of you in his namaz, he should say: 'Subhan Allah', (Glorified be Allah), for whoever hears him (saying so) will direct his attention towards him.  O Abu Bakr!  What prevented you from leading the people in the namaz when I beckoned to you (to continue)?\" Abu Bakr replied, \"It did not befit the son of Abu Quhafa to lead the namaz in front of Nabi (ﷺ)</p>",
-      "englishText": "<p>There was a dispute amongst the people of the tribe of Bani `Amr bin `Auf.  The Prophet (ﷺ) went to them along with some of his companions in order to make peace between them.  The time for the prayer became due but the Prophet (ﷺ) did not turn up; Bilal pronounced the Adhan (i.e.  call) for the prayer but the Prophet (ﷺ) did not turn up, so Bilal went to Abu Bakr and said, \"The time for the prayer is due and the Prophet (ﷺ) is detained, would you lead the people in the prayer?\" Abu Bakr replied, \"Yes, if you wish.\" So, Bilal pronounced the Iqama of the prayer and Abu Bakr went ahead (to lead the prayer), but the Prophet came walking among the rows till he joined the first row.  The people started clapping and they clapped too much, and Abu Bakr used not to look hither and thither in the prayer, but he turned round and saw the Prophet (ﷺ) standing behind him.  The Prophet (ﷺ) beckoned him with his hand to keep on praying where he was.  Abu Bakr raised his hand and praised Allah and then retreated till he came in the (first) row, and the Prophet (ﷺ) went ahead and lead the people in the prayer.</p>\n<p>When the Prophet (ﷺ) finished the prayer, he turned towards the people and said, \"O people!  When something happens to you during the prayer, you start clapping.  Really clapping is (permissible) for women only.  If something happens to one of you in his prayer, he should say: 'Subhan Allah', (Glorified be Allah), for whoever hears him (saying so) will direct his attention towards him.  O Abu Bakr!  What prevented you from leading the people in the prayer when I beckoned to you (to continue)?\" Abu Bakr replied, \"It did not befit the son of Abu Quhafa to lead the prayer in front of the Prophet</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Quba ke qabeele Bani Amr bin Awf ke darmiyan aapas me larayi jhagda ho gaya. Nabi Kareem ﷺ apne ashaab ke sath unke darmiyan sulah karane ke liye tashreef le gaye. Wahan sulah me waqt lag gaya aur namaz ka waqt aa gaya. Hazrat Bilal (رضي الله عنه) Hazrat Abu Bakr (رضي الله عنه) ke paas aaye aur arz kiya:</p>\n<ul>\n  <li><strong>Hazrat Bilal ne arz kiya:</strong> \"Nabi Kareem ﷺ mashghool hain aur namaz ka waqt ho gaya hai, to kya aap namaz padhayenge?\"</li>\n  <li><strong>Hazrat Abu Bakr ne farmaya:</strong> \"Haan, agar tum chaho.\"</li>\n</ul>\n<p>Hazrat Bilal ne takbeer kahi aur Hazrat Abu Bakr aage badhe aur takbeer-e-tehrima kahi. Namaz ke dauran Rasoolullah ﷺ tashreef le aaye aur safo ko cheerte hue pehli saff me khade ho gaye. Logon ne dastak (taali) bajana shuru kiya. Hazrat Abu Bakr namaz me kisi taraf iltifat nahi karte the, magar jab taaliyan badh gayin to unhone dekha to Rasoolullah ﷺ ko paaya. Rasoolullah ﷺ ne ishara farmaya ke apni jagah raho, magar Hazrat Abu Bakr ne apne dono hath utha kar Allah ka shukr ada kiya aur peeche hat gaye yahan tak ke saff me aa gaye. Phir Rasoolullah ﷺ ne aage badh kar namaz padhayi. Namaz ke baad Aap ﷺ ne farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Aye Abu Bakr! Jab maine tumhe ishara kiya tha to tumhe apni jagah khade rehne se kis cheez ne roka?\"</li>\n  <li><strong>Hazrat Abu Bakr ne arz kiya:</strong> \"Abu Quhafah ke bete ke shayan-e-shaan nahi ke wo Rasoolullah ﷺ ke aage khada ho kar namaz padhaye!\"</li>\n  <li><strong>Phir Rasoolullah ﷺ ne logon se farmaya:</strong> \"Tumhe kya hua ke tumne itni taaliyan bajayin? Namaz me kisi cheez par mutanabbih karne ke liye mardon ke liye Tasbeeh (Subhanallah kehna) hai aur taaliyan bajana aurton ke liye hai!\"</li>\n</ul>",
+      "englishText": "<p>A dispute erupted among the people of Banu 'Amr bin 'Awf at Quba. The Prophet (ﷺ) set out with some of his Companions to reconcile between them. The conciliation took time and the prayer time arrived. Bilal approached Abu Bakr (رضي الله عنه) saying:</p>\n<ul>\n  <li><strong>Bilal asked:</strong> \"The Prophet (ﷺ) is detained and the prayer is due; will you lead the people in prayer?\"</li>\n  <li><strong>Abu Bakr replied:</strong> \"Yes, if you wish.\"</li>\n</ul>\n<p>Bilal called the Iqama and Abu Bakr stepped forward and began the prayer. During the prayer, Allah's Messenger (ﷺ) arrived, passing through the rows until he stood in the first row. The people began clapping their hands. Abu Bakr never glanced around in prayer, but when the clapping intensified, he turned and saw the Prophet (ﷺ). The Prophet (ﷺ) gestured for him to remain in his place, but Abu Bakr raised his hands praising Allah, and stepped back into the row. The Prophet (ﷺ) stepped forward and led the remainder of the prayer. Upon finishing, the Prophet (ﷺ) turned and asked:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) asked:</strong> \"O Abu Bakr! What prevented you from staying in place when I signaled to you?\"</li>\n  <li><strong>Abu Bakr replied:</strong> \"It is not fitting for the son of Abu Quhafa to lead the prayer in the presence of Allah's Messenger!\"</li>\n  <li><strong>The Prophet (ﷺ) then addressed the people:</strong> \"Why did you clap so much? Whoever notices something during the prayer should say: 'Subhan Allah!' for Tasbih is for men, whereas clapping is for women!\"</li>\n</ul>",
+      "summaryMessage": "Musalmano ke aapsi tanaza'at me sulah karana itna azeem amal hai jiske liye Nabi ﷺ khud tashreef le gaye aur namaz ki takheer ko bhi bardasht farmaya.",
+      "summaryMessageEnglish": "Peacemaking among disputing believers is so paramount that the Prophet ﷺ personally traveled to mediate, prioritizing community reconciliation.",
       "reference": "Sahih al-Bukhari 2690",
       "inBookRef": "Book 53, Hadith 1",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 1"
@@ -147,13 +165,13 @@
       "id": 2,
       "globalNum": 2691,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا مُعْتَمِرٌ، قَالَ سَمِعْتُ أَبِي أَنَّ أَنَسًا ـ رضى الله عنه ـ قَالَ قِيلَ لِلنَّبِيِّ صلى الله عليه وسلم لَوْ أَتَيْتَ عَبْدَ اللَّهِ بْنَ أُبَىٍّ‏.‏ فَانْطَلَقَ إِلَيْهِ النَّبِيُّ صلى الله عليه وسلم وَرَكِبَ حِمَارًا، فَانْطَلَقَ الْمُسْلِمُونَ يَمْشُونَ مَعَهُ، وَهْىَ أَرْضٌ سَبِخَةٌ، فَلَمَّا أَتَاهُ النَّبِيُّ صلى الله عليه وسلم فَقَالَ إِلَيْكَ عَنِّي، وَاللَّهِ لَقَدْ آذَانِي نَتْنُ حِمَارِكَ‏.‏ فَقَالَ رَجُلٌ مِنَ الأَنْصَارِ مِنْهُمْ وَاللَّهِ لَحِمَارُ رَسُولِ اللَّهِ صلى الله عليه وسلم أَطْيَبُ رِيحًا مِنْكَ‏.‏ فَغَضِبَ لِعَبْدِ اللَّهِ رَجُلٌ مِنْ قَوْمِهِ فَشَتَمَا، فَغَضِبَ لِكُلِّ وَاحِدٍ مِنْهُمَا أَصْحَابُهُ، فَكَانَ بَيْنَهُمَا ضَرْبٌ بِالْجَرِيدِ وَالأَيْدِي وَالنِّعَالِ، فَبَلَغَنَا أَنَّهَا أُنْزِلَتْ ‏{‏وَإِنْ طَائِفَتَانِ مِنَ الْمُؤْمِنِينَ اقْتَتَلُوا فَأَصْلِحُوا بَيْنَهُمَا‏}‏‏.‏",
-      "hinglishText": "<p>It was said to Nabi (ﷺ) \"Would that you see `Abdullah bin Ubai.\" So, Nabi (ﷺ) went to him, riding a donkey, and the Muslims accompanied him, walking on salty barren land.  When Nabi (ﷺ) reached `Abdullah bin Ubai, the latter said, \"Keep away from me!  By Allah, the bad smell of your donkey has harmed me.\" On that an Ansari man said (to `Abdullah), \"By Allah!</p>\n<p>The smell of the donkey of Allah ke Rasool (ﷺ) is better than your smell.\" On that a man from `Abdullah's tribe got angry for `Abdullah's sake, and the two men abused each other which caused the friends of the two men to get angry, and the two groups started fighting with sticks, shoes and hands.  We were informed that the following Divine Verse was revealed (in this concern):-- \"And if two groups of momino fall to fighting then, make peace between them</p>",
-      "englishText": "<p>It was said to the Prophet (ﷺ) \"Would that you see `Abdullah bin Ubai.\" So, the Prophet (ﷺ) went to him, riding a donkey, and the Muslims accompanied him, walking on salty barren land.  When the Prophet (ﷺ) reached `Abdullah bin Ubai, the latter said, \"Keep away from me!  By Allah, the bad smell of your donkey has harmed me.\" On that an Ansari man said (to `Abdullah), \"By Allah!</p>\n<p>The smell of the donkey of Allah's Messenger (ﷺ) is better than your smell.\" On that a man from `Abdullah's tribe got angry for `Abdullah's sake, and the two men abused each other which caused the friends of the two men to get angry, and the two groups started fighting with sticks, shoes and hands.  We were informed that the following Divine Verse was revealed (in this concern):-- \"And if two groups of Believers fall to fighting then, make peace between them</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Nabi Kareem ﷺ se arz kiya gaya ke kaash aap Abdullah bin Ubayy (munafiq ke sardar) ke paas tashreef le chalein. Nabi Kareem ﷺ ek gadhe par sawar ho kar tashreef le gaye aur musalman bhi paidal sath chale. Wo shorbaari wali zameen thi. Jab Nabi ﷺ uske qareeb pohnche to wo bad-bakht kehne laga: 'Mujh se door rahiye, Khuda ki qasam aapke gadhe ki badboo ne mujhe pareshan kar diya hai!' Is par ek Ansari sahabi ne farmaya:</p>\n<ul>\n  <li><strong>Ansari sahabi ne farmaya:</strong> \"Khuda ki qasam! Rasoolullah ﷺ ka gadha tum se kahin zyada khushbudaar aur behtar hai!\"</li>\n</ul>\n<p>Is par Abdullah bin Ubayy ki qaum ke log gusse me aa gaye aur dono fariq aapas me khajoor ki tehniyon, hatho aur jooton se ladne lage. Tab Allah Ta'ala ne ye aayat nazil farmayi: 'Aur agar momino ke do giroh aapas me lad padein to unke darmiyan sulah karwa do...' (Surah Al-Hujurat: 9). Chunanche Nabi ﷺ ne unke darmiyan sulah karwa di.</p>",
+      "englishText": "<p>It was suggested to the Prophet (ﷺ) that he visit Abdullah bin Ubayy. The Prophet (ﷺ) rode upon a donkey, accompanied by Muslims walking on foot through salty marshland. As the Prophet (ﷺ) approached, Abdullah insolently said: \"Stay back from me! By Allah, the stench of your donkey has offended me!\" An Ansari companion retorted:</p>\n<ul>\n  <li><strong>The Ansari companion said:</strong> \"By Allah, the donkey of Allah's Messenger (ﷺ) is sweeter in fragrance than you!\"</li>\n</ul>\n<p>Thereupon, Ubayy's supporters became enraged, and a brawl ensued between the factions using hands, shoes, and palm stalks. Allah then revealed: \"And if two parties of believers fight, make peace between them...\" (Surah Al-Hujurat: 9). The Prophet (ﷺ) then mediated and made peace between them.</p>",
+      "summaryMessage": "Fitna o fasaad ko dabana aur dilon ko jodh kar sulah karwana shariat-e-Islamiya ka bunyadi maqsad hai.",
+      "summaryMessageEnglish": "Extinguishing communal strife through proactive reconciliation is a fundamental objective of Islamic law.",
       "reference": "Sahih al-Bukhari 2691",
       "inBookRef": "Book 53, Hadith 2",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 2"
@@ -162,13 +180,13 @@
       "id": 3,
       "globalNum": 2692,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Um Kulthum bint `Uqba (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Um Kulthum bint `Uqba (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Umm Kulthoom bint Uqbah (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Um Kulthum bint `Uqba (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنْ صَالِحٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ حُمَيْدَ بْنَ عَبْدِ الرَّحْمَنِ، أَخْبَرَهُ أَنَّ أُمَّهُ أُمَّ كُلْثُومٍ بِنْتَ عُقْبَةَ أَخْبَرَتْهُ أَنَّهَا، سَمِعَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ لَيْسَ الْكَذَّابُ الَّذِي يُصْلِحُ بَيْنَ النَّاسِ، فَيَنْمِي خَيْرًا، أَوْ يَقُولُ خَيْرًا ‏\"‏‏.‏",
-      "hinglishText": "<p>That she heard Allah ke Rasool (ﷺ) saying, \"He who makes peace between the people by inventing good information or saying good things, is not a liar</p>",
-      "englishText": "<p>That she heard Allah's Messenger (ﷺ) saying, \"He who makes peace between the people by inventing good information or saying good things, is not a liar</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Unhone Rasoolullah ﷺ ko farmate hue suna:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Wo shakhs jhoota nahi hai jo logon ke darmiyan sulah karwaye aur achhi baat kahe ya bhalayi ki baat pohnchaye.\"</li>\n</ul>",
+      "englishText": "<p>She heard Allah's Messenger (ﷺ) state:</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"He who brings peace between people is not a liar; he invents good or conveys good.\"</li>\n</ul>",
+      "summaryMessage": "Dilon ko jodne aur naraz musalmano me sulah karane ke liye bhalayi ki baat kehna jhoot ke daayre me nahi aata balke ba-sawab amal hai.",
+      "summaryMessageEnglish": "Speaking harmonizing words to reconcile severed relationships is not classified as sinful deceit but as a commendable virtue.",
       "reference": "Sahih al-Bukhari 2692",
       "inBookRef": "Book 53, Hadith 3",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 3"
@@ -177,13 +195,13 @@
       "id": 4,
       "globalNum": 2693,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Sahl bin Sa`d (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Sahl bin Sa'd (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Sahl bin Sa`d (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللَّهِ الأُوَيْسِيُّ، وَإِسْحَاقُ بْنُ مُحَمَّدٍ الْفَرْوِيُّ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ ـ رضى الله عنه أَنَّ أَهْلَ، قُبَاءٍ اقْتَتَلُوا حَتَّى تَرَامَوْا بِالْحِجَارَةِ، فَأُخْبِرَ رَسُولُ اللَّهِ صلى الله عليه وسلم بِذَلِكَ فَقَالَ ‏ \"‏ اذْهَبُوا بِنَا نُصْلِحُ بَيْنَهُمْ ‏\"‏‏.‏",
-      "hinglishText": "<p>Once the people of Quba fought with each other till they threw stones on each other. When Allah ke Rasool (ﷺ) was informed about it,</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Let us go to bring about a reconciliation between them\"</li>\n</ul>",
-      "englishText": "<p>Once the people of Quba fought with each other till they threw stones on each other. When Allah's Apostle was informed about it,</p>\n<ul>\n  <li><strong>he said:</strong> \"Let us go to bring about a reconciliation between them\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Ahl-e-Quba me aapas me jhagda hua yahan tak ke unhone ek doosre par pathar phenke. Jab Rasoolullah ﷺ ko iski khabar di gayi to Aap ﷺ ne farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Chalo hamare sath, taake hum chal kar unke darmiyan sulah karwayein!\"</li>\n</ul>",
+      "englishText": "<p>A fight broke out among the people of Quba until they threw stones at one another. When Allah's Messenger (ﷺ) was informed, he said:</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Come with us, let us go and make peace between them!\"</li>\n</ul>",
+      "summaryMessage": "Jab aapas me dushmani aur fasad phoot pade to foran aage badh kar sulah karwana sunnat-e-mubaraka hai.",
+      "summaryMessageEnglish": "Taking immediate personal initiative to reconcile conflicting brothers is a paramount Prophetic Sunnah.",
       "reference": "Sahih al-Bukhari 2693",
       "inBookRef": "Book 53, Hadith 4",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 4"
@@ -192,13 +210,13 @@
       "id": 5,
       "globalNum": 2694,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Hazrat Aisha Siddiqa (رضي الله عنها) se:",
       "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا سُفْيَانُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ ـ رضى الله عنها – ‏{‏وَإِنِ امْرَأَةٌ خَافَتْ مِنْ بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًا‏}‏ قَالَتْ هُوَ الرَّجُلُ يَرَى مِنِ امْرَأَتِهِ مَا لاَ يُعْجِبُهُ، كِبَرًا أَوْ غَيْرَهُ، فَيُرِيدُ فِرَاقَهَا فَتَقُولُ أَمْسِكْنِي، وَاقْسِمْ لِي مَا شِئْتَ‏.‏ قَالَتْ فَلاَ بَأْسَ إِذَا تَرَاضَيَا‏.‏",
-      "hinglishText": "<p>The following Verse: If a woman fears cruelty or desertion on her husband's part (i.e.  the husband notices something unpleasant about his wife, such as old age or the like, and wants to divorce her, but she asks him to keep her and provide for her as he wishes).</p>\n<p>(4.128) \"There is no blame on them if they reconcile on such basis</p>",
-      "englishText": "<p>The following Verse: If a woman fears cruelty or desertion on her husband's part (i.e.  the husband notices something unpleasant about his wife, such as old age or the like, and wants to divorce her, but she asks him to keep her and provide for her as he wishes).</p>\n<p>(4.128) \"There is no blame on them if they reconcile on such basis</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Allah Ta'ala ke farman: 'Aur agar koi aurat apne shohar ki taraf se bad-sulooki ya be-rukhi ka khauf mehsoos kare (to aapas me sulah kar lene me koi gunah nahi, aur sulah behtar hai)' (Surah An-Nisa: 128) ke mutalliq Hazrat Aisha ne farmaya:</p>\n<ul>\n  <li><strong>Hazrat Aisha ne farmaya:</strong> \"Ye aayat us aurat ke baare me nazil hui jo shohar ke nikah me ho aur shohar uske sath rehne me raghbat na rakhta ho aur use talaaq dena chahta ho, to aurat sulah ki khatir keh de: 'Tum mujhe talaaq na do, balke apne nikah me rakho aur chahe meri baari ya kharch me se jo chaho kam kar lo.' To aisi sulah karna bilkul jaiz hai.\"</li>\n</ul>",
+      "englishText": "<p>Regarding the Divine Verse: \"And if a woman fears cruelty or desertion on her husband's part (there is no sin upon them if they make terms of peace between themselves, and making peace is better)\" (Surah An-Nisa: 128), 'Aisha stated:</p>\n<ul>\n  <li><strong>'Aisha said:</strong> \"This verse was revealed concerning a woman whose husband desires to part from her due to lack of inclination, so she says to him: 'Do not divorce me; keep me in marriage and adjust my turn or maintenance as you deem fit.' Making such mutual peace is entirely lawful.\"</li>\n</ul>",
+      "summaryMessage": "Nikah ko bachane ke liye aurat ka ba-khushi apne baaz huqooq se dast-bardar ho kar sulah karna jaiz aur mustahsan hai.",
+      "summaryMessageEnglish": "Voluntarily relinquishing certain marital rights to preserve the marital bond through conciliation is lawful and praiseworthy.",
       "reference": "Sahih al-Bukhari 2694",
       "inBookRef": "Book 53, Hadith 5",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 5"
@@ -207,13 +225,13 @@
       "id": 6,
       "globalNum": 2695,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Abu Huraira and Zaid bin Khalid Al-Juhani (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira and Zaid bin Khalid Al-Juhani (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Hazrat Abu Hurairah aur Zaid bin Khalid Al-Juhani (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abu Huraira and Zaid bin Khalid Al-Juhani (may Allah be pleased with them both):",
       "arabicText": "حَدَّثَنَا آدَمُ، حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، حَدَّثَنَا الزُّهْرِيُّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي هُرَيْرَةَ، وَزَيْدِ بْنِ خَالِدٍ الْجُهَنِيِّ، رضى الله عنهما قَالاَ جَاءَ أَعْرَابِيٌّ فَقَالَ يَا رَسُولَ اللَّهِ اقْضِ بَيْنَنَا بِكِتَابِ اللَّهِ‏.‏ فَقَامَ خَصْمُهُ فَقَالَ صَدَقَ، اقْضِ بَيْنَنَا بِكِتَابِ اللَّهِ‏.‏ فَقَالَ الأَعْرَابِيُّ إِنَّ ابْنِي كَانَ عَسِيفًا عَلَى هَذَا، فَزَنَى بِامْرَأَتِهِ، فَقَالُوا لِي عَلَى ابْنِكَ الرَّجْمُ‏.‏ فَفَدَيْتُ ابْنِي مِنْهُ بِمِائَةٍ مِنَ الْغَنَمِ وَوَلِيدَةٍ، ثُمَّ سَأَلْتُ أَهْلَ الْعِلْمِ، فَقَالُوا إِنَّمَا عَلَى ابْنِكَ جَلْدُ مِائَةٍ وَتَغْرِيبُ عَامٍ‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ لأَقْضِيَنَّ بَيْنَكُمَا بِكِتَابِ اللَّهِ، أَمَّا الْوَلِيدَةُ وَالْغَنَمُ فَرَدٌّ عَلَيْكَ، وَعَلَى ابْنِكَ جَلْدُ مِائَةٍ وَتَغْرِيبُ عَامٍ، وَأَمَّا أَنْتَ يَا أُنَيْسُ ـ لِرَجُلٍ ـ فَاغْدُ عَلَى امْرَأَةِ هَذَا فَارْجُمْهَا ‏\"‏‏.‏ فَغَدَا عَلَيْهَا أُنَيْسٌ فَرَجَمَهَا‏.‏",
-      "hinglishText": "<p>A bedouin came and said, \"O Allah ke Rasool (ﷺ)! Judge between us according to Allah's Laws.\" His opponent got up and said, \"He is right. Judge between us according to Allah's Laws.\" The bedouin said, \"My son was a laborer working for this man, and he committed illegal sexual intercourse with his wife. The people told me that my son should be stoned to death; so, in lieu of that, I paid a ransom of one hundred sheep and a slave girl to save my son. Then Maine pucha the learned scholars who said, \"Your son has to be lashed one-hundred lashes and has to be exiled for one year.\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"No doubt I will judge between you according to Allah's Laws. The slave-girl and the sheep are to go back to you, and your son will get a hundred lashes and one year exile.\"</li>\n</ul>",
-      "englishText": "<p>A bedouin came and said, \"O Allah's Messenger (ﷺ)! Judge between us according to Allah's Laws.\" His opponent got up and said, \"He is right. Judge between us according to Allah's Laws.\" The bedouin said, \"My son was a laborer working for this man, and he committed illegal sexual intercourse with his wife. The people told me that my son should be stoned to death; so, in lieu of that, I paid a ransom of one hundred sheep and a slave girl to save my son. Then I asked the learned scholars who said, \"Your son has to be lashed one-hundred lashes and has to be exiled for one year.\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"No doubt I will judge between you according to Allah's Laws. The slave-girl and the sheep are to go back to you, and your son will get a hundred lashes and one year exile.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Ek dehati Rasoolullah ﷺ ki khidmat me hazir hua aur arz kiya: 'Ya Rasoolullah! Allah ki qasam, aap hamare darmiyan sirf Allah ki Kitaab ke mutabiq faisla farmayein.' Doosre fariq ne jo zyada samajhdaar tha, arz kiya: 'Jee haan, aap hamare darmiyan Allah ki Kitaab se faisla farmayein aur mujhe baat kehne ki ijazat dein.' Aap ﷺ ne farmaya: 'Kaho.'</p>\n<ul>\n  <li><strong>Usne arz kiya:</strong> \"Mera beta is shakhs ke paas mazdoor tha, to usne iski biwi ke sath zina kar liya. Logon ne mujhe bataya ke mere bete par sangsari (rajm) hai, to maine uske badle me sau bakriyan aur ek baandi fidiya de kar sulah kar li. Phir maine ahl-e-ilm se poocha to unhone bataya ke mere bete par sirf sau kode aur ek saal ki jila-watni hai, aur sangsari to iski biwi par hai.\"</li>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Us zaat ki qasam jis ke haath me meri jaan hai! Main tumhare darmiyan Allah ki Kitaab ke mutabiq hi faisla karoon ga: laundi aur bakriyan tumhe wapas lautayi jayengi (kyunki ghair-shar'i sulah baatil hai), aur tumhare bete par sau kode aur ek saal ki jila-watni hai. Aur aye Unais! Tum is aurat ke paas jao, agar wo iqrar kare to use sangsar kar do.\" Chunanche usne iqrar kiya aur use sangsar kiya gaya.</li>\n</ul>",
+      "englishText": "<p>A Bedouin came to Allah's Messenger (ﷺ) saying: \"O Messenger of Allah! By Allah, judge between us according to the Book of Allah.\" His opponent, who was more knowledgeable, said: \"Yes, judge between us according to Allah's Book, and permit me to speak.\" The Prophet (ﷺ) said: \"Speak.\"</p>\n<ul>\n  <li><strong>He said:</strong> \"My son was a hired laborer for this man and committed adultery with his wife. People told me that my son was subject to stoning, so I ransomed him with one hundred sheep and a slave-girl. Then I consulted the people of knowledge, who informed me that my son is subject only to one hundred lashes and one year of exile, while stoning is for this man's wife.\"</li>\n  <li><strong>Allah's Messenger (ﷺ) declared:</strong> \"By Him in Whose Hand is my soul, I shall certainly judge between you according to Allah's Book: the slave-girl and sheep are returned to you (for an unlawful settlement is null and void); your son shall receive one hundred lashes and one year of exile; and go, O Unais, to this woman: if she confesses, stone her.\" She confessed and was stoned.</li>\n</ul>",
+      "summaryMessage": "Har aisi sulah jo shariat ke qanoon aur hudood ke khilaf ho wo baatil aur radd hoti hai, aur shar'i hadd qayam karna lazim hai.",
+      "summaryMessageEnglish": "Any settlement that compromises divine criminal law is null and void; divine justice must prevail over unauthorized compromises.",
       "reference": "Sahih al-Bukhari 2695",
       "inBookRef": "Book 53, Hadith 6",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 6"
@@ -222,13 +240,13 @@
       "id": 7,
       "globalNum": 2697,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Hazrat Aisha Siddiqa (رضي الله عنها) se:",
       "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا يَعْقُوبُ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنْ أَبِيهِ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ فِيهِ فَهُوَ رَدٌّ ‏\"‏‏.‏ رَوَاهُ عَبْدُ اللَّهِ بْنُ جَعْفَرٍ الْمَخْرَمِيُّ وَعَبْدُ الْوَاحِدِ بْنُ أَبِي عَوْنٍ عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"If somebody innovates something which is not in harmony with the principles of our religion, that thing is rejected</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"If somebody innovates something which is not in harmony with the principles of our religion, that thing is rejected\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Rasoolullah ﷺ ne deen me naye tariqe ejaad karne ke mutalliq farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Jis shakhs ne hamare is deen me koi aisi nayi baat ejaad ki jo isme se nahi hai, to wo mardood (radd) hai!\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) laid down the ultimate criterion regarding religious innovation:</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Whoever innovates into this affair of ours (Islam) that which does not belong to it, it is rejected!\"</li>\n</ul>",
+      "summaryMessage": "Deen me har bid'at aur har ghair-shar'i sulah o qanoon Allah ke haan baatil aur na-qabil-e-qubool hai.",
+      "summaryMessageEnglish": "Any religious innovation or contract contradicting the core principles of Islam is invalid and rejected.",
       "reference": "Sahih al-Bukhari 2697",
       "inBookRef": "Book 53, Hadith 7",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 7"
@@ -237,13 +255,13 @@
       "id": 8,
       "globalNum": 2698,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Al-Bara bin `Azib (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Bara bin Aazib (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Al-Bara bin `Azib (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا غُنْدَرٌ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، قَالَ سَمِعْتُ الْبَرَاءَ بْنَ عَازِبٍ ـ رضى الله عنهما ـ قَالَ لَمَّا صَالَحَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَهْلَ الْحُدَيْبِيَةِ كَتَبَ عَلِيٌّ بَيْنَهُمْ كِتَابًا فَكَتَبَ مُحَمَّدٌ رَسُولُ اللَّهِ صلى الله عليه وسلم‏.‏ فَقَالَ الْمُشْرِكُونَ لاَ تَكْتُبْ مُحَمَّدٌ رَسُولُ اللَّهِ، لَوْ كُنْتَ رَسُولاً لَمْ نُقَاتِلْكَ‏.‏ فَقَالَ لِعَلِيٍّ ‏ \"‏ امْحُهُ ‏\"‏‏.‏ فَقَالَ عَلِيٌّ مَا أَنَا بِالَّذِي أَمْحَاهُ‏.‏ فَمَحَاهُ رَسُولُ اللَّهِ صلى الله عليه وسلم بِيَدِهِ، وَصَالَحَهُمْ عَلَى أَنْ يَدْخُلَ هُوَ وَأَصْحَابُهُ ثَلاَثَةَ أَيَّامٍ، وَلاَ يَدْخُلُوهَا إِلاَّ بِجُلُبَّانِ السِّلاَحِ، فَسَأَلُوهُ مَا جُلُبَّانُ السِّلاَحِ فَقَالَ الْقِرَابُ بِمَا فِيهِ‏.‏",
-      "hinglishText": "<p>When Allah ke Rasool (ﷺ) concluded a peace treaty with the people of Hudaibiya, `Ali bin Abu Talib wrote the document and he mentioned in it, \"Muhammad, Allah ke Rasool (ﷺ) .\" The pagans said, \"Don't write: 'Muhammad, Allah ke Rasool (ﷺ)', for if you were an apostle we would not fight with you.\" Allah ke Rasool (ﷺ) asked `Ali to rub it out, but `Ali said, \"I will not be the person to rub it out.\" Allah ke Rasool (ﷺ) rubbed it out and made peace with them on the condition that Nabi (ﷺ) and his sahaba would enter Mecca and stay there for three days, and that they would enter with their weapons in cases</p>",
-      "englishText": "<p>When Allah's Messenger (ﷺ) concluded a peace treaty with the people of Hudaibiya, `Ali bin Abu Talib wrote the document and he mentioned in it, \"Muhammad, Allah's Messenger (ﷺ) .\" The pagans said, \"Don't write: 'Muhammad, Allah's Messenger (ﷺ)', for if you were an apostle we would not fight with you.\" Allah's Apostle asked `Ali to rub it out, but `Ali said, \"I will not be the person to rub it out.\" Allah's Messenger (ﷺ) rubbed it out and made peace with them on the condition that the Prophet (ﷺ) and his companions would enter Mecca and stay there for three days, and that they would enter with their weapons in cases</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Jab Rasoolullah ﷺ ne Hudaybiyyah ke maqaam par ahl-e-Makka se sulah farmayi, to Hazrat Ali bin Abi Talib (رضي الله عنه) ne sulah-nama likha. Unhone likha: 'Muhammad Rasoolullah'. Mushrikeen ne aetraz kiya aur kaha: 'Rasoolullah na likho; agar hum ye maante ke aap Rasoolullah hain to hum aap se jung na karte!' Nabi Kareem ﷺ ne Hazrat Ali se farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Ise mita do.\"</li>\n  <li><strong>Hazrat Ali ne arz kiya:</strong> \"Main to ise hargiz nahi mita sakta!\"</li>\n</ul>\n<p>Chunanche Rasoolullah ﷺ ne khud apne dast-e-mubarak se use mitaya aur uski jagah 'Muhammad bin Abdullah' likhwaya, aur is shart par sulah hui ke agle saal musalman teen din ke liye Makka aayenge aur unke hathiyar nayam me band honge.</p>",
+      "englishText": "<p>When Allah's Messenger (ﷺ) concluded the peace treaty with the people of Mecca at Hudaibiya, 'Ali bin Abi Talib wrote the treaty document. He wrote: 'Muhammad, the Messenger of Allah'. The polytheists objected: \"Do not write 'Messenger of Allah'; had we acknowledged you as such, we would not have fought you!\" The Prophet (ﷺ) said to 'Ali:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Erase it.\"</li>\n  <li><strong>'Ali replied:</strong> \"I will never be the one to erase it!\"</li>\n</ul>\n<p>So Allah's Messenger (ﷺ) erased it with his own noble hand and had 'Muhammad bin 'Abdullah' inscribed instead, concluding the truce on condition that the Muslims enter Mecca the following year for three days with sheathed weapons.</p>",
+      "summaryMessage": "Ummat ki azeem bhalayi aur sulah ke nifaz ke liye lafzi aetrazat se sarfe-nazar karna aala hikmat-e-amli hai.",
+      "summaryMessageEnglish": "Overlooking verbal technicalities for the greater interest of peace and diplomatic stability reflects divine wisdom.",
       "reference": "Sahih al-Bukhari 2698",
       "inBookRef": "Book 53, Hadith 8",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 8"
@@ -252,13 +270,13 @@
       "id": 9,
       "globalNum": 2699,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Al-Bara (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Bara bin Aazib (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Al-Bara (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْبَرَاءِ ـ رضى الله عنه ـ قَالَ اعْتَمَرَ النَّبِيُّ صلى الله عليه وسلم فِي ذِي الْقَعْدَةِ، فَأَبَى أَهْلُ مَكَّةَ أَنْ يَدَعُوهُ يَدْخُلُ مَكَّةَ، حَتَّى قَاضَاهُمْ عَلَى أَنْ يُقِيمَ بِهَا ثَلاَثَةَ أَيَّامٍ، فَلَمَّا كَتَبُوا الْكِتَابَ كَتَبُوا هَذَا مَا قَاضَى عَلَيْهِ مُحَمَّدٌ رَسُولُ اللَّهِ صلى الله عليه وسلم‏.‏ فَقَالُوا لاَ نُقِرُّ بِهَا، فَلَوْ نَعْلَمُ أَنَّكَ رَسُولُ اللَّهِ مَا مَنَعْنَاكَ، لَكِنْ أَنْتَ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ‏.‏ قَالَ ‏\"‏ أَنَا رَسُولُ اللَّهِ وَأَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ ‏\"‏‏.‏ ثُمَّ قَالَ لِعَلِيٍّ ‏\"‏ امْحُ رَسُولُ اللَّهِ ‏\"‏‏.‏ قَالَ لاَ، وَاللَّهِ لاَ أَمْحُوكَ أَبَدًا، فَأَخَذَ رَسُولُ اللَّهِ صلى الله عليه وسلم الْكِتَابَ، فَكَتَبَ هَذَا مَا قَاضَى عَلَيْهِ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ، لاَ يَدْخُلُ مَكَّةَ سِلاَحٌ إِلاَّ فِي الْقِرَابِ، وَأَنْ لاَ يَخْرُجَ مِنْ أَهْلِهَا بِأَحَدٍ، إِنْ أَرَادَ أَنْ يَتَّبِعَهُ، وَأَنْ لاَ يَمْنَعَ أَحَدًا مِنْ أَصْحَابِهِ أَرَادَ أَنْ يُقِيمَ بِهَا‏.‏ فَلَمَّا دَخَلَهَا، وَمَضَى الأَجَلُ أَتَوْا عَلِيًّا، فَقَالُوا قُلْ لِصَاحِبِكَ اخْرُجْ عَنَّا فَقَدْ مَضَى الأَجَلُ‏.‏ فَخَرَجَ النَّبِيُّ صلى الله عليه وسلم فَتَبِعَتْهُمُ ابْنَةُ حَمْزَةَ يَا عَمِّ يَا عَمِّ‏.‏ فَتَنَاوَلَهَا عَلِيٌّ فَأَخَذَ بِيَدِهَا، وَقَالَ لِفَاطِمَةَ عَلَيْهَا السَّلاَمُ دُونَكِ ابْنَةَ عَمِّكِ، احْمِلِيهَا‏.‏ فَاخْتَصَمَ فِيهَا عَلِيٌّ وَزَيْدٌ وَجَعْفَرٌ، فَقَالَ عَلِيٌّ أَنَا أَحَقُّ بِهَا وَهْىَ ابْنَةُ عَمِّي‏.‏ وَقَالَ جَعْفَرٌ ابْنَةُ عَمِّي وَخَالَتُهَا تَحْتِي‏.‏ وَقَالَ زَيْدٌ ابْنَةُ أَخِي‏.‏ فَقَضَى بِهَا النَّبِيُّ صلى الله عليه وسلم لِخَالَتِهَا‏.‏ وَقَالَ ‏\"‏ الْخَالَةُ بِمَنْزِلَةِ الأُمِّ ‏\"‏‏.‏ وَقَالَ لِعَلِيٍّ ‏\"‏ أَنْتَ مِنِّي وَأَنَا مِنْكَ ‏\"‏‏.‏ وَقَالَ لِجَعْفَرٍ ‏\"‏ أَشْبَهْتَ خَلْقِي وَخُلُقِي ‏\"‏‏.‏ وَقَالَ لِزَيْدٍ ‏\"‏ أَنْتَ أَخُونَا وَمَوْلاَنَا ‏\"‏‏.‏",
-      "hinglishText": "<p>When Nabi (ﷺ) intended to perform `Umra in the month of Dhul-Qada, the people of Mecca did not let him enter Mecca till he settled the matter with them by promising to stay in it for three days only. When the document of treaty was written, the following was mentioned: 'These are the terms on which Muhammad, Allah ke Rasool (ﷺ) agreed (to make peace).' Unhone arz kiya, \"We will not agree to this, for if we believed that you are Allah ke Rasool (ﷺ) we would not prevent you, but you are Muhammad bin `Abdullah.\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"I am Allah ke Rasool (ﷺ) and also Muhammad bin `Abdullah.\"</li>\n</ul>",
-      "englishText": "<p>When the Prophet (ﷺ) intended to perform `Umra in the month of Dhul-Qada, the people of Mecca did not let him enter Mecca till he settled the matter with them by promising to stay in it for three days only. When the document of treaty was written, the following was mentioned: 'These are the terms on which Muhammad, Allah's Messenger (ﷺ) agreed (to make peace).' They said, \"We will not agree to this, for if we believed that you are Allah's Messenger (ﷺ) we would not prevent you, but you are Muhammad bin `Abdullah.\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"I am Allah's Messenger (ﷺ) and also Muhammad bin `Abdullah.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Zil-Qadah ke mahine me Nabi Kareem ﷺ ne Umrah ka irada farmaya to Makka walon ne dakhil hone se roka. Aakhir sulah is baat par hui ke musalman agle saal teen din ke liye aayenge. Jab agle saal Umrah ada karke wapas aane lage to Hazrat Hamzah (رضي الله عنه) ki yateem beti 'Chacha! Chacha!' kehti hui peeche aayi. Hazrat Ali ne unka hath pakad liya aur Hazrat Fatimah ke paas le gaye. Phir Hazrat Ali, Zaid aur Ja'far (رضي الله عنهم) me unki parwarish par tanaza hua:</p>\n<ul>\n  <li><strong>Hazrat Ali ne farmaya:</strong> \"Ye mere chacha ki beti hai.\"</li>\n  <li><strong>Hazrat Ja'far ne farmaya:</strong> \"Ye mere chacha ki beti hai aur iski khala mere nikah me hai.\"</li>\n  <li><strong>Hazrat Zaid ne farmaya:</strong> \"Ye mere deeni bhai ki beti hai.\"</li>\n  <li><strong>Nabi Kareem ﷺ ne faisla farmaya:</strong> \"Wo uski khala ko di jaye, kyunki khala maa ki jagah hoti hai!\" Phir Aap ﷺ ne Ali se farmaya: \"Tum mujh se ho aur main tum se hoon.\" Ja'far se farmaya: \"Tum surat aur seerat dono me mere mushabeh ho.\" Aur Zaid se farmaya: \"Tum hamare bhai aur maula (azaad-karda saathi) ho!\"</li>\n</ul>",
+      "englishText": "<p>When the Prophet (ﷺ) intended to perform Umra in Dhul-Qa'da, the Meccans prevented him, concluding a treaty for entry the following year. When he departed Mecca the next year, the orphan daughter of Hamza came calling: \"O uncle, O uncle!\" 'Ali took her by the hand to Fatima. Then 'Ali, Ja'far, and Zaid disputed concerning her guardianship:</p>\n<ul>\n  <li><strong>'Ali said:</strong> \"She is my uncle's daughter.\"</li>\n  <li><strong>Ja'far said:</strong> \"She is my uncle's daughter, and her maternal aunt is my wife.\"</li>\n  <li><strong>Zaid said:</strong> \"She is my brother's daughter (by brotherhood pact).\"</li>\n  <li><strong>The Prophet (ﷺ) adjudicated:</strong> \"She belongs to her maternal aunt, for the maternal aunt holds the status of a mother!\" He then said to 'Ali: \"You are of me and I am of you.\" To Ja'far: \"You resemble me in physical form and moral character.\" And to Zaid: \"You are our brother and our patron!\"</li>\n</ul>",
+      "summaryMessage": "Khala maa ki hesiyat rakhti hai, aur Rasoolullah ﷺ ne aapas ke tanaza'at me har sahabi ki diljoyi karte hue adl o shafqat ka behtareen faisla farmaya.",
+      "summaryMessageEnglish": "The maternal aunt stands in the maternal place of care, and the Prophet's dispute resolution comforted all parties with profound honor.",
       "reference": "Sahih al-Bukhari 2699",
       "inBookRef": "Book 53, Hadith 9",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 9"
@@ -267,13 +285,13 @@
       "id": 10,
       "globalNum": 2700,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Al-Bara' bin 'Azib (ra) (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Bara bin Aazib (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Al-Bara' bin 'Azib (ra) (may Allah be pleased with him):",
       "arabicText": "وَقَالَ مُوسَى بْنُ مَسْعُودٍ حَدَّثَنَا سُفْيَانُ بْنُ سَعِيدٍ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ ـ رضى الله عنهما ـ قَالَ صَالَحَ النَّبِيُّ صلى الله عليه وسلم الْمُشْرِكِينَ يَوْمَ الْحُدَيْبِيَةِ عَلَى ثَلاَثَةِ أَشْيَاءَ عَلَى أَنَّ مَنْ أَتَاهُ مِنَ الْمُشْرِكِينَ رَدَّهُ إِلَيْهِمْ، وَمَنْ أَتَاهُمْ مِنَ الْمُسْلِمِينَ لَمْ يَرُدُّوهُ، وَعَلَى أَنْ يَدْخُلَهَا مِنْ قَابِلٍ وَيُقِيمَ بِهَا ثَلاَثَةَ أَيَّامٍ، وَلاَ يَدْخُلَهَا إِلاَّ بِجُلُبَّانِ السِّلاَحِ السَّيْفِ وَالْقَوْسِ وَنَحْوِهِ‏.‏ فَجَاءَ أَبُو جَنْدَلٍ يَحْجُلُ فِي قُيُودِهِ فَرَدَّهُ إِلَيْهِمْ‏.‏ قَالَ لَمْ يَذْكُرْ مُؤَمَّلٌ عَنْ سُفْيَانَ أَبَا جَنْدَلٍ وَقَالَ إِلاَّ بِجُلُبِّ السِّلاَحِ‏.‏",
-      "hinglishText": "<p>On the day of Hudaibiya, Nabi (ﷺ), Nabi (ﷺ) made a peace treaty with the Al-Mushrikun on three conditions: 1.  Nabi (ﷺ) would return to them any person from Al-Mushrikun (polytheists, idolaters, pagans).  2.</p>\n<p>Al-Mushrikun pagans would not return any of the Muslims going to them, and 3.  Nabi (ﷺ) and his sahaba would come to Makkah the following year and would stay there for three days and would enter with their weapons in cases, e.g., swords, arrows, bows, etc.  Abu Jandal came hopping, his legs being chained, but Nabi (ﷺ) returned him to Al-Mushrikun</p>",
-      "englishText": "<p>On the day of Hudaibiya, the Prophet (ﷺ), the Prophet (ﷺ) made a peace treaty with the Al-Mushrikun on three conditions: 1.  The Prophet (ﷺ) would return to them any person from Al-Mushrikun (polytheists, idolaters, pagans).  2.</p>\n<p>Al-Mushrikun pagans would not return any of the Muslims going to them, and 3.  The Prophet (ﷺ) and his companions would come to Makkah the following year and would stay there for three days and would enter with their weapons in cases, e.g., swords, arrows, bows, etc.  Abu Jandal came hopping, his legs being chained, but the Prophet (ﷺ) returned him to Al-Mushrikun</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Sulah-e-Hudaybiyyah ke din Nabi Kareem ﷺ ne mushrikeen se sulah farmayi:</p>\n<ul>\n  <li><strong>Hazrat Bara bin Aazib farmate hain:</strong> \"Nabi Kareem ﷺ ne mushrikeen se teen sharait par sulah farmayi: (1) Agar mushrikeen me se koi musalman ho kar Aapke paas aaye to Aap use wapas lauta dein ge, (2) Agar musalmano me se koi unke paas chala jaye to wo use wapas nahi karein ge, aur (3) Agle saal musalman sirf teen din ke liye Makka aayenge aur talwarein nayam me band hongi.\"</li>\n</ul>",
+      "englishText": "<p>On the day of Hudaibiya, the Prophet (ﷺ) concluded peace with the polytheists:</p>\n<ul>\n  <li><strong>Al-Bara' bin 'Azib reported:</strong> \"The Prophet (ﷺ) made peace upon three conditions: (1) Whoever joined the Muslims from Mecca would be returned to them, (2) whoever departed the Muslims to join Quraysh would not be returned, and (3) Muslims would enter the following year for three days only, with sheathed weapons.\"</li>\n</ul>",
+      "summaryMessage": "Sulah-e-Hudaybiyyah zaahiri taur par sakht thi magar dar-haqeeqat azeem fatah-e-mubeen thi jisne Islam ke phailne ke raste khol diye.",
+      "summaryMessageEnglish": "The Treaty of Hudaibiya appeared concessionary outwardly, yet served as the decisive divine gateway for Islam's expansion.",
       "reference": "Sahih al-Bukhari 2700",
       "inBookRef": "Book 53, Hadith 10",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 10"
@@ -282,13 +300,13 @@
       "id": 11,
       "globalNum": 2701,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا سُرَيْجُ بْنُ النُّعْمَانِ، حَدَّثَنَا فُلَيْحٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، رضى الله عنهما أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم خَرَجَ مُعْتَمِرًا، فَحَالَ كُفَّارُ قُرَيْشٍ بَيْنَهُ وَبَيْنَ الْبَيْتِ، فَنَحَرَ هَدْيَهُ، وَحَلَقَ رَأْسَهُ بِالْحُدَيْبِيَةِ، وَقَاضَاهُمْ عَلَى أَنْ يَعْتَمِرَ الْعَامَ الْمُقْبِلَ، وَلاَ يَحْمِلَ سِلاَحًا عَلَيْهِمْ إِلاَّ سُيُوفًا، وَلاَ يُقِيمَ بِهَا إِلاَّ مَا أَحَبُّوا، فَاعْتَمَرَ مِنَ الْعَامِ الْمُقْبِلِ فَدَخَلَهَا كَمَا كَانَ صَالَحَهُمْ، فَلَمَّا أَقَامَ بِهَا ثَلاَثًا أَمَرُوهُ أَنْ يَخْرُجَ فَخَرَجَ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) set out for the `Umra but the pagans of Quraish prevented him from reaching the Ka`ba.  So, he slaughtered his sacrifice and got his head shaved at Al-Hudaibiya, and agreed with them that he would perform `Umra the following year and would not carry weapons except swords and would not stay in Mecca except for the period they allowed.</p>\n<p>So, Nabi (ﷺ) performed the `Umra in the following year and entered Mecca according to the treaty, and when he stayed for three days, the pagans ordered him to depart, and he departed</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) set out for the `Umra but the pagans of Quraish prevented him from reaching the Ka`ba.  So, he slaughtered his sacrifice and got his head shaved at Al-Hudaibiya, and agreed with them that he would perform `Umra the following year and would not carry weapons except swords and would not stay in Mecca except for the period they allowed.</p>\n<p>So, the Prophet (ﷺ) performed the `Umra in the following year and entered Mecca according to the treaty, and when he stayed for three days, the pagans ordered him to depart, and he departed</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Rasoolullah ﷺ Umrah ke irade se rawana hue magar Quraish ke kuffar ne Ka'ba tak pohnchne se rok diya.</p>\n<ul>\n  <li><strong>Hazrat Abdullah bin Umar farmate hain:</strong> \"Rasoolullah ﷺ ne Hudaybiyyah hi me apni qurbani zabh ki, sar mundwaya aur unse sulah ka muahida farmaya ke agle saal Umrah karenge aur teen din se zyada qiyam nahi karenge.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) set out for 'Umra but the pagan Quraysh barred his access to the Ka'ba.</p>\n<ul>\n  <li><strong>Ibn 'Umar stated:</strong> \"Allah's Messenger (ﷺ) slaughtered his sacrificial animals at Hudaibiya, shaved his head, and concluded a peace treaty to return for 'Umra the next year without staying beyond three days.\"</li>\n</ul>",
+      "summaryMessage": "Halaat ke taqaze ke mutabiq hikmat-e-amli apnana aur sulah karke qurbani de dena sunnat-e-nabawi ka hissa hai.",
+      "summaryMessageEnglish": "Patience, strategic composure, and pragmatic diplomacy during religious obstruction are central tenets of the Sunnah.",
       "reference": "Sahih al-Bukhari 2701",
       "inBookRef": "Book 53, Hadith 11",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 11"
@@ -297,13 +315,13 @@
       "id": 12,
       "globalNum": 2702,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Sahl bin Abu Hathma (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Sahl bin Abi Hathmah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Sahl bin Abu Hathma (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا بِشْرٌ، حَدَّثَنَا يَحْيَى، عَنْ بُشَيْرِ بْنِ يَسَارٍ، عَنْ سَهْلِ بْنِ أَبِي حَثْمَةَ، قَالَ انْطَلَقَ عَبْدُ اللَّهِ بْنُ سَهْلٍ وَمُحَيِّصَةُ بْنُ مَسْعُودِ بْنِ زَيْدٍ إِلَى خَيْبَرَ، وَهْىَ يَوْمَئِذٍ صُلْحٌ‏.‏",
-      "hinglishText": "<p>`Abdullah bin Sahl and Muhaiyisa bin Mas`ud bin Zaid went to Khaibar when it had a peace treaty (with the Muslims)</p>",
-      "englishText": "<p>`Abdullah bin Sahl and Muhaiyisa bin Mas`ud bin Zaid went to Khaibar when it had a peace treaty (with the Muslims)</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Abdullah bin Sahl aur Muhayyisah bin Mas'ood (رضي الله عنهما) Khaybar gaye jabke us waqt yahood ke sath aman aur sulah ka muahida tha. Abdullah bin Sahl wahan shaheed paaye gaye.</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Kya tum me se pachas aadmi qasam khate hain taake tum apne saathi ke khoon ke haqdaar ho jao?\" Sahaba ne aetmad na kiya to Nabi ﷺ ne khud baitul-maal se sau oont diyat ada farmayi.</li>\n</ul>",
+      "englishText": "<p>'Abdullah bin Sahl and Muhaiyisa bin Mas'ud went to Khaybar during the peace treaty with the Jews, and 'Abdullah bin Sahl was murdered there.</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Will fifty of you swear oaths so as to be entitled to the blood-money of your companion?\" When the Companions declined, the Prophet (ﷺ) paid the full blood-money of one hundred camels from the treasury.</li>\n</ul>",
+      "summaryMessage": "Sulah ke zamane me bhi hifazat ka khayal rakhna aur tanaza'at me shar'i diyat ada karke aman qaaim rakhna zaroori hai.",
+      "summaryMessageEnglish": "Preserving peace during treaties involves scrupulous legal procedures and state compensation to maintain communal harmony.",
       "reference": "Sahih al-Bukhari 2702",
       "inBookRef": "Book 53, Hadith 12",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 12"
@@ -312,13 +330,13 @@
       "id": 13,
       "globalNum": 2703,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الأَنْصَارِيُّ، قَالَ حَدَّثَنِي حُمَيْدٌ، أَنَّ أَنَسًا، حَدَّثَهُمْ أَنَّ الرُّبَيِّعَ ـ وَهْىَ ابْنَةُ النَّضْرِ ـ كَسَرَتْ ثَنِيَّةَ جَارِيَةٍ، فَطَلَبُوا الأَرْشَ وَطَلَبُوا الْعَفْوَ، فَأَبَوْا فَأَتَوُا النَّبِيَّ صلى الله عليه وسلم فَأَمَرَهُمْ بِالْقِصَاصِ‏.‏ فَقَالَ أَنَسُ بْنُ النَّضْرِ أَتُكْسَرُ ثَنِيَّةُ الرُّبَيِّعِ يَا رَسُولَ اللَّهِ لاَ وَالَّذِي بَعَثَكَ بِالْحَقِّ لاَ تُكْسَرُ ثَنِيَّتُهَا فَقَالَ ‏\"‏ يَا أَنَسُ كِتَابُ اللَّهِ الْقِصَاصُ ‏\"‏‏.‏ فَرَضِيَ الْقَوْمُ وَعَفَوْا فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ إِنَّ مِنْ عِبَادِ اللَّهِ مَنْ لَوْ أَقْسَمَ عَلَى اللَّهِ لأَبَرَّهُ ‏\"‏‏.‏ زَادَ الْفَزَارِيُّ عَنْ حُمَيْدٍ عَنْ أَنَسٍ فَرَضِيَ الْقَوْمُ وَقَبِلُوا الأَرْشَ‏.‏",
-      "hinglishText": "<p>Ar-Rabi, the daughter of An-Nadr broke the tooth of a girl, and the relatives of Ar-Rabi` requested the girl's relatives to accept the Irsh (compensation for wounds etc.) and forgive (the offender), but they refused. So, they went to Nabi (ﷺ) who ordered them to bring about retaliation. Anas bin An-Nadr asked, \"O Allah ke Rasool (ﷺ)! Will the tooth of Ar-Rabi` be broken? No, by Him Who has sent you with the sach / haq, her tooth will not be broken.\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"O Anas! Allah's law ordains retaliation.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"There are some of Allah's slaves who, if they take an oath by Allah, are responded to by Allah i.e. their oath is fulfilled). Anas added,\"</li>\n</ul>",
-      "englishText": "<p>Ar-Rabi, the daughter of An-Nadr broke the tooth of a girl, and the relatives of Ar-Rabi` requested the girl's relatives to accept the Irsh (compensation for wounds etc.) and forgive (the offender), but they refused. So, they went to the Prophet (ﷺ) who ordered them to bring about retaliation. Anas bin An-Nadr asked, \"O Allah's Apostle! Will the tooth of Ar-Rabi` be broken? No, by Him Who has sent you with the Truth, her tooth will not be broken.\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"O Anas! Allah's law ordains retaliation.\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"There are some of Allah's slaves who, if they take an oath by Allah, are responded to by Allah i.e. their oath is fulfilled). Anas added,\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Hazrat Anas ki phupi Rubayyi' bint An-Nadr ne ek ladki ka samne ka daant todh diya. Rubayyi' ke ghar walon ne muafi aur badle ki darkhwast ki magar ladki ke warisaan ne inkar kiya aur qisas ka mutaliba kiya. Muamla Rasoolullah ﷺ ke paas aaya to Aap ﷺ ne qisas (daant ke badle daant todhne) ka hukm diya. Is par Hazrat Anas bin An-Nadr (رضي الله عنه) ne arz kiya:</p>\n<ul>\n  <li><strong>Hazrat Anas bin An-Nadr ne arz kiya:</strong> \"Ya Rasoolullah! Kya Rubayyi' ka daant toda jayega? Nahi, us zaat ki qasam jisne aapko haq ke sath bheja hai, uska daant nahi toda jayega!\"</li>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Aye Anas! Allah ki Kitaab ka hukm to qisas hi hai.\"</li>\n</ul>\n<p>Lekin Allah ne un logon ke dil me narm-dili daal di aur unhone badla lene ke bajaye muaf kar diya aur sulah kar li. Tab Rasoolullah ﷺ ne farmaya: 'Beshak Allah ke baaz bande aise hain ke agar wo Allah par qasam kha baithein to Allah unki qasam ko zaroor poora farmata hai!'</p>",
+      "englishText": "<p>Ar-Rabi' bint An-Nadr broke the front tooth of a girl. Her family pleaded for pardon and compensation, but the injured girl's family insisted on legal retaliation (Qisas). The case was brought before Allah's Messenger (ﷺ), who ordered Qisas. Anas bin An-Nadr exclaimed:</p>\n<ul>\n  <li><strong>Anas bin An-Nadr pleaded:</strong> \"O Messenger of Allah! Shall the tooth of Ar-Rabi' be broken? No, by Him Who sent you with the truth, her tooth will not be broken!\"</li>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"O Anas! The decree of Allah's Book is Qisas.\"</li>\n</ul>\n<p>Thereupon, Allah softened the hearts of the plaintiff's family and they voluntarily pardoned her, accepting conciliation. Allah's Messenger (ﷺ) observed: \"Verily, among Allah's devoted servants are those who, if they swear an oath by Allah, Allah fulfills their oath!\"</p>",
+      "summaryMessage": "Qisas shariat ka barhaq qanoon hai, lekin muaf kar dena aur sulah karna azeem ajar ka baa'is hai, aur baaz auliya-e-khuda ki dua o qasam Allah ke haan mustajab hoti hai.",
+      "summaryMessageEnglish": "While retribution is the law of equity, voluntary pardon and conciliation earn supreme grace, honoring the pious servants of Allah.",
       "reference": "Sahih al-Bukhari 2703",
       "inBookRef": "Book 53, Hadith 13",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 13"
@@ -327,13 +345,13 @@
       "id": 14,
       "globalNum": 2704,
       "chapterNum": 9,
-      "narrator": "Riwayat hai: Al-Hasan Al-Basri (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Hasan Al-Basri (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Imam Hasan Basri Hazrat Abu Bakrah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Al-Hasan Al-Basri from Abu Bakra (may Allah be pleased with them both):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي مُوسَى، قَالَ سَمِعْتُ الْحَسَنَ، يَقُولُ اسْتَقْبَلَ وَاللَّهِ الْحَسَنُ بْنُ عَلِيٍّ مُعَاوِيَةَ بِكَتَائِبَ أَمْثَالِ الْجِبَالِ فَقَالَ عَمْرُو بْنُ الْعَاصِ إِنِّي لأَرَى كَتَائِبَ لاَ تُوَلِّي حَتَّى تَقْتُلَ أَقْرَانَهَا‏.‏ فَقَالَ لَهُ مُعَاوِيَةُ ـ وَكَانَ وَاللَّهِ خَيْرَ الرَّجُلَيْنِ ـ أَىْ عَمْرُو إِنْ قَتَلَ هَؤُلاَءِ هَؤُلاَءِ وَهَؤُلاَءِ هَؤُلاَءِ مَنْ لِي بِأُمُورِ النَّاسِ مَنْ لِي بِنِسَائِهِمْ، مَنْ لِي بِضَيْعَتِهِمْ فَبَعَثَ إِلَيْهِ رَجُلَيْنِ مِنْ قُرَيْشٍ مِنْ بَنِي عَبْدِ شَمْسٍ عَبْدَ الرَّحْمَنِ بْنَ سَمُرَةَ وَعَبْدَ اللَّهِ بْنَ عَامِرِ بْنِ كُرَيْزٍ، فَقَالَ اذْهَبَا إِلَى هَذَا الرَّجُلِ فَاعْرِضَا عَلَيْهِ، وَقُولاَ لَهُ، وَاطْلُبَا إِلَيْهِ‏.‏ فَأَتَيَاهُ، فَدَخَلاَ عَلَيْهِ فَتَكَلَّمَا، وَقَالاَ لَهُ، فَطَلَبَا إِلَيْهِ، فَقَالَ لَهُمَا الْحَسَنُ بْنُ عَلِيٍّ إِنَّا بَنُو عَبْدِ الْمُطَّلِبِ، قَدْ أَصَبْنَا مِنْ هَذَا الْمَالِ، وَإِنَّ هَذِهِ الأُمَّةَ قَدْ عَاثَتْ فِي دِمَائِهَا‏.‏ قَالاَ فَإِنَّهُ يَعْرِضُ عَلَيْكَ كَذَا وَكَذَا وَيَطْلُبُ إِلَيْكَ وَيَسْأَلُكَ‏.‏ قَالَ فَمَنْ لِي بِهَذَا قَالاَ نَحْنُ لَكَ بِهِ‏.‏ فَمَا سَأَلَهُمَا شَيْئًا إِلاَّ قَالاَ نَحْنُ لَكَ بِهِ‏.‏ فَصَالَحَهُ، فَقَالَ الْحَسَنُ وَلَقَدْ سَمِعْتُ أَبَا بَكْرَةَ يَقُولُ رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَلَى الْمِنْبَرِ وَالْحَسَنُ بْنُ عَلِيٍّ إِلَى جَنْبِهِ، وَهْوَ يُقْبِلُ عَلَى النَّاسِ مَرَّةً وَعَلَيْهِ أُخْرَى وَيَقُولُ ‏ \"‏ إِنَّ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ ‏\"‏‏.‏ قَالَ لِي عَلِيُّ بْنُ عَبْدِ اللَّهِ إِنَّمَا ثَبَتَ لَنَا سَمَاعُ الْحَسَنِ مِنْ أَبِي بَكْرَةَ بِهَذَا الْحَدِيثِ‏.‏",
-      "hinglishText": "<p>By Allah, Al-Hasan bin `Ali led large battalions like mountains against Muawiya.  `Amr bin Al-As said (to Muawiya), \"I surely see battalions which will not turn back before killing their opponents.\" Muawiya who was really the best of the two men said to him, \"O `Amr!  If these killed those and those killed these, who would be left with me for the jobs of the public, who would be left with me for their women, who would be left with me for their children?\" Then Muawiya sent two Quraishi men from the tribe of `Abd-i-Shams called `Abdur Rahman bin Sumura and `Abdullah bin 'Amir bin Kuraiz to Al-Hasan saying to them, \"Go to this man (i.e.  Al-Hasan) and negotiate peace with him and talk and appeal to him.\" So, they went to Al-Hasan and talked and appealed to him to accept peace.</p>\n<p>Al-Hasan said, \"We, the offspring of `Abdul Muttalib, have got wealth and people have indulged in killing and corruption (and money only will appease them).\" Unhone arz kiya to Al-Hasan, \"Muawiya offers you so and so, and appeals to you and entreats you to accept peace.\" Al-Hasan said to them, \"But who will be responsible for what you have said?\" Unhone arz kiya, \"We will be responsible for it.\" So, whatever Al- Hasan asked Unhone arz kiya, \"We will be responsible for it for you.\" So, Al-Hasan concluded a peace treaty with Muawiya.  Al-Hasan (Al-Basri) said: I heard Abu Bakr saying, \"I saw Allah ke Rasool (ﷺ) on the pulpit and Al-Hasan bin `Ali was by his side.  Nabi (ﷺ) was looking once at the people and once at Al-Hasan bin `Ali saying, 'This son of mine is a Saiyid (i.e.  a noble) and may Allah make peace between two big groups of Muslims through him</p>",
-      "englishText": "<p>By Allah, Al-Hasan bin `Ali led large battalions like mountains against Muawiya.  `Amr bin Al-As said (to Muawiya), \"I surely see battalions which will not turn back before killing their opponents.\" Muawiya who was really the best of the two men said to him, \"O `Amr!  If these killed those and those killed these, who would be left with me for the jobs of the public, who would be left with me for their women, who would be left with me for their children?\" Then Muawiya sent two Quraishi men from the tribe of `Abd-i-Shams called `Abdur Rahman bin Sumura and `Abdullah bin 'Amir bin Kuraiz to Al-Hasan saying to them, \"Go to this man (i.e.  Al-Hasan) and negotiate peace with him and talk and appeal to him.\" So, they went to Al-Hasan and talked and appealed to him to accept peace.</p>\n<p>Al-Hasan said, \"We, the offspring of `Abdul Muttalib, have got wealth and people have indulged in killing and corruption (and money only will appease them).\" They said to Al-Hasan, \"Muawiya offers you so and so, and appeals to you and entreats you to accept peace.\" Al-Hasan said to them, \"But who will be responsible for what you have said?\" They said, \"We will be responsible for it.\" So, whatever Al- Hasan asked they said, \"We will be responsible for it for you.\" So, Al-Hasan concluded a peace treaty with Muawiya.  Al-Hasan (Al-Basri) said: I heard Abu Bakr saying, \"I saw Allah's Messenger (ﷺ) on the pulpit and Al-Hasan bin `Ali was by his side.  The Prophet (ﷺ) was looking once at the people and once at Al-Hasan bin `Ali saying, 'This son of mine is a Saiyid (i.e.  a noble) and may Allah make peace between two big groups of Muslims through him</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Hazrat Hasan bin Ali (رضي الله عنهما) pahadon jaise azeem lashkar le kar Muawiyah ke muqable par aaye. Hazrat Amr bin Al-Aas ne kaha: 'Main aisa lashkar dekh raha hoon jo apne muqabil ko qatl kiye baghair peeche nahi hatega.' Muawiyah ne kaha ke agar ye aapas me lad kar mar gaye to musalmano ki aurton aur bachon ki dekhbhal kaun karega? Chunanche Muawiyah ne do quraishi afraad (Abdur-Rahman bin Samurah aur Abdullah bin Aamir) ko Hazrat Hasan ke paas sulah ke liye bheja. Hazrat Hasan ne ummat ki khun-rezi rokne ke liye khilafat se dast-bardar ho kar azeem tareen tareekhi sulah farma li.</p>\n<ul>\n  <li><strong>Hazrat Abu Bakrah ne farmaya:</strong> \"Maine Rasoolullah ﷺ ko mimbar par dekha tha jabke Hazrat Hasan Aapke pehlu me the, Aap ﷺ kabhi logon ki taraf dekhte the aur kabhi Hasan ki taraf, aur farmate the: 'Mera ye beta Sayyid (sardar) hai, aur ummeed hai ke Allah Ta'ala iske zariye musalmano ke do azeem girohon ke darmiyan sulah karwayega!'\"</li>\n</ul>",
+      "englishText": "<p>Al-Hasan bin 'Ali advanced with vast battalions resembling mountains. 'Amr bin Al-'As observed that these armies would not retreat without bloodshed. Mu'awiya wisely considered the future of Muslim widows and orphans, sending two Qurayshi delegates to propose reconciliation to Al-Hasan. Prioritizing the preservation of Muslim blood, Al-Hasan relinquished the Caliphate, uniting the Ummah in an unprecedented historic reconciliation.</p>\n<ul>\n  <li><strong>Abu Bakra stated:</strong> \"I saw Allah's Messenger (ﷺ) upon the pulpit with young Hasan at his side, looking alternately at the people and at Hasan, declaring: 'This son of mine is a Sayyid (noble chief), and perhaps Allah will use him to reconcile between two immense factions of Muslims!'\"</li>\n</ul>",
+      "summaryMessage": "Hazrat Imam Hasan (رضي الله عنه) ki sulah-pasandi aur khun-rezi rokne ke liye iqtedar chodh dena unki siyyadat aur azeem barkat ka saboot tha jiski khabar Nabi ﷺ ne pehle hi de di thi.",
+      "summaryMessageEnglish": "Imam Al-Hasan's self-sacrificing reconciliation to avert civil war validated the miraculous Prophetic prophecy of his noble leadership.",
       "reference": "Sahih al-Bukhari 2704",
       "inBookRef": "Book 53, Hadith 14",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 14"
@@ -342,13 +360,13 @@
       "id": 15,
       "globalNum": 2705,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Hazrat Aisha Siddiqa (رضي الله عنها) se:",
       "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي أُوَيْسٍ، قَالَ حَدَّثَنِي أَخِي، عَنْ سُلَيْمَانَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي الرِّجَالِ، مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ أَنَّ أُمَّهُ، عَمْرَةَ بِنْتَ عَبْدِ الرَّحْمَنِ قَالَتْ سَمِعْتُ عَائِشَةَ ـ رضى الله عنها ـ تَقُولُ سَمِعَ رَسُولُ اللَّهِ صلى الله عليه وسلم صَوْتَ خُصُومٍ بِالْبَابِ عَالِيَةٍ أَصْوَاتُهُمَا، وَإِذَا أَحَدُهُمَا يَسْتَوْضِعُ الآخَرَ، وَيَسْتَرْفِقُهُ فِي شَىْءٍ وَهْوَ يَقُولُ وَاللَّهِ لاَ أَفْعَلُ‏.‏ فَخَرَجَ عَلَيْهِمَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَقَالَ ‏ \"‏ أَيْنَ الْمُتَأَلِّي عَلَى اللَّهِ لاَ يَفْعَلُ الْمَعْرُوفَ ‏\"‏‏.‏ فَقَالَ أَنَا يَا رَسُولَ اللَّهِ، وَلَهُ أَىُّ ذَلِكَ أَحَبَّ‏.‏",
-      "hinglishText": "<p>Once Allah ke Rasool (ﷺ) heard the loud voices of some opponents quarreling at the door.  One of them was appealing to the other to deduct his debt and asking him to be lenient but the other was saying, \"By Allah I will not do so.\" Allah ke Rasool (ﷺ) went out to them and said, \"Who is the one who was swearing by Allah that he would not do a favor?\" That man said, \"I am that person, O Allah ke Rasool (ﷺ)!</p>\n<p>I will give my opponent whatever he wishes</p>",
-      "englishText": "<p>Once Allah's Messenger (ﷺ) heard the loud voices of some opponents quarreling at the door.  One of them was appealing to the other to deduct his debt and asking him to be lenient but the other was saying, \"By Allah I will not do so.\" Allah's Messenger (ﷺ) went out to them and said, \"Who is the one who was swearing by Allah that he would not do a favor?\" That man said, \"I am that person, O Allah's Messenger (ﷺ)!</p>\n<p>I will give my opponent whatever he wishes</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Rasoolullah ﷺ ne darwaze par do jhagadne walon ki cheekh o pukaar suni. Ek shakhs doosre se qarz me kami aur narmi ka mutaliba kar raha tha jabke doosra qasam kha kar keh raha tha: 'Khuda ki qasam! Main aisa hargiz nahi karoon ga!' Rasoolullah ﷺ bahar tashreef laye aur farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Wo shakhs kahan hai jo bhalayi na karne par Allah ki qasam kha raha tha?\"</li>\n  <li><strong>Us shakhs ne foran arz kiya:</strong> \"Main hazir hoon ya Rasoolullah! Wo jo chahe faisla kare, mujhe manzoor hai!\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) heard loud voices of two disputants quarreling outside his door. One was appealing for debt reduction and leniency while the other swore: \"By Allah, I will not do it!\" Allah's Messenger (ﷺ) emerged and demanded:</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Where is the one who swore by Allah not to perform a righteous deed?\"</li>\n  <li><strong>The man immediately replied:</strong> \"It was I, O Messenger of Allah! He may have whichever option he prefers!\"</li>\n</ul>",
+      "summaryMessage": "Qarz me narmi karna bhalayi ka kaam hai, aur bhalayi na karne par qasam khana intehayi na-pasandeeda harkat hai.",
+      "summaryMessageEnglish": "Extending forbearance to indebted debtors is deeply virtuous, whereas swearing never to forgive is sternly rebuked.",
       "reference": "Sahih al-Bukhari 2705",
       "inBookRef": "Book 53, Hadith 15",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 15"
@@ -357,13 +375,13 @@
       "id": 16,
       "globalNum": 2706,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: `Abdullah bin Ka`b bin Malik from Ka`b bin Malik (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin Ka`b bin Malik from Ka`b bin Malik (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Ka'b apne walid Ka'b bin Malik (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated `Abdullah bin Ka`b bin Malik from Ka`b bin Malik (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، عَنْ جَعْفَرِ بْنِ رَبِيعَةَ، عَنِ الأَعْرَجِ، قَالَ حَدَّثَنِي عَبْدُ اللَّهِ بْنُ كَعْبِ بْنِ مَالِكٍ، عَنْ كَعْبِ بْنِ مَالِكٍ، أَنَّهُ كَانَ لَهُ عَلَى عَبْدِ اللَّهِ بْنِ أَبِي حَدْرَدٍ الأَسْلَمِيِّ مَالٌ، فَلَقِيَهُ فَلَزِمَهُ حَتَّى ارْتَفَعَتْ أَصْوَاتُهُمَا، فَمَرَّ بِهِمَا النَّبِيُّ صلى الله عليه وسلم فَقَالَ ‏ \"‏ يَا كَعْبُ ‏\"‏‏.‏ فَأَشَارَ بِيَدِهِ كَأَنَّهُ يَقُولُ النِّصْفَ‏.‏ فَأَخَذَ نِصْفَ مَا عَلَيْهِ وَتَرَكَ نِصْفًا‏.‏",
-      "hinglishText": "<p>`Abdullah bin Abu Hadrad Al-Aslami owed Ka`b bin Malik some money.  One day the latter met the former and demanded his right, and their voices grew very loud.</p>\n<p>Nabi (ﷺ) passed by them and said, \"O Ka`b,\" beckoning with his hand as if intending to say, \"Deduct half the debts.\" So, Ka`b took half what the other owed him and remitted the other half</p>",
-      "englishText": "<p>`Abdullah bin Abu Hadrad Al-Aslami owed Ka`b bin Malik some money.  One day the latter met the former and demanded his right, and their voices grew very loud.</p>\n<p>The Prophet (ﷺ) passed by them and said, \"O Ka`b,\" beckoning with his hand as if intending to say, \"Deduct half the debts.\" So, Ka`b took half what the other owed him and remitted the other half</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Ka'b bin Malik ne Rasoolullah ﷺ ke mubarak zamane me masjid ke andar Ibn Abi Hadrad se apne qarz ka mutaliba kiya. Dono ki aawazein buland huin yahan tak ke Rasoolullah ﷺ ne apne hujray ke andar se unki aawaz suni. Aap ﷺ ne parda uthaya aur Ka'b ko pukaara:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Aye Ka'b!\"</li>\n  <li><strong>Unhone arz kiya:</strong> \"Labbaik, ya Rasoolullah!\"</li>\n  <li><strong>Aap ﷺ ne haath se ishara farmaya:</strong> \"Apne qarz me se aadha chodh do.\"</li>\n  <li><strong>Ka'b ne arz kiya:</strong> \"Maine chodh diya, ya Rasoolullah!\"</li>\n  <li><strong>Phir Aap ﷺ ne Ibn Abi Hadrad se farmaya:</strong> \"Utho aur baaqi qarz ada kar do.\"</li>\n</ul>",
+      "englishText": "<p>Ka'b bin Malik demanded repayment of a debt from Ibn Abi Hadrad in the mosque during the era of Allah's Messenger (ﷺ). Their voices rose until the Prophet (ﷺ) heard them from inside his apartment. He drew aside the curtain and called:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) called:</strong> \"O Ka'b!\"</li>\n  <li><strong>Ka'b replied:</strong> \"Here I am at your service, O Messenger of Allah!\"</li>\n  <li><strong>The Prophet (ﷺ) gestured with his hand:</strong> \"Deduct half of your debt.\"</li>\n  <li><strong>Ka'b said:</strong> \"I have done so, O Messenger of Allah!\"</li>\n  <li><strong>The Prophet (ﷺ) said to the debtor:</strong> \"Arise and pay him the remainder.\"</li>\n</ul>",
+      "summaryMessage": "Hakim aur musleh ka mashwara de kar qarz me se aadha maaf karwana aur aapas me sulah karwana sunnat-e-nabawi hai.",
+      "summaryMessageEnglish": "Mediating debt settlements by encouraging mutual compromise and debt reduction reflects practical Prophetic justice.",
       "reference": "Sahih al-Bukhari 2706",
       "inBookRef": "Book 53, Hadith 16",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 16"
@@ -372,13 +390,13 @@
       "id": 17,
       "globalNum": 2707,
       "chapterNum": 11,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْحَاقُ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ هَمَّامٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ كُلُّ سُلاَمَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ، كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ يَعْدِلُ بَيْنَ النَّاسِ صَدَقَةٌ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"There is a Sadaqa to be given for every joint of the human body; and for every day on which the sun rises there is a reward of a Sadaqa (i.e. charitable gift) for the one who establishes justice among people</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"There is a Sadaqa to be given for every joint of the human body; and for every day on which the sun rises there is a reward of a Sadaqa (i.e. charitable gift) for the one who establishes justice among people\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Rasoolullah ﷺ ne aam bhalayi aur sulah karane ki fazilat bayan karte hue farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Har us din jisme sooraj tulo' hota hai, insan ke har jod (haddi ke jod) par ek sadqa wajib hota hai: do logon ke darmiyan adl o insaf se sulah karwana sadqa hai, kisi shakhs ko uski sawari par bithana ya uska saamaan utha kar sawari par rakhna sadqa hai, achhi aur meethi baat kehna sadqa hai, har wo qadam jo namaz ke liye uthta hai sadqa hai, aur raste se takleef-deh cheez (patthar, kaanta) hata dena sadqa hai!\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) extolled daily avenues of charity and justice:</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"On every day the sun rises, charity is due for every joint of the human body: bringing just reconciliation between two disputing persons is charity, assisting a man with his mount by helping him mount or hoisting his luggage upon it is charity, a good and kind word is charity, every step taken towards prayer is charity, and removing a harmful object from the road is charity!\"</li>\n</ul>",
+      "summaryMessage": "Logon ke darmiyan adl se faisla aur sulah karana rozana ke azeem tareen sadqat me se hai.",
+      "summaryMessageEnglish": "Reconciling people with justice is counted among the highest daily forms of obligatory charity.",
       "reference": "Sahih al-Bukhari 2707",
       "inBookRef": "Book 53, Hadith 17",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 17"
@@ -387,13 +405,13 @@
       "id": 18,
       "globalNum": 2708,
       "chapterNum": 12,
-      "narrator": "Riwayat hai: `Urwa bin Az-Zubair (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Urwa bin Az-Zubair (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Urwah bin Az-Zubair Hazrat Zubair bin Al-Awwam (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated `Urwa bin Az-Zubair from Az-Zubair (may Allah be pleased with them both):",
       "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، أَنَّ الزُّبَيْرَ، كَانَ يُحَدِّثُ أَنَّهُ خَاصَمَ رَجُلاً مِنَ الأَنْصَارِ قَدْ شَهِدَ بَدْرًا إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فِي شِرَاجٍ مِنَ الْحَرَّةِ كَانَا يَسْقِيَانِ بِهِ كِلاَهُمَا فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لِلزُّبَيْرِ ‏\"‏ اسْقِ يَا زُبَيْرُ ثُمَّ أَرْسِلْ إِلَى جَارِكَ ‏\"‏‏.‏ فَغَضِبَ الأَنْصَارِيُّ فَقَالَ يَا رَسُولَ اللَّهِ آنْ كَانَ ابْنَ عَمَّتِكَ فَتَلَوَّنَ وَجْهُ رَسُولِ اللَّهِ صلى الله عليه وسلم ثُمَّ قَالَ ‏\"‏ اسْقِ ثُمَّ احْبِسْ حَتَّى يَبْلُغَ الْجَدْرَ ‏\"‏‏.‏ فَاسْتَوْعَى رَسُولُ اللَّهِ صلى الله عليه وسلم حِينَئِذٍ حَقَّهُ لِلزُّبَيْرِ، وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم قَبْلَ ذَلِكَ أَشَارَ عَلَى الزُّبَيْرِ بِرَأْىٍ سَعَةٍ لَهُ وَلِلأَنْصَارِيِّ، فَلَمَّا أَحْفَظَ الأَنْصَارِيُّ رَسُولَ اللَّهِ صلى الله عليه وسلم اسْتَوْعَى لِلزُّبَيْرِ حَقَّهُ فِي صَرِيحِ الْحُكْمِ‏.‏ قَالَ عُرْوَةُ قَالَ الزُّبَيْرُ وَاللَّهِ مَا أَحْسِبُ هَذِهِ الآيَةَ نَزَلَتْ إِلاَّ فِي ذَلِكَ ‏{‏فَلاَ وَرَبِّكَ لاَ يُؤْمِنُونَ حَتَّى يُحَكِّمُوكَ فِيمَا شَجَرَ بَيْنَهُمْ‏}‏ الآيَةَ‏.‏",
-      "hinglishText": "<p>Az-Zubair told me that he quarreled with an Ansari man who had participated in (the battle of) Badr in front of Allah ke Rasool (ﷺ) about a water stream which both of them used for irrigation.  Allah ke Rasool (ﷺ) said to Az-Zubair, \"O Zubair!  Irrigate (your garden) first, and then let the water flow to your neighbor.\" The Ansari became angry and said, \"O Allah ke Rasool (ﷺ)!  Is it because he is your cousin?\" On that the complexion of Allah ke Rasool (ﷺ) changed (because of anger) and said (to Az-Zubair), \"Irrigate (your garden) and then withhold the water till it reaches the walls (surrounding the palms).\" So, Allah ke Rasool (ﷺ) gave Az-Zubair his full right.</p>\n<p>Before that Allah ke Rasool (ﷺ) had given a generous judgment beneficial for Az-Zubair and the Ansari, but when the Ansari irritated Allah ke Rasool (ﷺ) he gave Az-Zubair his full right according to the evident law.  Az-Zubair said, \"By Allah !  I think the following Verse was revealed concerning that case: \"But no by your Lord They can have No Imaan Until they make you judge In all disputes between them</p>",
-      "englishText": "<p>Az-Zubair told me that he quarreled with an Ansari man who had participated in (the battle of) Badr in front of Allah's Messenger (ﷺ) about a water stream which both of them used for irrigation.  Allah's Messenger (ﷺ) said to Az-Zubair, \"O Zubair!  Irrigate (your garden) first, and then let the water flow to your neighbor.\" The Ansari became angry and said, \"O Allah's Messenger (ﷺ)!  Is it because he is your cousin?\" On that the complexion of Allah's Messenger (ﷺ) changed (because of anger) and said (to Az-Zubair), \"Irrigate (your garden) and then withhold the water till it reaches the walls (surrounding the palms).\" So, Allah's Messenger (ﷺ) gave Az-Zubair his full right.</p>\n<p>Before that Allah's Messenger (ﷺ) had given a generous judgment beneficial for Az-Zubair and the Ansari, but when the Ansari irritated Allah's Messenger (ﷺ) he gave Az-Zubair his full right according to the evident law.  Az-Zubair said, \"By Allah !  I think the following Verse was revealed concerning that case: \"But no by your Lord They can have No faith Until they make you judge In all disputes between them</p>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Hazrat Zubair (رضي الله عنه) ka Madinah ke pathrele nala (Harrah) ke paani par ek Ansari sahabi ke sath jhagda hua jo jung-e-Badr me shareek the. Dono Nabi Kareem ﷺ ki khidmat me hazir hue. Nabi Kareem ﷺ ne pehle narmi aur sulah ke taur par farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Aye Zubair! Apne bagh ko paani pila lo, phir apne padosi ke liye paani chodh do.\"</li>\n  <li><strong>Ansari sahabi ne gusse me keh diya:</strong> \"Ya Rasoolullah! Kya isliye ke wo aapki phupi ke bete hain?!\"</li>\n</ul>\n<p>Is par Nabi Kareem ﷺ ke chehra-e-aqdas ka rang badal gaya aur Aap ﷺ ne farmaya: 'Aye Zubair! Apne bagh ko paani pilao aur paani ko roko yahan tak ke wo munderon tak chadh jaye, phir use chodh do!' Chunanche Nabi ﷺ ne Zubair ko unka poora qanuni haq dila diya jab Ansari ne narmi ki sulah ko thukra diya.</p>",
+      "englishText": "<p>Az-Zubair (رضي الله عنه) had a dispute with an Ansari man who had fought at Badr concerning the irrigation streams of the Harrah. They sought the judgment of the Prophet (ﷺ), who initially advised an amicable compromise:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) suggested:</strong> \"Irrigate your orchard, O Zubair, then release the water to your neighbor.\"</li>\n  <li><strong>The Ansari angrily retorted:</strong> \"Is it because he is the son of your paternal aunt?!\"</li>\n</ul>\n<p>The color of the Prophet's face transformed with displeasure at the unwarranted accusation, and he declared: \"Irrigate your orchard, O Zubair, and retain the water until it reaches the boundary walls, then release it to him!\" Thus the Prophet (ﷺ) enforced Zubair's strict legal right when the neighbor rejected the lenient compromise.</p>",
+      "summaryMessage": "Pehle narmi aur ri'ayat se sulah ki koshish karni chahiye, lekin agar koi na-shukri kare to shariat ka qata'i aur poora haq dilana chahiye.",
+      "summaryMessageEnglish": "Judges should first encourage amicable compromise; if rejected with insolence, the full letter of legal entitlement must be strictly enforced.",
       "reference": "Sahih al-Bukhari 2708",
       "inBookRef": "Book 53, Hadith 18",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 18"
@@ -402,13 +420,13 @@
       "id": 19,
       "globalNum": 2709,
       "chapterNum": 13,
-      "narrator": "Riwayat hai: Jabir bin `Abdullah (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Jabir bin Abdullah (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Jabir bin `Abdullah (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنِي مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا عُبَيْدُ اللَّهِ، عَنْ وَهْبِ بْنِ كَيْسَانَ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ ـ رضى الله عنهما ـ قَالَ تُوُفِّيَ أَبِي وَعَلَيْهِ دَيْنٌ، فَعَرَضْتُ عَلَى غُرَمَائِهِ أَنْ يَأْخُذُوا التَّمْرَ بِمَا عَلَيْهِ، فَأَبَوْا وَلَمْ يَرَوْا أَنَّ فِيهِ وَفَاءً، فَأَتَيْتُ النَّبِيَّ صلى الله عليه وسلم فَذَكَرْتُ ذَلِكَ لَهُ، فَقَالَ ‏\"‏ إِذَا جَدَدْتَهُ فَوَضَعْتَهُ فِي الْمِرْبَدِ آذَنْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم ‏\"‏‏.‏ فَجَاءَ وَمَعَهُ أَبُو بَكْرٍ وَعُمَرُ فَجَلَسَ عَلَيْهِ، وَدَعَا بِالْبَرَكَةِ ثُمَّ قَالَ ‏\"‏ ادْعُ غُرَمَاءَكَ، فَأَوْفِهِمْ ‏\"‏‏.‏ فَمَا تَرَكْتُ أَحَدًا لَهُ عَلَى أَبِي دَيْنٌ إِلاَّ قَضَيْتُهُ، وَفَضَلَ ثَلاَثَةَ عَشَرَ وَسْقًا سَبْعَةٌ عَجْوَةٌ، وَسِتَّةٌ لَوْنٌ أَوْ سِتَّةٌ عَجْوَةٌ وَسَبْعَةٌ لَوْنٌ، فَوَافَيْتُ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم الْمَغْرِبَ فَذَكَرْتُ ذَلِكَ لَهُ فَضَحِكَ فَقَالَ ‏\"‏ ائْتِ أَبَا بَكْرٍ وَعُمَرَ فَأَخْبِرْهُمَا ‏\"‏‏.‏ فَقَالاَ لَقَدْ عَلِمْنَا إِذْ صَنَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم مَا صَنَعَ أَنْ سَيَكُونُ ذَلِكَ‏.‏ وَقَالَ هِشَامٌ عَنْ وَهْبٍ عَنْ جَابِرٍ صَلاَةَ الْعَصْرِ‏.‏ وَلَمْ يَذْكُرْ أَبَا بَكْرٍ وَلاَ ضَحِكَ، وَقَالَ وَتَرَكَ أَبِي عَلَيْهِ ثَلاَثِينَ وَسْقًا دَيْنًا‏.‏ وَقَالَ ابْنُ إِسْحَاقَ عَنْ وَهْبٍ عَنْ جَابِرٍ صَلاَةَ الظُّهْرِ‏.‏",
-      "hinglishText": "<p>My father died and was in debt. I suggested that his creditors take the fruits (i.e. dates) of my garden in lieu of the debt of my father, but they refused the offer, as they thought that it would not cover the full debt. So, I went to Nabi (ﷺ) and told him about it. Unhone farmaya (to me), \"When you pluck the dates and collect them in the Mirbad (i.e. a place where dates are dried), call me (Allah ke Rasool (ﷺ)).\" Finally he came accompanied by Abu Bakr and `Umar and sat on the dates and invoked Allah to bless them. Then</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Call your creditors and give them their full rights.\"</li>\n</ul>",
-      "englishText": "<p>My father died and was in debt. I suggested that his creditors take the fruits (i.e. dates) of my garden in lieu of the debt of my father, but they refused the offer, as they thought that it would not cover the full debt. So, I went to the Prophet (ﷺ) and told him about it. He said (to me), \"When you pluck the dates and collect them in the Mirbad (i.e. a place where dates are dried), call me (Allah's Messenger (ﷺ)).\" Finally he came accompanied by Abu Bakr and `Umar and sat on the dates and invoked Allah to bless them. Then</p>\n<ul>\n  <li><strong>he said:</strong> \"Call your creditors and give them their full rights.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Mere walid shaheed hue aur unpar qarz tha. Maine qarz-khwahan se darkhwast ki ke wo bagh ke phal le lein aur mere walid ka qarz maaf kar dein, magar unhone inkar kiya. Main Nabi Kareem ﷺ ke paas hazir hua aur poora ma'amla arz kiya. Nabi Kareem ﷺ ne bagh me aakar khajoor ke dhero me barkat ki dua farmayi aur farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Khajoor naap kar har qarz-khwah ko uska haq ada kar do.\" Sabhi ka poora qarz ada ho gaya aur utni hi khajoorein bachi reh gayin!</li>\n</ul>",
+      "englishText": "<p>My father died in debt, and I suggested that the creditors accept the orchard's dates in settlement, but they refused. I approached the Prophet (ﷺ), who visited the orchard, invoked divine blessings over the date-heaps, and commanded:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Measure out the dates and pay all their dues.\" Every creditor was paid in full, and an equivalent amount of dates remained untouched!</li>\n</ul>",
+      "summaryMessage": "Meyyat ke qarz ki adaigi aur warisaan ki pareshani door karne ke liye sifarish aur dua-e-nabawi ki azeem barkat.",
+      "summaryMessageEnglish": "Settling a deceased parent's obligations through intercession and divine blessing preserves honor and eases familial burdens.",
       "reference": "Sahih al-Bukhari 2709",
       "inBookRef": "Book 53, Hadith 19",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 19"
@@ -417,16 +435,17 @@
       "id": 20,
       "globalNum": 2710,
       "chapterNum": 14,
-      "narrator": "Riwayat hai: `Abdullah bin Ka`b (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin Ka`b (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Ka'b apne walid Ka'b bin Malik (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated `Abdullah bin Ka`b from Ka`b bin Malik (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، حَدَّثَنَا عُثْمَانُ بْنُ عُمَرَ، أَخْبَرَنَا يُونُسُ،‏.‏ وَقَالَ اللَّيْثُ حَدَّثَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، أَخْبَرَنِي عَبْدُ اللَّهِ بْنُ كَعْبٍ، أَنَّ كَعْبَ بْنَ مَالِكٍ، أَخْبَرَهُ أَنَّهُ، تَقَاضَى ابْنَ أَبِي حَدْرَدٍ دَيْنًا كَانَ لَهُ عَلَيْهِ فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي الْمَسْجِدِ، فَارْتَفَعَتْ أَصْوَاتُهُمَا حَتَّى سَمِعَهَا رَسُولُ اللَّهِ صلى الله عليه وسلم وَهْوَ فِي بَيْتٍ، فَخَرَجَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِلَيْهِمَا حَتَّى كَشَفَ سِجْفَ حُجْرَتِهِ، فَنَادَى كَعْبَ بْنَ مَالِكٍ فَقَالَ ‏\"‏ يَا كَعْبُ ‏\"‏‏.‏ فَقَالَ لَبَّيْكَ يَا رَسُولَ اللَّهِ‏.‏ فَأَشَارَ بِيَدِهِ أَنْ ضَعِ الشَّطْرَ‏.‏ فَقَالَ كَعْبٌ قَدْ فَعَلْتُ يَا رَسُولَ اللَّهِ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ قُمْ فَاقْضِهِ ‏\"‏‏.‏",
-      "hinglishText": "<p>That Ka`b bin Malik told him that in the lifetime of Allah ke Rasool (ﷺ) he demanded his debt from Ibn Abu Hadrad in the Masjid. Their voices grew louder till Allah ke Rasool (ﷺ) heard them while he was in his house. So he lifted the curtain of his room and called Ka`b bin Malik saying, \"O Ka`b!\"</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"Labbaik! O Allah ke Rasool (ﷺ)!\"</li>\n</ul>",
-      "englishText": "<p>That Ka`b bin Malik told him that in the lifetime of Allah's Messenger (ﷺ) he demanded his debt from Ibn Abu Hadrad in the Mosque. Their voices grew louder till Allah's Messenger (ﷺ) heard them while he was in his house. So he lifted the curtain of his room and called Ka`b bin Malik saying, \"O Ka`b!\"</p>\n<ul>\n  <li><strong>He replied:</strong> \"Labbaik! O Allah's Messenger (ﷺ)!\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shart Lagana ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Conditions.",
+      "hinglishText": "<p>Hazrat Ka'b bin Malik (رضي الله عنه) ne Rasoolullah ﷺ ke zamane me Ibn Abi Hadrad se qarz ka mutaliba kiya. Dono me behes hui to Rasoolullah ﷺ ne parda hata kar farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Aye Ka'b! Aadha qarz maaf kar do.\"</li>\n  <li><strong>Ka'b ne arz kiya:</strong> \"Maine maaf kar diya, ya Rasoolullah!\"</li>\n  <li><strong>Aap ﷺ ne Ibn Abi Hadrad se farmaya:</strong> \"Utho aur baaqi ada karo.\"</li>\n</ul>",
+      "englishText": "<p>Ka'b bin Malik demanded repayment from Ibn Abi Hadrad during the Prophet's lifetime. As voices escalated, the Prophet (ﷺ) lifted the curtain and instructed:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"O Ka'b, waive half of the debt.\"</li>\n  <li><strong>Ka'b said:</strong> \"I have waived it, O Messenger of Allah!\"</li>\n  <li><strong>He (ﷺ) told the debtor:</strong> \"Rise and discharge the rest.\"</li>\n</ul>",
+      "summaryMessage": "Aapas ke tanaaza'at me aadha haq chodh kar sulah kar lena deen me intehayi pasandeeda aur ba-barkat tareeqa hai.",
+      "summaryMessageEnglish": "Splitting claims and waiving half to achieve peaceful settlement is a highly recommended Islamic practice.",
       "reference": "Sahih al-Bukhari 2710",
       "inBookRef": "Book 53, Hadith 20",
       "uscMsaRef": "Vol. 1, Book 53, Hadith 20"
     }
-  ]
+  ],
+  "nameHinglish": "Sulah (Aapas Me Samjhota Karane Ka Bayan)"
 }

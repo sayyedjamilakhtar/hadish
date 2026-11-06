@@ -10,7 +10,8 @@
       "arabicTitle": "باب إِذَا أَخْبَرَهُ رَبُّ اللُّقَطَةِ، بِالْعَلاَمَةِ دَفَعَ إِلَيْهِ",
       "hadithNums": [
         2426
-      ]
+      ],
+      "titleHinglish": "Giri hui cheez ke maalik ki nishaniyan aur tasdeeq"
     },
     {
       "num": 2,
@@ -18,7 +19,8 @@
       "arabicTitle": "باب ضَالَّةِ الإِبِلِ",
       "hadithNums": [
         2427
-      ]
+      ],
+      "titleHinglish": "Gumshuda oont ko na pakadne ka hukm"
     },
     {
       "num": 3,
@@ -26,7 +28,8 @@
       "arabicTitle": "باب ضَالَّةِ الْغَنَمِ",
       "hadithNums": [
         2428
-      ]
+      ],
+      "titleHinglish": "Gumshuda bakri ko halakat se bachane ke liye pakadna"
     },
     {
       "num": 4,
@@ -34,7 +37,8 @@
       "arabicTitle": "باب إِذَا لَمْ يُوجَدْ صَاحِبُ اللُّقَطَةِ بَعْدَ سَنَةٍ فَهْىَ لِمَنْ وَجَدَهَا",
       "hadithNums": [
         2429
-      ]
+      ],
+      "titleHinglish": "Agar ek saal tak giri hui cheez ka maalik na mile"
     },
     {
       "num": 5,
@@ -42,7 +46,8 @@
       "arabicTitle": "باب إِذَا وَجَدَ خَشَبَةً فِي الْبَحْرِ أَوْ سَوْطًا أَوْ نَحْوَهُ",
       "hadithNums": [
         2430
-      ]
+      ],
+      "titleHinglish": "Agar kisi ko samandar me behti hui lakdi ya cheez mile"
     },
     {
       "num": 6,
@@ -51,7 +56,8 @@
       "hadithNums": [
         2431,
         2432
-      ]
+      ],
+      "titleHinglish": "Raste me giri hui khajoor paane ka hukm aur parhezgari"
     },
     {
       "num": 7,
@@ -61,7 +67,9 @@
       "hadithNums": [
         2433,
         2434
-      ]
+      ],
+      "titleHinglish": "Haram-e-Makkah me giri hui cheez ka ailaan kaise kiya jaye",
+      "introHinglish": "Hazrat Ibn Abbas (رضي الله عنهما) ne riwayat kiya ke Nabi Kareem (ﷺ) ne farmaya: 'Makkah ki giri hui cheez ko koi na uthaye siwaye us shakhs ke jo hamesha ke liye uska ailaan karta rahe.'"
     },
     {
       "num": 8,
@@ -69,7 +77,8 @@
       "arabicTitle": "باب لاَ تُحْتَلَبُ مَاشِيَةُ أَحَدٍ بِغَيْرِ إِذْنٍهِ",
       "hadithNums": [
         2435
-      ]
+      ],
+      "titleHinglish": "Maalik ki ijazat ke baghair kisi janwar ka doodh na doha jaye"
     },
     {
       "num": 9,
@@ -77,7 +86,8 @@
       "arabicTitle": "باب إِذَا جَاءَ صَاحِبُ اللُّقَطَةِ بَعْدَ سَنَةٍ رَدَّهَا عَلَيْهِ، لأَنَّهَا وَدِيعَةٌ عِنْدَهُ",
       "hadithNums": [
         2436
-      ]
+      ],
+      "titleHinglish": "Agar ek saal ke baad giri hui cheez ka maalik wapas aa jaye"
     },
     {
       "num": 10,
@@ -86,7 +96,8 @@
       "hadithNums": [
         2437,
         2437.2
-      ]
+      ],
+      "titleHinglish": "Kya giri hui cheez ko uthana chahiye ya chhod dena chahiye?"
     },
     {
       "num": 11,
@@ -94,15 +105,17 @@
       "arabicTitle": "باب مَنْ عَرَّفَ اللُّقَطَةَ، وَلَمْ يَدْفَعْهَا إِلَى السُّلْطَانِ",
       "hadithNums": [
         2438
-      ]
+      ],
+      "titleHinglish": "Aam logon aur bazaaron me Luqatah ka ailaan karna"
     },
     {
       "num": 12,
-      "title": "",
+      "title": "Requesting milk from a shepherd during journeys with permission",
       "arabicTitle": "باب",
       "hadithNums": [
         2439
-      ]
+      ],
+      "titleHinglish": "Safar ke dauran charwahe se ijazat ke sath doodh lena aur peena"
     }
   ],
   "hadiths": [
@@ -110,13 +123,13 @@
       "id": 1,
       "globalNum": 2426,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Ubai bin Ka`b (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Ubayy bin Ka'b (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Ubai bin Ka`b (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا آدَمُ، حَدَّثَنَا شُعْبَةُ،‏.‏ وَحَدَّثَنِي مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا غُنْدَرٌ، حَدَّثَنَا شُعْبَةُ، عَنْ سَلَمَةَ، سَمِعْتُ سُوَيْدَ بْنَ غَفَلَةَ، قَالَ لَقِيتُ أُبَىَّ بْنَ كَعْبٍ ـ رضى الله عنه ـ فَقَالَ أَخَذْتُ صُرَّةً مِائَةَ دِينَارٍ فَأَتَيْتُ النَّبِيَّ صلى الله عليه وسلم فَقَالَ ‏\"‏ عَرِّفْهَا حَوْلاً‏\"‏‏.‏ فَعَرَّفْتُهَا حَوْلَهَا فَلَمْ أَجِدْ مَنْ يَعْرِفُهَا، ثُمَّ أَتَيْتُهُ فَقَالَ ‏\"‏ عَرِّفْهَا حَوْلاً ‏\"‏ فَعَرَّفْتُهَا فَلَمْ أَجِدْ، ثُمَّ أَتَيْتُهُ ثَلاَثًا فَقَالَ ‏\"‏ احْفَظْ وِعَاءَهَا وَعَدَدَهَا وَوِكَاءَهَا، فَإِنْ جَاءَ صَاحِبُهَا، وَإِلاَّ فَاسْتَمْتِعْ بِهَا ‏\"‏‏.‏ فَاسْتَمْتَعْتُ فَلَقِيتُهُ بَعْدُ بِمَكَّةَ فَقَالَ لاَ أَدْرِي ثَلاَثَةَ أَحْوَالٍ أَوْ حَوْلاً وَاحِدًا‏.‏",
-      "hinglishText": "<p>I found a purse containing one hundred Diners. So I went to Nabi (ﷺ),</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Make public announcement about it for one year\"</li>\n  <li><strong>Unhone farmaya:</strong> \"Keep the container and the string which is used for its tying and count the money it contains and if its owner comes, give it to him; otherwise, utilize it.\"</li>\n</ul>",
-      "englishText": "<p>I found a purse containing one hundred Diners. So I went to the Prophet (and informed him about it),</p>\n<ul>\n  <li><strong>he said:</strong> \"Make public announcement about it for one year\"</li>\n  <li><strong>he said:</strong> \"Keep the container and the string which is used for its tying and count the money it contains and if its owner comes, give it to him; otherwise, utilize it.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Mujhe ek theli mili jisme sau (100) dinaar the. Main Nabi Kareem (ﷺ) ki khidmat me hazir hua aur bataya:</p>\n<ul>\n  <li><strong>Ek saal ailaan:</strong> \"Aap (ﷺ) ne farmaya: 'Ek saal tak logon me iska ailaan karo.' Maine ek saal ailaan kiya magar koi lene na aaya. Main dobara hazir hua to farmaya: 'Ek saal mazeed ailaan karo.' Phir teesre saal bhi farmaya: 'Ek saal mazeed ailaan karo.' Aakhir me Aap (ﷺ) ne farmaya: 'Uski theli, uske baandhne ki dori aur raqam ki ginti achhi tarah yaad rakho; agar uska maalik aa jaye to use de dena, warna tum khud ise istemaal kar sakte ho.'\"</li>\n</ul>",
+      "englishText": "<p>Ubayy bin Ka'b (رضي الله عنه) reported: \"I found a purse containing one hundred gold dinars and presented it before the Prophet (ﷺ):\"</p>\n<ul>\n  <li><strong>Announcing the lost trust:</strong> \"The Prophet (ﷺ) instructed: 'Announce it publicly for one year.' I announced it for a year, yet no owner appeared. The Prophet instructed repeated announcements, finally ruling: 'Remember the description of its purse, its binding drawstring, and exact count; if the rightful owner arrives, deliver it to him, otherwise you may utilize it.'\"</li>\n</ul>",
+      "summaryMessage": "Giri hui qeemti cheez (Luqatah) paane par fauran ailaan karna farz hai; maalik na milne par amaanat ki shart ke sath istemaal jaiz hai.",
+      "summaryMessageEnglish": "Found lost property of substantial value must be publicly announced for a full year; if unclaimed, it may be utilized subject to restitution.",
       "reference": "Sahih al-Bukhari 2426",
       "inBookRef": "Book 45, Hadith 1",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 1"
@@ -128,10 +141,10 @@
       "narrator": "Riwayat hai: Zaid bin Khalid Al-Juhani (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Zaid bin Khalid Al-Juhani (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَمْرُو بْنُ عَبَّاسٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، حَدَّثَنَا سُفْيَانُ، عَنْ رَبِيعَةَ، حَدَّثَنِي يَزِيدُ، مَوْلَى الْمُنْبَعِثِ عَنْ زَيْدِ بْنِ خَالِدٍ الْجُهَنِيِّ ـ رضى الله عنه ـ قَالَ جَاءَ أَعْرَابِيٌّ النَّبِيَّ صلى الله عليه وسلم فَسَأَلَهُ عَمَّا يَلْتَقِطُهُ فَقَالَ ‏\"‏ عَرِّفْهَا سَنَةً، ثُمَّ احْفَظْ عِفَاصَهَا وَوِكَاءَهَا، فَإِنْ جَاءَ أَحَدٌ يُخْبِرُكَ بِهَا، وَإِلاَّ فَاسْتَنْفِقْهَا ‏\"‏‏.‏ قَالَ يَا رَسُولَ اللَّهِ فَضَالَّةُ الْغَنَمِ قَالَ ‏\"‏ لَكَ أَوْ لأَخِيكَ أَوْ لِلذِّئْبِ ‏\"‏‏.‏ قَالَ ضَالَّةُ الإِبِلِ فَتَمَعَّرَ وَجْهُ النَّبِيِّ صلى الله عليه وسلم‏.‏ فَقَالَ ‏\"‏ مَا لَكَ وَلَهَا، مَعَهَا حِذَاؤُهَا وَسِقَاؤُهَا، تَرِدُ الْمَاءَ وَتَأْكُلُ الشَّجَرَ ‏\"‏‏.‏",
-      "hinglishText": "<p>A bedouin went to Nabi (ﷺ) and asked him about picking up a lost thing.</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Make public announcement about it for one year. Remember the description of its container and the string with which it is tied; and if somebody comes and claims it and describes it correctly, (give it to him); otherwise, utilize it.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"O Allah ke Rasool (ﷺ)! What about a lost sheep?\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"It is for you, for your brother (i.e. its owner), or for the wolf.\"</li>\n</ul>",
-      "englishText": "<p>A bedouin went to the Prophet (ﷺ) and asked him about picking up a lost thing.</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Make public announcement about it for one year. Remember the description of its container and the string with which it is tied; and if somebody comes and claims it and describes it correctly, (give it to him); otherwise, utilize it.\"</li>\n  <li><strong>He said:</strong> \"O Allah's Messenger (ﷺ)! What about a lost sheep?\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"It is for you, for your brother (i.e. its owner), or for the wolf.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Ek badwi ne Rasoolullah (ﷺ) se giri-padi cheez (Luqatah) ke baare me daryaft kiya:</p>\n<ul>\n  <li><strong>Hukm-e-Nabawi:</strong> \"Aap (ﷺ) ne farmaya: 'Ek saal tak uska ailaan karo, uski theli aur dori ko pehchan lo; agar koi daawedaar aakar sahi nishaniyan bata de to use de do, warna tum khud kharch kar lo.' Usne pucha: 'Gumshuda bakri ka kya hukm hai?' Farmaya: 'Wo ya to tumhari hai, ya tumhare bhai ki, ya bhediye ki (yani use zaya hone se bachane ke liye le lo).'\"</li>\n</ul>",
+      "englishText": "<p>Zaid bin Khalid Al-Juhani (رضI الله عنه) narrated that a bedouin asked the Prophet (ﷺ) concerning picked up lost items:</p>\n<ul>\n  <li><strong>Public announcement and stray sheep:</strong> \"The Prophet (ﷺ) stated: 'Announce it for one full year. Memorize the features of its pouch and cord; if a claimant describes it accurately, surrender it to him, otherwise utilize it.' The man asked: 'What of a lost sheep?' The Prophet said: 'It belongs to you, your brother, or the wolf (take it to rescue it).'\"</li>\n</ul>",
+      "summaryMessage": "Bhed-bakri ko halakat se bachane ke liye pakad kar sambhalna jaiz hai kyunki wo darindon ka nivala ban sakti hai.",
+      "summaryMessageEnglish": "Rescuing vulnerable lost livestock like sheep prevents their destruction by predators, preserving value for the community.",
       "reference": "Sahih al-Bukhari 2427",
       "inBookRef": "Book 45, Hadith 2",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 2"
@@ -140,13 +153,13 @@
       "id": 3,
       "globalNum": 2428,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Sulaiman bin Bilal from Yahya (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Yazid Maula Al-Munba'ith (رحمه الله) se, Hazrat Zaid bin Khalid Al-Juhani (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Sulaiman bin Bilal from Yahya (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنِي سُلَيْمَانُ، عَنْ يَحْيَى، عَنْ يَزِيدَ، مَوْلَى الْمُنْبَعِثِ أَنَّهُ سَمِعَ زَيْدَ بْنَ خَالِدٍ ـ رضى الله عنه ـ يَقُولُ سُئِلَ النَّبِيُّ صلى الله عليه وسلم عَنِ اللُّقَطَةِ فَزَعَمَ أَنَّهُ قَالَ ‏\"‏ اعْرِفْ عِفَاصَهَا وَوِكَاءَهَا، ثُمَّ عَرِّفْهَا سَنَةً ‏\"‏‏.‏ يَقُولُ يَزِيدُ إِنْ لَمْ تُعْتَرَفِ اسْتَنْفَقَ بِهَا صَاحِبُهَا وَكَانَتْ وَدِيعَةً، عِنْدَهُ‏.‏ قَالَ يَحْيَى فَهَذَا الَّذِي لاَ أَدْرِي أَفِي حَدِيثِ رَسُولِ اللَّهِ صلى الله عليه وسلم هُوَ أَمْ شَىْءٌ مِنْ عِنْدِهِ ـ ثُمَّ قَالَ كَيْفَ تَرَى فِي ضَالَّةِ الْغَنَمِ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ خُذْهَا فَإِنَّمَا هِيَ لَكَ أَوْ لأَخِيكَ أَوْ لِلذِّئْبِ ‏\"‏‏.‏ قَالَ يَزِيدُ وَهْىَ تُعَرَّفُ أَيْضًا‏.‏ ثُمَّ قَالَ كَيْفَ تَرَى فِي ضَالَّةِ الإِبِلِ قَالَ فَقَالَ ‏\"‏ دَعْهَا فَإِنَّ مَعَهَا حِذَاءَهَا وَسِقَاءَهَا، تَرِدُ الْمَاءَ وَتَأْكُلُ الشَّجَرَ، حَتَّى يَجِدَهَا رَبُّهَا ‏\"‏‏.‏",
-      "hinglishText": "<p>Yazid Maula Al-Munba'ith heard Zaid bin Khalid al-Juhani saying, \"Nabi (ﷺ) was asked about Luqata. Unhone farmaya, 'Remember the description of its container and the string it is tied with, and announce it publicly for one year.' \" Yazid added, \"If nobody claims then the person who has found it can spend it, and it is regarded as a trust entrusted to him.\" Yahya said, \"I do not know whether the last sentences were said by Nabi (ﷺ) or by Yazid.\" Zaid further said, \"Nabi (ﷺ) was asked, 'What about a lost sheep?' Nabi (ﷺ) ne farmaya, 'Take it, for it is for you or for your brother (i.e. its owner) or for the wolf.\" Yazid added that it should also be announced publicly. The man then asked Nabi (ﷺ) about a lost camel.</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Leave it, as it has its feet, water container (reservoir), and it will reach a place of water and eat trees till its owner finds it\"</li>\n</ul>",
-      "englishText": "<p>Yazid Maula Al-Munba'ith heard Zaid bin Khalid al-Juhani saying, \"The Prophet (ﷺ) was asked about Luqata. He said, 'Remember the description of its container and the string it is tied with, and announce it publicly for one year.' \" Yazid added, \"If nobody claims then the person who has found it can spend it, and it is regarded as a trust entrusted to him.\" Yahya said, \"I do not know whether the last sentences were said by the Prophet (ﷺ) or by Yazid.\" Zaid further said, \"The Prophet (ﷺ) was asked, 'What about a lost sheep?' The Prophet (ﷺ) said, 'Take it, for it is for you or for your brother (i.e. its owner) or for the wolf.\" Yazid added that it should also be announced publicly. The man then asked the Prophet (ﷺ) about a lost camel.</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Leave it, as it has its feet, water container (reservoir), and it will reach a place of water and eat trees till its owner finds it\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) se Luqatah aur gumshuda oont ke baare me daryaft kiya gaya:</p>\n<ul>\n  <li><strong>Gumshuda Oont:</strong> \"Aap (ﷺ) ne theli aur dori yaad rakhne aur ek saal ailaan karne ka hukm diya. Jab gumshuda oont ke baare me pucha gaya to Aap (ﷺ) ne farmaya: 'Oont ko chhod do! Uske sath uske khur hain aur uska mashkeeza (paani) hai, wo khud paani par pohnch sakta hai aur drakht char sakta hai yahan tak ke uska maalik use dhoondh le!'\"</li>\n</ul>",
+      "englishText": "<p>Yazid reported from Zaid bin Khalid Al-Juhani (رضي الله عنه):</p>\n<ul>\n  <li><strong>Stray camels:</strong> \"The Prophet commanded announcing found pouches for a year and rescuing stray sheep. When asked concerning a stray camel, the Prophet (ﷺ) instructed: 'Leave it alone! It carries its hooves and its reservoir of water; it navigates to watering stations and browses the trees until its master finds it.'\"</li>\n</ul>",
+      "summaryMessage": "Taaqatwar janwar (jaise oont) jo apni hifazat khud kar sake use pakadna mamnoo hai; use azaad chhod diya jaye.",
+      "summaryMessageEnglish": "Robust animals like camels that sustain themselves independently must not be captured; they should be left for their owners to recover.",
       "reference": "Sahih al-Bukhari 2428",
       "inBookRef": "Book 45, Hadith 3",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 3"
@@ -155,13 +168,13 @@
       "id": 4,
       "globalNum": 2429,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: Zaid bin Khalid (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Zaid bin Khalid Al-Juhani (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Zaid bin Khalid (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ يَزِيدَ، مَوْلَى الْمُنْبَعِثِ عَنْ زَيْدِ بْنِ خَالِدٍ ـ رضى الله عنه ـ قَالَ جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَسَأَلَهُ عَنِ اللُّقَطَةِ‏.‏ فَقَالَ ‏\"‏ اعْرِفْ عِفَاصَهَا وَوِكَاءَهَا، ثُمَّ عَرِّفْهَا سَنَةً، فَإِنْ جَاءَ صَاحِبُهَا، وَإِلاَّ فَشَأْنَكَ بِهَا ‏\"‏‏.‏ قَالَ فَضَالَّةُ الْغَنَمِ قَالَ ‏\"‏ هِيَ لَكَ أَوْ لأَخِيكَ أَوْ لِلذِّئْبِ ‏\"‏‏.‏ قَالَ فَضَالَّةُ الإِبِلِ قَالَ ‏\"‏ مَا لَكَ وَلَهَا، مَعَهَا سِقَاؤُهَا وَحِذَاؤُهَا، تَرِدُ الْمَاءَ وَتَأْكُلُ الشَّجَرَ، حَتَّى يَلْقَاهَا رَبُّهَا ‏\"‏‏.‏",
-      "hinglishText": "<p>A man came and asked Allah ke Rasool (ﷺ) about picking a lost thing.</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Remember the description of its container and the string it is tied with, and make public announcement about it for one year. If the owner shows up, give it to him; otherwise, do whatever you like with it.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"It is for you, for your brother (i.e. its owner), or for the wolf.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"It is none of your concern. It has its water-container (reservoir) and its feet, and it will reach water and drink it and eat the trees till its owner finds it\"</li>\n</ul>",
-      "englishText": "<p>A man came and asked Allah's Messenger (ﷺ) about picking a lost thing.</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Remember the description of its container and the string it is tied with, and make public announcement about it for one year. If the owner shows up, give it to him; otherwise, do whatever you like with it.\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"It is for you, for your brother (i.e. its owner), or for the wolf.\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"It is none of your concern. It has its water-container (reservoir) and its feet, and it will reach water and drink it and eat the trees till its owner finds it\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Rasoolullah (ﷺ) se kisi ne giri hui cheez ke baare me pucha:</p>\n<ul>\n  <li><strong>Ailaan aur nishaniyan:</strong> \"Aap (ﷺ) ne farmaya: 'Uski theli aur dori pehchan lo aur ek saal ailaan karo. Agar maalik aaye to use de do warna jaisa chaho istemaal karo.' Gumshuda bakri ke baare me farmaya: 'Wo tumhari hai ya tumhare bhai ki ya bhediye ki.' Aur gumshuda oont par farmaya: 'Tujhe usse kya garaz! Uske paas paani aur khur hain, wo char sakta hai yahan tak ke maalik mil jaye.'\"</li>\n</ul>",
+      "englishText": "<p>Zaid bin Khalid (رضي الله عنه) reported:</p>\n<ul>\n  <li><strong>Three categories of found property:</strong> \"The Prophet (ﷺ) instructed: 'Note its container and cord, and announce it for a year. If the owner appears, deliver it, otherwise do as you please.' Regarding stray sheep: 'It is for you, your brother, or the wolf.' Regarding stray camels: 'You have no concern with it; it possesses its water reservoir and feet until its owner recovers it.'\"</li>\n</ul>",
+      "summaryMessage": "Luqatah ki qismo me farq: be-jaan maal ka ailaan kiya jaye, kamzor janwar ko bachaaya jaye, aur taaqatwar ko chhod diya jaye.",
+      "summaryMessageEnglish": "Inanimate lost goods require announcement, weak stray animals require protection, while self-sufficient animals must be left alone.",
       "reference": "Sahih al-Bukhari 2429",
       "inBookRef": "Book 45, Hadith 4",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 4"
@@ -170,13 +183,13 @@
       "id": 5,
       "globalNum": 2430,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: 'Abdur-Rahman bin Hurmuz (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdur-Rahman bin Hurmuz Al-A'raj (رحمه الله) se, Hazrat Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated 'Abdur-Rahman bin Hurmuz (may Allah be pleased with him):",
       "arabicText": "وَقَالَ اللَّيْثُ حَدَّثَنِي جَعْفَرُ بْنُ رَبِيعَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ هُرْمُزَ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم أَنَّهُ ذَكَرَ رَجُلاً مِنْ بَنِي إِسْرَائِيلَ ـ وَسَاقَ الْحَدِيثَ ـ ‏ \"‏فَخَرَجَ يَنْظُرُ لَعَلَّ مَرْكَبًا قَدْ جَاءَ بِمَالِهِ، فَإِذَا هُوَ بِالْخَشَبَةِ فَأَخَذَهَا لأَهْلِهِ حَطَبًا، فَلَمَّا نَشَرَهَا وَجَدَ الْمَالَ وَالصَّحِيفَةَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Abu Hurairah (ra) said, \"Allah ke Rasool (ﷺ) mentioned an Israeli man.\" Abu Hurairah then told the whole narration).  (At the end of the narration it was mentioned that the creditor) went out to the sea, hoping that a boat might have brought his money.  Suddenly he saw a piece of wood and he took it to his house to use as firewood.</p>\n<p>When he sawed it, he found his money and a letter in it.  [See hadith No.  2291 for details]</p>",
-      "englishText": "<p>Abu Hurairah (ra) said, \"Allah's Messenger (ﷺ) mentioned an Israeli man.\" Abu Hurairah then told the whole narration).  (At the end of the narration it was mentioned that the creditor) went out to the sea, hoping that a boat might have brought his money.  Suddenly he saw a piece of wood and he took it to his house to use as firewood.</p>\n<p>When he sawed it, he found his money and a letter in it.  [See hadith No.  2291 for details]</p>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Bani Israel ke tajir ke silsile me Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Samandar me lakdi ka milna (Luqatah):</strong> \"Maaldaar qarz-khwah saahil par kashti ka intizar kar raha tha ke achanak usne lakdi ka ek lathha behta dekha. Usne lakdi ko indhan (firewood) ke liye utha liya. Ghar la kar jab use aarey se cheera to uske andar se uske ek hazaar dinaar aur khat bar-aamad hue!\"</li>\n</ul>",
+      "englishText": "<p>'Abdur-Rahman bin Hurmuz related from Abu Hurairah (رضي الله عنه):</p>\n<ul>\n  <li><strong>The floating timber as Luqatah:</strong> \"The creditor surveyed the seashore awaiting incoming vessels. He spotted a piece of drifting wood and brought it home for firewood. Upon sawing the log, he discovered his thousand gold dinars and the borrower's letter sealed inside!\"</li>\n</ul>",
+      "summaryMessage": "Samandar me behti hui lakdi ya be-qadr cheez ko uthana jaiz hai; aur Allah Ta'ala amaanat ko uske haqdaar tak pohcha deta hai.",
+      "summaryMessageEnglish": "Retrieving adrift driftwood from the sea is lawful; Allah miraculously delivers trusts to their rightful destinations.",
       "reference": "Sahih al-Bukhari 2430",
       "inBookRef": "Book 45, Hadith 5",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 5"
@@ -185,13 +198,13 @@
       "id": 6,
       "globalNum": 2431,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ طَلْحَةَ، عَنْ أَنَسٍ ـ رضى الله عنه ـ قَالَ مَرَّ النَّبِيُّ صلى الله عليه وسلم بِتَمْرَةٍ فِي الطَّرِيقِ قَالَ ‏ \"‏ لَوْلاَ أَنِّي أَخَافُ أَنْ تَكُونَ مِنَ الصَّدَقَةِ لأَكَلْتُهَا ‏\"‏‏.‏ وَقَالَ يَحْيَى حَدَّثَنَا سُفْيَانُ حَدَّثَنِي مَنْصُورٌ وَقَالَ زَائِدَةُ عَنْ مَنْصُورٍ عَنْ طَلْحَةَ حَدَّثَنَا أَنَسٌ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) passed a date fallen on the way and said, \"Were I not afraid that it may be from a Sadaqa (charitable gifts), I would have eaten it</p>",
-      "englishText": "<p>The Prophet (ﷺ) passed a date fallen on the way and said, \"Were I not afraid that it may be from a Sadaqa (charitable gifts), I would have eaten it</p>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ke taqwa aur parhezgari ke silsile me:</p>\n<ul>\n  <li><strong>Raste me giri hui khajoor:</strong> \"Nabi Kareem (ﷺ) raste me giri hui khajoor ke paas se guzre to farmaya: 'Agar mujhe yeh khadsha na hota ke yeh kahin sadqe ki khajoor na ho, to main ise zaroor kha leta!'\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (رضي الله عنه) reported regarding the exemplary piety of the Prophet (ﷺ):</p>\n<ul>\n  <li><strong>The fallen date:</strong> \"The Prophet (ﷺ) passed by a date fallen on the pathway and remarked: 'Were I not concerned that it might belong to charity (Sadaqah, which is unlawful for my family), I would have eaten it!'\"</li>\n</ul>",
+      "summaryMessage": "Mani' Sadqah (Aal-e-Muhammad) hone ke sabab shubha se bachna aur mamooli cheez me bhi aala taqwa ikhtiyar karna sunnat hai.",
+      "summaryMessageEnglish": "The Prophet demonstrated utmost piety by abstaining even from a fallen date due to the remote possibility of it being charity.",
       "reference": "Sahih al-Bukhari 2431",
       "inBookRef": "Book 45, Hadith 6",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 6"
@@ -200,13 +213,13 @@
       "id": 7,
       "globalNum": 2432,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "وَحَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ هَمَّامِ بْنِ مُنَبِّهٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِنِّي لأَنْقَلِبُ إِلَى أَهْلِي، فَأَجِدُ التَّمْرَةَ سَاقِطَةً عَلَى فِرَاشِي فَأَرْفَعُهَا لآكُلَهَا، ثُمَّ أَخْشَى أَنْ تَكُونَ صَدَقَةً فَأُلْفِيَهَا ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Sometimes when I return home and find a date fallen on my bed, I pick it up in order to eat it, but I fear that it might be from a Sadaqa, so I throw it\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Sometimes when I return home and find a date fallen on my bed, I pick it up in order to eat it, but I fear that it might be from a Sadaqa, so I throw it\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne irshad farmaya:</p>\n<ul>\n  <li><strong>Bistar par khajoor:</strong> \"Kabhi main apne ghar wapas lout-ta hoon aur apne bistar par giri hui khajoor pata hoon, main use khane ke liye uthata hoon magar phir khadsha hota hai ke kahin yeh sadqah na ho, to main use daal deta hoon.\"</li>\n</ul>",
+      "englishText": "<p>Abu Hurairah (رضي الله عنه) reported that the Prophet (ﷺ) said:</p>\n<ul>\n  <li><strong>Scrupulous piety:</strong> \"Sometimes I return home and find a date fallen upon my bedding; I pick it up to eat it, but fearing it may be from charity, I cast it aside.\"</li>\n</ul>",
+      "summaryMessage": "Mashkook cheezon se parhez karna aur haraam-o-shubha se daaman bachaana azeem taqwa hai.",
+      "summaryMessageEnglish": "Refraining from items enveloped in subtle doubt safeguards spiritual purity and exemplars supreme God-consciousness.",
       "reference": "Sahih al-Bukhari 2432",
       "inBookRef": "Book 45, Hadith 7",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 7"
@@ -215,13 +228,13 @@
       "id": 8,
       "globalNum": 2433,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Ibn 'Abbas (ra) (رضي الله عنهما) se:",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn 'Abbas (ra) (may Allah be pleased with both of them):",
       "arabicText": "وَقَالَ أَحْمَدُ بْنُ سَعِيدٍ حَدَّثَنَا رَوْحٌ، حَدَّثَنَا زَكَرِيَّاءُ، حَدَّثَنَا عَمْرُو بْنُ دِينَارٍ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ لاَ يُعْضَدُ عِضَاهُهَا، وَلاَ يُنَفَّرُ صَيْدُهَا، وَلاَ تَحِلُّ لُقَطَتُهَا إِلاَّ لِمُنْشِدٍ، وَلاَ يُخْتَلَى خَلاَهَا ‏\"‏‏.‏ فَقَالَ عَبَّاسٌ يَا رَسُولَ اللَّهِ إِلاَّ الإِذْخِرَ‏.‏ فَقَالَ ‏\"‏ إِلاَّ الإِذْخِرَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) also said, \"It (i.e., Makkah's) thorny bushes should not be uprooted and its game should not be chased, and picking up its fallen things is illegal except by him who makes public announcement about it, and its grass should not be cut.\" 'Abbas said, \"O Allah ke Rasool (ﷺ) ! Except Idhkhir (a kind of grass).\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Except Idhkhir\"</li>\n</ul>",
-      "englishText": "<p>Allah's Messenger (ﷺ) also said, \"It (i.e., Makkah's) thorny bushes should not be uprooted and its game should not be chased, and picking up its fallen things is illegal except by him who makes public announcement about it, and its grass should not be cut.\" 'Abbas said, \"O Allah's Messenger ! Except Idhkhir (a kind of grass).\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Except Idhkhir\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Haram-e-Makkah ke ahem ehkamat ke silsile me Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Haram ki Luqatah ka ahem hukm:</strong> \"Makkah ke kaantedaar drakhton ko na kaata jaye, uske shikar ko na bhagaya jaye, aur uski giri hui cheez (Luqatah) ko koi na uthaye siwaye us shakhs ke jo hamesha ke liye uska ailaan karta rahe! Aur uski ghaas na kaati jaye. Hazrat Abbas ne arz kiya: 'Ya Rasoolullah! Siwaye Izkhar (khushboodaar ghaas) ke kyunki wo loharon aur gharon ke kaam aati hai.' Aap (ﷺ) ne farmaya: 'Haan, siwaye Izkhar ke!'\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Abbas (رضي الله عنهما) reported that Allah's Messenger (ﷺ) stated on the sanctity of Mecca:</p>\n<ul>\n  <li><strong>Mecca's inviolable sanctuary and Luqatah:</strong> \"Its thorny foliage must not be cleared, its game must not be chased, and its lost items must never be picked up except by someone who permanently announces them publicly, and its grass must not be uprooted. Al-'Abbas petitioned: 'Except Idhkhir grass, O Messenger of Allah, for our smiths and roofing.' He affirmed: 'Except Idhkhir.'\"</li>\n</ul>",
+      "summaryMessage": "Haram-e-Makkah ki giri hui cheez ko zaati istemaal ke liye nahi uthaya ja sakta; sirf wahi uthaye jo daayemi ailaan karne ka azm rakhta ho.",
+      "summaryMessageEnglish": "Lost articles within the Meccan sanctuary cannot be appropriated for personal use; they may only be handled by those dedicated to perpetual announcement.",
       "reference": "Sahih al-Bukhari 2433",
       "inBookRef": "Book 45, Hadith 8",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 8"
@@ -230,13 +243,13 @@
       "id": 9,
       "globalNum": 2434,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ مُوسَى، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، قَالَ حَدَّثَنِي يَحْيَى بْنُ أَبِي كَثِيرٍ، قَالَ حَدَّثَنِي أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ، قَالَ حَدَّثَنِي أَبُو هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ لَمَّا فَتَحَ اللَّهُ عَلَى رَسُولِهِ صلى الله عليه وسلم مَكَّةَ قَامَ فِي النَّاسِ، فَحَمِدَ اللَّهَ، وَأَثْنَى عَلَيْهِ ثُمَّ قَالَ ‏\"‏ إِنَّ اللَّهَ حَبَسَ عَنْ مَكَّةَ الْفِيلَ، وَسَلَّطَ عَلَيْهَا رَسُولَهُ وَالْمُؤْمِنِينَ، فَإِنَّهَا لاَ تَحِلُّ لأَحَدٍ كَانَ قَبْلِي، وَإِنَّهَا أُحِلَّتْ لِي سَاعَةً مِنْ نَهَارٍ، وَإِنَّهَا لاَ تَحِلُّ لأَحَدٍ بَعْدِي، فَلاَ يُنَفَّرُ صَيْدُهَا وَلاَ يُخْتَلَى شَوْكُهَا، وَلاَ تَحِلُّ سَاقِطَتُهَا إِلاَّ لِمُنْشِدٍ، وَمَنْ قُتِلَ لَهُ قَتِيلٌ فَهْوَ بِخَيْرِ النَّظَرَيْنِ، إِمَّا أَنْ يُفْدَى، وَإِمَّا أَنْ يُقِيدَ ‏\"‏‏.‏ فَقَالَ الْعَبَّاسُ إِلاَّ الإِذْخِرَ، فَإِنَّا نَجْعَلُهُ لِقُبُورِنَا وَبُيُوتِنَا‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِلاَّ الإِذْخِرَ ‏\"‏‏.‏ فَقَامَ أَبُو شَاهٍ ـ رَجُلٌ مِنْ أَهْلِ الْيَمَنِ ـ فَقَالَ اكْتُبُوا لِي يَا رَسُولَ اللَّهِ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ اكْتُبُوا لأَبِي شَاهٍ ‏\"‏‏.‏ قُلْتُ لِلأَوْزَاعِيِّ مَا قَوْلُهُ اكْتُبُوا لِي يَا رَسُولَ اللَّهِ قَالَ هَذِهِ الْخُطْبَةَ الَّتِي سَمِعَهَا مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>When Allah gave victory to His Apostle over the people of Mecca, Allah ke Rasool (ﷺ) stood up among the people and after glorifying Allah, said, \"Allah has prohibited fighting in Mecca and has given authority to His Apostle and the momino over it, so fighting was illegal for anyone before me, and was made legal for me for a part of a day, and it will not be legal for anyone after me. Its game should not be chased, its thorny bushes should not be uprooted, and picking up its fallen things is not allowed except for one who makes public announcement for it, and he whose relative is murdered has the option either to accept a compensation for it or to retaliate.\" Al-`Abbas said, \"Except Al-Idhkhir, for we use it in our graves and houses.\" Allah ke Rasool (ﷺ) said, \"Except Al-Idhkhir.\" Abu Shah, a Yemenite, stood up and said, \"O Allah ke Rasool (ﷺ)! Get it written for me.\" Allah ke Rasool (ﷺ) said, \"Write it for Abu Shah.\" (The sub-narrator asked Al-Auza'i): What did he mean by saying, \"Get it written, O Allah ke Rasool (ﷺ)?\"</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"The speech which he had heard from Allah ke Rasool (ﷺ)\"</li>\n</ul>",
-      "englishText": "<p>When Allah gave victory to His Apostle over the people of Mecca, Allah's Messenger (ﷺ) stood up among the people and after glorifying Allah, said, \"Allah has prohibited fighting in Mecca and has given authority to His Apostle and the believers over it, so fighting was illegal for anyone before me, and was made legal for me for a part of a day, and it will not be legal for anyone after me. Its game should not be chased, its thorny bushes should not be uprooted, and picking up its fallen things is not allowed except for one who makes public announcement for it, and he whose relative is murdered has the option either to accept a compensation for it or to retaliate.\" Al-`Abbas said, \"Except Al-Idhkhir, for we use it in our graves and houses.\"</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Except Al-Idhkhir.\"</li>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Write it for Abu Shah.\"</li>\n  <li><strong>He replied:</strong> \"The speech which he had heard from Allah's Messenger (ﷺ)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Fatah-e-Makkah ke din Rasoolullah (ﷺ) ne ahem khutba irshad farmaya:</p>\n<ul>\n  <li><strong>Khutba-e-Fatah:</strong> \"Allah ne Makkah se qital ko haraam farmaya hai. Uski giri hui cheez ko sirf wahi uthaye jo hamesha ailaan kare; aur jiska koi azeez qatal ho jaye use diyat lene ya qisas lene ka ikhtiyar hai. Hazrat Abbas ne Izkhar ghaas ka istisna manga to Aap (ﷺ) ne manzoor farmaya. Phir ek Yamani Sahabi (Abu Shah) ne arz kiya ke ya Rasoolullah yeh bayaan mere liye likhwa dijiye, to Aap (ﷺ) ne farmaya: 'Abu Shah ke liye yeh khutba likh do!'\"</li>\n</ul>",
+      "englishText": "<p>Abu Hurairah (رضي الله عنه) narrated that upon the conquest of Mecca, Allah's Messenger (ﷺ) delivered a historic address:</p>\n<ul>\n  <li><strong>Decrees of the Sanctuary:</strong> \"Allah has prohibited bloodshed in Mecca. Its lost articles must never be picked up except by someone making perpetual public announcements. The heirs of a murder victim retain the choice of blood-indemnity or retaliation. He granted exception to Idhkhir grass upon Al-'Abbas's request. When a Yemeni companion (Abu Shah) requested a transcript of the sermon, the Prophet commanded: 'Write it down for Abu Shah!'\"</li>\n</ul>",
+      "summaryMessage": "Haram ki hurmat qayamat tak qayam hai; aur sunnat aur hadees ko tehreer me mehfooz karna Sahaba-e-Karam ke daur se mashroo hai.",
+      "summaryMessageEnglish": "The inviolable sanctity of Mecca endures eternally; transcribing prophetic discourses into written records was directly sanctioned.",
       "reference": "Sahih al-Bukhari 2434",
       "inBookRef": "Book 45, Hadith 9",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 9"
@@ -245,13 +258,13 @@
       "id": 10,
       "globalNum": 2435,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يَحْلُبَنَّ أَحَدٌ مَاشِيَةَ امْرِئٍ بِغَيْرِ إِذْنِهِ، أَيُحِبُّ أَحَدُكُمْ أَنْ تُؤْتَى مَشْرُبَتُهُ فَتُكْسَرَ خِزَانَتُهُ، فَيُنْتَقَلَ طَعَامُهُ فَإِنَّمَا تَخْزُنُ لَهُمْ ضُرُوعُ مَوَاشِيهِمْ أَطْعِمَاتِهِمْ، فَلاَ يَحْلُبَنَّ أَحَدٌ مَاشِيَةَ أَحَدٍ إِلاَّ بِإِذْنِهِ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"An animal should not be milked without the permission of its owner.  Does any of you like that somebody comes to his store and breaks his container and takes away his food?</p>\n<p>The udders of the animals are the stores of their owners where their provision is kept, so nobody should milk the animals of somebody else, without the permission of its owner</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"An animal should not be milked without the permission of its owner. Does any of you like that somebody comes to his store and breaks his container and takes away his food? The udders of the animals are the stores of their owners where their provision is kept, so nobody should milk the animals of somebody else, without the permission of its owner\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne doosron ke maweshiyon ka doodh bila-ijazat dohne se sakht mana farmaya:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Kisi shakhs ke janwar ka doodh uske maalik ki ijazat ke baghair hargiz na doha jaye! Kya tum me se koi shakhs yeh pasand karega ke koi uske bhandaar (toshay-khane) me ghus kar uske bartan tode aur uska khana chura le jaye?! Janwaron ke thann unke maalik ke toshay-khane hain jisme unki rozi mehfooz hai, pas koi shakhs kisi ke janwar ka doodh bila-ijazat na dohe!\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Umar (رضي الله عنهما) reported that Allah's Messenger (ﷺ) stated:</p>\n<ul>\n  <li><strong>Prohibiting unauthorized milking:</strong> \"No animal must ever be milked without the explicit permission of its owner! Would any of you appreciate someone breaking into his storehouse, smashing his containers, and plundering his provisions? The udders of animals are their owners' storehouses containing their sustenance; let no one milk another's beast without permission!\"</li>\n</ul>",
+      "summaryMessage": "Doosron ke maal aur maweshiyon me dast-darazi karna haraam hai; baghair maalik ki ijazat ke doodh nikalna chori ke mutradif hai.",
+      "summaryMessageEnglish": "Milking another's livestock without explicit permission is strictly prohibited, equivalent to burglarizing a private storehouse.",
       "reference": "Sahih al-Bukhari 2435",
       "inBookRef": "Book 45, Hadith 10",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 10"
@@ -263,10 +276,10 @@
       "narrator": "Riwayat hai: Zaid bin Khalid Al-Juhani (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Zaid bin Khalid Al-Juhani (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ يَزِيدَ، مَوْلَى الْمُنْبَعِثِ عَنْ زَيْدِ بْنِ خَالِدٍ الْجُهَنِيِّ ـ رضى الله عنه ـ أَنَّ رَجُلاً سَأَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم عَنِ اللُّقَطَةِ قَالَ ‏\"‏ عَرِّفْهَا سَنَةً، ثُمَّ اعْرِفْ وِكَاءَهَا وَعِفَاصَهَا، ثُمَّ اسْتَنْفِقْ بِهَا، فَإِنْ جَاءَ رَبُّهَا فَأَدِّهَا إِلَيْهِ ‏\"‏‏.‏ قَالُوا يَا رَسُولَ اللَّهِ فَضَالَّةُ الْغَنَمِ قَالَ ‏\"‏ خُذْهَا فَإِنَّمَا هِيَ لَكَ أَوْ لأَخِيكَ أَوْ لِلذِّئْبِ ‏\"‏‏.‏ قَالَ يَا رَسُولَ اللَّهِ، فَضَالَّةُ الإِبِلِ قَالَ فَغَضِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى احْمَرَّتْ وَجْنَتَاهُ ـ أَوِ احْمَرَّ وَجْهُهُ ـ ثُمَّ قَالَ ‏\"‏ مَا لَكَ وَلَهَا، مَعَهَا حِذَاؤُهَا وَسِقَاؤُهَا، حَتَّى يَلْقَاهَا رَبُّهَا ‏\"‏‏.‏",
-      "hinglishText": "<p>A man asked Allah ke Rasool (ﷺ) about the Luqata.</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Make public announcement of it for one year, then remember the description of its container and the string it is tied with, utilize the money, and if its owner comes back after that, give it to him.\"</li>\n</ul>",
-      "englishText": "<p>A man asked Allah's Messenger (ﷺ) about the Luqata.</p>\n<ul>\n  <li><strong>He said:</strong> \"Make public announcement of it for one year, then remember the description of its container and the string it is tied with, utilize the money, and if its owner comes back after that, give it to him.\"</li>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Take it, for it is for you, for your brother, or for the wolf.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Rasoolullah (ﷺ) se Luqatah ke mutalliq daryaft kiya gaya:</p>\n<ul>\n  <li><strong>Ailaan aur zimmedari:</strong> \"Aap (ﷺ) ne farmaya: 'Ek saal tak uska ailaan karo, phir uski theli aur dori pehchan lo aur use istemaal me le aao; agar baad me uska maalik aa jaye to wo raqam use ada kar do.' Aur gumshuda bakri ke baare me farmaya: 'Ise le lo, kyunki yeh tumhari hai ya tumhare bhai ki ya bhediye ki.'\"</li>\n</ul>",
+      "englishText": "<p>Zaid bin Khalid Al-Juhani (رضي الله عنه) reported:</p>\n<ul>\n  <li><strong>Procedures of lost property:</strong> \"The Prophet (ﷺ) instructed: 'Announce it for one full year, note its pouch and cord, and utilize the funds; if its rightful owner appears subsequently, reimburse him in full.' Concerning stray sheep: 'Take it, for it belongs to you, your brother, or the wolf.'\"</li>\n</ul>",
+      "summaryMessage": "Ek saal ke baad agar Luqatah kharch kar liya jaye aur maalik baad me aa jaye to uski qeemat wapas lautana wajib hai.",
+      "summaryMessageEnglish": "If unclaimed found money is utilized after a year's announcement, the finder remains bound to reimburse the owner if he appears.",
       "reference": "Sahih al-Bukhari 2436",
       "inBookRef": "Book 45, Hadith 11",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 11"
@@ -275,13 +288,13 @@
       "id": 12,
       "globalNum": 2437,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: Suwaid bin Ghafala (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Suwaid bin Ghaflah (رحمه الله) se, Hazrat Ubayy bin Ka'b (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Suwaid bin Ghafala (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا شُعْبَةُ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، قَالَ سَمِعْتُ سُوَيْدَ بْنَ غَفَلَةَ، قَالَ كُنْتُ مَعَ سَلْمَانَ بْنِ رَبِيعَةَ، وَزَيْدِ بْنِ صُوحَانَ فِي غَزَاةٍ، فَوَجَدْتُ سَوْطًا‏.‏ فَقَالَ لِي أَلْقِهِ‏.‏ قُلْتُ لاَ، وَلَكِنْ إِنْ وَجَدْتُ صَاحِبَهُ، وَإِلاَّ اسْتَمْتَعْتُ بِهِ‏.‏ فَلَمَّا رَجَعْنَا حَجَجْنَا فَمَرَرْتُ بِالْمَدِينَةِ، فَسَأَلْتُ أُبَىَّ بْنَ كَعْبٍ ـ رضى الله عنه ـ فَقَالَ وَجَدْتُ صُرَّةً عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم فِيهَا مِائَةُ دِينَارٍ، فَأَتَيْتُ بِهَا النَّبِيَّ صلى الله عليه وسلم فَقَالَ ‏\"‏ عَرِّفْهَا حَوْلاً ‏\"‏‏.‏ فَعَرَّفْتُهَا حَوْلاً ثُمَّ أَتَيْتُ، فَقَالَ ‏\"‏ عَرِّفْهَا حَوْلاً ‏\"‏‏.‏ فَعَرَّفْتُهَا حَوْلاً ثُمَّ أَتَيْتُهُ، فَقَالَ ‏\"‏ عَرِّفْهَا حَوْلاً ‏\"‏‏.‏ فَعَرَّفْتُهَا حَوْلاً ثُمَّ أَتَيْتُهُ الرَّابِعَةَ فَقَالَ ‏\"‏ اعْرِفْ عِدَّتَهَا وَوِكَاءَهَا وَوِعَاءَهَا، فَإِنْ جَاءَ صَاحِبُهَا وَإِلاَّ اسْتَمْتِعْ بِهَا ‏\"‏‏.‏",
-      "hinglishText": "<p>While I was in the company of Salman bin Rabi`a and Suhan, in one of the holy battles, I found a whip. One of them told me to drop it but I refused to do so and said that I would give it to its owner if I found him, otherwise I would utilize it. On our return we performed Hajj and on passing by Medina, Maine pucha Ubai bin Ka`b about it.</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"I found a bag containing a hundred Dinars in the lifetime of Nabi (ﷺ) and took it to Nabi (ﷺ) who said to me, 'Make public announcement about it for one year.' So, I announced it for one year and went to Nabi (ﷺ) who said, 'Announce it publicly for another year.' So, I announced it for another year. I went to him again and Unhone farmaya,\"</li>\n</ul>",
-      "englishText": "<p>While I was in the company of Salman bin Rabi`a and Suhan, in one of the holy battles, I found a whip. One of them told me to drop it but I refused to do so and said that I would give it to its owner if I found him, otherwise I would utilize it. On our return we performed Hajj and on passing by Medina, I asked Ubai bin Ka`b about it.</p>\n<ul>\n  <li><strong>He said:</strong> \"I found a bag containing a hundred Dinars in the lifetime of the Prophet (ﷺ) and took it to the Prophet (ﷺ) who said to me, 'Make public announcement about it for one year.' So, I announced it for one year and went to the Prophet (ﷺ) who said, 'Announce it publicly for another year.' So, I announced it for another year. I went to him again and he said,\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Main Ghazwa me Salman bin Rabiah ke sath tha to mujhe raste me ek koda (chabuk/whip) gira hua mila. Maine use utha liya. Jab hum Hajj ke baad Madinah pohnche to maine Hazrat Ubayy bin Ka'b (رضي الله عنه) se daryaft kiya:</p>\n<ul>\n  <li><strong>Sau dinaar ka waqia:</strong> \"Hazrat Ubayy ne bataya: 'Nabi Kareem (ﷺ) ke zamane me mujhe ek theli mili jisme sau (100) dinaar the. Nabi Kareem (ﷺ) ne mujhe teen saal tak lagataar ailaan karne ka hukm farmaya, phir farmaya ke nishaniyan yaad rakho, agar maalik na aaye to istemaal kar lo.'\"</li>\n</ul>",
+      "englishText": "<p>Suwaid bin Ghaflah reported from Ubayy bin Ka'b (رضي الله عنه): \"During an expedition I discovered a dropped whip. Passing through Medina, I consulted Ubayy bin Ka'b:\"</p>\n<ul>\n  <li><strong>The bag of one hundred dinars:</strong> \"Ubayy stated: 'During the Prophet's lifetime I found a purse containing a hundred dinars. The Prophet instructed me to announce it across consecutive years, finally directing me to memorize its specifications and utilize it as a trust.'\"</li>\n</ul>",
+      "summaryMessage": "Choti mamooli cheez (koda) aur badi qeemti cheez (100 dinaar) ke ehkamat me farq hai; qeemti cheez me lamba ailaan zaroori hai.",
+      "summaryMessageEnglish": "Minor trivial articles require brief efforts, whereas substantial lost treasures require exhaustive public announcement before use.",
       "reference": "Sahih al-Bukhari 2437",
       "inBookRef": "Book 45, Hadith 12",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 12"
@@ -290,13 +303,13 @@
       "id": 13,
       "globalNum": 2437.2,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: Salama (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Salamah bin Kuhail (رحمه الله) se, Hazrat Ubayy bin Ka'b (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Salama (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنِي أَبِي، عَنْ شُعْبَةَ، عَنْ سَلَمَةَ، بِهَذَا قَالَ فَلَقِيتُهُ بَعْدُ بِمَكَّةَ، فَقَالَ لاَ أَدْرِي أَثَلاَثَةَ أَحْوَالٍ أَوْ حَوْلاً وَاحِدًا‏.‏",
-      "hinglishText": "<p>the above narration (Hadith 616) from Ubai bin Ka`b: adding, \"I met the sub-narrator at Mecca later on, but he did not remember whether Ka`b had announced what he had found one year or three years</p>",
-      "englishText": "<p>the above narration (Hadith 616) from Ubai bin Ka`b: adding, \"I met the sub-narrator at Mecca later on, but he did not remember whether Ka`b had announced what he had found one year or three years</p>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Ubayy bin Ka'b (رضي الله عنه) ki sau dinaar wali hadees ke silsile me:</p>\n<ul>\n  <li><strong>Ailaan ki muddat:</strong> \"Hazrat Ubayy bin Ka'b ne us theli ka ailaan farmaya tha. Rawi ko shubha tha ke unhone ek saal ailaan kiya tha ya teen saal tak ailaan jari rakha tha.\"</li>\n</ul>",
+      "englishText": "<p>Salamah bin Kuhail related from Ubayy bin Ka'b (رضي الله عنه):</p>\n<ul>\n  <li><strong>Duration of announcement:</strong> \"Ubayy announced the found pouch diligently, with sub-narrators verifying whether the public announcement spanned one year or three successive seasons.\"</li>\n</ul>",
+      "summaryMessage": "Rawiyon ki ahtiyaat aur amaanatdaari hadees ke alfaz ki hifazat me nihayat ahem pehlu hai.",
+      "summaryMessageEnglish": "Meticulous narration preserves legal precision regarding the minimum duration required for lost property declarations.",
       "reference": "Sahih al-Bukhari 2437.2",
       "inBookRef": "Book 45, Hadith 13",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 13"
@@ -305,13 +318,13 @@
       "id": 14,
       "globalNum": 2438,
       "chapterNum": 11,
-      "narrator": "Riwayat hai: Zaid bin Khalid (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Zaid bin Khalid Al-Juhani (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Zaid bin Khalid (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا سُفْيَانُ، عَنْ رَبِيعَةَ، عَنْ يَزِيدَ، مَوْلَى الْمُنْبَعِثِ عَنْ زَيْدِ بْنِ خَالِدٍ ـ رضى الله عنه ـ أَنَّ أَعْرَابِيًّا، سَأَلَ النَّبِيَّ صلى الله عليه وسلم عَنِ اللُّقَطَةِ قَالَ ‏\"‏ عَرِّفْهَا سَنَةً، فَإِنْ جَاءَ أَحَدٌ يُخْبِرُكَ بِعِفَاصِهَا وَوِكَائِهَا، وَإِلاَّ فَاسْتَنْفِقْ بِهَا ‏\"‏‏.‏ وَسَأَلَهُ عَنْ ضَالَّةِ الإِبِلِ فَتَمَعَّرَ وَجْهُهُ، قَالَ ‏\"‏ مَا لَكَ وَلَهَا مَعَهَا سِقَاؤُهَا وَحِذَاؤُهَا، تَرِدُ الْمَاءَ وَتَأْكُلُ الشَّجَرَ، دَعْهَا حَتَّى يَجِدَهَا رَبُّهَا ‏\"‏‏.‏ وَسَأَلَهُ عَنْ ضَالَّةِ الْغَنَمِ‏.‏ فَقَالَ ‏\"‏ هِيَ لَكَ أَوْ لأَخِيكَ، أَوْ لِلذِّئْبِ ‏\"‏‏.‏",
-      "hinglishText": "<p>A bedouin asked Nabi (ﷺ) about the Luqata.</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Make public announcement about it for one year and if then somebody comes and describes the container of the Luqata and the string it was tied with, (give it to him); otherwise, spend it.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"You have no concern with it as it has its water reservoir and feet and it will reach water and drink and eat trees. Leave it till its owner finds it.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"It is for you, for your brother, or for the wolf\"</li>\n</ul>",
-      "englishText": "<p>A bedouin asked the Prophet (ﷺ) about the Luqata.</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Make public announcement about it for one year and if then somebody comes and describes the container of the Luqata and the string it was tied with, (give it to him); otherwise, spend it.\"</li>\n  <li><strong>he said:</strong> \"You have no concern with it as it has its water reservoir and feet and it will reach water and drink and eat trees. Leave it till its owner finds it.\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"It is for you, for your brother, or for the wolf\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Ek dehati ne Rasoolullah (ﷺ) se Luqatah ke baare me daryaft kiya:</p>\n<ul>\n  <li><strong>Mukammal wazahat:</strong> \"Aap (ﷺ) ne farmaya: 'Ek saal tak ailaan karo. Agar koi aakar theli aur dori ki sahi pehchan bata de to use de do, warna kharch kar lo.' Usne gumshuda oont ka pucha to farmaya: 'Tujhe usse kya lena, uske paas paani aur khur hain, use chhod do.' Aur bakri ke baare me farmaya: 'Wo tumhari hai ya tumhare bhai ki ya bhediye ki.'\"</li>\n</ul>",
+      "englishText": "<p>Zaid bin Khalid Al-Juhani (رضI الله عنه) reported:</p>\n<ul>\n  <li><strong>Comprehensive rulings:</strong> \"The Prophet (ﷺ) ordered: 'Announce it for a year; if someone identifies its purse and cords, deliver it, otherwise spend it.' Regarding stray camels: 'You have no concern with it; it carries its water reserves and hooves.' Regarding stray sheep: 'Take it, for it belongs to you, your brother, or the wolf.'\"</li>\n</ul>",
+      "summaryMessage": "Shariat ka har hukm hikmat par mabni hai; qabil-e-hifazat janwar ko bachaana aur khud-kafeel janwar ko azaad rakhna adal hai.",
+      "summaryMessageEnglish": "Islamic law balances compassionate intervention for vulnerable strays with non-interference toward robust self-sufficient animals.",
       "reference": "Sahih al-Bukhari 2438",
       "inBookRef": "Book 45, Hadith 14",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 14"
@@ -320,13 +333,13 @@
       "id": 15,
       "globalNum": 2439,
       "chapterNum": 12,
-      "narrator": "Riwayat hai: Abu Bakr (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Bakr Siddiq (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Bakr (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا النَّضْرُ، أَخْبَرَنَا إِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، قَالَ أَخْبَرَنِي الْبَرَاءُ، عَنْ أَبِي بَكْرٍ ـ رضى الله عنهما ـ‏.‏ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ رَجَاءٍ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْبَرَاءِ، عَنْ أَبِي بَكْرٍ ـ رضى الله عنهما ـ قَالَ انْطَلَقْتُ، فَإِذَا أَنَا بِرَاعِي غَنَمٍ يَسُوقُ غَنَمَهُ فَقُلْتُ لِمَنْ أَنْتَ قَالَ لِرَجُلٍ مِنْ قُرَيْشٍ‏.‏ فَسَمَّاهُ فَعَرَفْتُهُ‏.‏ فَقُلْتُ هَلْ فِي غَنَمِكَ مِنْ لَبَنٍ فَقَالَ نَعَمْ‏.‏ فَقُلْتُ هَلْ أَنْتَ حَالِبٌ لِي قَالَ نَعَمْ‏.‏ فَأَمَرْتُهُ فَاعْتَقَلَ شَاةً مِنْ غَنَمِهِ، ثُمَّ أَمَرْتُهُ أَنْ يَنْفُضَ ضَرْعَهَا مِنَ الْغُبَارِ، ثُمَّ أَمَرْتُهُ أَنْ يَنْفُضَ كَفَّيْهِ، فَقَالَ هَكَذَا ـ ضَرَبَ إِحْدَى كَفَّيْهِ بِالأُخْرَى ـ فَحَلَبَ كُثْبَةً مِنْ لَبَنٍ وَقَدْ جَعَلْتُ لِرَسُولِ اللَّهِ صلى الله عليه وسلم إِدَاوَةً عَلَى فَمِهَا خِرْقَةٌ، فَصَبَبْتُ عَلَى اللَّبَنِ، حَتَّى بَرَدَ أَسْفَلُهُ، فَانْتَهَيْتُ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقُلْتُ اشْرَبْ يَا رَسُولَ اللَّهِ‏.‏ فَشَرِبَ حَتَّى رَضِيتُ‏.‏",
-      "hinglishText": "<p>While I was on my way, all of a sudden I saw a shepherd driving his sheep, Maine pucha him whose servant he was.  Aap (ﷺ) ne jawaab diya that he was the servant of a man from Quraish, and then he mentioned his name and I recognized him.  Maine pucha, \"Do your sheep have some milk?\" Aap (ﷺ) ne jawaab diya in the affirmative.  Maine arz kiya, \"Are you going to milk for me?\" Aap (ﷺ) ne jawaab diya in the affirmative.  I ordered him and he tied the legs of one of the sheep.</p>\n<p>Then I told him to clean the udder (teats) of dust and to remove dust off his hands.  He removed the dust off his hands by clapping his hands.  He then milked a little milk.  I put the milk for Allah ke Rasool (ﷺ) in a pot and closed its mouth with a piece of cloth and poured water over it till it became cold.  I took it to Nabi (ﷺ) and said, \"Drink, O Allah ke Rasool (ﷺ)!\" He drank it till I was pleased</p>",
-      "englishText": "<p>While I was on my way, all of a sudden I saw a shepherd driving his sheep, I asked him whose servant he was.  He replied that he was the servant of a man from Quraish, and then he mentioned his name and I recognized him.  I asked, \"Do your sheep have some milk?\" He replied in the affirmative.  I said, \"Are you going to milk for me?\" He replied in the affirmative.  I ordered him and he tied the legs of one of the sheep.</p>\n<p>Then I told him to clean the udder (teats) of dust and to remove dust off his hands.  He removed the dust off his hands by clapping his hands.  He then milked a little milk.  I put the milk for Allah's Messenger (ﷺ) in a pot and closed its mouth with a piece of cloth and poured water over it till it became cold.  I took it to the Prophet (ﷺ) and said, \"Drink, O Allah's Messenger (ﷺ)!\" He drank it till I was pleased</p>",
-      "summaryMessage": "Is hadith se humein Khoyi Cheez Mili ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Lost Things Picked up by Someone (Luqtah).",
+      "hinglishText": "<p>Hijrat ke safar me Hazrat Abu Bakr Siddiq (رضي الله عنه) aur Rasoolullah (ﷺ) ka qissa:</p>\n<ul>\n  <li><strong>Doodh dohna aur khidmat:</strong> \"Main raste me ja raha tha to ek charwaha apni bakriyan haankta hua mila. Maine pucha: 'Tum kiske ghulam ho?' Usne Quraish ke ek shakhs ka naam liya jise main jaanta tha. Maine pucha: 'Kya bakriyon me kuch doodh hai?' Usne kaha: 'Haan.' Maine kaha: 'Kya mere liye doodh dohoge?' Usne kaha: 'Haan.' Maine use hukm diya to usne bakri ki taangein baandheen, apne haathon aur thann se gard-o-gubaar saaf kiya aur thoda doodh doha. Maine wo doodh Rasoolullah (ﷺ) ki khidmat me pesh kiya aur thanda kiya. Aap (ﷺ) ne use nosh farmaya yahan tak ke mera dil khush ho gaya!\"</li>\n</ul>",
+      "englishText": "<p>Hazrat Abu Bakr As-Siddiq (رضي الله عنه) recorded regarding the historic journey of Hijrah:</p>\n<ul>\n  <li><strong>Permissible sustenance on journeys:</strong> \"While traveling, I encountered a shepherd driving sheep belonging to a known Quraishi acquaintance. I asked if the sheep had milk and if he would milk for us with customary permission. He consented, cleaned his hands and the sheep's udder thoroughly, and drew fresh milk. I cooled it and presented the vessel to Allah's Messenger (ﷺ), who drank until my heart was filled with joy!\"</li>\n</ul>",
+      "summaryMessage": "Safar me musafir ka charwahe se zaroorat ke waqt dastoor ke mutabiq doodh talab karna aur safai ka ehtemam karna sunnat-e-Sahaba hai.",
+      "summaryMessageEnglish": "Acquiring milk from a shepherd under customary consent during travels while observing strict hygiene reflects noble prophetic conduct.",
       "reference": "Sahih al-Bukhari 2439",
       "inBookRef": "Book 45, Hadith 15",
       "uscMsaRef": "Vol. 1, Book 45, Hadith 15"

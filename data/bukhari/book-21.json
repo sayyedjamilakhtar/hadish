@@ -2,7 +2,7 @@
   "bookNum": 21,
   "title": "Actions while Praying",
   "arabicTitle": "كتاب العمل في الصلاة",
-  "hinglishTitle": "Namaz Mein Kya Kiya Jaye",
+  "hinglishTitle": "Namaz Ke Dauran Ke Aamaal Aur Afaal",
   "chapters": [
     {
       "num": 1,
@@ -11,7 +11,9 @@
       "introEnglish": "Ibn ‘Abbas رضي الله عنهما said, “A person can take the help of any portion of his body,” and Abu Ishaq took off and then put on his cap during the Salat (prayer). And ‘Ali رضي الله عنه used to place his right palm over the left wrist except when he wanted to scratch his skin or arrange his clothes (he would lift it then). ​​",
       "hadithNums": [
         1198
-      ]
+      ],
+      "titleHinglish": "Namaz Ke Dauran Zaroorat Ke Waqt Haath Ka Sahara Lena",
+      "introHinglish": "Ibn Abbas (رضي الله عنهما) ne farmaya: \"Insaan namaz mein apne jism ke kisi hisse se madad le sakta hai.\" Aur Abu Ishaq ne namaz ke dauran apni topi utaari aur phir wapas pehan li. Aur Ali (رضي الله عنه) apni daayein hatheli ko baayein kalai par rakhte the, siwaye us waqt ke jab jism par khujli karni hoti ya kapda theek karna hota (to haath utha lete the)."
     },
     {
       "num": 2,
@@ -21,7 +23,8 @@
         1199,
         1199.2,
         1200
-      ]
+      ],
+      "titleHinglish": "Namaz Mein Baat-Cheet Ki Mumaaniat"
     },
     {
       "num": 3,
@@ -29,7 +32,8 @@
       "arabicTitle": "باب مَا يَجُوزُ مِنَ التَّسْبِيحِ وَالْحَمْدِ فِي الصَّلاَةِ لِلرِّجَالِ",
       "hadithNums": [
         1201
-      ]
+      ],
+      "titleHinglish": "Namaz Mein Mardon Ke Liye 'SubhanAllah' Aur 'Alhamdulillah' Kehna"
     },
     {
       "num": 4,
@@ -37,7 +41,8 @@
       "arabicTitle": "باب مَنْ سَمَّى قَوْمًا أَوْ سَلَّمَ فِي الصَّلاَةِ عَلَى غَيْرِهِ مُوَاجَهَةً وَهُوَ لاَ يَعْلَمُ",
       "hadithNums": [
         1202
-      ]
+      ],
+      "titleHinglish": "Namaz Mein Kisi Ka Naam Lena Ya Na-Waqfiyat Mein Salaam Ka Jawab Dena"
     },
     {
       "num": 5,
@@ -46,7 +51,8 @@
       "hadithNums": [
         1203,
         1204
-      ]
+      ],
+      "titleHinglish": "Namaz Mein Dastak Ya Taali (Tasfeeq) Sirf Auraton Ke Liye Hai"
     },
     {
       "num": 6,
@@ -55,7 +61,9 @@
       "introEnglish": "This has been narrated by Sahl bin Sa‘d on the authority of the Prophet ﷺ. ​​",
       "hadithNums": [
         1205
-      ]
+      ],
+      "titleHinglish": "Namaz Ke Dauran Kisi Zaroorat Ke Tehat Aage Badhna Ya Peeche Hatna",
+      "introHinglish": "Yeh riwayat Sahl bin Sa'd (رضي الله عنه) ne Nabi Kareem (ﷺ) se bayaan farmayi hai."
     },
     {
       "num": 7,
@@ -63,7 +71,8 @@
       "arabicTitle": "باب إِذَا دَعَتِ الأُمُّ وَلَدَهَا فِي الصَّلاَةِ",
       "hadithNums": [
         1206
-      ]
+      ],
+      "titleHinglish": "Agar Maa Apne Bete Ko Namaz Ke Dauran Pukare To Kya Kare"
     },
     {
       "num": 8,
@@ -71,7 +80,8 @@
       "arabicTitle": "باب مَسْحِ الْحَصَى فِي الصَّلاَةِ",
       "hadithNums": [
         1207
-      ]
+      ],
+      "titleHinglish": "Namaz Ke Dauran Sajde Ki Jagah Se Kankariyan Hatana"
     },
     {
       "num": 9,
@@ -79,7 +89,8 @@
       "arabicTitle": "باب بَسْطِ الثَّوْبِ فِي الصَّلاَةِ لِلسُّجُودِ",
       "hadithNums": [
         1208
-      ]
+      ],
+      "titleHinglish": "Sajde Ki Jagah Kapda Bichhana (Garmi Ya Gard Se Bachne Ke Liye)"
     },
     {
       "num": 10,
@@ -88,7 +99,8 @@
       "hadithNums": [
         1209,
         1210
-      ]
+      ],
+      "titleHinglish": "Namaz Ke Dauran Jaayez Aur Mubah Harakat (Jaise Bachhe Ko Uthana)"
     },
     {
       "num": 11,
@@ -98,7 +110,9 @@
       "hadithNums": [
         1211,
         1212
-      ]
+      ],
+      "titleHinglish": "Agar Namaz Ke Dauran Sawari Ya Janwar Chhoot Kar Bhaag Jaye",
+      "introHinglish": "Qatada ne farmaya: \"Agar chor kisi namazi ke kapde chura kar bhaag jaye, to woh namaz chhod kar chor ke peeche daud sakta hai.\""
     },
     {
       "num": 12,
@@ -108,14 +122,18 @@
       "hadithNums": [
         1213,
         1214
-      ]
+      ],
+      "titleHinglish": "Namaz Ke Dauran Phoonk Maarna Ya Thookna",
+      "introHinglish": "Aur Abdullah bin Amr (رضي الله عنهما) ne riwayat kiya ke Nabi Kareem (ﷺ) ne namaz-e-kusoof (sooraj grahan) ke sajde mein phoonk maari thi."
     },
     {
       "num": 13,
       "title": "If a man claps during the Salat because of ignorance, his Salat will not be invalid",
       "arabicTitle": "بَابُ مَنْ صَفَّقَ جَاهِلاً مِنَ الرِّجَالِ فِي صَلاَتِهِ لَمْ تَفْسُدْ صَلاَتُهُ",
       "introEnglish": "(This has been narrated by Sahl bin Sa‘d on the authority of the Prophet ﷺ). ​​",
-      "hadithNums": []
+      "hadithNums": [],
+      "titleHinglish": "Agar Mard Na-Waqfiyat Mein Namaz Mein Taali Baja De To Namaz Faasid Nahi Hoti",
+      "introHinglish": "(Yeh riwayat Sahl bin Sa'd ne Nabi Kareem ﷺ se bayaan ki hai)."
     },
     {
       "num": 14,
@@ -123,7 +141,8 @@
       "arabicTitle": "باب إِذَا قِيلَ لِلْمُصَلِّي تَقَدَّمْ أَوِ انْتَظِرْ فَانْتَظَرَ فَلاَ بَأْسَ",
       "hadithNums": [
         1215
-      ]
+      ],
+      "titleHinglish": "Jab Namazi Se Aage Badhne Ya Intezar Karne Ko Kaha Jaye Aur Woh Intezar Kare To Koi Haraj Nahi"
     },
     {
       "num": 15,
@@ -132,7 +151,8 @@
       "hadithNums": [
         1216,
         1217
-      ]
+      ],
+      "titleHinglish": "Namaz Ki Halat Mein Salaam Ka Jawab Zuban Se Na Dena"
     },
     {
       "num": 16,
@@ -140,7 +160,8 @@
       "arabicTitle": "باب رَفْعِ الأَيْدِي فِي الصَّلاَةِ لأَمْرٍ يَنْزِلُ بِهِ",
       "hadithNums": [
         1218
-      ]
+      ],
+      "titleHinglish": "Namaz Mein Kisi Ahem Zaroorat Ke Waqt Haath Uthana (Dua Ya Ishaare Ke Liye)"
     },
     {
       "num": 17,
@@ -149,7 +170,8 @@
       "hadithNums": [
         1219,
         1220
-      ]
+      ],
+      "titleHinglish": "Namaz Mein Kamar Par Haath Rakhne (Khasr) Ki Mumaaniat"
     },
     {
       "num": 18,
@@ -160,7 +182,9 @@
         1221,
         1222,
         1223
-      ]
+      ],
+      "titleHinglish": "Namaz Ke Dauran Kisi Deeni Ya Duniwi Maamle Ka Khayal Aana",
+      "introHinglish": "Umar Farooq (رضي الله عنه) ne farmaya: \"Main namaz mein rehte hue (Allah ke raste mein) apne lashkaron ki tayyari aur tanzim ke baare mein soch leta hoon.\""
     }
   ],
   "hadiths": [
@@ -168,13 +192,13 @@
       "id": 1,
       "globalNum": 1198,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Kuraib Maula Ibn `Abbas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Kuraib Maula Ibn `Abbas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Kuraib (rahimahullah) se:",
+      "narratorEnglish": "Narrated: Kuraib (rahimahullah):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ مَخْرَمَةَ بْنِ سُلَيْمَانَ، عَنْ كُرَيْبٍ، مَوْلَى ابْنِ عَبَّاسٍ أَنَّهُ أَخْبَرَهُ عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ ـ رضى الله عنهما ـ أَنَّهُ بَاتَ عِنْدَ مَيْمُونَةَ أُمِّ الْمُؤْمِنِينَ ـ رضى الله عنها ـ وَهْىَ خَالَتُهُ ـ قَالَ فَاضْطَجَعْتُ عَلَى عَرْضِ الْوِسَادَةِ، وَاضْطَجَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَأَهْلُهُ فِي طُولِهَا، فَنَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى انْتَصَفَ اللَّيْلُ أَوْ قَبْلَهُ بِقَلِيلٍ أَوْ بَعْدَهُ بِقَلِيلٍ، ثُمَّ اسْتَيْقَظَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَجَلَسَ، فَمَسَحَ النَّوْمَ عَنْ وَجْهِهِ بِيَدِهِ، ثُمَّ قَرَأَ الْعَشْرَ آيَاتٍ خَوَاتِيمَ سُورَةِ آلِ عِمْرَانَ، ثُمَّ قَامَ إِلَى شَنٍّ مُعَلَّقَةٍ فَتَوَضَّأَ مِنْهَا، فَأَحْسَنَ وُضُوءَهُ، ثُمَّ قَامَ يُصَلِّي‏.‏ قَالَ عَبْدُ اللَّهِ بْنُ عَبَّاسٍ ـ رضى الله عنهما ـ فَقُمْتُ فَصَنَعْتُ مِثْلَ مَا صَنَعَ، ثُمَّ ذَهَبْتُ فَقُمْتُ إِلَى جَنْبِهِ، فَوَضَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَهُ الْيُمْنَى عَلَى رَأْسِي، وَأَخَذَ بِأُذُنِي الْيُمْنَى يَفْتِلُهَا بِيَدِهِ، فَصَلَّى رَكْعَتَيْنِ، ثُمَّ رَكْعَتَيْنِ، ثُمَّ رَكْعَتَيْنِ، ثُمَّ رَكْعَتَيْنِ، ثُمَّ رَكْعَتَيْنِ، ثُمَّ رَكْعَتَيْنِ، ثُمَّ أَوْتَرَ، ثُمَّ اضْطَجَعَ حَتَّى جَاءَهُ الْمُؤَذِّنُ، فَقَامَ فَصَلَّى رَكْعَتَيْنِ خَفِيفَتَيْنِ، ثُمَّ خَرَجَ فَصَلَّى الصُّبْحَ‏.‏",
-      "hinglishText": "<p>`Abdullah bin `Abbas said that he had passed a night in the house of Maimuna the mother of the faithful momino , who was his aunt.</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"I slept across the bed, and Allah ke Rasool (ﷺ) along with his wife slept lengthwise. Allah ke Rasool (ﷺ) slept till midnight or slightly before or after it. Then Allah ke Rasool (ﷺ) woke up, sat, and removed the traces of sleep by rubbing his hands over his face. Then he recited the last ten verses of Surat-Al `Imran (2). Then he went towards a hanging leather watercontainer and performed a perfect wuzu and then stood up for namaz.\"</li>\n</ul>",
-      "englishText": "<p>`Abdullah bin `Abbas said that he had passed a night in the house of Maimuna the mother of the faithful believers , who was his aunt.</p>\n<ul>\n  <li><strong>He said:</strong> \"I slept across the bed, and Allah's Messenger (ﷺ) along with his wife slept lengthwise. Allah's Messenger (ﷺ) slept till midnight or slightly before or after it. Then Allah's Apostle woke up, sat, and removed the traces of sleep by rubbing his hands over his face. Then he recited the last ten verses of Surat-Al `Imran (2). Then he went towards a hanging leather watercontainer and performed a perfect ablution and then stood up for prayer.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Abdullah bin Abbas (رضي الله عنهما) ne bayaan kiya ke unhone apni khala Ummul Momineen Maimuna (رضي الله عنها) ke ghar ek raat guzaari:</p>\n<ul>\n  <li><strong>Ibn Abbas (رضي الله عنهما) ne farmaya:</strong> \"Main bistar ke arzan (chaudaai ke rukh) par soya jabke Rasoolullah (ﷺ) aur meri khala bistar ke tool (lambaai ke rukh) par soye. Rasoolullah (ﷺ) aadhi raat tak ya usse thoda pehle ya baad tak sote rahe. Phir Aap (ﷺ) bedaar hue aur baith kar apne haath se chehre mubarak se neend ke asraat ko mitane lage. Phir Aapne Surah Aal-e-Imran ki aakhri das (10) aayatein tilawat farmayi. Uske baad Aap ek latke hue mashkize ki taraf gaye aur behtareen halka wuzu farmaya, phir namaz ke liye khade ho gaye.\"</li>\n  <li><strong>Ibn Abbas (رضي الله عنهما) ne farmaya:</strong> \"Main bhi utha aur usi tarah wuzu kiya jaise Aapne kiya tha, phir ja kar Aapke baayein (left) taraf khada ho gaya. Rasoolullah (ﷺ) ne apna daayaan haath mere sar par rakha, mera daayaan kaan pakad kar usey maroda aur mujhe ghuma kar apne daayein (right) taraf khada kar liya.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Abbas (رضي الله عنهما) reported spending a night in the apartment of his maternal aunt, Mother of the Believers Maymuna (رضي الله عنها):</p>\n<ul>\n  <li><strong>Ibn Abbas (رضي الله عنهما) said:</strong> \"I slept across the width of the mattress, while the Messenger of Allah (ﷺ) and his wife slept along its length. The Messenger of Allah (ﷺ) slept until midnight or slightly before or after it. He then woke up, sat upright, and wiped sleep from his face with his hand. He recited the concluding ten verses of Surah Ali 'Imran. Then he walked over to a suspended waterskin, performed a light yet thorough ablution, and stood up to pray.\"</li>\n  <li><strong>Ibn Abbas (رضي الله عنهما) added:</strong> \"I also stood up and performed ablution exactly as he had done, then positioned myself on his left side. The Messenger of Allah (ﷺ) placed his right hand upon my head, gently took hold of my right ear, twisting it slightly, and drew me around to stand on his right side.\"</li>\n</ul>",
+      "summaryMessage": "Namaz ke dauran agar koi galat taraf khada ho to imam usey haath pakad kar sahi jagah (daayein janib) kar sakta hai.",
+      "summaryMessageEnglish": "Minor physical adjustments during prayer, such as guiding a follower from the left to the right side of the Imam, do not invalidate the prayer.",
       "reference": "Sahih al-Bukhari 1198",
       "inBookRef": "Book 21, Hadith 1",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 1"
@@ -183,13 +207,13 @@
       "id": 2,
       "globalNum": 1199,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: `Abdullah (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Zaid bin Arqam (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Zaid bin Arqam (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا ابْنُ فُضَيْلٍ، حَدَّثَنَا الأَعْمَشُ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ ـ رضى الله عنه ـ قَالَ كُنَّا نُسَلِّمُ عَلَى النَّبِيِّ صلى الله عليه وسلم وَهُوَ فِي الصَّلاَةِ فَيَرُدُّ عَلَيْنَا، فَلَمَّا رَجَعْنَا مِنْ عِنْدِ النَّجَاشِيِّ سَلَّمْنَا عَلَيْهِ فَلَمْ يَرُدَّ عَلَيْنَا وَقَالَ ‏ \"‏ إِنَّ فِي الصَّلاَةِ شُغْلاً ‏\"‏‏.‏",
-      "hinglishText": "<p>We used to greet Nabi (ﷺ) while he was praying and he used to answer our greetings. When we returned from An-Najashi (the ruler of Ethiopia), we greeted him, but he did not answer us (during the namaz) and (after finishing the namaz)</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"In the namaz one is occupied (with a more serious matter)\"</li>\n</ul>",
-      "englishText": "<p>We used to greet the Prophet (ﷺ) while he was praying and he used to answer our greetings. When we returned from An-Najashi (the ruler of Ethiopia), we greeted him, but he did not answer us (during the prayer) and (after finishing the prayer)</p>\n<ul>\n  <li><strong>he said:</strong> \"In the prayer one is occupied (with a more serious matter)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Zaid bin Arqam (رضي الله عنه) ne namaz mein guftagu ki mumaaniat ke baare mein bayaan kiya:</p>\n<ul>\n  <li><strong>Zaid bin Arqam (رضي الله عنه) ne farmaya:</strong> \"Hum Rasoolullah (ﷺ) ke zamaane mein namaz ke dauran baatein kar liya karte the; ek shakhs namaz hi mein apne barabar wale se apni zaroorat ki baat keh deta tha. Yahan tak ke Quran-e-Kareem ki yeh aayat naazil hui: 'Hafizoo 'alas-salawati was-salatil-wusta wa qoomoo lillahi qaniteen' (Apni namazon ki hifazat karo khaas kar darmiyani namaz ki, aur Allah ke huzoor ba-adab khamosh khade raho — Surah Al-Baqarah: 238). Iske baad humein namaz mein khamosh rehne ka hukm diya gaya aur baat karne se mana farma diya gaya.\"</li>\n</ul>",
+      "englishText": "<p>Zaid bin Arqam (رضI الله عنه) explained the historical transition prohibiting verbal conversation during prayer:</p>\n<ul>\n  <li><strong>Zaid bin Arqam (رضي الله عنه) said:</strong> \"We used to speak during prayer in the lifetime of the Messenger of Allah (ﷺ); a man would speak to his companion standing beside him concerning his personal needs, until the divine revelation descended: 'Maintain with care the [obligatory] prayers and [in particular] the middle prayer and stand before Allah, devoutly obedient [in silent devotion]' (Surah Al-Baqarah: 2:238). We were subsequently commanded to observe silence and forbidden from conversing.\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein aam guftagu karna qatai haraam hai; namaz sirf Allah ke zikr, quran aur dua ke liye makhsoos hai.",
+      "summaryMessageEnglish": "Ordinary conversation is strictly prohibited during prayer; the prayer is exclusively dedicated to the remembrance of Allah and Qur’anic recitation.",
       "reference": "Sahih al-Bukhari 1199",
       "inBookRef": "Book 21, Hadith 2",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 2"
@@ -198,13 +222,13 @@
       "id": 3,
       "globalNum": 1199.2,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: `Abdullah (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Mas'ood (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Abdullah bin Mas'ud (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، حَدَّثَنَا هُرَيْمُ بْنُ سُفْيَانَ، عَنِ الأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ‏.‏",
-      "hinglishText": "<p>The same as No.  290.</p>\n<p>from Nabi (ﷺ)</p>",
-      "englishText": "<p>The same as No.  290.</p>\n<p>from the Prophet</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Abdullah bin Mas'ood (رضي الله عنه) ne namaz mein salaam ke jawab ke baare mein farmaya:</p>\n<ul>\n  <li><strong>Ibn Mas'ood (رضي الله عنه) ne farmaya:</strong> \"Hum Nabi Kareem (ﷺ) ko namaz ki halat mein salaam kiya karte the aur Aap (ﷺ) hamare salaam ka jawab diya karte the. Phir jab hum Najashi (Habsha) ke mulk se wapas aaye, to maine Nabi Kareem (ﷺ) ko namaz padhte dekha aur salaam arz kiya, magar Aapne jawab nahi diya. Namaz se faarigh hokar Aap (ﷺ) ne farmaya: 'Inna fis-salati shughla' (Beshak namaz mein bandah ek azeem mashghuliyat aur khushu mein hota hai).\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Mas'ud (رضي الله عنه) described the abrogation of verbally returning greetings in prayer:</p>\n<ul>\n  <li><strong>Ibn Mas'ud (رضي الله عنه) said:</strong> \"We used to greet the Prophet (ﷺ) while he was engaged in prayer and he would return our greeting. However, when we returned from the land of the Negus (Abyssinia), I approached the Prophet (ﷺ) while he was praying and greeted him, but he did not respond. Upon concluding the prayer, he turned and said: 'Indeed, in prayer one is occupied with a far more serious matter.'\"</li>\n</ul>",
+      "summaryMessage": "Namaz ke dauran zuban se salaam ka jawab dena jaayez nahi kyunki namazi Allah ke huzoor mashghool hota hai.",
+      "summaryMessageEnglish": "Verbally returning peace greetings during prayer is invalid, as the worshipper is completely engrossed in direct communion with Allah.",
       "reference": "Sahih al-Bukhari 1199.2",
       "inBookRef": "Book 21, Hadith 3",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 3"
@@ -213,13 +237,13 @@
       "id": 4,
       "globalNum": 1200,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Zaid bin Arqam (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Zaid bin Arqam (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Sahl bin Sa'd As-Sa'idi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Sahl bin Sa'd As-Sa'idi (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُوسَى، أَخْبَرَنَا عِيسَى ـ هُوَ ابْنُ يُونُسَ ـ عَنْ إِسْمَاعِيلَ، عَنِ الْحَارِثِ بْنِ شُبَيْلٍ، عَنْ أَبِي عَمْرٍو الشَّيْبَانِيِّ، قَالَ قَالَ لِي زَيْدُ بْنُ أَرْقَمَ إِنْ كُنَّا لَنَتَكَلَّمُ فِي الصَّلاَةِ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم، يُكَلِّمُ أَحَدُنَا صَاحِبَهُ بِحَاجَتِهِ حَتَّى نَزَلَتْ ‏{‏حَافِظُوا عَلَى الصَّلَوَاتِ‏}‏ الآيَةَ، فَأُمِرْنَا بِالسُّكُوتِ‏.‏",
-      "hinglishText": "<p>In the lifetime of Nabi (ﷺ) we used to speak while praying, and one of us would tell his needs to his sahaba, till the verse, 'Guard strictly your namazein (2.238) was revealed. After that we were ordered to remain silent while praying</p>",
-      "englishText": "<p>In the lifetime of the Prophet (ﷺ) we used to speak while praying, and one of us would tell his needs to his companions, till the verse, 'Guard strictly your prayers (2.238) was revealed. After that we were ordered to remain silent while praying</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Banu Amr bin Awf (Quba) ke darmiyan aapas mein kuch ikhtilaaf ho gaya tha. Rasoolullah (ﷺ) kuch Sahaba ke sath unke darmiyan sulah karane ke liye tashreef le gaye:</p>\n<ul>\n  <li><strong>Sahl bin Sa'd (رضي الله عنه) ne farmaya:</strong> \"Nabi Kareem (ﷺ) wahan ruk gaye aur namaz ka waqt ho gaya. Bilal (رضي الله عنه) ne Abu Bakr (رضي الله عنه) ke paas aakar arz kiya: 'Rasoolullah (ﷺ) ruk gaye hain aur namaz ka waqt ho gaya hai, kya aap logon ko namaz padhayenge?' Abu Bakr ne farmaya: 'Haan! Agar tum chaho.' Bilal ne iqamat kahi aur Abu Bakr aage badh kar namaz padhane lage.\"</li>\n  <li><strong>Sahl ne farmaya:</strong> \"Namaz ke dauran hi Rasoolullah (ﷺ) tashreef le aaye aur safo ko cheerte hue pehli saf mein khade ho gaye. Logon ne Abu Bakr ko mutawajjeh karne ke liye taaliyan (tasfeeq) bajana shuru ki. Abu Bakr namaz mein idhar udhar mutawajjeh nahi hote the, lekin jab taaliyon ki aawaz badhi to unhone rukh phera aur Rasoolullah (ﷺ) ko dekha. Nabi Kareem (ﷺ) ne ishaara kiya: 'Apni jagah qayam raho!' Lekin Abu Bakr ne apne dono haath utha kar Allah ki tareef ki ke Rasoolullah (ﷺ) ne unhein yeh martaba diya, phir woh ulte paanv peeche hat kar saf mein shamil ho gaye aur Rasoolullah (ﷺ) aage badhe aur namaz padhai.\"</li>\n  <li><strong>Namaz ke baad Rasoolullah (ﷺ) ne farmaya:</strong> \"Tumhein kya hua ke jab namaz mein koi maamla pesh aaya to tum taaliyan bajane lage? Taaliyan bajana to auraton ke liye hai; jis shakhs ko namaz mein koi baat pesh aaye to usey 'SubhanAllah' kehna chahiye.\"</li>\n  <li><strong>Phir Aapne Abu Bakr se farmaya:</strong> \"Ae Abu Bakr! Jab maine tumhein ishaara kiya tha to tumhein apni jagah namaz padhane se kis cheez ne roka?\"</li>\n  <li><strong>Abu Bakr (رضي الله عنه) ne arz kiya:</strong> \"Abu Quhafa ke bete ki yeh majal kahan ke woh Allah ke Rasool (ﷺ) ke aage khada hokar namaz padhaye!\"</li>\n</ul>",
+      "englishText": "<p>A dispute arose among the people of Banu 'Amr bin 'Auf at Quba. The Messenger of Allah (ﷺ) departed with some companions to establish reconciliation among them:</p>\n<ul>\n  <li><strong>Sahl bin Sa'd (رضي الله عنه) recounted:</strong> \"The Prophet (ﷺ) was delayed there and the time for congregational prayer arrived. Bilal came to Abu Bakr and said: 'The Messenger of Allah (ﷺ) has been detained and the prayer is due; will you lead the people in prayer?' Abu Bakr replied: 'Yes, if you wish.' Bilal called the Iqama and Abu Bakr stepped forward to lead.\"</li>\n  <li><strong>Sahl continued:</strong> \"While the prayer was underway, the Messenger of Allah (ﷺ) arrived, passing through the rows until he joined the first row. The people began clapping their hands to alert Abu Bakr. Abu Bakr never glanced about in prayer, but as clapping intensified, he turned and saw the Prophet (ﷺ). The Prophet (ﷺ) gestured: 'Remain in your place!' Abu Bakr raised both hands, praising Allah for the honor, then stepped backwards until he leveled with the row, and the Prophet (ﷺ) advanced and led the prayer.\"</li>\n  <li><strong>Following prayer, the Prophet (ﷺ) asked:</strong> \"Why did you clap so much when an incident occurred in prayer? Clapping is only for women; whoever notices something amiss in prayer should pronounce: 'Subhan Allah!'\"</li>\n  <li><strong>Then he addressed Abu Bakr:</strong> \"O Abu Bakr, what prevented you from continuing when I signaled to you?\"</li>\n  <li><strong>Abu Bakr (رضي الله عنه) replied:</strong> \"It does not befit the son of Abu Quhafa to lead the prayer in the presence of the Messenger of Allah (ﷺ)!\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein imam ko mutawajjeh karne ke liye mardon ke liye \"SubhanAllah\" kehna aur auraton ke liye dastak dena mashroo hai.",
+      "summaryMessageEnglish": "In prayer, men draw the Imam’s attention by saying \"Subhan Allah,\" while women clap, and modest backward movement does not nullify prayer.",
       "reference": "Sahih al-Bukhari 1200",
       "inBookRef": "Book 21, Hadith 4",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 4"
@@ -228,13 +252,13 @@
       "id": 5,
       "globalNum": 1201,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Sahl bin Sa`d (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Sahl bin Sa`d (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Mas'ood (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Abdullah bin Mas'ud (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنْ أَبِيهِ، عَنْ سَهْلٍ ـ رضى الله عنه ـ قَالَ خَرَجَ النَّبِيُّ صلى الله عليه وسلم يُصْلِحُ بَيْنَ بَنِي عَمْرِو بْنِ عَوْفٍ، وَحَانَتِ الصَّلاَةُ، فَجَاءَ بِلاَلٌ أَبَا بَكْرٍ ـ رضى الله عنهما ـ فَقَالَ حُبِسَ النَّبِيُّ صلى الله عليه وسلم فَتَؤُمُّ النَّاسَ قَالَ نَعَمْ إِنْ شِئْتُمْ‏.‏ فَأَقَامَ بِلاَلٌ الصَّلاَةَ، فَتَقَدَّمَ أَبُو بَكْرٍ ـ رضى الله عنه ـ فَصَلَّى، فَجَاءَ النَّبِيُّ صلى الله عليه وسلم يَمْشِي فِي الصُّفُوفِ يَشُقُّهَا شَقًّا حَتَّى قَامَ فِي الصَّفِّ الأَوَّلِ، فَأَخَذَ النَّاسُ بِالتَّصْفِيحِ‏.‏ قَالَ سَهْلٌ هَلْ تَدْرُونَ مَا التَّصْفِيحُ هُوَ التَّصْفِيقُ‏.‏ وَكَانَ أَبُو بَكْرٍ ـ رضى الله عنه ـ لاَ يَلْتَفِتُ فِي صَلاَتِهِ، فَلَمَّا أَكْثَرُوا الْتَفَتَ فَإِذَا النَّبِيُّ صلى الله عليه وسلم فِي الصَّفِّ، فَأَشَارَ إِلَيْهِ مَكَانَكَ‏.‏ فَرَفَعَ أَبُو بَكْرٍ يَدَيْهِ، فَحَمِدَ اللَّهَ، ثُمَّ رَجَعَ الْقَهْقَرَى وَرَاءَهُ وَتَقَدَّمَ النَّبِيُّ صلى الله عليه وسلم فَصَلَّى‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) went out to affect a reconciliation between the tribes of Bani `Amr bin `Auf and the time of the namaz became due; Bilal went to Abu Bakr and said, \"Nabi (ﷺ) is detained.  Will you lead the people in the namaz?\" Abu Bakr replied, \"Yes, if you wish.\" So Bilal pronounced the Iqama and Abu Bakr led the namaz.  In the meantime Nabi (ﷺ) came crossing the rows (of the praying people) till he stood in the first row and the people started clapping.</p>\n<p>Abu Bakr never looked hither and thither during the namaz but when the people clapped too much, he looked back and saw Nabi (ﷺ) in the (first) row.  Nabi (ﷺ) waved him to remain at his place, but Abu Bakr raised both his hands and sent praises to Allah and then retreated and Nabi (ﷺ) went forward and led the namaz.  (See Hadith No)</p>",
-      "englishText": "<p>The Prophet (ﷺ) went out to affect a reconciliation between the tribes of Bani `Amr bin `Auf and the time of the prayer became due; Bilal went to Abu Bakr and said, \"The Prophet (ﷺ) is detained.  Will you lead the people in the prayer?\" Abu Bakr replied, \"Yes, if you wish.\" So Bilal pronounced the Iqama and Abu Bakr led the prayer.  In the meantime the Prophet (ﷺ) came crossing the rows (of the praying people) till he stood in the first row and the people started clapping.</p>\n<p>Abu Bakr never looked hither and thither during the prayer but when the people clapped too much, he looked back and saw the Prophet (ﷺ) in the (first) row.  The Prophet (ﷺ) waved him to remain at his place, but Abu Bakr raised both his hands and sent praises to Allah and then retreated and the Prophet (ﷺ) went forward and led the prayer.  (See Hadith No)</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Tashahhud (Attahiyyat) ki taleem ke baare mein Abdullah bin Mas'ood (رضي الله عنه) ne farmaya:</p>\n<ul>\n  <li><strong>Ibn Mas'ood (رضي الله عنه) ne farmaya:</strong> \"Hum Rasoolullah (ﷺ) ke peeche namaz padhte hue kaha karte the: 'Assalamu 'alallah, assalamu 'ala falan' (Allah par salaam ho, falan par salaam ho). Ek roz Rasoolullah (ﷺ) ne hamari taraf rukh karke farmaya: 'Innallaha huwas-salam (Beshak Allah to khud Salam hai). Isliye jab tum mein se koi shakhs namaz mein baithe to yeh kahe: At-tahiyyatu lillahi was-salawatu wat-tayyibat, as-salamu 'alayka ayyuhan-nabiyyu wa rahmatullahi wa barakatuh, as-salamu 'alayna wa 'ala 'ibadillahis-saliheen...'\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Mas'ud (رضي الله عنه) related the transmission of the Tashahhud supplication:</p>\n<ul>\n  <li><strong>Ibn Mas'ud (رضي الله عنه) said:</strong> \"When praying behind the Prophet (ﷺ), we used to say: 'Peace be upon Allah, peace be upon so-and-so.' One day the Messenger of Allah (ﷺ) turned to us and said: 'Indeed, Allah Himself is As-Salam (the Source of Peace). Therefore, when anyone among you sits in prayer, let him recite: All compliments, prayers, and pure words belong to Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous slaves of Allah...'\"</li>\n</ul>",
+      "summaryMessage": "Allah Ta’ala As-Salam hai; namaz mein tashahhud ki sunnat ada karke nabi par aur tamam saleheen par salamti bheji jaati hai.",
+      "summaryMessageEnglish": "Allah is As-Salam; the prescribed Tashahhud honors the Prophet and encompasses all righteous servants in divine peace.",
       "reference": "Sahih al-Bukhari 1201",
       "inBookRef": "Book 21, Hadith 5",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 5"
@@ -243,13 +267,13 @@
       "id": 6,
       "globalNum": 1202,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: `Abdullah bin Mas`ud (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin Mas`ud (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Abu Huraira (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا عَمْرُو بْنُ عِيسَى، حَدَّثَنَا أَبُو عَبْدِ الصَّمَدِ عَبْدُ الْعَزِيزِ بْنُ عَبْدِ الصَّمَدِ، حَدَّثَنَا حُصَيْنُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي وَائِلٍ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ ـ رضى الله عنه ـ قَالَ كُنَّا نَقُولُ التَّحِيَّةُ فِي الصَّلاَةِ وَنُسَمِّي، وَيُسَلِّمُ بَعْضُنَا عَلَى بَعْضٍ، فَسَمِعَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم فَقَالَ ‏ \"‏ قُولُوا التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، فَإِنَّكُمْ إِذَا فَعَلْتُمْ ذَلِكَ فَقَدْ سَلَّمْتُمْ عَلَى كُلِّ عَبْدٍ لِلَّهِ صَالِحٍ فِي السَّمَاءِ وَالأَرْضِ ‏\"‏‏.‏",
-      "hinglishText": "<p>We used to say the greeting, name and greet each other in the namaz.  Allah ke Rasool (ﷺ) heard it and said:--\"Say, 'at-tahiyyatu lil-lahi was-salawatu wat-taiyibatu .  Assalamu 'Alaika aiyuha-n-Nabiyu warahmatu- l-lahi wa-barakatuhu.  _ Assalamu alaina wa-'ala 'ibadi-l-lahi as-salihin..  Ashhadu an la ilaha illa-l-lah wa ashhadu anna Muhammadan `Abdu hu wa Rasuluh.</p>\n<p>(All the compliments are for Allah and all the namazein and all the good things (are for Allah).  Peace be on you, O Prophet, and Allah's mercy and blessings (are on you).  And peace be on us and on the good (pious) worshipers of Allah.  I testify that none has the right to be worshipped but Allah and that Muhammad is His slave and Apostle.) So, when you have said this, then you have surely sent the greetings to every good (pious) worshipper of Allah, whether he be in the Heaven or on the Earth</p>",
-      "englishText": "<p>We used to say the greeting, name and greet each other in the prayer.  Allah's Messenger (ﷺ) heard it and said:--\"Say, 'at-tahiyyatu lil-lahi was-salawatu wat-taiyibatu .  Assalamu 'Alaika aiyuha-n-Nabiyu warahmatu- l-lahi wa-barakatuhu.  _ Assalamu alaina wa-'ala 'ibadi-l-lahi as-salihin..  Ashhadu an la ilaha illa-l-lah wa ashhadu anna Muhammadan `Abdu hu wa Rasuluh.</p>\n<p>(All the compliments are for Allah and all the prayers and all the good things (are for Allah).  Peace be on you, O Prophet, and Allah's mercy and blessings (are on you).  And peace be on us and on the good (pious) worshipers of Allah.  I testify that none has the right to be worshipped but Allah and that Muhammad is His slave and Apostle.) So, when you have said this, then you have surely sent the greetings to every good (pious) worshipper of Allah, whether he be in the Heaven or on the Earth</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne namaz mein khalal ke waqt mutawajjeh karne ka qanoon bayaan farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"At-tasbeeh lir-rijal, wat-tasfeeq lin-nisa' (Namaz mein SubhanAllah kehna mardon ke liye hai aur taali bajana auraton ke liye hai).\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) established the gender-specific decorum for rectifying errors during congregational prayer:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Saying 'Subhan Allah' is for men, and clapping is for women.\"</li>\n</ul>",
+      "summaryMessage": "Imam ki ghalti par mardon ko buland aawaz se SubhanAllah kehna chahiye jabke khawateen ko sirf haath par haath maarna chahiye.",
+      "summaryMessageEnglish": "Men alert the Imam verbally by saying \"Subhan Allah,\" while women clap gently to maintain vocal modesty.",
       "reference": "Sahih al-Bukhari 1202",
       "inBookRef": "Book 21, Hadith 6",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 6"
@@ -258,13 +282,13 @@
       "id": 7,
       "globalNum": 1203,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Sahl bin Sa'd As-Sa'idi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Sahl bin Sa'd As-Sa'idi (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا الزُّهْرِيُّ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ التَّسْبِيحُ لِلرِّجَالِ وَالتَّصْفِيقُ لِلنِّسَاءِ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"The saying 'Subhan Allah' is for men and clapping is for women.\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"The saying 'Subhan Allah' is for men and clapping is for women.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Sahl bin Sa'd (رضي الله عنه) ne Quba mein sulah aur Abu Bakr (رضي الله عنه) ke namaz padhane ke waqiye ki riwayat ki:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne namaz ke baad farmaya:</strong> \"Jab namaz mein koi baat pesh aaye to mard 'SubhanAllah' kahein aur auratein taali bajayein.\"</li>\n</ul>",
+      "englishText": "<p>Sahl bin Sa'd (رضي الله عنه) recounted the concluding guidance from the event at Quba:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) affirmed:</strong> \"When something arises during prayer, men should declare 'Subhan Allah' and women should clap.\"</li>\n</ul>",
+      "summaryMessage": "Namaz ke aadaab mein se hai ke mard tasbih aur auratein tasfeeq ke zariye imam ko aagah karein.",
+      "summaryMessageEnglish": "Preserving the reverence of prayer requires adhering to tasbih for men and clapping for women when correcting errors.",
       "reference": "Sahih al-Bukhari 1203",
       "inBookRef": "Book 21, Hadith 7",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 7"
@@ -273,13 +297,13 @@
       "id": 8,
       "globalNum": 1204,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Sahl bin Sa`d (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Sahl bin Sa`d (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Abu Huraira (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا يَحْيَى، أَخْبَرَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ ـ رضى الله عنه ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ التَّسْبِيحُ لِلرِّجَالِ وَالتَّصْفِيحُ لِلنِّسَاءِ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"The saying 'Subhan Allah' is for men and clapping is for women\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"The saying 'Subhan Allah' is for men and clapping is for women\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne bani Israeel ke aabid Juraij ka mashhoor waqiya bayaan farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Juraij apne ibadat-khane mein nafl namaz padh rahe the ke unki walida ne aakar aawaz di: 'Ae Juraij!' Juraij ne dil mein socha: 'Ae mere Rab! Ek taraf meri namaz hai aur doosri taraf meri maa!' Unhone namaz jaari rakhi. Maa ne bad-dua di: 'Ae Allah! Isey maut na dena jab tak yeh badkaar auraton ke chehre na dekh le.' Phir ek bad-chalan aurat ne Juraij par ilzaam lagaya ke uska paida hone wala bachha Juraij ka hai. Logon ne Juraij ka ibadat-khana tod diya aur unhein maara. Juraij ne wuzu kiya, do rakat namaz padhi aur us naw-zaida bachhe ke pet par ungli maar kar poocha: 'Tera baap kaun hai?' Bachhe ne qudrat-e-ilahi se bol kar kaha: 'Mera baap falan charwaha hai!'\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) narrated the famous historical event of Jurayj, the righteous worshipper of the Children of Israel:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) recounted:</strong> \"Jurayj was offering voluntary prayer inside his hermitage when his mother called him: 'O Jurayj!' He debated within himself: 'O Lord! My prayer or my mother?' and decided to continue praying. His mother supplicated against him: 'O Allah! Do not let him die until he looks upon the faces of harlots.' Later, an immoral woman falsely accused Jurayj of fathering her newborn child. The townspeople demolished his sanctuary and beat him. Jurayj performed ablution, prayed two rak'at, and gently prodded the newborn's stomach, asking: 'Who is your father?' The infant miraculously spoke: 'My father is so-and-so, the shepherd!'\"</li>\n</ul>",
+      "summaryMessage": "Nafl namaz ke dauran maa-baap ki aawaz par jawab dena zaroori hai agar unhein shadeed hajat ho.",
+      "summaryMessageEnglish": "Responding to a parent’s urgent call takes precedence over optional voluntary prayers, as demonstrated by the trial of Jurayj.",
       "reference": "Sahih al-Bukhari 1204",
       "inBookRef": "Book 21, Hadith 8",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 8"
@@ -288,13 +312,13 @@
       "id": 9,
       "globalNum": 1205,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Mu'aiqib (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Mu'aiqib (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا بِشْرُ بْنُ مُحَمَّدٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ يُونُسُ قَالَ الزُّهْرِيُّ أَخْبَرَنِي أَنَسُ بْنُ مَالِكٍ، أَنَّ الْمُسْلِمِينَ، بَيْنَا هُمْ فِي الْفَجْرِ يَوْمَ الاِثْنَيْنِ، وَأَبُو بَكْرٍ ـ رضى الله عنه ـ يُصَلِّي بِهِمْ فَفَجَأَهُمُ النَّبِيُّ صلى الله عليه وسلم قَدْ كَشَفَ سِتْرَ حُجْرَةِ عَائِشَةَ ـ رضى الله عنها ـ فَنَظَرَ إِلَيْهِمْ، وَهُمْ صُفُوفٌ، فَتَبَسَّمَ يَضْحَكُ، فَنَكَصَ أَبُو بَكْرٍ ـ رضى الله عنه ـ عَلَى عَقِبَيْهِ، وَظَنَّ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم يُرِيدُ أَنْ يَخْرُجَ إِلَى الصَّلاَةِ، وَهَمَّ الْمُسْلِمُونَ أَنْ يَفْتَتِنُوا فِي صَلاَتِهِمْ فَرَحًا بِالنَّبِيِّ صلى الله عليه وسلم حِينَ رَأَوْهُ، فَأَشَارَ بِيَدِهِ أَنْ أَتِمُّوا، ثُمَّ دَخَلَ الْحُجْرَةَ وَأَرْخَى السِّتْرَ، وَتُوُفِّيَ ذَلِكَ الْيَوْمَ‏.‏",
-      "hinglishText": "<p>While Abu Bakr was leading the people in the morning namaz on a Monday, Nabi (ﷺ) came towards them suddenly having lifted the curtain of 'Aisha's house, and looked at them as they were standing in rows and smiled.  Abu Bakr tried to come back thinking that Allah ke Rasool (ﷺ) wanted to come out for the namaz.  The attention of the Muslims was diverted from the namaz because they were delighted to see Nabi (ﷺ).</p>\n<p>Nabi (ﷺ) waved his hand to them to complete their namaz, then he went back into the room and let down the curtain.  Nabi (ﷺ) expired on that very day</p>",
-      "englishText": "<p>While Abu Bakr was leading the people in the morning prayer on a Monday, the Prophet (ﷺ) came towards them suddenly having lifted the curtain of 'Aisha's house, and looked at them as they were standing in rows and smiled.  Abu Bakr tried to come back thinking that Allah's Apostle wanted to come out for the prayer.  The attention of the Muslims was diverted from the prayer because they were delighted to see the Prophet.</p>\n<p>The Prophet (ﷺ) waved his hand to them to complete their prayer, then he went back into the room and let down the curtain.  The Prophet expired on that very day</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Sajde ki jagah kankariyan barabar karne ke baare mein Mu'aiqib (رضي الله عنه) ne daryaft kiya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Agar zaroorat ho to sirf ek martaba aisa karo (yani kankariyon ko barabar karna ho to sirf ek dafa haath se saaf kar lo, baar baar na karo).\"</li>\n</ul>",
+      "englishText": "<p>Mu'aiqib (رضي الله عنه) asked the Prophet (ﷺ) regarding leveling pebbles at the spot of prostration:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) answered:</strong> \"If you must do it, then do so only once (level the pebbles with a single motion, avoiding repeated distractions).\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein be-faida harakaat se bachna chahiye; sajde ki jagah saaf karni ho to sirf ek martaba haath pherna kafi hai.",
+      "summaryMessageEnglish": "Minimizing physical movement in prayer preserves focus; smoothing prostration pebbles should be done at most once.",
       "reference": "Sahih al-Bukhari 1205",
       "inBookRef": "Book 21, Hadith 9",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 9"
@@ -303,13 +327,13 @@
       "id": 10,
       "globalNum": 1206,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Sa'eed Al-Khudri (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Abu Sa'id Al-Khudri (رضي الله عنه):",
       "arabicText": "وَقَالَ اللَّيْثُ حَدَّثَنِي جَعْفَرٌ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ هُرْمُزَ، قَالَ قَالَ أَبُو هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ نَادَتِ امْرَأَةٌ ابْنَهَا، وَهْوَ فِي صَوْمَعَةٍ قَالَتْ يَا جُرَيْجُ‏.‏ قَالَ اللَّهُمَّ أُمِّي وَصَلاَتِي‏.‏ قَالَتْ يَا جُرَيْجُ‏.‏ قَالَ اللَّهُمَّ أُمِّي وَصَلاَتِي‏.‏ قَالَتْ يَا جُرَيْجُ‏.‏ قَالَ اللَّهُمَّ أُمِّي وَصَلاَتِي‏.‏ قَالَتِ اللَّهُمَّ لاَ يَمُوتُ جُرَيْجٌ حَتَّى يَنْظُرَ فِي وَجْهِ الْمَيَامِيسِ‏.‏ وَكَانَتْ تَأْوِي إِلَى صَوْمَعَتِهِ رَاعِيَةٌ تَرْعَى الْغَنَمَ فَوَلَدَتْ فَقِيلَ لَهَا مِمَّنْ هَذَا الْوَلَدُ قَالَتْ مِنْ جُرَيْجٍ نَزَلَ مِنْ صَوْمَعَتِهِ‏.‏ قَالَ جُرَيْجٌ أَيْنَ هَذِهِ الَّتِي تَزْعُمُ أَنَّ وَلَدَهَا لِي قَالَ يَا بَابُوسُ مَنْ أَبُوكَ قَالَ رَاعِي الْغَنَمِ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"A woman called her son while he was in his hermitage and said, 'O Juraij' Unhone farmaya, 'O Allah, my mother (is calling me) and (I am offering) my namaz (what shall I do)?' She again said, 'O Juraij!' Unhone farmaya again, 'O Allah !  My mother (is calling me) and (I am offering) my namaz (what shall I do)?' She again said, 'O Juraij' He again said, 'O Allah!  My mother (is calling me) and (I am offering) my namaz.  (What shall I do?)' Unhone farmaya, 'O Allah!</p>\n<p>Do not let Juraij die till he sees the faces of prostitutes.' A shepherdess used to come by his hermitage for grazing her sheep and she gave birth to a child.  She was asked whose child that was, and she replied that it was from Juraij and that he had come out from his hermitage.  Juraij said, 'Where is that woman who claims that her child is from me?' (When she was brought to him along with the child), Juraij asked the child, 'O Babus, who is your father?' The child replied, 'The shepherd.' \" (See Hadith No 662.  Vol)</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"A woman called her son while he was in his hermitage and said, 'O Juraij' He said, 'O Allah, my mother (is calling me) and (I am offering) my prayer (what shall I do)?' She again said, 'O Juraij!' He said again, 'O Allah ! My mother (is calling me) and (I am offering) my prayer (what shall I do)?' She again said, 'O Juraij' He again said, 'O Allah! My mother (is calling me) and (I am offering) my prayer. (What shall I do?)' She said, 'O Allah! Do not let Juraij die till he sees the faces of prostitutes.' A shepherdess used to come by his hermitage for grazing her sheep and she gave birth to a child. She was asked whose child that was, and she replied that it was from Juraij and that he had come out from his hermitage. Juraij said, 'Where is that woman who claims that her child is from me?' (When she was brought to him along with the child), Juraij asked the child, 'O Babus, who is your father?' The child replied, 'The shepherd.'\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Abu Sa'eed Al-Khudri (رضي الله عنه) ne 21wi Ramadan ki subah Rasoolullah (ﷺ) ki namaz ka manzar bayaan kiya:</p>\n<ul>\n  <li><strong>Abu Sa'eed (رضي الله عنه) ne farmaya:</strong> \"Raat ko shadeed baarish hui aur masjid ki chhat (jo khajoor ki shaakhon se bani thi) tapakne lagi. Maine apni aankhon se dekha ke Subah ki namaz ke baad Rasoolullah (ﷺ) ke peshani aur naak mubarak par geeli mitti aur paani ka asar saaf dikhai de raha tha.\"</li>\n</ul>",
+      "englishText": "<p>Abu Sa'id Al-Khudri (رضي الله عنه) described the dawn prayer led by the Messenger of Allah (ﷺ) on the 21st night of Ramadan:</p>\n<ul>\n  <li><strong>Abu Sa'id (رضي الله عنه) said:</strong> \"Rain fell heavily that night and water leaked through the thatch of date-palm branches. I saw with my own eyes the marks of wet mud and water upon the forehead and nose of the Messenger of Allah (ﷺ) following the morning prayer.\"</li>\n</ul>",
+      "summaryMessage": "Geeli zameen ya mitti par sajda karna jaayez hai aur namaz ke dauran har sajde ke baad peshani se mitti poonchhna munasib nahi.",
+      "summaryMessageEnglish": "Prostrating directly on wet earth or mud is fully valid, and wiping away the mud during prayer should be avoided.",
       "reference": "Sahih al-Bukhari 1206",
       "inBookRef": "Book 21, Hadith 10",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 10"
@@ -318,13 +342,13 @@
       "id": 11,
       "globalNum": 1207,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Mu'aiqib (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Mu'aiqib (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Anas bin Malik (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، قَالَ حَدَّثَنِي مُعَيْقِيبٌ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ فِي الرَّجُلِ يُسَوِّي التُّرَابَ حَيْثُ يَسْجُدُ قَالَ ‏ \"‏ إِنْ كُنْتَ فَاعِلاً فَوَاحِدَةً ‏\"‏‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) talked about a man leveling the earth on prostrating, and said, \"If you have to do so, then do it once</p>",
-      "englishText": "<p>The Prophet (ﷺ) talked about a man leveling the earth on prostrating, and said, \"If you have to do so, then do it once</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Shadeed garmi mein namaz ada karne ke baare mein Anas (رضي الله عنه) ne farmaya:</p>\n<ul>\n  <li><strong>Anas bin Malik (رضي الله عنه) ne farmaya:</strong> \"Hum Rasoolullah (ﷺ) ke sath shadeed garmi mein namaz padha karte the. Agar hum mein se koi shakhs zameen ki garmi ki wajah se peshani zameen par na rakh sakta, to woh apna kapda (chaadar ya aasteen) bichha kar us par sajda kar leta tha.\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (رضي الله عنه) explained how the companions adapted to praying in extreme desert heat:</p>\n<ul>\n  <li><strong>Anas bin Malik (رضي الله عنه) said:</strong> \"We used to pray with the Messenger of Allah (ﷺ) under intense heat. Whenever any of us could not place his forehead directly against the burning ground, he would spread his garment and prostrate upon it.\"</li>\n</ul>",
+      "summaryMessage": "Shadeed dhoop ya garmi ki wajah se apne kapde ya rumaal par sajda karna shar’an jaayez hai.",
+      "summaryMessageEnglish": "Prostrating upon one’s garment to alleviate the discomfort of scorching ground is explicitly permitted in the Sunnah.",
       "reference": "Sahih al-Bukhari 1207",
       "inBookRef": "Book 21, Hadith 11",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 11"
@@ -333,13 +357,13 @@
       "id": 12,
       "globalNum": 1208,
       "chapterNum": 9,
-      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Qatada Al-Ansari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Abu Qatada Al-Ansari (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا بِشْرٌ، حَدَّثَنَا غَالِبٌ، عَنْ بَكْرِ بْنِ عَبْدِ اللَّهِ، عَنْ أَنَسِ بْنِ مَالِكٍ ـ رضى الله عنه ـ قَالَ كُنَّا نُصَلِّي مَعَ النَّبِيِّ صلى الله عليه وسلم فِي شِدَّةِ الْحَرِّ، فَإِذَا لَمْ يَسْتَطِعْ أَحَدُنَا أَنْ يُمَكِّنَ وَجْهَهُ مِنَ الأَرْضِ بَسَطَ ثَوْبَهُ فَسَجَدَ عَلَيْهِ‏.‏",
-      "hinglishText": "<p>We used to pray with Nabi (ﷺ) in scorching heat, and if someone of us could not put his face on the earth (because of the heat) then he would spread his clothes and prostrate over them</p>",
-      "englishText": "<p>We used to pray with the Prophet (ﷺ) in scorching heat, and if someone of us could not put his face on the earth (because of the heat) then he would spread his clothes and prostrate over them</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ki bachhon par shafqat aur namaz mein unhein uthane ke baare mein Abu Qatada (رضي الله عنه) ne bayaan kiya:</p>\n<ul>\n  <li><strong>Abu Qatada (رضي الله عنه) ne farmaya:</strong> \"Rasoolullah (ﷺ) namaz padh rahe the aur Aapne Umama bint Zainab (Aapki nawasi) ko apne kandhe par uthaya hua tha. Jab Aap ruku ya sajda farmate to unhein zameen par bitha dete, aur jab khade hote to unhein dobara utha lete the.\"</li>\n</ul>",
+      "englishText": "<p>Abu Qatada Al-Ansari (رضي الله عنه) observed the profound paternal tenderness of the Prophet (ﷺ) during prayer:</p>\n<ul>\n  <li><strong>Abu Qatada (رضي الله عنه) said:</strong> \"The Messenger of Allah (ﷺ) was leading the prayer while carrying his granddaughter, Umama bint Zainab, upon his shoulder. When he bowed or prostrated, he gently placed her on the ground, and when he stood upright, he lifted her up again.\"</li>\n</ul>",
+      "summaryMessage": "Namaz ke dauran kisi chhote bachhe ko god mein uthana ya zameen par rakhna jaayez hai aur isse namaz nahi toot-ti.",
+      "summaryMessageEnglish": "Gently holding or carrying a small child during prayer is fully permissible and demonstrates supreme prophetic compassion.",
       "reference": "Sahih al-Bukhari 1208",
       "inBookRef": "Book 21, Hadith 12",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 12"
@@ -348,13 +372,13 @@
       "id": 13,
       "globalNum": 1209,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Abu Huraira (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، حَدَّثَنَا مَالِكٌ، عَنْ أَبِي النَّضْرِ، عَنْ أَبِي سَلَمَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ كُنْتُ أَمُدُّ رِجْلِي فِي قِبْلَةِ النَّبِيِّ صلى الله عليه وسلم وَهُوَ يُصَلِّي، فَإِذَا سَجَدَ غَمَزَنِي فَرَفَعْتُهَا، فَإِذَا قَامَ مَدَدْتُهَا‏.‏",
-      "hinglishText": "<p>I used to stretch my legs towards the Qibla of Nabi (ﷺ) while he was praying; whenever he prostrated he touched me, and I would withdraw my legs, and whenever he stood up, I would restretch my legs</p>",
-      "englishText": "<p>I used to stretch my legs towards the Qibla of the Prophet (ﷺ) while he was praying; whenever he prostrated he touched me, and I would withdraw my legs, and whenever he stood up, I would restretch my legs</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne ek sarkash jinn ke namaz mein khalal daalne ka waqiya bayaan farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Raat ko jinnaat mein se ek sarkash ifreet achanak mere samne aa gaya taake meri namaz mein khalal daal sake. Lekin Allah ne mujhe us par qaboo ata farmaya aur maine usey jakad liya. Mera iraada hua ke usey masjid ke kisi sutoon (pillar) se baandh doon taake subah tum sab usey dekh sako. Lekin tabhi mujhe apne bhai Sulaiman (عليه السلام) ki dua yaad aa gayi: 'Rabbi hab li mulkan la yambaghi li-ahadim mim ba'di' (Ae mere Rab! Mujhe aisi saltanat ata farma jo mere baad kisi ke layeq na ho — Surah Saad: 35). Chunanche maine usey zaleel-o-khwar karke chhod diya.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) revealed an unseen confrontation with an evil spirit during his night prayer:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) recounted:</strong> \"Last night a defiant demon from the jinn suddenly attacked me to interrupt my prayer. But Allah granted me power over him and I choked him. I intended to tie him securely to one of the Mosque pillars so that you all might gaze upon him in the morning. However, I remembered the supplication of my brother Solomon (peace be upon him): 'My Lord, grant me a kingdom such as will not belong to anyone after me' (Surah Sad: 38:35). Consequently, I dismissed him disgraced and thwarted.\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein shaitani waswason aur rukawaton se nijaat ke liye Allah ki panah maangna aur deen ki hifazat karna lazmi hai.",
+      "summaryMessageEnglish": "Defending against demonic distractions during prayer is vital, and the Prophet displayed humble respect for Solomon’s unique station.",
       "reference": "Sahih al-Bukhari 1209",
       "inBookRef": "Book 21, Hadith 13",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 13"
@@ -363,13 +387,13 @@
       "id": 14,
       "globalNum": 1210,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Anas bin Malik (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا مَحْمُودٌ، حَدَّثَنَا شَبَابَةُ، حَدَّثَنَا شُعْبَةُ، عَنْ مُحَمَّدِ بْنِ زِيَادٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ صَلَّى صَلاَةً قَالَ ‏\"‏ إِنَّ الشَّيْطَانَ عَرَضَ لِي، فَشَدَّ عَلَىَّ لِيَقْطَعَ الصَّلاَةَ عَلَىَّ، فَأَمْكَنَنِي اللَّهُ مِنْهُ، فَذَعَتُّهُ، وَلَقَدْ هَمَمْتُ أَنْ أُوثِقَهُ إِلَى سَارِيَةٍ حَتَّى تُصْبِحُوا فَتَنْظُرُوا إِلَيْهِ فَذَكَرْتُ قَوْلَ سُلَيْمَانَ ـ عَلَيْهِ السَّلاَمُ ـ رَبِّ هَبْ لِي مُلْكًا لاَ يَنْبَغِي لأَحَدٍ مِنْ بَعْدِي‏.‏ فَرَدَّهُ اللَّهُ خَاسِيًا ‏\"‏‏.‏ ثُمَّ قَالَ النَّضْرُ بْنُ شُمَيْلٍ فَذَعَتُّهُ بِالذَّالِ أَىْ خَنَقْتُهُ وَفَدَعَّتُّهُ مِنْ قَوْلِ اللَّهِ ‏{‏يَوْمَ يُدَعُّونَ‏}‏ أَىْ يُدْفَعُونَ وَالصَّوَابُ، فَدَعَتُّهُ إِلاَّ أَنَّهُ كَذَا قَالَ بِتَشْدِيدِ الْعَيْنِ وَالتَّاءِ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) once offered the namaz and said, \"Satan came in front of me and tried to interrupt my namaz, but Allah gave me an upper hand on him and I choked him.  No doubt, I thought of tying him to one of the pillars of the Masjid till you get up in the morning and see him.</p>\n<p>Then I remembered the statement of Prophet Solomon, 'My Lord !  Bestow on me a kingdom such as shall not belong to any other after me.' Then Allah made him (Satan) return with his head down (humiliated)</p>",
-      "englishText": "<p>The Prophet (ﷺ) once offered the prayer and said, \"Satan came in front of me and tried to interrupt my prayer, but Allah gave me an upper hand on him and I choked him.  No doubt, I thought of tying him to one of the pillars of the mosque till you get up in the morning and see him.</p>\n<p>Then I remembered the statement of Prophet Solomon, 'My Lord !  Bestow on me a kingdom such as shall not belong to any other after me.' Then Allah made him (Satan) return with his head down (humiliated)</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ke aakhri ayyam-e-hayat ka raste-e-khushboodar manzar bayaan karte hue Anas (رضي الله عنه) ne farmaya:</p>\n<ul>\n  <li><strong>Anas bin Malik (رضي الله عنه) ne farmaya:</strong> \"Peer ke din musalman Abu Bakr (رضي الله عنه) ke peeche Fajr ki namaz mein the ke achanak Rasoolullah (ﷺ) ne Aisha (رضي الله عنها) ke hujre ka parda hataya aur khade hokar humein dekha. Aapka chehra mubarak quran ke warq ki tarah chamak raha tha aur Aap muskurane lage. Hum khushi ke maare itne be-khud ho gaye ke qareeb tha ke namaz tod baithein! Abu Bakr peeche hatne lage taake saf mein shamil hon kyunki unhone samjha ke Nabi Kareem (ﷺ) namaz ke liye bahar tashreef la rahe hain. Magar Nabi (ﷺ) ne ishaara farmaya: 'Apni namaz poori karo!' aur phir parda gira diya. Aur usi din Aapka wisaal hua.\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (رضي الله عنه) recalled the deeply moving final sight of the Prophet (ﷺ) during congregational prayer:</p>\n<ul>\n  <li><strong>Anas bin Malik (رضي الله عنه) said:</strong> \"On Monday morning, the Muslims were offering Fajr prayer behind Abu Bakr when the Messenger of Allah (ﷺ) lifted the curtain of Aisha's apartment and stood gazing upon us. His radiant face was as luminous as a page of the Qur'an and he smiled with pure delight. We were so overwhelmed with joy that we were nearly tempted to break our prayer! Abu Bakr stepped backward to join the row, thinking the Prophet (ﷺ) was coming out to lead. But the Prophet (ﷺ) signaled to them: 'Complete your prayer!' and let the curtain fall. He passed away later that very day.\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) apni aakhri ghadiyon mein bhi ummat ko ba-jamaat namaz padhte dekh kar khush aur mutmain hue.",
+      "summaryMessageEnglish": "Seeing his community united in congregational prayer brought ultimate solace and joy to the Prophet (ﷺ) in his concluding earthly hours.",
       "reference": "Sahih al-Bukhari 1210",
       "inBookRef": "Book 21, Hadith 14",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 14"
@@ -378,13 +402,13 @@
       "id": 15,
       "globalNum": 1211,
       "chapterNum": 11,
-      "narrator": "Riwayat hai: Al-Azraq bin Qais (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Azraq bin Qais (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Abu Huraira (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا آدَمُ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا الأَزْرَقُ بْنُ قَيْسٍ، قَالَ كُنَّا بِالأَهْوَازِ نُقَاتِلُ الْحَرُورِيَّةَ، فَبَيْنَا أَنَا عَلَى جُرُفِ نَهَرٍ إِذَا رَجُلٌ يُصَلِّي، وَإِذَا لِجَامُ دَابَّتِهِ بِيَدِهِ فَجَعَلَتِ الدَّابَّةُ تُنَازِعُهُ، وَجَعَلَ يَتْبَعُهَا ـ قَالَ شُعْبَةُ ـ هُوَ أَبُو بَرْزَةَ الأَسْلَمِيُّ ـ فَجَعَلَ رَجُلٌ مِنَ الْخَوَارِجِ يَقُولُ اللَّهُمَّ افْعَلْ بِهَذَا الشَّيْخِ‏.‏ فَلَمَّا انْصَرَفَ الشَّيْخُ قَالَ إِنِّي سَمِعْتُ قَوْلَكُمْ، وَإِنِّي غَزَوْتُ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم سِتَّ غَزَوَاتٍ أَوْ سَبْعَ غَزَوَاتٍ وَثَمَانِيًا، وَشَهِدْتُ تَيْسِيرَهُ، وَإِنِّي أَنْ كُنْتُ أَنْ أُرَاجِعَ مَعَ دَابَّتِي أَحَبُّ إِلَىَّ مِنْ أَنْ أَدَعَهَا تَرْجِعُ إِلَى مَأْلَفِهَا فَيَشُقَّ عَلَىَّ‏.‏",
-      "hinglishText": "<p>We were at Al-Ahwaz fighting the Al-Haruriya (tribe). While I was at the bank of a river a man was praying and the reins of his animal were in his hands and the animal was struggling and he was following the animal. (Shu`ba, a sub-narrator, said that man was Abu Barza Al-Aslami). A man from the Khawarij said, \"O Allah! Be harsh to this sheik.\" And when the sheik (Abu Barza) finished his namaz,</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"I heard your remark. No doubt, I participated with Allah ke Rasool (ﷺ) in six or seven or eight holy battles and saw his leniency, and no doubt, I would rather retain my animal than let it return to its stable, as it would cause me much trouble\"</li>\n</ul>",
-      "englishText": "<p>We were at Al-Ahwaz fighting the Al-Haruriya (tribe). While I was at the bank of a river a man was praying and the reins of his animal were in his hands and the animal was struggling and he was following the animal. (Shu`ba, a sub-narrator, said that man was Abu Barza Al-Aslami). A man from the Khawarij said, \"O Allah! Be harsh to this sheik.\" And when the sheik (Abu Barza) finished his prayer,</p>\n<ul>\n  <li><strong>he said:</strong> \"I heard your remark. No doubt, I participated with Allah's Messenger (ﷺ) in six or seven or eight holy battles and saw his leniency, and no doubt, I would rather retain my animal than let it return to its stable, as it would cause me much trouble\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Namaz ke dauran muzi (nuqsaan-deh) cheezon ko halak karne ke baare mein Rasoolullah (ﷺ) ne hukm farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah (ﷺ) ne farmaya:</strong> \"Uqtulul-aswadayni fis-salat: al-hayyata wal-'aqrab (Namaz ki halat mein bhi do kaali cheezon ko maar daalo: saanp aur bichhoo ko).\"</li>\n</ul>",
+      "englishText": "<p>The Messenger of Allah (ﷺ) commanded decisive action against lethal venomous creatures encountered during prayer:</p>\n<ul>\n  <li><strong>The Messenger of Allah (ﷺ) instructed:</strong> \"Kill the two black things even while engaged in prayer: the snake and the scorpion.\"</li>\n</ul>",
+      "summaryMessage": "Namaz ke dauran saanp ya bichhoo jaise jaanleva jaanwaron ko marna jaayez hai aur isse namaz nahi toot-ti.",
+      "summaryMessageEnglish": "Neutralizing immediate threats to human life, such as scorpions or snakes, is mandatory even during active prayer.",
       "reference": "Sahih al-Bukhari 1211",
       "inBookRef": "Book 21, Hadith 15",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 15"
@@ -393,13 +417,13 @@
       "id": 16,
       "globalNum": 1212,
       "chapterNum": 11,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Sahl bin Sa'd As-Sa'idi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Sahl bin Sa'd As-Sa'idi (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، قَالَ قَالَتْ عَائِشَةُ خَسَفَتِ الشَّمْسُ، فَقَامَ النَّبِيُّ صلى الله عليه وسلم فَقَرَأَ سُورَةً طَوِيلَةً، ثُمَّ رَكَعَ فَأَطَالَ، ثُمَّ رَفَعَ رَأْسَهُ، ثُمَّ اسْتَفْتَحَ بِسُورَةٍ أُخْرَى، ثُمَّ رَكَعَ حَتَّى قَضَاهَا وَسَجَدَ، ثُمَّ فَعَلَ ذَلِكَ فِي الثَّانِيَةِ، ثُمَّ قَالَ ‏ \"‏ إِنَّهُمَا آيَتَانِ مِنْ آيَاتِ اللَّهِ، فَإِذَا رَأَيْتُمْ ذَلِكَ فَصَلُّوا حَتَّى يُفْرَجَ عَنْكُمْ، لَقَدْ رَأَيْتُ فِي مَقَامِي هَذَا كُلَّ شَىْءٍ وُعِدْتُهُ، حَتَّى لَقَدْ رَأَيْتُنِي أُرِيدُ أَنْ آخُذَ قِطْفًا مِنَ الْجَنَّةِ حِينَ رَأَيْتُمُونِي جَعَلْتُ أَتَقَدَّمُ، وَلَقَدْ رَأَيْتُ جَهَنَّمَ يَحْطِمُ بَعْضُهَا بَعْضًا حِينَ رَأَيْتُمُونِي تَأَخَّرْتُ، وَرَأَيْتُ فِيهَا عَمْرَو بْنَ لُحَىٍّ وَهُوَ الَّذِي سَيَّبَ السَّوَائِبَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Once the sun eclipsed and Allah ke Rasool (ﷺ) stood up for the namaz and recited a very long Sura and then bowed for a long while and then raised his head and started reciting another Sura.  Then he bowed, and after finishing, he prostrated and did the same in the second rak`a and then said, \"These (lunar and solar eclipses) are two of the signs of Allah and if you see them, pray till the eclipse is over.</p>\n<p>No doubt, while standing at this place I saw everything promised to me by Allah and I saw (Jannat) and I wanted to pluck a bunch (of grapes) therefrom, at the time when you saw me stepping forward.  No doubt, I saw Jahannam with its different parts destroying each other when you saw me retreating and in it I saw `Amr bin Luhai who started the tradition of freeing animals (set them free) in the name of idols</p>",
-      "englishText": "<p>Once the sun eclipsed and Allah's Messenger (ﷺ) stood up for the prayer and recited a very long Sura and then bowed for a long while and then raised his head and started reciting another Sura.  Then he bowed, and after finishing, he prostrated and did the same in the second rak`a and then said, \"These (lunar and solar eclipses) are two of the signs of Allah and if you see them, pray till the eclipse is over.</p>\n<p>No doubt, while standing at this place I saw everything promised to me by Allah and I saw (Paradise) and I wanted to pluck a bunch (of grapes) therefrom, at the time when you saw me stepping forward.  No doubt, I saw Hell with its different parts destroying each other when you saw me retreating and in it I saw `Amr bin Luhai who started the tradition of freeing animals (set them free) in the name of idols</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Quba ke waqiye ki doosri sanad se riwayat hai jismein Abu Bakr (رضي الله عنه) ke namaz padhane ka zikr hai:</p>\n<ul>\n  <li><strong>Sahl bin Sa'd (رضي الله عنه) ne farmaya:</strong> \"Abu Bakr (رضي الله عنه) ne namaz ke dauran Rasoolullah (ﷺ) ko dekh kar apne dono haath utha kar Allah ka shukr ada kiya aur peeche hate, phir Rasoolullah (ﷺ) ne aage badh kar namaz padhai.\"</li>\n</ul>",
+      "englishText": "<p>Sahl bin Sa'd (رضي الله عنه) reiterated the actions of Abu Bakr upon seeing the Prophet (ﷺ) arrive:</p>\n<ul>\n  <li><strong>Sahl bin Sa'd (رضي الله عنه) reported:</strong> \"Abu Bakr raised both hands thanking Allah, then stepped backward, allowing the Prophet (ﷺ) to step forward and lead the congregation.\"</li>\n</ul>",
+      "summaryMessage": "Bargah-e-risalat ka adab tamam aamaal par muqaddam hai; Abu Bakr ka peeche hatna intihayi adab ki misaal hai.",
+      "summaryMessageEnglish": "Reverence for the Messenger of Allah superseded all ranks, as Abu Bakr humbly receded to let the Prophet lead.",
       "reference": "Sahih al-Bukhari 1212",
       "inBookRef": "Book 21, Hadith 16",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 16"
@@ -408,13 +432,13 @@
       "id": 17,
       "globalNum": 1213,
       "chapterNum": 12,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Sahl bin Sa'd As-Sa'idi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Sahl bin Sa'd As-Sa'idi (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم رَأَى نُخَامَةً فِي قِبْلَةِ الْمَسْجِدِ، فَتَغَيَّظَ عَلَى أَهْلِ الْمَسْجِدِ وَقَالَ ‏ \"‏ إِنَّ اللَّهَ قِبَلَ أَحَدِكُمْ، فَإِذَا كَانَ فِي صَلاَتِهِ، فَلاَ يَبْزُقَنَّ ـ أَوْ قَالَ ـ لاَ يَتَنَخَّمَنَّ ‏\"‏‏.‏ ثُمَّ نَزَلَ فَحَتَّهَا بِيَدِهِ‏.‏ وَقَالَ ابْنُ عُمَرَ ـ رضى الله عنهما ـ إِذَا بَزَقَ أَحَدُكُمْ فَلْيَبْزُقْ عَلَى يَسَارِهِ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) saw some sputum on the wall facing the Qibla of the Masjid and became furious with the people of the Masjid and said, \"During the namaz, Allah is in front of everyone of you and so he should not spit (or said, 'He should not expectorate').\" Then he got down and scratched the sputum with his hand. Ibn `Umar said (after narrating), \"If anyone of you has to spit during the namaz, he should spit to his left</p>",
-      "englishText": "<p>The Prophet (ﷺ) saw some sputum on the wall facing the Qibla of the mosque and became furious with the people of the mosque and said, \"During the prayer, Allah is in front of everyone of you and so he should not spit (or said, 'He should not expectorate').\" Then he got down and scratched the sputum with his hand. Ibn `Umar said (after narrating), \"If anyone of you has to spit during the prayer, he should spit to his left</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne namaz ke dauran tasbih aur taali ke farq ko wazeh farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Mardon ke liye tasbih (SubhanAllah kehna) hai aur auraton ke liye taali bajana hai.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) clarified the distinct alert mechanisms during prayer:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Saying tasbih ('Subhan Allah') is designated for men, and clapping is designated for women.\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein mutawajjeh karne ka sharee tareeqa mardon ke liye tasbih aur auraton ke liye tasfeeq hai.",
+      "summaryMessageEnglish": "Prescribed alerting protocols maintain order and dignity within the congregational prayer.",
       "reference": "Sahih al-Bukhari 1213",
       "inBookRef": "Book 21, Hadith 17",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 17"
@@ -423,13 +447,13 @@
       "id": 18,
       "globalNum": 1214,
       "chapterNum": 12,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Sahl bin Sa'd As-Sa'idi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Sahl bin Sa'd As-Sa'idi (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، حَدَّثَنَا غُنْدَرٌ، حَدَّثَنَا شُعْبَةُ، قَالَ سَمِعْتُ قَتَادَةَ، عَنْ أَنَسٍ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا كَانَ فِي الصَّلاَةِ فَإِنَّهُ يُنَاجِي رَبَّهُ، فَلاَ يَبْزُقَنَّ بَيْنَ يَدَيْهِ وَلاَ عَنْ يَمِينِهِ، وَلَكِنْ عَنْ شِمَالِهِ تَحْتَ قَدَمِهِ الْيُسْرَى ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Whenever anyone of you is in namaz, he is speaking in private to his Lord and so he should neither spit in front of him nor on his right side but to his left side under his left foot\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Whenever anyone of you is in prayer, he is speaking in private to his Lord and so he should neither spit in front of him nor on his right side but to his left side under his left foot\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Sahl bin Sa'd (رضي الله عنه) ne shuru-e-islam mein sahaba ki ghareebi aur libaas ki tangi ka haal bayaan kiya:</p>\n<ul>\n  <li><strong>Sahl bin Sa'd (رضI الله عنه) ne farmaya:</strong> \"Log Nabi Kareem (ﷺ) ke sath is haal mein namaz padhte the ke unke paas poore kapde na the, woh chhotey tehband apni gardano par baandhe rehte the jaise bachhe baandhte hain. Isliye auraton ko hidayat di gayi thi ke jab tak mard sajde se uth kar seedhe na baith jayein, woh apna sar sajde se na uthayein (taake kisi ki be-satari na dikhe).\"</li>\n</ul>",
+      "englishText": "<p>Sahl bin Sa'd (رضي الله عنه) illustrated the extreme poverty endured by early Muslims and the resulting prayer etiquette:</p>\n<ul>\n  <li><strong>Sahl bin Sa'd (رضي الله عنه) said:</strong> \"Men used to pray with the Prophet (ﷺ) tying their tight lower garments around their necks like young boys due to scarcity of clothes. Therefore, the women were instructed not to raise their heads from prostration until the men had sat up completely.\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Kiram ne shadeed ghurbat mein bhi namaz aur parda-daari ke aadaab ki poori hifazat ki.",
+      "summaryMessageEnglish": "Early Muslims safeguarded modesty and communal prayer despite acute material hardship and clothing scarcity.",
       "reference": "Sahih al-Bukhari 1214",
       "inBookRef": "Book 21, Hadith 18",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 18"
@@ -438,13 +462,13 @@
       "id": 19,
       "globalNum": 1215,
       "chapterNum": 14,
-      "narrator": "Riwayat hai: Sahl bin Sa`d (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Sahl bin Sa`d (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Sahl bin Sa'd As-Sa'idi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Sahl bin Sa'd As-Sa'idi (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، أَخْبَرَنَا سُفْيَانُ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ ـ رضى الله عنه ـ قَالَ كَانَ النَّاسُ يُصَلُّونَ مَعَ النَّبِيِّ صلى الله عليه وسلم وَهُمْ عَاقِدُو أُزْرِهِمْ مِنَ الصِّغَرِ عَلَى رِقَابِهِمْ، فَقِيلَ لِلنِّسَاءِ ‏ \"‏ لاَ تَرْفَعْنَ رُءُوسَكُنَّ حَتَّى يَسْتَوِيَ الرِّجَالُ جُلُوسًا ‏\"‏‏.‏",
-      "hinglishText": "<p>The people used to offer the namaz with Nabi (ﷺ) with their waist-sheets tied round their necks because of the shortness of the sheets and the women were ordered not to lift their heads till the men had sat straight</p>",
-      "englishText": "<p>The people used to offer the prayer with the Prophet (ﷺ) with their waist-sheets tied round their necks because of the shortness of the sheets and the women were ordered not to lift their heads till the men had sat straight</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Sahl bin Sa'd (رضي الله عنه) ne isi riwayat ki mazeed takeed farmayi:</p>\n<ul>\n  <li><strong>Sahl bin Sa'd (رضي الله عنه) ne farmaya:</strong> \"Auraton ko hukm diya gaya tha ke woh mardon ke seedhe baith jaane tak apne sar sajde se na uthayein.\"</li>\n</ul>",
+      "englishText": "<p>Sahl bin Sa'd (رضي الله عنه) affirmed the precautionary measure observed by the women:</p>\n<ul>\n  <li><strong>Sahl bin Sa'd (رضي الله عنه) stated:</strong> \"The women were commanded not to raise their heads from prostration until the men had sat upright.\"</li>\n</ul>",
+      "summaryMessage": "Parda aur satar-poshi namaz ki sehat aur aadaab ka bunyadi rukan hai.",
+      "summaryMessageEnglish": "Preserving modesty and concealing private parts are fundamental requirements of valid prayer.",
       "reference": "Sahih al-Bukhari 1215",
       "inBookRef": "Book 21, Hadith 19",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 19"
@@ -453,13 +477,13 @@
       "id": 20,
       "globalNum": 1216,
       "chapterNum": 15,
-      "narrator": "Riwayat hai: `Abdullah (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Mas'ood (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Abdullah bin Mas'ud (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ فُضَيْلٍ، عَنِ الأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ كُنْتُ أُسَلِّمُ عَلَى النَّبِيِّ صلى الله عليه وسلم وَهُوَ فِي الصَّلاَةِ فَيَرُدُّ عَلَىَّ، فَلَمَّا رَجَعْنَا سَلَّمْتُ عَلَيْهِ فَلَمْ يَرُدَّ عَلَىَّ وَقَالَ ‏ \"‏ إِنَّ فِي الصَّلاَةِ شُغْلاً ‏\"‏‏.‏",
-      "hinglishText": "<p>I used to greet Nabi (ﷺ) while he was in namaz and he would return my greeting, but when we returned (from Ethiopia) I greeted Nabi (ﷺ) but he did not return the greeting, and (after finishing the namaz)</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"In the namaz one is occupied (with a more serious matter)\"</li>\n</ul>",
-      "englishText": "<p>I used to greet the Prophet (ﷺ) while he was in prayer and he would return my greeting, but when we returned (from Ethiopia) I greeted the Prophet (while he was praying) but he did not return the greeting, and (after finishing the prayer)</p>\n<ul>\n  <li><strong>he said:</strong> \"In the prayer one is occupied (with a more serious matter)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Namaz mein guftagu ki mumaaniat ke baare mein Ibn Mas'ood (رضي الله عنه) ne farmaya:</p>\n<ul>\n  <li><strong>Ibn Mas'ood (رضي الله عنه) ne farmaya:</strong> \"Main pehle Nabi Kareem (ﷺ) ko namaz ki halat mein salaam karta tha aur Aap jawab dete the. Magar Habsha se wapsi par jab maine salaam kiya to Aapne jawab na diya, aur namaz ke baad farmaya: 'Inna fis-salati shughla' (Beshak namaz mein banda Allah ki azeem yaad mein mashghool hota hai).\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Mas'ud (رضي الله عنه) recounted the clear prohibition of engaging in worldly speech during prayer:</p>\n<ul>\n  <li><strong>Ibn Mas'ud (رضي الله عنه) said:</strong> \"I used to greet the Prophet (ﷺ) while he was in prayer and he would answer. Upon returning from Abyssinia, I greeted him again while he was praying, but he did not respond. After completing the prayer he told me: 'Indeed, in prayer one is occupied with a far greater matter.'\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein insaan ka dhyan poori tarah Allah ki taraf hona chahiye aur duniwi guftagu band honi chahiye.",
+      "summaryMessageEnglish": "Prayer commands undivided attention and pure concentration upon the Creator, excluding all worldly dialogue.",
       "reference": "Sahih al-Bukhari 1216",
       "inBookRef": "Book 21, Hadith 20",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 20"
@@ -468,13 +492,13 @@
       "id": 21,
       "globalNum": 1217,
       "chapterNum": 15,
-      "narrator": "Riwayat hai: Jabir bin `Abdullah (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Jabir bin `Abdullah (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Jabir bin Abdullah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Jabir bin Abdullah (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا أَبُو مَعْمَرٍ، حَدَّثَنَا عَبْدُ الْوَارِثِ، حَدَّثَنَا كَثِيرُ بْنُ شِنْظِيرٍ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ ـ رضى الله عنهما ـ قَالَ بَعَثَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَاجَةٍ لَهُ فَانْطَلَقْتُ، ثُمَّ رَجَعْتُ وَقَدْ قَضَيْتُهَا، فَأَتَيْتُ النَّبِيَّ صلى الله عليه وسلم فَسَلَّمْتُ عَلَيْهِ، فَلَمْ يَرُدَّ عَلَىَّ، فَوَقَعَ فِي قَلْبِي مَا اللَّهُ أَعْلَمُ بِهِ فَقُلْتُ فِي نَفْسِي لَعَلَّ رَسُولَ اللَّهِ صلى الله عليه وسلم وَجَدَ عَلَىَّ أَنِّي أَبْطَأْتُ عَلَيْهِ، ثُمَّ سَلَّمْتُ عَلَيْهِ فَلَمْ يَرُدَّ عَلَىَّ، فَوَقَعَ فِي قَلْبِي أَشَدُّ مِنَ الْمَرَّةِ الأُولَى، ثُمَّ سَلَّمْتُ عَلَيْهِ فَرَدَّ عَلَىَّ فَقَالَ ‏ \"‏ إِنَّمَا مَنَعَنِي أَنْ أَرُدَّ عَلَيْكَ أَنِّي كُنْتُ أُصَلِّي ‏\"‏‏.‏ وَكَانَ عَلَى رَاحِلَتِهِ مُتَوَجِّهًا إِلَى غَيْرِ الْقِبْلَةِ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) sent me for some job and when I had finished it I returned and came to Nabi (ﷺ) and greeted him but he did not return my greeting.  So I felt so sorry that only Allah knows it and Maine arz kiya to myself,, 'Perhaps Allah ke Rasool (ﷺ) is angry because I did not come quickly, then again I greeted him but he did not reply.</p>\n<p>I felt even more sorry than I did the first time.  Again I greeted him and he returned the greeting and said, \"The thing which prevented me from returning the greeting was that I was praying.\" And at that time he was on his Rahila and his face was not towards the Qibla</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) sent me for some job and when I had finished it I returned and came to the Prophet (ﷺ) and greeted him but he did not return my greeting.  So I felt so sorry that only Allah knows it and I said to myself,, 'Perhaps Allah's Messenger (ﷺ) is angry because I did not come quickly, then again I greeted him but he did not reply.</p>\n<p>I felt even more sorry than I did the first time.  Again I greeted him and he returned the greeting and said, \"The thing which prevented me from returning the greeting was that I was praying.\" And at that time he was on his Rahila and his face was not towards the Qibla</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Jabir bin Abdullah (رضي الله عنه) ne ek ahem safar ke waqiye ka zikr farmaya:</p>\n<ul>\n  <li><strong>Jabir (رضي الله عنه) ne farmaya:</strong> \"Rasoolullah (ﷺ) ne mujhe kisi kaam ke liye bheja tha. Jab main kaam poora karke wapas aaya to Aap namaz padh rahe the. Maine Aapko salaam kiya magar Aapne koi jawab na diya. Mere dil mein aisi ghabrahat aur ranj paida hua jise sirf Allah hi jaanta hai; maine socha ke shayad mujhse dair hone par Rasoolullah (ﷺ) naraz ho gaye hain. Phir maine dobara salaam kiya to bhi Aapne jawab na diya. Lekin jab Aapne namaz mukammal farmayi to farmaya: 'Mujhe tumhare salaam ka jawab dene se sirf is baat ne roka ke main namaz padh raha tha' — aur us waqt Aap sawari par qibla-rukh ke alawa rukh par namaz padh rahe the.\"</li>\n</ul>",
+      "englishText": "<p>Jabir bin Abdullah (رضي الله عنه) described an anxious moment when greeting the Prophet (ﷺ):</p>\n<ul>\n  <li><strong>Jabir (رضي الله عنه) recounted:</strong> \"The Messenger of Allah (ﷺ) sent me on a mission. When I accomplished it and returned, I found him praying. I greeted him, but he did not answer. A deep grief gripped my heart, known only to Allah, thinking he was displeased because I had delayed. I greeted him a second time, but he remained silent. Upon finishing the prayer, he turned and said: 'Nothing prevented me from returning your greeting except that I was praying' — and at that time he was offering prayer on his mount facing away from the Qibla.\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein salaam ka jawab na dena qanoon-e-shariat hai, narazgi ki wajah se nahi.",
+      "summaryMessageEnglish": "Refraining from returning greetings during prayer stems strictly from divine law, not personal displeasure.",
       "reference": "Sahih al-Bukhari 1217",
       "inBookRef": "Book 21, Hadith 21",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 21"
@@ -483,13 +507,13 @@
       "id": 22,
       "globalNum": 1218,
       "chapterNum": 16,
-      "narrator": "Riwayat hai: Sahl bin Sa`d (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Sahl bin Sa`d (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Sahl bin Sa'd As-Sa'idi (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Sahl bin Sa'd As-Sa'idi (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ ـ رضى الله عنه ـ قَالَ بَلَغَ رَسُولَ اللَّهِ صلى الله عليه وسلم أَنَّ بَنِي عَمْرِو بْنِ عَوْفٍ بِقُبَاءٍ كَانَ بَيْنَهُمْ شَىْءٌ، فَخَرَجَ يُصْلِحُ بَيْنَهُمْ فِي أُنَاسٍ مِنْ أَصْحَابِهِ، فَحُبِسَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَحَانَتِ الصَّلاَةُ، فَجَاءَ بِلاَلٌ إِلَى أَبِي بَكْرٍ ـ رضى الله عنهما ـ فَقَالَ يَا أَبَا بَكْرٍ، إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَدْ حُبِسَ وَقَدْ حَانَتِ الصَّلاَةُ، فَهَلْ لَكَ أَنْ تَؤُمَّ النَّاسَ قَالَ نَعَمْ إِنْ شِئْتَ‏.‏ فَأَقَامَ بِلاَلٌ الصَّلاَةَ، وَتَقَدَّمَ أَبُو بَكْرٍ ـ رضى الله عنه ـ فَكَبَّرَ لِلنَّاسِ، وَجَاءَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَمْشِي فِي الصُّفُوفِ يَشُقُّهَا شَقًّا، حَتَّى قَامَ فِي الصَّفِّ، فَأَخَذَ النَّاسُ فِي التَّصْفِيحِ‏.‏ قَالَ سَهْلٌ التَّصْفِيحُ هُوَ التَّصْفِيقُ‏.‏ قَالَ وَكَانَ أَبُو بَكْرٍ ـ رضى الله عنه ـ لاَ يَلْتَفِتُ فِي صَلاَتِهِ، فَلَمَّا أَكْثَرَ النَّاسُ الْتَفَتَ فَإِذَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَشَارَ إِلَيْهِ، يَأْمُرُهُ أَنْ يُصَلِّيَ، فَرَفَعَ أَبُو بَكْرٍ ـ رضى الله عنه ـ يَدَهُ، فَحَمِدَ اللَّهَ، ثُمَّ رَجَعَ الْقَهْقَرَى وَرَاءَهُ حَتَّى قَامَ فِي الصَّفِّ، وَتَقَدَّمَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَصَلَّى لِلنَّاسِ، فَلَمَّا فَرَغَ أَقْبَلَ عَلَى النَّاسِ فَقَالَ ‏\"‏ يَا أَيُّهَا النَّاسُ مَا لَكُمْ حِينَ نَابَكُمْ شَىْءٌ فِي الصَّلاَةِ أَخَذْتُمْ بِالتَّصْفِيحِ إِنَّمَا التَّصْفِيحُ لِلنِّسَاءِ، مَنْ نَابَهُ شَىْءٌ فِي صَلاَتِهِ فَلْيَقُلْ سُبْحَانَ اللَّهِ ‏\"‏‏.‏ ثُمَّ الْتَفَتَ إِلَى أَبِي بَكْرٍ ـ رضى الله عنه ـ فَقَالَ ‏\"‏ يَا أَبَا بَكْرٍ، مَا مَنَعَكَ أَنْ تُصَلِّيَ لِلنَّاسِ حِينَ أَشَرْتُ إِلَيْكَ ‏\"‏‏.‏ قَالَ أَبُو بَكْرٍ مَا كَانَ يَنْبَغِي لاِبْنِ أَبِي قُحَافَةَ أَنْ يُصَلِّيَ بَيْنَ يَدَىْ رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>The news about the differences amongst the people of Bani `Amr bin `Auf at Quba reached Allah ke Rasool (ﷺ) and so he went to them along with some of his sahaba to affect a reconciliation.  Allah ke Rasool (ﷺ) was delayed there and the time for the namaz became due.  Bilal came to Abu Bakr and said, \"O Abu Bakr!  Allah ke Rasool (ﷺ) is detained (there) and the time for the namaz is due.  Will you lead the people in namaz?\" Abu Bakr replied, \"Yes, if you wish.\" So Bilal pronounced the Iqama and Abu Bakr went forward and the people said Takbir.  In the meantime, Allah ke Rasool (ﷺ) came piercing through the rows till he stood in the (first) row and the people started clapping.  Abu Bakr, would never look hither and thither during the namaz but when the people clapped much he looked back and saw Allah ke Rasool (ﷺ).</p>\n<p>Nabi (ﷺ) beckoned him to carry on.  Abu Bakr raised both his hands, praised Allah and retreated till he stood in the row and Allah ke Rasool (ﷺ) went forward and led the people in the namaz.  When he had finished the namaz, he addressed the people and said, \"O people!  Why did you start clapping when something happened to you in the namaz?  Clapping is for women.  Whenever one is confronted with something unusual in the namaz one should say, 'Subhan Allah'.\" Then Nabi (ﷺ) looked towards Abu Bakr and asked, \"What prevented you from leading the namaz when I beckoned you to carry on?\" Abu Bakr replied, \"It does not befit the son of Al Quhafa to lead the namaz in the presence of Allah ke Rasool (ﷺ)</p>",
-      "englishText": "<p>The news about the differences amongst the people of Bani `Amr bin `Auf at Quba reached Allah's Apostle and so he went to them along with some of his companions to affect a reconciliation.  Allah's Apostle was delayed there and the time for the prayer became due.  Bilal came to Abu Bakr and said, \"O Abu Bakr!  Allah's Messenger (ﷺ) is detained (there) and the time for the prayer is due.  Will you lead the people in prayer?\" Abu Bakr replied, \"Yes, if you wish.\" So Bilal pronounced the Iqama and Abu Bakr went forward and the people said Takbir.  In the meantime, Allah's Messenger (ﷺ) came piercing through the rows till he stood in the (first) row and the people started clapping.  Abu Bakr, would never look hither and thither during the prayer but when the people clapped much he looked back and saw Allah's Messenger (ﷺ).</p>\n<p>The Prophet (ﷺ) beckoned him to carry on.  Abu Bakr raised both his hands, praised Allah and retreated till he stood in the row and Allah's Messenger (ﷺ) went forward and led the people in the prayer.  When he had finished the prayer, he addressed the people and said, \"O people!  Why did you start clapping when something happened to you in the prayer?  Clapping is for women.  Whenever one is confronted with something unusual in the prayer one should say, 'Subhan Allah'.\" Then the Prophet looked towards Abu Bakr and asked, \"What prevented you from leading the prayer when I beckoned you to carry on?\" Abu Bakr replied, \"It does not befit the son of Al Quhafa to lead the prayer in the presence of Allah's Messenger (ﷺ)</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Sahl bin Sa'd (رضي الله عنه) ne Quba mein sulah aur namaz ke maamle ki mukammal tafseel dohrate hue farmaya:</p>\n<ul>\n  <li><strong>Sahl ne farmaya:</strong> \"Banu Amr bin Awf mein sulah karwane ke baad Rasoolullah (ﷺ) masjid mein dakhil hue, Abu Bakr (رضي الله عنه) peeche hate aur Nabi Kareem (ﷺ) ne aage badh kar baaqi namaz mukammal karwayi.\"</li>\n</ul>",
+      "englishText": "<p>Sahl bin Sa'd (رضي الله عنه) reaffirmed the sequence of leadership transfer at Quba:</p>\n<ul>\n  <li><strong>Sahl reported:</strong> \"After establishing reconciliation among Banu 'Amr bin 'Auf, the Prophet (ﷺ) arrived at the Mosque; Abu Bakr yielded gracefully and stepped back, whereupon the Prophet (ﷺ) led the remainder of the congregation.\"</li>\n</ul>",
+      "summaryMessage": "Musalmanon ke darmiyan aapas mein sulah karwana itna azeem amal hai ke iske liye Nabi (ﷺ) ne namaz mein takheer ko gawara farmaya.",
+      "summaryMessageEnglish": "Reconciling estranged believers holds immense spiritual worth, for which the Prophet temporarily delayed congregational prayer.",
       "reference": "Sahih al-Bukhari 1218",
       "inBookRef": "Book 21, Hadith 22",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 22"
@@ -499,12 +523,12 @@
       "globalNum": 1219,
       "chapterNum": 17,
       "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narratorEnglish": "Narrated: Abu Huraira (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا أَبُو النُّعْمَانِ، حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ مُحَمَّدٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ نُهِيَ عَنِ الْخَصْرِ، فِي الصَّلاَةِ‏.‏ وَقَالَ هِشَامٌ وَأَبُو هِلاَلٍ عَنِ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>It was forbidden to keep the hands on the hips during the namaz. (This is narrated by Abu Huraira from Nabi (ﷺ))</p>",
-      "englishText": "<p>It was forbidden to keep the hands on the hips during the prayer. (This is narrated by Abu Huraira from the Prophet)</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Namaz ke aadaab ke baare mein Abu Huraira (رضي الله عنه) ne riwayat kiya:</p>\n<ul>\n  <li><strong>Abu Huraira (رضي الله عنه) ne farmaya:</strong> \"Namaz ke dauran kamar par haath rakhne (khasr) se sakhti se mana kiya gaya hai.\"</li>\n</ul>",
+      "englishText": "<p>Abu Huraira (رضي الله عنه) conveyed the explicit disapproval of resting hands upon the hips during prayer:</p>\n<ul>\n  <li><strong>Abu Huraira (رضي الله عنه) stated:</strong> \"It was strictly forbidden to place one's hands upon the hips (al-khasr) during prayer.\"</li>\n</ul>",
+      "summaryMessage": "Kamar par haath rakh kar namaz padhna makrooh hai kyunki yeh mutakabbiron aur ahl-e-jahannam ka tareeqa hai.",
+      "summaryMessageEnglish": "Resting hands on the hips during prayer is prohibited because it mirrors arrogance and the posture of the condemned.",
       "reference": "Sahih al-Bukhari 1219",
       "inBookRef": "Book 21, Hadith 23",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 23"
@@ -514,12 +538,12 @@
       "globalNum": 1220,
       "chapterNum": 17,
       "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narratorEnglish": "Narrated: Abu Huraira (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا عَمْرُو بْنُ عَلِيٍّ، حَدَّثَنَا يَحْيَى، حَدَّثَنَا هِشَامٌ، حَدَّثَنَا مُحَمَّدٌ، عَنْ أَبِي هُرَيْرَةَ، رضى الله عنه قَالَ نُهِيَ أَنْ يُصَلِّيَ الرَّجُلُ مُخْتَصِرًا‏.‏",
-      "hinglishText": "<p>It was forbidden to pray with the hands over one's hips</p>",
-      "englishText": "<p>It was forbidden to pray with the hands over one's hips</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Abu Huraira (رضي الله عنه) ne isi mumaaniat ko mazeed bayaan kiya:</p>\n<ul>\n  <li><strong>Abu Huraira (رضي الله عنه) ne farmaya:</strong> \"Namaz mein kisi shakhs ke apni kokh (kamar) par haath rakhne ki mumaaniat aayi hai.\"</li>\n</ul>",
+      "englishText": "<p>Abu Huraira (رضي الله عنه) reiterated the Prophetic prohibition:</p>\n<ul>\n  <li><strong>Abu Huraira (رضي الله عنه) said:</strong> \"It was forbidden to offer prayer with one's hands resting over the hips.\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein ajizi aur khushu ke sath seene par haath baandhna sunnat hai.",
+      "summaryMessageEnglish": "Standing with arms clasped in humility across the chest reflects true submission, unlike resting hands on the hips.",
       "reference": "Sahih al-Bukhari 1220",
       "inBookRef": "Book 21, Hadith 24",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 24"
@@ -528,13 +552,13 @@
       "id": 25,
       "globalNum": 1221,
       "chapterNum": 18,
-      "narrator": "Riwayat hai: `Uqba bin Al-Harith (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Uqba bin Al-Harith (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Uqba bin Al-Harith (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Uqba bin Al-Harith (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، حَدَّثَنَا رَوْحٌ، حَدَّثَنَا عُمَرُ ـ هُوَ ابْنُ سَعِيدٍ ـ قَالَ أَخْبَرَنِي ابْنُ أَبِي مُلَيْكَةَ، عَنْ عُقْبَةَ بْنِ الْحَارِثِ ـ رضى الله عنه ـ قَالَ صَلَّيْتُ مَعَ النَّبِيِّ صلى الله عليه وسلم الْعَصْرَ، فَلَمَّا سَلَّمَ قَامَ سَرِيعًا دَخَلَ عَلَى بَعْضِ نِسَائِهِ، ثُمَّ خَرَجَ وَرَأَى مَا فِي وُجُوهِ الْقَوْمِ مِنْ تَعَجُّبِهِمْ لِسُرْعَتِهِ فَقَالَ ‏ \"‏ ذَكَرْتُ وَأَنَا فِي الصَّلاَةِ تِبْرًا عِنْدَنَا، فَكَرِهْتُ أَنْ يُمْسِيَ أَوْ يَبِيتَ عِنْدَنَا فَأَمَرْتُ بِقِسْمَتِهِ ‏\"‏‏.‏",
-      "hinglishText": "<p>I offered the `Asr namaz with Nabi (ﷺ) and after finishing the namaz with Taslim he got up quickly and went to some of his wives and then came out.  He noticed the signs of astonishment on the faces of the people caused by his speed.</p>\n<p>He then said, \"I remembered while I was in my namaz that a piece of gold was Lying in my house and I disliked that it should remain with us throughout the night, and so I have ordered it to be distributed</p>",
-      "englishText": "<p>I offered the `Asr prayer with the Prophet (ﷺ) and after finishing the prayer with Taslim he got up quickly and went to some of his wives and then came out.  He noticed the signs of astonishment on the faces of the people caused by his speed.</p>\n<p>He then said, \"I remembered while I was in my prayer that a piece of gold was Lying in my house and I disliked that it should remain with us throughout the night, and so I have ordered it to be distributed</p>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Uqba bin Al-Harith (رضي الله عنه) ne Rasoolullah (ﷺ) ke khairaat mein jaldi karne ka be-misaal waqiya bayaan kiya:</p>\n<ul>\n  <li><strong>Uqba (رضي الله عنه) ne farmaya:</strong> \"Maine Rasoolullah (ﷺ) ke peeche Asr ki namaz padhi. Salaam pherte hi Aap foran uthe aur logon ki gardano ko phalaangte hue apni baaz azwaaj ke hujre mein tashreef le gaye, aur phir jaldi se wapas bahar aaye. Logon ke chehron par Aapki is taizi par taajjub dekh kar Aapne farmaya: 'Mujhe namaz ke dauran yaad aaya ke hamare paas (sadqe ka) sone ka ek tukda pada reh gaya hai, mujhe yeh baat na-gawar guzri ke woh raat bhar mere paas rahe, isliye maine foran ja kar usey taqseem karne ka hukm diya.'\"</li>\n</ul>",
+      "englishText": "<p>Uqba bin Al-Harith (رضي الله عنه) reported an inspiring example of the Prophet’s promptness in charity:</p>\n<ul>\n  <li><strong>Uqba (رضي الله عنه) said:</strong> \"I offered the Asr prayer behind the Prophet (ﷺ). Immediately upon uttering the Taslim, he stood up quickly, stepped over the shoulders of the congregants, entered the dwelling of one of his wives, and promptly emerged. Noticing the look of amazement on people’s faces at his haste, he said: 'While in prayer, I remembered a piece of gold (for charity) left in our possession; I disliked that it should remain with me overnight, so I went to order its distribution immediately.'\"</li>\n</ul>",
+      "summaryMessage": "Sadqa aur khairaat karne mein foran jaldi karni chahiye aur nek kaam mein taakheer nahi karni chahiye.",
+      "summaryMessageEnglish": "Righteous deeds and charity must be executed promptly without delay, avoiding hoarding wealth overnight.",
       "reference": "Sahih al-Bukhari 1221",
       "inBookRef": "Book 21, Hadith 25",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 25"
@@ -544,12 +568,12 @@
       "globalNum": 1222,
       "chapterNum": 18,
       "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narratorEnglish": "Narrated: Abu Huraira (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، عَنْ جَعْفَرٍ، عَنِ الأَعْرَجِ، قَالَ قَالَ أَبُو هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِذَا أُذِّنَ بِالصَّلاَةِ أَدْبَرَ الشَّيْطَانُ لَهُ ضُرَاطٌ حَتَّى لاَ يَسْمَعَ التَّأْذِينَ، فَإِذَا سَكَتَ الْمُؤَذِّنُ أَقْبَلَ، فَإِذَا ثُوِّبَ أَدْبَرَ فَإِذَا سَكَتَ أَقْبَلَ، فَلاَ يَزَالُ بِالْمَرْءِ يَقُولُ لَهُ اذْكُرْ مَا لَمْ يَكُنْ يَذْكُرُ حَتَّى لاَ يَدْرِي كَمْ صَلَّى ‏\"‏‏.‏ قَالَ أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ إِذَا فَعَلَ أَحَدُكُمْ ذَلِكَ فَلْيَسْجُدْ سَجْدَتَيْنِ وَهُوَ قَاعِدٌ‏.‏ وَسَمِعَهُ أَبُو سَلَمَةَ مِنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"When the Adhan for the namaz is pronounced, then Satan takes to his heels passing wind so that he may not hear the Adhan and when the Mu'adh-dhin finishes, he comes back; and when the Iqama is pronounced he again takes to his heels and when it is finished, he again comes back and continues reminding the praying person of things that he used not to remember when not in namaz till he forgets how much he has prayed.\" Abu Salama bin `Abdur-Rahman said, \"If anyone of you has such a thing (forgetting the number of rak`at he has prayed) he should perform two sajde of Sahu (i.e. forgetfulness) while sitting.\" Abu Salama narrates this from Abu Huraira</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"When the Adhan for the prayer is pronounced, then Satan takes to his heels passing wind so that he may not hear the Adhan and when the Mu'adh-dhin finishes, he comes back; and when the Iqama is pronounced he again takes to his heels and when it is finished, he again comes back and continues reminding the praying person of things that he used not to remember when not in prayer till he forgets how much he has prayed.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne azaan ke asar aur shaitan ke waswason ke baare mein khabar di:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Jab namaz ke liye azaan pukari jaati hai, to shaitan hawa chhodta (paadta) hua peeth pher kar bhaag khada hota hai taake azaan ki aawaz na sun sake. Jab azaan khatam hoti hai to wapas aa jaata hai. Phir jab iqamat kahi jaati hai to phir bhaag nikalta hai, aur jab iqamat khatam hoti hai to wapas aakar namazi ke dil mein waswase daalta hai: 'Falan baat yaad kar, falan cheez yaad kar'—aisi baatein jo usey pehle yaad bhi na thi—yahan tak ke insaan ko yeh bhi yaad nahi rehta ke usne kitni rakatein padhi hain.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) revealed the dramatic effect of the call to prayer upon Satan and his stealthy return:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"When the Adhan is proclaimed, Satan turns his back and flees, passing wind loudly so that he does not hear the call. When the Adhan ends, he returns. When the Iqama is pronounced, he flees again, and when it finishes, he returns to whisper doubts into the worshipper's heart, urging: 'Remember such-and-such, recall such-and-such'—things the person had forgotten—until the person no longer remembers how many rak'at he has prayed.\"</li>\n</ul>",
+      "summaryMessage": "Azaan aur iqamat ki barkat se shaitan bhaag jaata hai; namaz mein khushu qayam rakh kar shaitani waswason ka muqabla karna chahiye.",
+      "summaryMessageEnglish": "The Adhan repels Satan, yet he returns to sow distraction; maintaining vigilant presence of heart defeats his whispers.",
       "reference": "Sahih al-Bukhari 1222",
       "inBookRef": "Book 21, Hadith 26",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 26"
@@ -559,12 +583,12 @@
       "globalNum": 1223,
       "chapterNum": 18,
       "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narratorEnglish": "Narrated: Abu Huraira (رضI الله عنه):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عُثْمَانُ بْنُ عُمَرَ، قَالَ أَخْبَرَنِي ابْنُ أَبِي ذِئْبٍ، عَنْ سَعِيدٍ الْمَقْبُرِيِّ، قَالَ قَالَ أَبُو هُرَيْرَةَ ـ رضى الله عنه ـ يَقُولُ النَّاسُ أَكْثَرَ أَبُو هُرَيْرَةَ، فَلَقِيتُ رَجُلاً فَقُلْتُ بِمَ قَرَأَ رَسُولُ اللَّهِ صلى الله عليه وسلم الْبَارِحَةَ فِي الْعَتَمَةِ فَقَالَ لاَ أَدْرِي‏.‏ فَقُلْتُ لَمْ تَشْهَدْهَا قَالَ بَلَى‏.‏ قُلْتُ لَكِنْ أَنَا أَدْرِي، قَرَأَ سُورَةَ كَذَا وَكَذَا‏.‏",
-      "hinglishText": "<p>People say that I narrate too many narrations of Nabi (ﷺ); once I met a man (during the lifetime of Nabi (ﷺ)) and asked him, \"Which Sura did Allah ke Rasool (ﷺ) recite yesterday in the `Isha' namaz?\"</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"I do not know.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"Yes, (I did).\"</li>\n</ul>",
-      "englishText": "<p>People say that I narrate too many narrations of the Prophet; once I met a man (during the lifetime of the Prophet) and asked him, \"Which Sura did Allah's Messenger (ﷺ) recite yesterday in the `Isha' prayer?\"</p>\n<ul>\n  <li><strong>He said:</strong> \"I do not know.\"</li>\n  <li><strong>He said:</strong> \"Yes, (I did).\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Namaz Mein Kya Kiya Jaye ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Actions while Praying.",
+      "hinglishText": "<p>Abu Huraira (رضي الله عنه) ne apne hifz aur ba-khabar rehne ke baare mein bayaan kiya:</p>\n<ul>\n  <li><strong>Abu Huraira (رضي الله عنه) ne farmaya:</strong> \"Log kehte hain ke Abu Huraira Nabi Kareem (ﷺ) se bahut zyada ahadith riwayat karta hai. Halanke Rasoolullah (ﷺ) ke zamaane mein maine ek shakhs se mulaqaat ki aur daryaft kiya: 'Kal raat Isha ki namaz mein Rasoolullah (ﷺ) ne kaunsi surah tilawat farmayi thi?' To usne jawab diya: 'Mujhe maloom nahi.' Maine kaha: 'Lekin mujhe achhi tarah yaad hai ke Aapne falan aur falan surah padhi thi.'\"</li>\n</ul>",
+      "englishText": "<p>Abu Huraira (رضي الله عنه) illustrated his acute attentiveness and memory compared to casual observers:</p>\n<ul>\n  <li><strong>Abu Huraira (رضي الله عنه) said:</strong> \"People allege that Abu Huraira narrates too many traditions from the Prophet (ﷺ). Yet during the lifetime of the Messenger of Allah (ﷺ), I encountered a man and asked: 'Which Surah did the Messenger of Allah (ﷺ) recite yesterday in the Isha prayer?' The man replied: 'I do not know.' Whereupon I told him: 'Indeed, I know; he recited such-and-such chapters.'\"</li>\n</ul>",
+      "summaryMessage": "Namaz mein tilawat ko ghaur se sunna aur ahadith-o-sunnat ko mehfooz rakhna Sahaba ki azeem khoobi thi.",
+      "summaryMessageEnglish": "Listening attentively to recitation in prayer and faithfully preserving the Prophet’s practices was the hallmark of Abu Huraira.",
       "reference": "Sahih al-Bukhari 1223",
       "inBookRef": "Book 21, Hadith 27",
       "uscMsaRef": "Vol. 1, Book 21, Hadith 27"

@@ -1,8 +1,8 @@
 {
   "bookNum": 69,
-  "title": "Hunting, Slaughtering",
-  "arabicTitle": "كتاب الذبائح والصيود",
-  "hinglishTitle": "Shikar Aur Zabiha",
+  "title": "Family Expenses, Maintenance (Kitab an-Nafaqat)",
+  "arabicTitle": "كتاب النفقات",
+  "hinglishTitle": "Kitab-un-Nafaqat - Ahl-o-Ayaal, Biwi Aur Bachhon Ke Kharch-o-Kaffalat Ka Bayan",
   "chapters": [
     {
       "num": 1,
@@ -13,7 +13,8 @@
         5352,
         5353,
         5354
-      ]
+      ],
+      "hinglishTitle": "Ahl-o-Ayaal Par Kharch Karne Ki Fazeelat Aur Sawab Ka Bayan"
     },
     {
       "num": 2,
@@ -22,7 +23,8 @@
       "hadithNums": [
         5355,
         5356
-      ]
+      ],
+      "hinglishTitle": "Biwi Aur Bachhon Par Kharch Karne Ke Wujoob Ka Bayan"
     },
     {
       "num": 3,
@@ -31,7 +33,8 @@
       "hadithNums": [
         5357,
         5358
-      ]
+      ],
+      "hinglishTitle": "Ahl-o-Ayaal Ke Liye Saal Bhar Ka Ration Jama Rakhne Ka Bayan"
     },
     {
       "num": 4,
@@ -40,13 +43,15 @@
       "hadithNums": [
         5359,
         5360
-      ]
+      ],
+      "hinglishTitle": "Ghaib Shauhar Ki Biwi Aur Bachhe Ke Kharch Ka Bayan"
     },
     {
       "num": 5,
       "title": "\"The mothers shall give suck to their children for two whole years, for those who desire to complete the term of suckling...\"",
       "arabicTitle": "بَابٌ",
-      "hadithNums": []
+      "hadithNums": [],
+      "hinglishTitle": "Maaon Ka Bachhon Ko Do Saal Doodh Pilane Ka Bayan"
     },
     {
       "num": 6,
@@ -54,7 +59,8 @@
       "arabicTitle": "باب عَمَلِ الْمَرْأَةِ فِي بَيْتِ زَوْجِهَا",
       "hadithNums": [
         5361
-      ]
+      ],
+      "hinglishTitle": "Aurat Ka Apne Shauhar Ke Ghar Mein Kaam-Kaaj Karne Ka Bayan"
     },
     {
       "num": 7,
@@ -62,7 +68,8 @@
       "arabicTitle": "باب خَادِمِ الْمَرْأَةِ",
       "hadithNums": [
         5362
-      ]
+      ],
+      "hinglishTitle": "Biwi Ke Liye Khaadim (Mulaazim) Ka Intezam Karne Ka Bayan"
     },
     {
       "num": 8,
@@ -70,7 +77,8 @@
       "arabicTitle": "باب خِدْمَةِ الرَّجُلِ فِي أَهْلِهِ",
       "hadithNums": [
         5363
-      ]
+      ],
+      "hinglishTitle": "Mard Ka Apne Ghar Walon Ke Kaam-Kaaj Mein Hath Batane Ka Bayan"
     },
     {
       "num": 9,
@@ -78,7 +86,8 @@
       "arabicTitle": "باب إِذَا لَمْ يُنْفِقِ الرَّجُلُ فَلِلْمَرْأَةِ أَنْ تَأْخُذَ بِغَيْرِ عِلْمِهِ مَا يَكْفِيهَا وَوَلَدَهَا بِالْمَعْرُوفِ",
       "hadithNums": [
         5364
-      ]
+      ],
+      "hinglishTitle": "Jab Shauhar Kharcha Na De To Biwi Ka Dastoor Ke Mutabiq Baghair Ijazat Lene Ka Bayan"
     },
     {
       "num": 10,
@@ -86,7 +95,8 @@
       "arabicTitle": "باب حِفْظِ الْمَرْأَةِ زَوْجَهَا فِي ذَاتِ يَدِهِ وَالنَّفَقَةِ",
       "hadithNums": [
         5365
-      ]
+      ],
+      "hinglishTitle": "Aurat Ka Shauhar Ke Maal-o-Daulat Ki Hifazat Karne Ka Bayan"
     },
     {
       "num": 11,
@@ -94,7 +104,8 @@
       "arabicTitle": "باب كِسْوَةِ الْمَرْأَةِ بِالْمَعْرُوفِ",
       "hadithNums": [
         5366
-      ]
+      ],
+      "hinglishTitle": "Biwi Ko Dastoor Ke Mutabiq Libas Muhayya Karne Ka Bayan"
     },
     {
       "num": 12,
@@ -102,7 +113,8 @@
       "arabicTitle": "باب عَوْنِ الْمَرْأَةِ زَوْجَهَا فِي وَلَدِهِ",
       "hadithNums": [
         5367
-      ]
+      ],
+      "hinglishTitle": "Biwi Ka Shauhar Ke Bachhon Ki Dekh-Bhaal Mein Madad Karne Ka Bayan"
     },
     {
       "num": 13,
@@ -110,7 +122,8 @@
       "arabicTitle": "باب نَفَقَةِ الْمُعْسِرِ عَلَى أَهْلِهِ",
       "hadithNums": [
         5368
-      ]
+      ],
+      "hinglishTitle": "Tung-Dast (Ghareeb) Shakhs Ka Apne Ghar Walon Par Kharcha Karne Ka Bayan"
     },
     {
       "num": 14,
@@ -119,7 +132,8 @@
       "hadithNums": [
         5369,
         5370
-      ]
+      ],
+      "hinglishTitle": "Waris Par Kaffalat Ka Bojh Aur Aurat Ke Hisse Ka Bayan"
     },
     {
       "num": 15,
@@ -127,7 +141,8 @@
       "arabicTitle": "باب قَوْلِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ مَنْ تَرَكَ كَلاًّ أَوْ ضَيَاعًا فَإِلَىَّ ‏\"‏‏.‏",
       "hadithNums": [
         5371
-      ]
+      ],
+      "hinglishTitle": "Jo Shakhs Qarz Ya Be-Sahara Ahl-o-Ayaal Chhod Jaye Uski Zimmedari Nabi (ﷺ) Par Hone Ka Bayan"
     },
     {
       "num": 16,
@@ -135,7 +150,8 @@
       "arabicTitle": "باب الْمَرَاضِعِ مِنَ الْمَوَالِيَاتِ وَغَيْرِهِنَّ",
       "hadithNums": [
         5372
-      ]
+      ],
+      "hinglishTitle": "Azaad Kardah Laundiyan Ya Deegar Auraton Ka Doodh Pilana (Razaa'at) Ka Bayan"
     }
   ],
   "hadiths": [
@@ -143,13 +159,13 @@
       "id": 1,
       "globalNum": 5351,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Abu Mas`ud Al-Ansari (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Mas'ud Al-Ansari (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Mas`ud Al-Ansari (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، حَدَّثَنَا شُعْبَةُ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، قَالَ سَمِعْتُ عَبْدَ اللَّهِ بْنَ يَزِيدَ الأَنْصَارِيَّ، عَنْ أَبِي مَسْعُودٍ الأَنْصَارِيِّ، فَقُلْتُ عَنِ النَّبِيِّ فَقَالَ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا أَنْفَقَ الْمُسْلِمُ نَفَقَةً عَلَى أَهْلِهِ وَهْوَ يَحْتَسِبُهَا، كَانَتْ لَهُ صَدَقَةً ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"When a Muslim spends something on his family intending to receive Allah's reward it is regarded as Sadaqa for him\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"When a Muslim spends something on his family intending to receive Allah's reward it is regarded as Sadaqa for him\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne ahl-o-ayaal par kharch karne ke azeem sawab ke baare mein irshad farmaya:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Jab koi musalman sawab ki niyat se apne ahl-o-ayaal (biwi bachhon) par kharch karta hai, to yeh kharch karna bhi uske liye sadqa (azeem sawab) ban jata hai.\"</li></ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) stated regarding the immense reward for providing for one's family:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"When a Muslim spends upon his family seeking the reward of Allah, that expenditure is recorded for him as an act of charity (Sadaqah).\"</li></ul>",
+      "summaryMessage": "Apne biwi bachhon ki parwarish par kharch karna sirf farz hi nahi balki sawab-e-jariya aur azeem sadqa hai.",
+      "summaryMessageEnglish": "Spending upon one's family with the intention of pleasing Allah is transformed into an ongoing act of rewarded charity.",
       "reference": "Sahih al-Bukhari 5351",
       "inBookRef": "Book 69, Hadith 1",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 1"
@@ -158,13 +174,13 @@
       "id": 2,
       "globalNum": 5352,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Huraira (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ قَالَ اللَّهُ أَنْفِقْ يَا ابْنَ آدَمَ أُنْفِقْ عَلَيْكَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"Allah said, 'O son of Adam (عليه السلام)! Spend, and I shall spend on you</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Allah said, 'O son of Adam! Spend, and I shall spend on you\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne Allah Ta'ala ka farman-e-aalishan bayaan farmaya:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Allah Ta'ala ne farmaya: 'Ae Adam ke bete! Tu (meri raah mein aur nek kaamo mein) kharch kar, Main tujh par kharch karunga (tere rizq mein barkat dunga).'\"</li></ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) conveyed the divine promise from the Almighty:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"Allah said: 'O son of Adam! Spend (in good causes), and I shall spend upon you (multiplying your provisions).'\"</li></ul>",
+      "summaryMessage": "Allah ke raste mein aur parwarish par kharch karne se maal kam nahi hota balki Allah Ta'ala usme mazeed barkat ata farmata hai.",
+      "summaryMessageEnglish": "Spending in righteousness and lawful maintenance never diminishes wealth; rather, Allah continually multiplies it.",
       "reference": "Sahih al-Bukhari 5352",
       "inBookRef": "Book 69, Hadith 2",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 2"
@@ -173,13 +189,13 @@
       "id": 3,
       "globalNum": 5353,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Huraira (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ قَزَعَةَ، حَدَّثَنَا مَالِكٌ، عَنْ ثَوْرِ بْنِ زَيْدٍ، عَنْ أَبِي الْغَيْثِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ السَّاعِي عَلَى الأَرْمَلَةِ وَالْمِسْكِينِ كَالْمُجَاهِدِ فِي سَبِيلِ اللَّهِ، أَوِ الْقَائِمِ اللَّيْلَ الصَّائِمِ النَّهَارَ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"The one who looks after a widow or a poor person is like a Mujahid (warrior) who fights for Allah's Cause, or like him who performs namazein all the night and fasts all the day\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"The one who looks after a widow or a poor person is like a Mujahid (warrior) who fights for Allah's Cause, or like him who performs prayers all the night and fasts all the day\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne bewaon aur miskeeno ki imdad karne wale ki fazeelat bayaan farmayi:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Bewa aur miskeen ki dekh-bhaal aur kaffalat karne wala shakhs Allah ki raah mein jihad karne wale mujahid ki tarah hai, ya us shakhs ki tarah hai jo raat bhar tahajjud padhta ho aur din bhar roza rakhta ho.\"</li></ul>",
+      "englishText": "<p>The Prophet (ﷺ) articulated the tremendous virtues of supporting widows and the destitute:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"The one who looks after and supports a widow or an impoverished person is like a warrior fighting for the Cause of Allah, or like the worshipper who prays all night without fatigue and fasts all day continuously.\"</li></ul>",
+      "summaryMessage": "Bewa aur zaroorat-mand ki maali-o-ikhlasi madad karna jihad aur daimi ibadat ke barabar ajar rakhta hai.",
+      "summaryMessageEnglish": "Caring for the vulnerable and impoverished holds an enduring reward commensurate with struggle in Allah's cause and continuous devotion.",
       "reference": "Sahih al-Bukhari 5353",
       "inBookRef": "Book 69, Hadith 3",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 3"
@@ -188,13 +204,13 @@
       "id": 4,
       "globalNum": 5354,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Sa`d (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Sa`d (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Hazrat Sa'd bin Abi Waqqas (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Sa`d bin Abi Waqqas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، أَخْبَرَنَا سُفْيَانُ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، عَنْ عَامِرِ بْنِ سَعْدٍ، عَنْ سَعْد ٍ ـ رضى الله عنه ـ قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَعُودُنِي وَأَنَا مَرِيضٌ بِمَكَّةَ، فَقُلْتُ لِي مَالٌ أُوصِي بِمَالِي كُلِّهِ قَالَ ‏\"‏ لاَ ‏\"‏‏.‏ قُلْتُ فَالشَّطْرُ قَالَ ‏\"‏ لاَ ‏\"‏‏.‏ قُلْتُ فَالثُّلُثُ قَالَ ‏\"‏ الثُّلُثُ، وَالثُّلُثُ كَثِيرٌ، أَنْ تَدَعَ وَرَثَتَكَ أَغْنِيَاءَ خَيْرٌ مِنْ أَنْ تَدَعَهُمْ عَالَةً، يَتَكَفَّفُونَ النَّاسَ فِي أَيْدِيهِمْ، وَمَهْمَا أَنْفَقْتَ فَهُوَ لَكَ صَدَقَةٌ حَتَّى اللُّقْمَةَ تَرْفَعُهَا فِي فِي امْرَأَتِكَ، وَلَعَلَّ اللَّهَ يَرْفَعُكَ، يَنْتَفِعُ بِكَ نَاسٌ وَيُضَرُّ بِكَ آخَرُونَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) visited me at Mecca while I was ill. Maine arz kiya (to him), \"I have property; May I bequeath all my property in Allah's Cause?\"</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"No.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"No.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"One-third (is alright), yet it is still too much, for you'd better leave your inheritors wealthy than leave them poor, begging of others. Whatever you spend will be considered a Sadaqa for you, even the mouthful of food you put in the mouth of your wife. Anyhow Allah may let you recover, so that some people may benefit by you and others be harmed by you\"</li>\n</ul>",
-      "englishText": "<p>The Prophet (ﷺ) visited me at Mecca while I was ill. I said (to him), \"I have property; May I bequeath all my property in Allah's Cause?\"</p>\n<ul>\n  <li><strong>He said:</strong> \"No.\"</li>\n  <li><strong>He said:</strong> \"No.\"</li>\n  <li><strong>He said:</strong> \"One-third (is alright), yet it is still too much, for you'd better leave your inheritors wealthy than leave them poor, begging of others. Whatever you spend will be considered a Sadaqa for you, even the mouthful of food you put in the mouth of your wife. Anyhow Allah may let you recover, so that some people may benefit by you and others be harmed by you\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) Makkah mein meri beemari ki ayadat ke liye tashreef laaye. Maine arz kiya: \"Ya Rasoolullah! Mere paas bohot maal hai, to kya main apna saara maal wasiyat kar doon?\" Aap (ﷺ) ne farmaya: \"Nahi.\" Maine kaha: \"Aadha maal?\" Aap (ﷺ) ne farmaya: \"Nahi.\" Maine pucha: \"Ek-tihaai (1/3)?\":</p><ul><li><strong>Aap (ﷺ) ne farmaya:</strong> \"Ek-tihaai (theek hai) aur ek-tihaai bhi bohot hai; tum apne warison ko ameer chhod kar jao yeh is se behtar hai ke unhe faqa-kash chhod jao ke wo logon ke aage haath phailate phirein. Aur jo kuch bhi tum kharch karoge wo sadqa hoga, yahan tak ke wo luqma bhi jo tum apni biwi ke munh mein daalte ho!\"</li></ul>",
+      "englishText": "<p>The Prophet (ﷺ) visited me during my illness in Mecca. I said: 'O Allah's Messenger! I possess substantial wealth; may I bequeath all of it in Allah's cause?' He said: 'No.' I said: 'Half of it?' He said: 'No.' I asked: 'One-third?':</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"One-third (is lawful), and one-third is still plenty; for you to leave your heirs wealthy is far better than leaving them destitute, begging from people. Whatever you spend will be reckoned as charity for you, even the morsel you lift to your wife's mouth!\"</li></ul>",
+      "summaryMessage": "Wasiyat sirf ek-tihai tak jaiz hai; warison ka maali tahaffuz aur biwi ke munh mein luqma daalna bhi ibadat aur ajar ka bais hai.",
+      "summaryMessageEnglish": "A bequest cannot exceed one-third of total assets; safeguarding heirs economically and feeding one's wife are celebrated acts of worship.",
       "reference": "Sahih al-Bukhari 5354",
       "inBookRef": "Book 69, Hadith 4",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 4"
@@ -203,13 +219,13 @@
       "id": 5,
       "globalNum": 5355,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Huraira (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عُمَرُ بْنُ حَفْصٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا الأَعْمَشُ، حَدَّثَنَا أَبُو صَالِحٍ، قَالَ حَدَّثَنِي أَبُو هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ أَفْضَلُ الصَّدَقَةِ مَا تَرَكَ غِنًى، وَالْيَدُ الْعُلْيَا خَيْرٌ مِنَ الْيَدِ السُّفْلَى، وَابْدَأْ بِمَنْ تَعُولُ ‏\"‏‏.‏ تَقُولُ الْمَرْأَةُ إِمَّا أَنْ تُطْعِمَنِي وَإِمَّا أَنْ تُطَلِّقَنِي‏.‏ وَيَقُولُ الْعَبْدُ أَطْعِمْنِي وَاسْتَعْمِلْنِي‏.‏ وَيَقُولُ الاِبْنُ أَطْعِمْنِي، إِلَى مَنْ تَدَعُنِي فَقَالُوا يَا أَبَا هُرَيْرَةَ سَمِعْتَ هَذَا مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏ قَالَ لاَ هَذَا مِنْ كِيسِ أَبِي هُرَيْرَةَ‏.‏",
-      "hinglishText": "<p>\"Nabi (ﷺ) ne farmaya, 'The best alms is that which is given when one is rich, and a giving hand is better than a taking one, and you should start first to support your dependents.' A wife says, 'You should either provide me with food or divorce me.' A slave says, 'Give me food and enjoy my service.\" A son says, \"Give me food; to whom do you leave me?\" The people said, \"O Abu Huraira! Did you hear that from Allah ke Rasool (ﷺ) ?\"</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"No, it is from my own self\"</li>\n</ul>",
-      "englishText": "<p>\"The Prophet (ﷺ) said, 'The best alms is that which is given when one is rich, and a giving hand is better than a taking one, and you should start first to support your dependents.' A wife says, 'You should either provide me with food or divorce me.' A slave says, 'Give me food and enjoy my service.\" A son says, \"Give me food; to whom do you leave me?\" The people said, \"O Abu Huraira! Did you hear that from Allah's Messenger (ﷺ) ?\"</p>\n<ul>\n  <li><strong>He said:</strong> \"No, it is from my own self\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne sadqa aur kaffalat ki tarteeb ke baare mein farmaya:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Afzal sadqa wo hai jiske baad insaan khud ghani (be-niaz) rahe, aur upar wala (dene wala) haath neeche wale (maangne wale) haath se behtar hai, aur kharch karne ki ibteda unse karo jinki parwarish tumhare zimme hai.\"</li></ul><p>Biwi kehti hai: 'Mujhe kharcha do ya talaq do,' ghulam kehta hai: 'Mujhe khana do aur kaam lo,' aur beta kehta hai: 'Mujhe kis par chhod kar jate ho?'</p>",
+      "englishText": "<p>The Prophet (ﷺ) explained the priority of charitable spending and dependent support:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"The best charity is that given when one remains self-sufficient, the upper (giving) hand is superior to the lower (receiving) hand, and begin spending upon those who are your direct dependents.\"</li></ul><p>The wife says, 'Feed me or divorce me,' the servant says, 'Feed me and employ me,' and the son says, 'To whom do you abandon me?'</p>",
+      "summaryMessage": "Sadqe mein pehla haqq ahl-o-ayaal ka hai; unhein kharcha dena shariat mein sabse muqaddam farz hai.",
+      "summaryMessageEnglish": "Family dependents possess primary legal claim upon spending; their maintenance takes absolute precedence over voluntary charity.",
       "reference": "Sahih al-Bukhari 5355",
       "inBookRef": "Book 69, Hadith 5",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 5"
@@ -218,13 +234,13 @@
       "id": 6,
       "globalNum": 5356,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Huraira (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا سَعِيدُ بْنُ عُفَيْرٍ، قَالَ حَدَّثَنِي اللَّيْثُ، قَالَ حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ خَالِدِ بْنِ مُسَافِرٍ، عَنِ ابْنِ شِهَابٍ، عَنِ ابْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ خَيْرُ الصَّدَقَةِ مَا كَانَ عَنْ ظَهْرِ غِنًى، وَابْدَأْ بِمَنْ تَعُولُ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"The best alms is that which you give when you are rich, and you should start first to support your dependants</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"The best alms is that which you give when you are rich, and you should start first to support your dependants\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne kharch aur zimmedari ke baare mein irshad farmaya:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Behtareen sadqa wo hai jo khush-haali ki halat mein diya jaye, aur sadqe ki ibteda apne ahl-o-ayaal se karo.\"</li></ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) decreed regarding spending and domestic priorities:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"The finest charity is that which is given out of surplus wealth, and commence spending upon those who are under your direct care.\"</li></ul>",
+      "summaryMessage": "Ghar walon ki kaffalat mehez zimmedari nahi balki Allah ke nazdeek sabse afzal sadqa hai.",
+      "summaryMessageEnglish": "Providing adequate maintenance for household dependents is deemed the most noble form of continuous charity.",
       "reference": "Sahih al-Bukhari 5356",
       "inBookRef": "Book 69, Hadith 6",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 6"
@@ -233,13 +249,13 @@
       "id": 7,
       "globalNum": 5357,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Hazrat Umar bin Al-Khattab (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated `Umar bin Al-Khattab (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنِي مُحَمَّدُ بْنُ سَلاَمٍ، أَخْبَرَنَا وَكِيعٌ، عَنِ ابْنِ عُيَيْنَةَ، قَالَ قَالَ لِي مَعْمَرٌ قَالَ لِي الثَّوْرِيُّ هَلْ سَمِعْتَ فِي الرَّجُلِ يَجْمَعُ لأَهْلِهِ قُوتَ سَنَتِهِمْ أَوْ بَعْضِ السَّنَةِ قَالَ مَعْمَرٌ فَلَمْ يَحْضُرْنِي، ثُمَّ ذَكَرْتُ حَدِيثًا حَدَّثَنَاهُ ابْنُ شِهَابٍ الزُّهْرِيُّ عَنْ مَالِكِ بْنِ أَوْسٍ عَنْ عُمَرَ ـ رضى الله عنه ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَبِيعُ نَخْلَ بَنِي النَّضِيرِ، وَيَحْبِسُ لأَهْلِهِ قُوتَ سَنَتِهِمْ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) used to sell the dates of the garden of Bani An-Nadir and store for his family so much food as would cover their needs for a whole year</p>",
-      "englishText": "<p>The Prophet (ﷺ) used to sell the dates of the garden of Bani An-Nadir and store for his family so much food as would cover their needs for a whole year</p>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Hazrat Umar (رضي الله عنه) ne bayan kiya ke Rasoolullah (ﷺ) Banu Nadir ke baghaat ki khajoorein farokht farmate the:</p><ul><li><strong>Hazrat Umar (رضي الله عنه) ne farmaya:</strong> \"Nabi Kareem (ﷺ) khajoorein bech kar us se apne ahl-o-ayaal ke liye saal bhar ka ration (ghalla) zakheera farma lete the, aur baqi bacha hua maal Allah ke raste mein ghode aur hathiyar tayyar karne par kharch farmate the.\"</li></ul>",
+      "englishText": "<p>`Umar bin Al-Khattab narrated regarding the management of resources from Banu An-Nadir:</p><ul><li><strong>`Umar (رضي الله عنه) said:</strong> \"The Prophet (ﷺ) used to sell dates from the properties of Banu An-Nadir and store from the proceeds sufficient provisions to feed his family for a full year, reserving any remaining surplus for preparing horses and weapons in Allah's cause.\"</li></ul>",
+      "summaryMessage": "Ghar walon ke liye aainda zaroorat ke tehat saal bhar ka rashan jama rakhna tawakul ke khilaf nahi balki sunnat-e-Rasool hai.",
+      "summaryMessageEnglish": "Storing annual provisions for domestic sustenance does not contradict reliance on Allah; it exemplifies wise prophetic management.",
       "reference": "Sahih al-Bukhari 5357",
       "inBookRef": "Book 69, Hadith 7",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 7"
@@ -251,10 +267,10 @@
       "narrator": "Riwayat hai: Malik bin Aus bin Al-Hadathan (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Malik bin Aus bin Al-Hadathan (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا سَعِيدُ بْنُ عُفَيْرٍ، قَالَ حَدَّثَنِي اللَّيْثُ، قَالَ حَدَّثَنِي عُقَيْلٌ، عَنِ ابْنِ شِهَابٍ، قَالَ أَخْبَرَنِي مَالِكُ بْنُ أَوْسِ بْنِ الْحَدَثَانِ، وَكَانَ، مُحَمَّدُ بْنُ جُبَيْرِ بْنِ مُطْعِمٍ ذَكَرَ لِي ذِكْرًا مِنْ حَدِيثِهِ، فَانْطَلَقْتُ حَتَّى دَخَلْتُ عَلَى مَالِكِ بْنِ أَوْسٍ فَسَأَلْتُهُ فَقَالَ مَالِكٌ انْطَلَقْتُ حَتَّى أَدْخُلَ عَلَى عُمَرَ، إِذْ أَتَاهُ حَاجِبُهُ يَرْفَا فَقَالَ هَلْ لَكَ فِي عُثْمَانَ وَعَبْدِ الرَّحْمَنِ وَالزُّبَيْرِ وَسَعْدٍ يَسْتَأْذِنُونَ قَالَ نَعَمْ‏.‏ فَأَذِنَ لَهُمْ ـ قَالَ ـ فَدَخَلُوا وَسَلَّمُوا فَجَلَسُوا، ثُمَّ لَبِثَ يَرْفَا قَلِيلاً فَقَالَ لِعُمَرَ هَلْ لَكَ فِي عَلِيٍّ وَعَبَّاسٍ قَالَ نَعَمْ‏.‏ فَأَذِنَ لَهُمَا، فَلَمَّا دَخَلاَ سَلَّمَا وَجَلَسَا، فَقَالَ عَبَّاسٌ يَا أَمِيرَ الْمُؤْمِنِينَ اقْضِ بَيْنِي وَبَيْنَ هَذَا‏.‏ فَقَالَ الرَّهْطُ عُثْمَانُ وَأَصْحَابُهُ يَا أَمِيرَ الْمُؤْمِنِينَ اقْضِ بَيْنَهُمَا، وَأَرِحْ أَحَدَهُمَا مِنَ الآخَرِ‏.‏ فَقَالَ عُمَرُ اتَّئِدُوا أَنْشُدُكُمْ بِاللَّهِ الَّذِي بِهِ تَقُومُ السَّمَاءُ وَالأَرْضُ، هَلْ تَعْلَمُونَ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ لاَ نُورَثُ مَا تَرَكْنَا صَدَقَةٌ ‏\"‏‏.‏ يُرِيدُ رَسُولُ اللَّهِ صلى الله عليه وسلم نَفْسَهُ‏.‏ قَالَ الرَّهْطُ قَدْ قَالَ ذَلِكَ‏.‏ فَأَقْبَلَ عُمَرُ عَلَى عَلِيٍّ وَعَبَّاسٍ فَقَالَ أَنْشُدُكُمَا بِاللَّهِ هَلْ تَعْلَمَانِ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ذَلِكَ قَالاَ قَدْ قَالَ ذَلِكَ‏.‏ قَالَ عُمَرُ فَإِنِّي أُحَدِّثُكُمْ عَنْ هَذَا الأَمْرِ، إِنَّ اللَّهَ كَانَ خَصَّ رَسُولَهُ صلى الله عليه وسلم فِي هَذَا الْمَالِ بِشَىْءٍ لَمْ يُعْطِهِ أَحَدًا غَيْرَهُ، قَالَ اللَّهُ ‏{‏مَا أَفَاءَ اللَّهُ عَلَى رَسُولِهِ مِنْهُمْ فَمَا أَوْجَفْتُمْ عَلَيْهِ مِنْ خَيْلٍ‏}‏ إِلَى قَوْلِهِ ‏{‏قَدِيرٌ‏}‏‏.‏ فَكَانَتْ هَذِهِ خَالِصَةً لِرَسُولِ اللَّهِ صلى الله عليه وسلم وَاللَّهِ مَا احْتَازَهَا دُونَكُمْ وَلاَ اسْتَأْثَرَ بِهَا عَلَيْكُمْ، لَقَدْ أَعْطَاكُمُوهَا وَبَثَّهَا فِيكُمْ، حَتَّى بَقِيَ مِنْهَا هَذَا الْمَالُ، فَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُنْفِقُ عَلَى أَهْلِهِ نَفَقَةَ سَنَتِهِمْ مِنْ هَذَا الْمَالِ، ثُمَّ يَأْخُذُ مَا بَقِيَ، فَيَجْعَلُهُ مَجْعَلَ مَالِ اللَّهِ، فَعَمِلَ بِذَلِكَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَيَاتَهُ، أَنْشُدُكُمْ بِاللَّهِ، هَلْ تَعْلَمُونَ ذَلِكَ قَالُوا نَعَمْ‏.‏ قَالَ لِعَلِيٍّ وَعَبَّاسٍ أَنْشُدُكُمَا بِاللَّهِ هَلْ تَعْلَمَانِ ذَلِكَ قَالاَ نَعَمْ‏.‏ ثُمَّ تَوَفَّى اللَّهُ نَبِيَّهُ صلى الله عليه وسلم فَقَالَ أَبُو بَكْرٍ أَنَا وَلِيُّ رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَبَضَهَا أَبُو بَكْرٍ يَعْمَلُ فِيهَا بِمَا عَمِلَ بِهِ فِيهَا رَسُولُ اللَّهِ صلى الله عليه وسلم وَأَنْتُمَا حِينَئِذٍ ـ وَأَقْبَلَ عَلَى عَلِيٍّ وَعَبَّاسٍ ـ تَزْعُمَانِ أَنَّ أَبَا بَكْرٍ كَذَا وَكَذَا، وَاللَّهُ يَعْلَمُ أَنَّهُ فِيهَا صَادِقٌ بَارٌّ رَاشِدٌ تَابِعٌ لِلْحَقِّ، ثُمَّ تَوَفَّى اللَّهُ أَبَا بَكْرٍ فَقُلْتُ أَنَا وَلِيُّ رَسُولِ اللَّهِ صلى الله عليه وسلم وَأَبِي بَكْرٍ، فَقَبَضْتُهَا سَنَتَيْنِ أَعْمَلُ فِيهَا بِمَا عَمِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَأَبُو بَكْرٍ، ثُمَّ جِئْتُمَانِي وَكَلِمَتُكُمَا وَاحِدَةٌ وَأَمْرُكُمَا جَمِيعٌ، جِئْتَنِي تَسْأَلُنِي نَصِيبَكَ مِنِ ابْنِ أَخِيكَ، وَأَتَى هَذَا يَسْأَلُنِي نَصِيبَ امْرَأَتِهِ مِنْ أَبِيهَا، فَقُلْتُ إِنْ شِئْتُمَا دَفَعْتُهُ إِلَيْكُمَا عَلَى أَنَّ عَلَيْكُمَا عَهْدَ اللَّهِ وَمِيثَاقَهُ لَتَعْمَلاَنِ فِيهَا بِمَا عَمِلَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم وَبِمَا عَمِلَ بِهِ فِيهَا أَبُو بَكْرٍ، وَبِمَا عَمِلْتُ بِهِ فِيهَا، مُنْذُ وُلِّيتُهَا، وَإِلاَّ فَلاَ تُكَلِّمَانِي فِيهَا فَقُلْتُمَا ادْفَعْهَا إِلَيْنَا بِذَلِكَ‏.‏ فَدَفَعْتُهَا إِلَيْكُمَا بِذَلِكَ، أَنْشُدُكُمْ بِاللَّهِ هَلْ دَفَعْتُهَا إِلَيْهِمَا بِذَلِكَ فَقَالَ الرَّهْطُ نَعَمْ‏.‏ قَالَ فَأَقْبَلَ عَلَى عَلِيٍّ وَعَبَّاسٍ فَقَالَ أَنْشُدُكُمَا بِاللَّهِ هَلْ دَفَعْتُهَا إِلَيْكُمَا بِذَلِكَ قَالاَ نَعَمْ‏.‏ قَالَ أَفَتَلْتَمِسَانِ مِنِّي قَضَاءً غَيْرَ ذَلِكَ، فَوَالَّذِي بِإِذْنِهِ تَقُومُ السَّمَاءُ وَالأَرْضُ لاَ أَقْضِي فِيهَا قَضَاءً غَيْرَ ذَلِكَ، حَتَّى تَقُومَ السَّاعَةُ، فَإِنْ عَجَزْتُمَا عَنْهَا فَادْفَعَاهَا فَأَنَا أَكْفِيكُمَاهَا‏.‏",
-      "hinglishText": "<p>Once I set out to visit `Umar (bin Al-Khattab).  (While I was sitting there with him his gate-keeper, Yarfa, came and said, \"Uthman `AbdurRahman (bin `Auf), Az-Zubair and Sa`d (bin Abi Waqqas) are seeking permission (to meet you).\" `Umar said, \"Yes.  So he admitted them and they entered, greeted, and sat down.  After a short while Yarfa came again and said to `Umar 'Shall I admit `Ali and `Abbas?\" `Umar said, \"Yes.\" He admitted them and when they entered, they greeted and sat down.  `Abbas said, \"O Chief of the momino!  Judge between me and this (`Ali).\" The group, `Uthman and his sahaba Sa`d, 'O Chief of the momino!  Judge between them and relieve one from the other.\" `Umar said.  Wait!  I beseech you by Allah, by Whose permission both the Heaven and the Earth stand fast !  Do you know that Allah ke Rasool (ﷺ) said.  'We (Apostles) do not bequeath anything to our heirs, but whatever we leave is to be given in sadqa.' And by that Allah ke Rasool (ﷺ) meant himself?\" The group said, \"He did say so.\" `Umar then turned towards 'Ali and `Abbas and said.  \"I beseech you both by Allah, do you know that Allah ke Rasool (ﷺ) said that?\" Unhone arz kiya, 'Yes \" `Umar said, \"Now, let me talk to you about this matter.  Allah favored His Apostle with something of this property (war booty) which He did not give to anybody else.  And Allah said:-- 'And what Allah has bestowed on His Apostle (as Fai Booty) from them for which you made no expedition with either cavalry or camelry .  .</p>\n<p>.  Allah is Able to do all things.' (59.6) So this property was especially granted to Allah ke Rasool (ﷺ).  But by Allah he neither withheld it from you, nor did he keep it for himself and deprive you of it, but he gave it all to you and distributed it among you till only this remained out of it.  And out of this property Allah ke Rasool (ﷺ) used to provide his family with their yearly needs, and whatever remained, he would spend where Allah's Property (the revenues of Zakat) used to be spent.  Allah ke Rasool (ﷺ) kept on acting like this throughout his lifetime.  Now I beseech you by Allah, do you know that?\" Unhone arz kiya, \"Yes.\" Then `Umar said to `Ali and `Abbas, \"I beseech you by Allah, do you both know that?\" Unhone arz kiya, \"Yes.\" `Umar added, \"When Allah had taken His Apostle unto Him, Abu Bakr said, 'I am the successor of Allah ke Rasool (ﷺ).  So he took charge of that property and did with it the same what Allah ke Rasool (ﷺ) used to do, and both of you knew all about it then.\" Then `Umar turned towards `Ali and `Abbas and said, \"You both claim that Abu- Bakr was so-and-so!  But Allah knows that he was honest, sincere, pious and right (in that matter).  Then Allah caused Abu Bakr to die, and Maine arz kiya, 'I am the successor of Allah ke Rasool (ﷺ) and Abu Bakr.' So I kept this property in my possession for the first two years of my rule, and I used to do the same with it as Allah ke Rasool (ﷺ) and Abu Bakr used to do.  Later both of you (`Ali and `Abbas) came to me with the same claim and the same problem.  (O `Abbas!) You came to me demanding your share from (the inheritance of) the son of your brother, and he (`Ali) came to me demanding his wives share from (the inheritance of) her father.  So Maine arz kiya to you, 'If you wish I will hand over this property to you, on condition that you both promise me before Allah that you will manage it in the same way as Allah ke Rasool (ﷺ) and Abu Bakr did, and as I have done since the beginning of my rule; otherwise you should not speak to me about it.' So you both said, 'Hand over this property to us on this condition.' And on this condition I handed it over to you.  I beseech you by Allah, did I hand it over to them on that condition?\" The group said, \"Yes.\" `Umar then faced `Ali and `Abbas and said, \"I beseech you both by Allah, did I hand it over to you both on that condition?\" They both said, \"Yes.\" `Umar added, \"Do you want me now to give a decision other than that?  By Him with Whose permission (order) both the Heaven and the Earth stand fast, I will never give any decision other than that till Qayamat ki Ghadi is established!  But if you are unable to manage it (that property), then return it to me and I will be sufficient for it on your behalf</p>",
-      "englishText": "<p>Once I set out to visit `Umar (bin Al-Khattab).  (While I was sitting there with him his gate-keeper, Yarfa, came and said, \"Uthman `AbdurRahman (bin `Auf), Az-Zubair and Sa`d (bin Abi Waqqas) are seeking permission (to meet you).\" `Umar said, \"Yes.  So he admitted them and they entered, greeted, and sat down.  After a short while Yarfa came again and said to `Umar 'Shall I admit `Ali and `Abbas?\" `Umar said, \"Yes.\" He admitted them and when they entered, they greeted and sat down.  `Abbas said, \"O Chief of the Believers!  Judge between me and this (`Ali).\" The group, `Uthman and his companions Sa`d, 'O Chief of the Believers!  Judge between them and relieve one from the other.\" `Umar said.  Wait!  I beseech you by Allah, by Whose permission both the Heaven and the Earth stand fast !  Do you know that Allah's Messenger (ﷺ) said.  'We (Apostles) do not bequeath anything to our heirs, but whatever we leave is to be given in charity.' And by that Allah's Messenger (ﷺ) meant himself?\" The group said, \"He did say so.\" `Umar then turned towards 'Ali and `Abbas and said.  \"I beseech you both by Allah, do you know that Allah's Messenger (ﷺ) said that?\" They said, 'Yes \" `Umar said, \"Now, let me talk to you about this matter.  Allah favored His Apostle with something of this property (war booty) which He did not give to anybody else.  And Allah said:-- 'And what Allah has bestowed on His Apostle (as Fai Booty) from them for which you made no expedition with either cavalry or camelry .  .</p>\n<p>.  Allah is Able to do all things.' (59.6) So this property was especially granted to Allah's Messenger (ﷺ).  But by Allah he neither withheld it from you, nor did he keep it for himself and deprive you of it, but he gave it all to you and distributed it among you till only this remained out of it.  And out of this property Allah's Messenger (ﷺ) used to provide his family with their yearly needs, and whatever remained, he would spend where Allah's Property (the revenues of Zakat) used to be spent.  Allah's Messenger (ﷺ) kept on acting like this throughout his lifetime.  Now I beseech you by Allah, do you know that?\" They said, \"Yes.\" Then `Umar said to `Ali and `Abbas, \"I beseech you by Allah, do you both know that?\" They said, \"Yes.\" `Umar added, \"When Allah had taken His Apostle unto Him, Abu Bakr said, 'I am the successor of Allah's Messenger (ﷺ).  So he took charge of that property and did with it the same what Allah's Messenger (ﷺ) used to do, and both of you knew all about it then.\" Then `Umar turned towards `Ali and `Abbas and said, \"You both claim that Abu- Bakr was so-and-so!  But Allah knows that he was honest, sincere, pious and right (in that matter).  Then Allah caused Abu Bakr to die, and I said, 'I am the successor of Allah's Messenger (ﷺ) and Abu Bakr.' So I kept this property in my possession for the first two years of my rule, and I used to do the same with it as Allah's Messenger (ﷺ) and Abu Bakr used to do.  Later both of you (`Ali and `Abbas) came to me with the same claim and the same problem.  (O `Abbas!) You came to me demanding your share from (the inheritance of) the son of your brother, and he (`Ali) came to me demanding his wives share from (the inheritance of) her father.  So I said to you, 'If you wish I will hand over this property to you, on condition that you both promise me before Allah that you will manage it in the same way as Allah's Messenger (ﷺ) and Abu Bakr did, and as I have done since the beginning of my rule; otherwise you should not speak to me about it.' So you both said, 'Hand over this property to us on this condition.' And on this condition I handed it over to you.  I beseech you by Allah, did I hand it over to them on that condition?\" The group said, \"Yes.\" `Umar then faced `Ali and `Abbas and said, \"I beseech you both by Allah, did I hand it over to you both on that condition?\" They both said, \"Yes.\" `Umar added, \"Do you want me now to give a decision other than that?  By Him with Whose permission (order) both the Heaven and the Earth stand fast, I will never give any decision other than that till the Hour is established!  But if you are unable to manage it (that property), then return it to me and I will be sufficient for it on your behalf</p>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Hazrat Umar (رضي الله عنه) ne Sahaba-e-Kiram ke samne Rasoolullah (ﷺ) ke faey (ghaneemat) ke maalon ki taqseem ka zikr farmaya:</p><ul><li><strong>Hazrat Umar (رضي الله عنه) ne farmaya:</strong> \"Nabi Kareem (ﷺ) is maal mein se apne ahl-o-ayaal par saal bhar ka kharcha farmate the, aur jo kuch baqi bachta use bait-ul-maal mein daakhil karke musalmano ki maslehat par kharch farmate the.\"</li></ul>",
+      "englishText": "<p>`Umar bin Al-Khattab recounted before senior Companions how the Prophet (ﷺ) allocated state revenue from properties granted without conflict (Fai):</p><ul><li><strong>`Umar (رضي الله عنه) said:</strong> \"The Prophet (ﷺ) would provide from this property the annual provisions for his family, and whatever surplus remained was deposited into the treasury for the welfare and military defense of the Muslims.\"</li></ul>",
+      "summaryMessage": "Hukamraan aur sarbarah ke liye zaroori hai ke wo ahl-o-ayaal ki kaffalat ke baad bache hue wasail aam musalmano ki bhalai mein lagaye.",
+      "summaryMessageEnglish": "Leaders must responsibly balance primary familial duties before deploying collective public resources for community welfare.",
       "reference": "Sahih al-Bukhari 5358",
       "inBookRef": "Book 69, Hadith 8",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 8"
@@ -263,13 +279,13 @@
       "id": 9,
       "globalNum": 5359,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Hazrat Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا ابْنُ مُقَاتِلٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا يُونُسُ، عَنِ ابْنِ شِهَابٍ، أَخْبَرَنِي عُرْوَةُ، أَنَّ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ جَاءَتْ هِنْدُ بِنْتُ عُتْبَةَ فَقَالَتْ يَا رَسُولَ اللَّهِ إِنَّ أَبَا سُفْيَانَ رَجُلٌ مِسِّيكٌ، فَهَلْ عَلَىَّ حَرَجٌ أَنْ أُطْعِمَ مِنَ الَّذِي لَهُ عِيَالَنَا قَالَ ‏ \"‏ لاَ إِلاَّ بِالْمَعْرُوفِ ‏\"‏‏.‏",
-      "hinglishText": "<p>Hind bint `Utba came and said, \"O Allah ke Rasool (ﷺ)! Abu Sufyan is a miser so is it sinful of me to feed our children from his property?\" Allah ke Rasool (ﷺ) said, \"No except if you take for your needs what is just and reasonable</p>",
-      "englishText": "<p>Hind bint `Utba came and said, \"O Allah's Messenger (ﷺ)! Abu Sufyan is a miser so is it sinful of me to feed our children from his property?\"</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"No except if you take for your needs what is just and reasonable\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Hind bint Utba (Abu Sufyan ki biwi) ne Rasoolullah (ﷺ) ki khidmat mein aakar arz kiya: \"Ya Rasoolullah! Abu Sufyan bohot kanjoos (bakheel) shakhs hain, to kya mujh par koi gunaah hai agar main unke maal mein se chupke se apne aur apne bachhon ke liye kuch le loon?\":</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Dastoor aur munasib tareeqe ke mutabiq utna le lo jo tujhe aur tere bachhon ko kaafi ho jaye.\"</li></ul>",
+      "englishText": "<p>Hind bint `Utba came to Allah's Messenger (ﷺ) saying: 'O Allah's Messenger! Abu Sufyan is a stingy man, so is there any sin upon me if I secretly take from his property to provide for myself and my children?':</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"Take in an equitable, customary manner that which is sufficient for you and your children's needs.\"</li></ul>",
+      "summaryMessage": "Agar shauhar kaffalat mein kotahi kare to biwi ko dastoor ke mutabiq baghair bataye zaroori kharcha lene ki shar'i ijazat hai.",
+      "summaryMessageEnglish": "If a husband withholds adequate sustenance, his wife is legally justified in taking what is reasonably required for basic family survival.",
       "reference": "Sahih al-Bukhari 5359",
       "inBookRef": "Book 69, Hadith 9",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 9"
@@ -278,13 +294,13 @@
       "id": 10,
       "globalNum": 5360,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Huraira (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ هَمَّامٍ، قَالَ سَمِعْتُ أَبَا هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا أَنْفَقَتِ الْمَرْأَةُ مِنْ كَسْبِ زَوْجِهَا عَنْ غَيْرِ أَمْرِهِ فَلَهُ نِصْفُ أَجْرِهِ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"If the wife gives of her husband's property (something in sadqa) without his permission, he will get half the reward\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"If the wife gives of her husband's property (something in charity) without his permission, he will get half the reward\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne shauhar ki ijazat ke baghair nafli sadqa karne ke baare mein irshad farmaya:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Agar aurat apne shauhar ki kamai mein se uski ijazat ke baghair kharch kare, to shauhar ko aadha sawab milta hai.\"</li></ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) guided on charitable spending from the husband's resources:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"If a wife dispenses in charity from her husband's earnings without explicit prior order, the husband receives half the spiritual reward.\"</li></ul>",
+      "summaryMessage": "Aurat ko shauhar ke maal mein aam ijazat ya riza-mandi ke daire mein kharch karna chahiye, jisse dono ko ajar milta hai.",
+      "summaryMessageEnglish": "Charity distributed conscientiously within customary marital goodwill secures divine rewards for both spouses.",
       "reference": "Sahih al-Bukhari 5360",
       "inBookRef": "Book 69, Hadith 10",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 10"
@@ -293,13 +309,13 @@
       "id": 11,
       "globalNum": 5361,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: `Ali (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Ali (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Hazrat Ali bin Abi Talib (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated `Ali bin Abi Talib (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَحْيَى، عَنْ شُعْبَةَ، قَالَ حَدَّثَنِي الْحَكَمُ، عَنِ ابْنِ أَبِي لَيْلَى، حَدَّثَنَا عَلِيٌّ، أَنَّ فَاطِمَةَ ـ عَلَيْهِمَا السَّلاَمُ ـ أَتَتِ النَّبِيَّ صلى الله عليه وسلم تَشْكُو إِلَيْهِ مَا تَلْقَى فِي يَدِهَا مِنَ الرَّحَى، وَبَلَغَهَا أَنَّهُ جَاءَهُ رَقِيقٌ فَلَمْ تُصَادِفْهُ، فَذَكَرَتْ ذَلِكَ لِعَائِشَةَ، فَلَمَّا جَاءَ أَخْبَرَتْهُ عَائِشَةُ ـ قَالَ ـ فَجَاءَنَا وَقَدْ أَخَذْنَا مَضَاجِعَنَا، فَذَهَبْنَا نَقُومُ فَقَالَ ‏\"‏ عَلَى مَكَانِكُمَا ‏\"‏‏.‏ فَجَاءَ فَقَعَدَ بَيْنِي وَبَيْنَهَا حَتَّى وَجَدْتُ بَرْدَ قَدَمَيْهِ عَلَى بَطْنِي فَقَالَ ‏\"‏ أَلاَ أَدُلُّكُمَا عَلَى خَيْرٍ مِمَّا سَأَلْتُمَا، إِذَا أَخَذْتُمَا مَضَاجِعَكُمَا ـ أَوْ أَوَيْتُمَا إِلَى فِرَاشِكُمَا ـ فَسَبِّحَا ثَلاَثًا وَثَلاَثِينَ، وَاحْمَدَا ثَلاَثًا وَثَلاَثِينَ، وَكَبِّرَا أَرْبَعًا وَثَلاَثِينَ، فَهْوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>Fatima went to Nabi (ﷺ) complaining about the bad effect of the stone hand-mill on her hand. She heard that Nabi (ﷺ) had received a few slave girls. But (when she came there) she did not find him, so she mentioned her problem to `Aisha. When Nabi (ﷺ) came, `Aisha informed him about that. `Ali added, \"So Nabi (ﷺ) came to us when we had gone to bed. We wanted to get up (on his arrival) but Unhone farmaya, 'Stay where you are.\" Then he came and sat between me and her and I felt the coldness of his feet on my `Abdomen.</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Shall I direct you to something better than what you have requested? When you go to bed say 'Subhan Allah' thirty-three times, 'Al hamduli l-lah' thirty three times, and Allahu Akbar' thirty four times, for that is better for you than a servant\"</li>\n</ul>",
-      "englishText": "<p>Fatima went to the Prophet (ﷺ) complaining about the bad effect of the stone hand-mill on her hand. She heard that the Prophet (ﷺ) had received a few slave girls. But (when she came there) she did not find him, so she mentioned her problem to `Aisha. When the Prophet (ﷺ) came, `Aisha informed him about that. `Ali added, \"So the Prophet (ﷺ) came to us when we had gone to bed. We wanted to get up (on his arrival) but he said, 'Stay where you are.\" Then he came and sat between me and her and I felt the coldness of his feet on my `Abdomen.</p>\n<ul>\n  <li><strong>He said:</strong> \"Shall I direct you to something better than what you have requested? When you go to bed say 'Subhan Allah' thirty-three times, 'Al hamduli l-lah' thirty three times, and Allahu Akbar' thirty four times, for that is better for you than a servant\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Sayyida Fatima (رضي الله عنها) chakki peesne ki wajah se haathon mein aable padne ki shikayat lekar Rasoolullah (ﷺ) ke paas aayin taake ek khaadim (ghulam) talab karein. Aap (ﷺ) us waqt ghar par maujood na the, chunanche unhone Hazrat Aisha (رضي الله عنها) se zikr kiya. Phir jab Nabi Kareem (ﷺ) hamare paas tashreef laaye to hum bistar par the:</p><ul><li><strong>Aap (ﷺ) ne farmaya:</strong> \"Kya main tumhein aisi cheez na bataun jo khaadim se behtar ho? Jab tum bistar par jao to 33 martaba SubhanAllah, 33 martaba Al-Hamdulillah, aur 34 martaba Allahu-Akbar kaho; yeh tumhare liye khaadim se behtar hai.\"</li></ul>",
+      "englishText": "<p>Fatima (رضي الله عنها) suffered blistering on her hands from grinding grain at the hand-mill and visited the Prophet (ﷺ) to request a servant. Not finding him at home, she mentioned it to `Aisha. Later, the Prophet (ﷺ) visited us when we had already retired to bed:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"Shall I not direct you to that which is better for you than a servant? When you retire to bed, pronounce 'SubhanAllah' thirty-three times, 'Al-Hamdulillah' thirty-three times, and 'Allahu-Akbar' thirty-four times; that is far superior for you than having a servant.\"</li></ul>",
+      "summaryMessage": "Tasbeeh-e-Fatima (33 SubhanAllah, 33 Alhamdulillah, 34 Allahu Akbar) jism aur rooh ko quwwat bakhshne ka azeem zikr hai.",
+      "summaryMessageEnglish": "The prescribed remembrance before sleep (Tasbih Fatima) delivers spiritual strength and endurance exceeding manual service.",
       "reference": "Sahih al-Bukhari 5361",
       "inBookRef": "Book 69, Hadith 11",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 11"
@@ -308,13 +324,13 @@
       "id": 12,
       "globalNum": 5362,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: `Ali bin Abi Talib (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Ali bin Abi Talib (رضي الله عنه) se:",
       "narratorEnglish": "Narrated `Ali bin Abi Talib (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا الْحُمَيْدِيُّ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ أَبِي يَزِيدَ، سَمِعَ مُجَاهِدًا، سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ أَبِي لَيْلَى، يُحَدِّثُ عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، أَنَّ فَاطِمَةَ ـ عَلَيْهَا السَّلاَمُ ـ أَتَتِ النَّبِيَّ صلى الله عليه وسلم تَسْأَلُهُ خَادِمًا فَقَالَ ‏ \"‏ أَلاَ أُخْبِرُكِ مَا هُوَ خَيْرٌ لَكِ مِنْهُ، تُسَبِّحِينَ اللَّهَ عِنْدَ مَنَامِكِ ثَلاَثًا وَثَلاَثِينَ، وَتَحْمَدِينَ اللَّهَ ثَلاَثًا وَثَلاَثِينَ، وَتُكَبِّرِينَ اللَّهَ أَرْبَعًا وَثَلاَثِينَ ‏\"‏‏.‏ ـ ثُمَّ قَالَ سُفْيَانُ إِحْدَاهُنَّ أَرْبَعٌ وَثَلاَثُونَ ـ فَمَا تَرَكْتُهَا بَعْدُ، قِيلَ وَلاَ لَيْلَةَ صِفِّينَ قَالَ وَلاَ لَيْلَةَ صِفِّينَ‏.‏",
-      "hinglishText": "<p>Fatima came to Nabi (ﷺ) asking for a servant.</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"May I inform you of something better than that? When you go to bed, recite\"</li>\n  <li><strong>Unhone farmaya:</strong> \"Even on the night of the battle of Siffin\"</li>\n</ul>",
-      "englishText": "<p>Fatima came to the Prophet (ﷺ) asking for a servant.</p>\n<ul>\n  <li><strong>He said:</strong> \"May I inform you of something better than that? When you go to bed, recite\"</li>\n  <li><strong>He said:</strong> \"Even on the night of the battle of Siffin\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Sayyida Fatima (رضي الله عنها) ne Rasoolullah (ﷺ) se gharelu mashaqqat ke pesh-e-nazar khaadim manga:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Kya main tum dono ko aisi cheez na sikhaun jo khaadim se behtar ho? Raat ko sote waqt 33 martaba SubhanAllah, 33 martaba Al-Hamdulillah, aur 34 martaba Allahu-Akbar keh liya karo.\"</li></ul>",
+      "englishText": "<p>Fatima approached the Prophet (ﷺ) requesting a domestic helper due to household strain:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"May I not teach you something better for you than a servant? Recite thirty-three times 'SubhanAllah', thirty-three times 'Al-Hamdulillah', and thirty-four times 'Allahu-Akbar' upon retiring to sleep.\"</li></ul>",
+      "summaryMessage": "Gharelu mashaqqat par sabr karna aur zikr-e-ilahi se madad lena sunnat-e-Ahle Bait hai.",
+      "summaryMessageEnglish": "Exercising patient resilience in domestic duties supplemented by regular remembrance is an established prophetic tradition.",
       "reference": "Sahih al-Bukhari 5362",
       "inBookRef": "Book 69, Hadith 12",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 12"
@@ -323,13 +339,13 @@
       "id": 13,
       "globalNum": 5363,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Al-Aswad bin Yazid (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Al-Aswad bin Yazid (رحمه الله) se:",
       "narratorEnglish": "Narrated Al-Aswad bin Yazid (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ عَرْعَرَةَ، حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ بْنِ عُتَيْبَةَ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ بْنِ يَزِيدَ، سَأَلْتُ عَائِشَةَ ـ رضى الله عنها ـ مَا كَانَ النَّبِيُّ صلى الله عليه وسلم يَصْنَعُ فِي الْبَيْتِ قَالَتْ كَانَ فِي مِهْنَةِ أَهْلِهِ، فَإِذَا سَمِعَ الأَذَانَ خَرَجَ‏.‏",
-      "hinglishText": "<p>Maine pucha `Aisha \"What did Nabi (ﷺ) use to do at home?\"</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"He used to work for his family, and when he heard the Adhan (call for the namaz), he would go out\"</li>\n</ul>",
-      "englishText": "<p>I asked `Aisha \"What did the Prophet (ﷺ) use to do at home?\"</p>\n<ul>\n  <li><strong>She said:</strong> \"He used to work for his family, and when he heard the Adhan (call for the prayer), he would go out\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Maine Hazrat Aisha (رضي الله عنها) se daryaft kiya ke Nabi Kareem (ﷺ) apne ghar mein kya kaam karte the?</p><ul><li><strong>Hazrat Aisha (رضي الله عنها) ne farmaya:</strong> \"Aap (ﷺ) apne ghar walon ki khidmat aur gharelu kaamo mein hath batate the, phir jab namaz ka waqt ho jata to namaz ke liye tashreef le jaate the.\"</li></ul>",
+      "englishText": "<p>I inquired of `Aisha regarding what Allah's Messenger (ﷺ) engaged in within his domestic quarters:</p><ul><li><strong>`Aisha (رضي الله عنها) replied:</strong> \"He used to assist in the service and daily chores of his household; then, when the call for prayer was sounded, he would depart for the prayer.\"</li></ul>",
+      "summaryMessage": "Ghar ke kaamo mein biwi ka hath batana Sunnat-e-Nabawi aur husn-e-muashirat ka aala tareen namoona hai.",
+      "summaryMessageEnglish": "Sharing in household chores and assisting one's family exemplifies the refined character and Sunnah of the Prophet (ﷺ).",
       "reference": "Sahih al-Bukhari 5363",
       "inBookRef": "Book 69, Hadith 13",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 13"
@@ -338,13 +354,13 @@
       "id": 14,
       "globalNum": 5364,
       "chapterNum": 9,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Hazrat Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا يَحْيَى، عَنْ هِشَامٍ، قَالَ أَخْبَرَنِي أَبِي، عَنْ عَائِشَةَ، أَنَّ هِنْدَ بِنْتَ عُتْبَةَ، قَالَتْ يَا رَسُولَ اللَّهِ إِنَّ أَبَا سُفْيَانَ رَجُلٌ شَحِيحٌ، وَلَيْسَ يُعْطِينِي مَا يَكْفِينِي وَوَلَدِي، إِلاَّ مَا أَخَذْتُ مِنْهُ وَهْوَ لاَ يَعْلَمُ فَقَالَ ‏ \"‏ خُذِي مَا يَكْفِيكِ وَوَلَدَكِ بِالْمَعْرُوفِ ‏\"‏‏.‏",
-      "hinglishText": "<p>Hind bint `Utba said, \"O Allah ke Rasool (ﷺ)! Abu Sufyan is a miser and he does not give me what is sufficient for me and my children. Can I take of his property without his ilm?\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Take what is sufficient for you and your children, and the amount should be just and reasonable\"</li>\n</ul>",
-      "englishText": "<p>Hind bint `Utba said, \"O Allah's Messenger (ﷺ)! Abu Sufyan is a miser and he does not give me what is sufficient for me and my children. Can I take of his property without his knowledge?\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Take what is sufficient for you and your children, and the amount should be just and reasonable\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Hind bint Utba ne Rasoolullah (ﷺ) se shikayat ki ke Abu Sufyan zaroorat ke mutabiq kharcha nahi dete:</p><ul><li><strong>Nabi Kareem (ﷺ) ne hukum farmaya:</strong> \"Tum dastoor ke mutabiq unke maal mein se utna le sakti ho jo tumhein aur tumhare bachhon ko kafi ho jaye.\"</li></ul>",
+      "englishText": "<p>Hind bint `Utba petitioned Allah's Messenger (ﷺ) that Abu Sufyan provided insufficient sustenance:</p><ul><li><strong>The Prophet (ﷺ) decreed:</strong> \"Take from his wealth reasonably whatever is sufficient for yourself and your children in a customary manner.\"</li></ul>",
+      "summaryMessage": "Shauhar par biwi aur bachhon ka wajib nafaqa laazim hai, aur ba-zaroorat dastoor ke mutabiq lena jaiz hai.",
+      "summaryMessageEnglish": "Providing adequate basic alimony is a legal obligation upon the husband, justifying customary self-procurement in cases of neglect.",
       "reference": "Sahih al-Bukhari 5364",
       "inBookRef": "Book 69, Hadith 14",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 14"
@@ -353,13 +369,13 @@
       "id": 15,
       "globalNum": 5365,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Huraira (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا ابْنُ طَاوُسٍ، عَنْ أَبِيهِ، وَأَبُو الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ خَيْرُ نِسَاءٍ رَكِبْنَ الإِبِلَ نِسَاءُ قُرَيْشٍ ـ وَقَالَ الآخَرُ صَالِحُ نِسَاءِ قُرَيْشٍ ـ أَحْنَاهُ عَلَى وَلَدٍ فِي صِغَرِهِ، وَأَرْعَاهُ عَلَى زَوْجٍ فِي ذَاتِ يَدِهِ ‏\"‏‏.‏ وَيُذْكَرُ عَنْ مُعَاوِيَةَ وَابْنِ عَبَّاسٍ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"The best women among the camel riders, are the women of Quraish.\" (Another narrator said)</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"The righteous among the women of Quraish are those who are kind to their young ones and who look after their husband's property\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"The best women among the camel riders, are the women of Quraish.\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"The righteous among the women of Quraish are those who are kind to their young ones and who look after their husband's property\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne Quraish ki nek auratoun ki sifaat bayaan farmayi:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Oonto par sawaar hone wali (Arab) auraton mein sabse behtareen Quraish ki auratein hain: Wo bachpan mein aulad par sabse zyada shafqat karne wali hoti hain, aur shauhar ke maal ki sabse behtar hifazat karne wali hoti hain.\"</li></ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) commended the exceptional qualities of righteous women of Quraish:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"The finest women who ever rode camels are the women of Quraish: they are the most affectionate towards their children in infancy, and the most conscientious in safeguarding the wealth of their husbands.\"</li></ul>",
+      "summaryMessage": "Aulad ki behtareen parwarish aur shauhar ke maal ki dayanat-daari nek aurat ki buniyadi khubiyan hain.",
+      "summaryMessageEnglish": "Exceptional tenderness toward children and faithful guardianship of marital property distinguish the most virtuous women.",
       "reference": "Sahih al-Bukhari 5365",
       "inBookRef": "Book 69, Hadith 15",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 15"
@@ -368,13 +384,13 @@
       "id": 16,
       "globalNum": 5366,
       "chapterNum": 11,
-      "narrator": "Riwayat hai: `Ali (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Ali (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Hazrat Ali bin Abi Talib (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated `Ali bin Abi Talib (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا حَجَّاجُ بْنُ مِنْهَالٍ، حَدَّثَنَا شُعْبَةُ، قَالَ أَخْبَرَنِي عَبْدُ الْمَلِكِ بْنُ مَيْسَرَةَ، قَالَ سَمِعْتُ زَيْدَ بْنَ وَهْبٍ، عَنْ عَلِيٍّ ـ رضى الله عنه ـ قَالَ آتَى إِلَىَّ النَّبِيُّ صلى الله عليه وسلم حُلَّةً سِيَرَاءَ فَلَبِسْتُهَا، فَرَأَيْتُ الْغَضَبَ فِي وَجْهِهِ فَشَقَّقْتُهَا بَيْنَ نِسَائِي‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) gave me a silk suit and I wore it, but when I noticed anger on his face, I cut it and distributed it among my women-folk</p>",
-      "englishText": "<p>The Prophet (ﷺ) gave me a silk suit and I wore it, but when I noticed anger on his face, I cut it and distributed it among my women-folk</p>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Hazrat Ali (رضي الله عنه) ne riwayat kiya ke Nabi Kareem (ﷺ) ne mujhe reshmi libas ata farmaya jise maine pehan liya, lekin jab maine Aap (ﷺ) ke chehra-e-mubarak par narazgi ke aasaar dekhe:</p><ul><li><strong>Hazrat Ali (رضي الله عنه) ne farmaya:</strong> \"Maine foran use phaad kar tukde kiya aur apni auraton (azwaaj/auraton) ke darmiyan unke dupatte (odhniyan) banane ke liye taqseem kar diya.\"</li></ul>",
+      "englishText": "<p>`Ali bin Abi Talib narrated that the Prophet (ﷺ) gave him a silk garment which he donned; observing disapproval on the Prophet's face:</p><ul><li><strong>`Ali (رضي الله عنه) said:</strong> \"I immediately dismantled it into sections and distributed them among my female family members to fashion into veils (headscarves).\"</li></ul>",
+      "summaryMessage": "Resham mardo ke liye haraam aur auraton ke liye halal hai; shar'i ehkaam aate hi foran itaat karna sahaba ka tareeqa tha.",
+      "summaryMessageEnglish": "Pure silk is strictly prohibited for men yet permissible for women; immediate compliance with divine directives defined the Companions.",
       "reference": "Sahih al-Bukhari 5366",
       "inBookRef": "Book 69, Hadith 16",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 16"
@@ -383,13 +399,13 @@
       "id": 17,
       "globalNum": 5367,
       "chapterNum": 12,
-      "narrator": "Riwayat hai: Jabir bin `Abdullah (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Jabir bin `Abdullah (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Hazrat Jabir bin Abdullah (رضي الله عنهma) se:",
+      "narratorEnglish": "Narrated Jabir bin `Abdullah (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَمْرٍو، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ ـ رضى الله عنهما ـ قَالَ هَلَكَ أَبِي وَتَرَكَ سَبْعَ بَنَاتٍ أَوْ تِسْعَ بَنَاتٍ فَتَزَوَّجْتُ امْرَأَةً ثَيِّبًا فَقَالَ لِي رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ تَزَوَّجْتَ يَا جَابِرُ ‏\"‏‏.‏ فَقُلْتُ نَعَمْ‏.‏ فَقَالَ ‏\"‏ بِكْرًا أَمْ ثَيِّبًا ‏\"‏‏.‏ قُلْتُ بَلْ ثَيِّبًا‏.‏ قَالَ ‏\"‏ فَهَلاَّ جَارِيَةً تُلاَعِبُهَا وَتُلاَعِبُكَ، وَتُضَاحِكُهَا وَتُضَاحِكُكَ ‏\"‏‏.‏ قَالَ فَقُلْتُ لَهُ إِنَّ عَبْدَ اللَّهِ هَلَكَ وَتَرَكَ بَنَاتٍ، وَإِنِّي كَرِهْتُ أَنْ أَجِيئَهُنَّ بِمِثْلِهِنَّ، فَتَزَوَّجْتُ امْرَأَةً تَقُومُ عَلَيْهِنَّ وَتُصْلِحُهُنَّ‏.‏ فَقَالَ ‏\"‏ بَارَكَ اللَّهُ لَكَ ‏\"‏‏.‏ أَوْ قَالَ خَيْرًا‏.‏",
-      "hinglishText": "<p>My father died and left seven or nine girls and I married a matron. Allah ke Rasool (ﷺ) said to me, \"O Jabir! Have you married?\" Maine arz kiya, \"Yes.\"</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"A virgin or a matron?\"</li>\n  <li><strong>Unhone farmaya:</strong> \"Why not a virgin, so that you might play with her and she with you, and you might amuse her and she amuse you.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"May Allah bless you,\"</li>\n</ul>",
-      "englishText": "<p>My father died and left seven or nine girls and I married a matron. Allah's Messenger (ﷺ) said to me, \"O Jabir! Have you married?\" I said, \"Yes.\"</p>\n<ul>\n  <li><strong>He said:</strong> \"A virgin or a matron?\"</li>\n  <li><strong>he said:</strong> \"Why not a virgin, so that you might play with her and she with you, and you might amuse her and she amuse you.\"</li>\n  <li><strong>he said:</strong> \"May Allah bless you,\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Hazrat Jabir ne bayan kiya ke mere walid inteqal kar gaye aur unhone saat ya nau betiyan chhodin. Chunanche maine ek bayyiba (pehle se shadi shuda/talaq-yafta ya bewa) aurat se nikah kar liya:</p><ul><li><strong>Rasoolullah (ﷺ) ne farmaya:</strong> \"Ae Jabir! Tune kunwari se nikah kyun na kiya?\" Maine arz kiya: \"Mere walid betiyan chhod kar shaheed hue hain, isliye maine aisi aurat se nikah karna munasib samjha jo unki dekh-bhaal kare, unhe kanghi kare aur unki tarbiyat kare.\" Is par Aap (ﷺ) ne farmaya: \"Tune bilkul theek kiya, Allah tujhe barkat de.\"</li></ul>",
+      "englishText": "<p>Jabir narrated: 'My father was martyred leaving behind seven or nine daughters, so I married a previously married woman. Allah's Messenger (ﷺ) asked me:':</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"O Jabir, why did you not marry a young maiden?\" I answered: \"My father left young girls behind, so I disliked bringing among them someone like them; rather, I sought a mature woman who could care for them, comb their hair, and manage their upbringing.\" The Prophet commended: \"You acted rightly; may Allah bless you.\"</li></ul>",
+      "summaryMessage": "Ghar aur yateem behenon ki achhi parwarish ki khatir samajhdar aurat se nikah karna ba-barkat amal hai.",
+      "summaryMessageEnglish": "Selecting a mature spouse to provide maternal care and stability for vulnerable orphaned siblings is highly praised.",
       "reference": "Sahih al-Bukhari 5367",
       "inBookRef": "Book 69, Hadith 17",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 17"
@@ -398,13 +414,13 @@
       "id": 18,
       "globalNum": 5368,
       "chapterNum": 13,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Huraira (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَحْمَدُ بْنُ يُونُسَ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، حَدَّثَنَا ابْنُ شِهَابٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ أَتَى النَّبِيَّ صلى الله عليه وسلم رَجُلٌ فَقَالَ هَلَكْتُ‏.‏ قَالَ ‏\"‏ وَلِمَ ‏\"‏‏.‏ قَالَ وَقَعْتُ عَلَى أَهْلِي فِي رَمَضَانَ‏.‏ قَالَ ‏\"‏ فَأَعْتِقْ رَقَبَةً ‏\"‏‏.‏ قَالَ لَيْسَ عِنْدِي‏.‏ قَالَ ‏\"‏ فَصُمْ شَهْرَيْنِ مُتَتَابِعَيْنِ ‏\"‏‏.‏ قَالَ لاَ أَسْتَطِيعُ‏.‏ قَالَ ‏\"‏ فَأَطْعِمْ سِتِّينَ مِسْكِينًا ‏\"‏‏.‏ قَالَ لاَ أَجِدُ‏.‏ فَأُتِيَ النَّبِيُّ صلى الله عليه وسلم بِعَرَقٍ فِيهِ تَمْرٌ فَقَالَ ‏\"‏ أَيْنَ السَّائِلُ ‏\"‏‏.‏ قَالَ هَا أَنَا ذَا‏.‏ قَالَ ‏\"‏ تَصَدَّقْ بِهَذَا ‏\"‏‏.‏ قَالَ عَلَى أَحْوَجَ مِنَّا يَا رَسُولَ اللَّهِ فَوَالَّذِي بَعَثَكَ بِالْحَقِّ مَا بَيْنَ لاَبَتَيْهَا أَهْلُ بَيْتٍ أَحْوَجُ مِنَّا فَضَحِكَ النَّبِيُّ صلى الله عليه وسلم حَتَّى بَدَتْ أَنْيَابُهُ قَالَ ‏\"‏ فَأَنْتُمْ إِذًا ‏\"‏‏.‏",
-      "hinglishText": "<p>Ek shakhs Nabi Kareem (ﷺ) ke paas aaya aur arz kiya, \"I am ruined!\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Why?\"</li>\n  <li><strong>Unhone farmaya:</strong> \"I had sexual intercourse with my wife while roza rakhna (in Ramadan ka mahina).\"</li>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"I cannot afford that.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Then fast for two successive months.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"I cannot.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Then feed sixty poor persons.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"I have nothing to do that.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"Where is the questioner.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"O Allah ke Rasool (ﷺ)! Shall I give it to poorer people than us? By Him Who sent you with the sach / haq, there is no family between Medina's two mountains poorer than us.\"</li>\n</ul>",
-      "englishText": "<p>A man came to the Prophet (ﷺ) and said, \"I am ruined!\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Why?\"</li>\n  <li><strong>He said:</strong> \"I had sexual intercourse with my wife while fasting (in the month of Ramadan).\"</li>\n  <li><strong>He replied:</strong> \"I cannot afford that.\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Then fast for two successive months.\"</li>\n  <li><strong>He said:</strong> \"I cannot.\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Then feed sixty poor persons.\"</li>\n  <li><strong>He said:</strong> \"I have nothing to do that.\"</li>\n  <li><strong>He said:</strong> \"Where is the questioner.\"</li>\n  <li><strong>He said:</strong> \"O Allah's Messenger (ﷺ)! Shall I give it to poorer people than us? By Him Who sent you with the Truth, there is no family between Medina's two mountains poorer than us.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Ek shakhs ne Ramazan mein roze ki halat mein biwi se sohbat kar li aur pareshaan hokar Rasoolullah (ﷺ) ke paas aaya ke main barbad ho gaya. Nabi Kareem (ﷺ) ne use ghulam azaad karne, ya do mahine ke lagataar roze rakhne, ya 60 miskeeno ko khana khilane ka hukm diya, magar wo ghareeb hone ki wajah se kisi par qadir na tha. Phir Rasoolullah (ﷺ) ke paas khajooron ki tokri aayi:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Ise le jao aur sadqa kar do.\" Usne arz kiya: \"Ya Rasoolullah! Kya mujhse zyada ghareeb par sadqa karun? Qasam hai Allah ki, Madina ke do pahadon ke darmiyan mere ghar walon se zyada koi mohtaj nahi!\" Is par Nabi Kareem (ﷺ) itna hanse ke Aap (ﷺ) ke daant mubarak zaahir ho gaye aur farmaya: \"Jao, ise apne ahl-o-ayaal hi ko khila do!\"</li></ul>",
+      "englishText": "<p>A man inadvertently broke his Ramadan fast through intimacy and rushed in anguish to Allah's Messenger (ﷺ) lamenting his ruin. The Prophet (ﷺ) instructed him to free a slave, fast two consecutive months, or feed sixty poor people, but he lacked the capacity for any. When a large basket of dates was brought to the Prophet:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"Take this and distribute it in charity.\" The man pleaded: \"O Messenger of Allah! To someone poorer than me? By Allah, there is no household between the two lava fields of Medina poorer than mine!\" The Prophet laughed until his molar teeth showed, and said: \"Go and feed your own family with it!\"</li></ul>",
+      "summaryMessage": "Shariat-e-Islamiya nihayat aasaan aur rehem-dili par mabni hai; majboori mein kaffare ka maal bhi ahl-o-ayaal par kharch karna halal thehrata hai.",
+      "summaryMessageEnglish": "Islamic law embraces profound mercy; extreme impoverishment can permit utilizing expiation resources directly for domestic relief.",
       "reference": "Sahih al-Bukhari 5368",
       "inBookRef": "Book 69, Hadith 18",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 18"
@@ -413,13 +429,13 @@
       "id": 19,
       "globalNum": 5369,
       "chapterNum": 14,
-      "narrator": "Riwayat hai: Um Salama (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Um Salama (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Ummul Momineen Hazrat Umme Salama (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Um Salama (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا وُهَيْبٌ، أَخْبَرَنَا هِشَامٌ، عَنْ أَبِيهِ، عَنْ زَيْنَبَ ابْنَةِ أَبِي سَلَمَةَ، عَنْ أُمِّ سَلَمَةَ، قُلْتُ يَا رَسُولَ اللَّهِ هَلْ لِي مِنْ أَجْرٍ فِي بَنِي أَبِي سَلَمَةَ أَنْ أُنْفِقَ عَلَيْهِمْ، وَلَسْتُ بِتَارِكَتِهِمْ هَكَذَا وَهَكَذَا، إِنَّمَا هُمْ بَنِيَّ‏.‏ قَالَ ‏ \"‏ نَعَمْ لَكِ أَجْرُ مَا أَنْفَقْتِ عَلَيْهِمْ ‏\"‏‏.‏",
-      "hinglishText": "<p>Maine arz kiya, \"O Allah ke Rasool (ﷺ)! Shall I get a reward (in the Hereafter) if I spend on the children of Abu Salama and do not leave them like this and like this (i.e., poor) but treat them like my children?\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Yes, you will be rewarded for that which you will spend on them\"</li>\n</ul>",
-      "englishText": "<p>I said, \"O Allah's Messenger (ﷺ)! Shall I get a reward (in the Hereafter) if I spend on the children of Abu Salama and do not leave them like this and like this (i.e., poor) but treat them like my children?\" The Prophet said, \"Yes, you will be rewarded for that which you will spend on them</p>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Maine arz kiya: \"Ya Rasoolullah! Kya mere liye sawab hai agar main Abu Salama ke bachhon par kharch karun? Main unhe idhar udhar bhatakta nahi chhod sakti, aakhir wo mere hi bachhe hain!\":</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Haan, jo kuch bhi tu un par kharch karegi uska azeem ajar aur sawab tujhe zaroor milega.\"</li></ul>",
+      "englishText": "<p>I inquired: 'O Allah's Messenger! Shall I earn a reward if I spend upon the children of Abu Salama? I cannot leave them wandering neglected, for they are indeed my own children':</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"Yes, you will certainly receive full reward for whatever you expend upon them.\"</li></ul>",
+      "summaryMessage": "Sauteli aulad aur yateemon ki parwarish par kharch karna azeem sadqa aur baais-e-ajar hai.",
+      "summaryMessageEnglish": "Providing maintenance for stepchildren and orphans constitutes an elevated form of continuous divine reward.",
       "reference": "Sahih al-Bukhari 5369",
       "inBookRef": "Book 69, Hadith 19",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 19"
@@ -428,13 +444,13 @@
       "id": 20,
       "globalNum": 5370,
       "chapterNum": 14,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Hazrat Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا سُفْيَانُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ هِنْدُ يَا رَسُولَ اللَّهِ إِنَّ أَبَا سُفْيَانَ رَجُلٌ شَحِيحٌ فَهَلْ عَلَىَّ جُنَاحٌ أَنْ آخُذَ مِنْ مَالِهِ مَا يَكْفِينِي وَبَنِيَّ قَالَ ‏ \"‏ خُذِي بِالْمَعْرُوفِ ‏\"‏‏.‏",
-      "hinglishText": "<p>Hind (bint `Utba) said, \"O Allah ke Rasool (ﷺ)! Abu Sufyan is a miser. Is there any harm if I take of his property what will cover me and my children's needs?\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Take (according to your needs) in a reasonable manner\"</li>\n</ul>",
-      "englishText": "<p>Hind (bint `Utba) said, \"O Allah's Messenger (ﷺ)! Abu Sufyan is a miser. Is there any harm if I take of his property what will cover me and my children's needs?\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Take (according to your needs) in a reasonable manner\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Hind bint Utba ne Rasoolullah (ﷺ) se daryaft kiya ke Abu Sufyan ek bakheel mard hain, to kya unke maal se baghair bataye lene par koi gunaah hai?</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Dastoor ke mutabiq utna le lo jo tujhe aur tere beton ko kafi ho jaye.\"</li></ul>",
+      "englishText": "<p>Hind bint `Utba sought clarification from Allah's Messenger (ﷺ) regarding her husband Abu Sufyan's frugality:</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"Take in an equitable, customary manner whatever suffices you and your sons.\"</li></ul>",
+      "summaryMessage": "Biwi aur bachhon ka wajib nafaqa shauhar ke zimme qanooni farz hai jise sharee hudood mein pura karna zaroori hai.",
+      "summaryMessageEnglish": "Securing basic subsistence for spouse and offspring is an inviolable duty enforced through reasonable customary norms.",
       "reference": "Sahih al-Bukhari 5370",
       "inBookRef": "Book 69, Hadith 20",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 20"
@@ -443,13 +459,13 @@
       "id": 21,
       "globalNum": 5371,
       "chapterNum": 15,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Abu Huraira (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يُؤْتَى بِالرَّجُلِ الْمُتَوَفَّى عَلَيْهِ الدَّيْنُ، فَيَسْأَلُ ‏\"‏ هَلْ تَرَكَ لِدَيْنِهِ فَضْلاً ‏\"‏‏.‏ فَإِنْ حُدِّثَ أَنَّهُ تَرَكَ وَفَاءً صَلَّى، وَإِلاَّ قَالَ لِلْمُسْلِمِينَ ‏\"‏ صَلُّوا عَلَى صَاحِبِكُمْ ‏\"‏‏.‏ فَلَمَّا فَتَحَ اللَّهُ عَلَيْهِ الْفُتُوحَ قَالَ ‏\"‏ أَنَا أَوْلَى بِالْمُؤْمِنِينَ مِنْ أَنْفُسِهِمْ، فَمَنْ تُوُفِّيَ مِنَ الْمُؤْمِنِينَ فَتَرَكَ دَيْنًا فَعَلَىَّ قَضَاؤُهُ، وَمَنْ تَرَكَ مَالاً فَلِوَرَثَتِهِ ‏\"‏‏.‏",
-      "hinglishText": "<p>A dead man in debt used to be brought to Allah ke Rasool (ﷺ) who would ask, \"Has he left anything to re pay his debts?\" If he was informed that he had left something to cover his debts Nabi (ﷺ) would offer the funeral namaz for him; otherwise he would say to the Muslims present there), \"Offer the funeral namaz for your friend:\"but when Allah helped Nabi (ﷺ) to gain victory (on his expeditions),</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"I am closer to the momino than themselves, so. if one of the momino dies in debt, I will repay it, but if he leaves wealth, it will be for his heirs\"</li>\n</ul>",
-      "englishText": "<p>A dead man in debt used to be brought to Allah's Messenger (ﷺ) who would ask, \"Has he left anything to re pay his debts?\" If he was informed that he had left something to cover his debts the Prophet (ﷺ) would offer the funeral prayer for him; otherwise he would say to the Muslims present there), \"Offer the funeral prayer for your friend:\"but when Allah helped the Prophet (ﷺ) to gain victory (on his expeditions),</p>\n<ul>\n  <li><strong>he said:</strong> \"I am closer to the Believers than themselves, so. if one of the Believers dies in debt, I will repay it, but if he leaves wealth, it will be for his heirs\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ke paas jab kisi maqrooz (qarzdaar) mayyat ka janaza laya jata to Aap (ﷺ) puchte ke kya usne qarz ada karne ke liye kuch choda hai? Agar choda hota to namaz padhate warna farmate: \"Apne saathi ki namaz padh lo.\" Phir jab Allah ne futoohaat ata farmaiyin to:</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Main momineen ki jaano se bhi zyada un par meharbaan aur qareeb hoon; pas jo momin faut ho jaye aur qarz chhod jaye to uska qarz ada karna mere zimme hai, aur jo maal chhod jaye wo uske warison ka hai.\"</li></ul>",
+      "englishText": "<p>When a deceased person burdened with unpaid debts was brought to Allah's Messenger (ﷺ), he would inquire whether sufficient estate was left to satisfy them; if so, he led the prayer, otherwise telling the companions to pray over their associate. But when Allah granted vast conquests:</p><ul><li><strong>The Prophet (ﷺ) proclaimed:</strong> \"I am closer to the believers than their own selves; whoever among the believers dies leaving behind unpaid debts, their settlement rests upon me, and whoever leaves behind property, it belongs to his lawful heirs.\"</li></ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) ki rehamat-o-shafqat momineen par aalamgeer hai; Aap (ﷺ) ne be-sahara aur maqroozon ki kaffalat ka kafil ban kar musalmano ko sahara diya.",
+      "summaryMessageEnglish": "The Prophet's supreme compassion ensured that the Islamic state assumed the liabilities of indebted decedents while safeguarding their estates for heirs.",
       "reference": "Sahih al-Bukhari 5371",
       "inBookRef": "Book 69, Hadith 21",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 21"
@@ -458,13 +474,13 @@
       "id": 22,
       "globalNum": 5372,
       "chapterNum": 16,
-      "narrator": "Riwayat hai: Um Habiba (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Um Habiba (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Ummul Momineen Hazrat Umme Habiba (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Um Habiba (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، أَخْبَرَنِي عُرْوَةُ، أَنَّ زَيْنَبَ ابْنَةَ أَبِي سَلَمَةَ، أَخْبَرَتْهُ أَنَّ أُمَّ حَبِيبَةَ زَوْجَ النَّبِيِّ صلى الله عليه وسلم قَالَتْ قُلْتُ يَا رَسُولَ اللَّهِ انْكِحْ أُخْتِي ابْنَةَ أَبِي سُفْيَانَ‏.‏ قَالَ ‏\"‏ وَتُحِبِّينَ ذَلِكَ ‏\"‏‏.‏ قُلْتُ نَعَمْ لَسْتُ لَكَ بِمُخْلِيَةٍ، وَأَحَبُّ مَنْ شَارَكَنِي فِي الْخَيْرِ أُخْتِي‏.‏ فَقَالَ ‏\"‏ إِنَّ ذَلِكَ لاَ يَحِلُّ لِي ‏\"‏‏.‏ فَقُلْتُ يَا رَسُولَ اللَّهِ فَوَاللَّهِ إِنَّا نَتَحَدَّثُ أَنَّكَ تُرِيدُ أَنْ تَنْكِحَ دُرَّةَ ابْنَةَ أَبِي سَلَمَةَ‏.‏ فَقَالَ ‏\"‏ ابْنَةَ أُمِّ سَلَمَةَ ‏\"‏‏.‏ فَقُلْتُ نَعَمْ‏.‏ قَالَ ‏\"‏فَوَاللَّهِ لَوْ لَمْ تَكُنْ رَبِيبَتِي فِي حَجْرِي مَا حَلَّتْ لِي، إِنَّهَا ابْنَةُ أَخِي مِنَ الرَّضَاعَةِ، أَرْضَعَتْنِي وَأَبَا سَلَمَةَ ثُوَيْبَةُ، فَلاَ تَعْرِضْنَ عَلَىَّ بَنَاتِكُنَّ وَلاَ أَخَوَاتِكُنَّ ‏\"‏‏.‏ وَقَالَ شُعَيْبٌ عَنِ الزُّهْرِيِّ قَالَ عُرْوَةُ ثُوَيْبَةُ أَعْتَقَهَا أَبُو لَهَبٍ‏.‏",
-      "hinglishText": "<p>(the wife of Nabi (ﷺ)) Maine arz kiya, \"O Allah ke Rasool (ﷺ)! Will you marry my sister, the daughter of Abu Sufyan.\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Do you like that?\"</li>\n  <li><strong>Unhone farmaya:</strong> \"That is not lawful for me.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"You mean the daughter of Um Salama?\"</li>\n  <li><strong>Unhone farmaya:</strong> \"Even if she were not my stepdaughter, she is unlawful for me, for she is my foster niece. Thuwaiba suckled me and Abu Salama. So you should not present to me your daughters and sisters.\"</li>\n</ul>",
-      "englishText": "<p>(the wife of the Prophet) I said, \"O Allah's Messenger (ﷺ)! Will you marry my sister, the daughter of Abu Sufyan.\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Do you like that?\"</li>\n  <li><strong>He said:</strong> \"That is not lawful for me.\"</li>\n  <li><strong>He said:</strong> \"You mean the daughter of Um Salama?\"</li>\n  <li><strong>He said:</strong> \"Even if she were not my stepdaughter, she is unlawful for me, for she is my foster niece. Thuwaiba suckled me and Abu Salama. So you should not present to me your daughters and sisters.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Shikar Aur Zabiha ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Hunting, Slaughtering.",
+      "hinglishText": "<p>Maine arz kiya: \"Ya Rasoolullah! Aap meri behen (Abu Sufyan ki beti) se nikah farma lein.\" Aap (ﷺ) ne farmaya: \"Kya tu yeh pasand karegi?\" Maine kaha: \"Jee haan, main akele aapki biwi nahi hoon, aur bhalai mein sabse zyada shareek hone ki haqdaar meri behen hai.\"</p><ul><li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Yeh mere liye halal nahi hai (ke do sagi behno ko ek nikah mein jama kiya jaye).\" Phir maine arz kiya ke log keh rahe the ke aap Durrah bint Abi Salama se nikah ka irada rakhte hain? To Aap (ﷺ) ne farmaya: \"Agar wo meri rabeeba (parwarish-kardah sauteli beti) na bhi hoti tab bhi halal na hoti, kyunki wo mere razaa'i bhai ki beti hai; mujhe aur Abu Salama ko Suwaiba ne doodh pilaya tha, lihaza apni betiyon aur behno ke rishte mujhe pesh na kiya karo!\"</li></ul>",
+      "englishText": "<p>I suggested: 'O Allah's Messenger! Marry my sister, the daughter of Abu Sufyan.' The Prophet asked: 'Would you truly desire that?' I replied: 'Yes, I am not your only wife, and the most beloved person to share this honor with me is my sister.':</p><ul><li><strong>The Prophet (ﷺ) said:</strong> \"That is strictly unlawful for me (to marry two sisters concurrently).\" I further remarked that rumors suggested he intended to marry Durrah, the daughter of Abu Salama. The Prophet clarified: \"Even if she were not my stepdaughter under my guardianship, she would still be unlawful for me, for she is my foster niece; Thuwaiba suckled both myself and Abu Salama. Therefore, do not present your daughters or your sisters to me for marriage!\"</li></ul>",
+      "summaryMessage": "Do behno ko ek sath nikah mein jama karna aur razaa'i rishtedaari ki bina par haram auraton se nikah karna qatan mamnoo hai.",
+      "summaryMessageEnglish": "Simultaneous marriage to two sisters is strictly forbidden, as is marriage to foster relations prohibited by suckling ties.",
       "reference": "Sahih al-Bukhari 5372",
       "inBookRef": "Book 69, Hadith 22",
       "uscMsaRef": "Vol. 1, Book 69, Hadith 22"

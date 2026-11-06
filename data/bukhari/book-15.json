@@ -2,11 +2,11 @@
   "bookNum": 15,
   "title": "Invoking Allah for Rain (Istisqaa)",
   "arabicTitle": "كتاب الاستسقاء",
-  "hinglishTitle": "Barish Ki Dua",
+  "hinglishTitle": "Barish Ki Du'a Aur Namaz (Kitab-ul-Istisqa)",
   "chapters": [
     {
       "num": 1,
-      "title": "Going out of the Prophet (pbuh) to offer Istisqa' prayer",
+      "title": "Going out of the Prophet ﷺ to offer the Istisqa' prayer",
       "arabicTitle": "باب الاِسْتِسْقَاءِ وَخُرُوجِ النَّبِيِّ صلى الله عليه وسلم فِي الاِسْتِسْقَاءِ",
       "hadithNums": [
         1005
@@ -14,7 +14,7 @@
     },
     {
       "num": 2,
-      "title": "Invocation of the Prophet (pbuh)",
+      "title": "The supplication of the Prophet ﷺ: 'Make it upon them years like the years of Yusuf'",
       "arabicTitle": "باب دُعَاءِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ اجْعَلْهَا عَلَيْهِمْ سِنِينَ كَسِنِي يُوسُفَ ‏\"‏",
       "hadithNums": [
         1006,
@@ -23,7 +23,7 @@
     },
     {
       "num": 3,
-      "title": "Request of the people to the Imam to offer the Istisqa' prayer",
+      "title": "The request of the people to the Imam to invoke Allah for rain during drought",
       "arabicTitle": "باب سُؤَالِ النَّاسِ الإِمَامَ الاِسْتِسْقَاءَ إِذَا قَحَطُوا",
       "hadithNums": [
         1009,
@@ -32,7 +32,7 @@
     },
     {
       "num": 4,
-      "title": "Turning cloak inside out while offering the  Istisqa' prayer",
+      "title": "Turning the cloak inside out while offering the Istisqa' prayer",
       "arabicTitle": "باب تَحْوِيلِ الرِّدَاءِ فِي الاِسْتِسْقَاءِ",
       "hadithNums": [
         1011,
@@ -41,13 +41,13 @@
     },
     {
       "num": 5,
-      "title": "The taking of revenge by Allah over His creatures by drought",
+      "title": "The retribution of Allah upon transgressors through famine when divine limits are violated",
       "arabicTitle": "بَابُ انْتِقَامِ الرَّبِّ جَلَّ وَعَزَّ مِنْ خَلْقِهِ بِالْقَحْطِ إِذَا انْتُهِكَ مَحَارِمُ اللَّهِ",
       "hadithNums": []
     },
     {
       "num": 6,
-      "title": "Istisqa' in the main mosque (of the town)",
+      "title": "Istisqa' in the central Friday mosque",
       "arabicTitle": "باب الاِسْتِسْقَاءِ فِي الْمَسْجِدِ الْجَامِعِ",
       "hadithNums": [
         1013
@@ -55,7 +55,7 @@
     },
     {
       "num": 7,
-      "title": "To invoke Allah for rain in the Khutba of Friday facing a direction other than the Qiblah",
+      "title": "Invoking Allah for rain during the Friday sermon facing away from the Qiblah",
       "arabicTitle": "باب الاِسْتِسْقَاءِ فِي خُطْبَةِ الْجُمُعَةِ غَيْرَ مُسْتَقْبِلِ الْقِبْلَةِ",
       "hadithNums": [
         1014
@@ -63,7 +63,7 @@
     },
     {
       "num": 8,
-      "title": "Istisqa' (to invoke Allah for the rain) on the pulpit",
+      "title": "Invoking Allah for rain while standing upon the pulpit",
       "arabicTitle": "باب الاِسْتِسْقَاءِ عَلَى الْمِنْبَرِ",
       "hadithNums": [
         1015
@@ -71,7 +71,7 @@
     },
     {
       "num": 9,
-      "title": "Whoever To invoke Allah for rain in the Jumu'ah prayer",
+      "title": "Whoever is content with invoking for rain within the Friday prayer without separate prayers",
       "arabicTitle": "باب مَنِ اكْتَفَى بِصَلاَةِ الْجُمُعَةِ فِي الاِسْتِسْقَاءِ",
       "hadithNums": [
         1016
@@ -79,7 +79,7 @@
     },
     {
       "num": 10,
-      "title": "Invocation (for stoppage of rain)",
+      "title": "Supplication when travel routes are blocked due to excessive rain",
       "arabicTitle": "باب الدُّعَاءِ إِذَا تَقَطَّعَتِ السُّبُلُ مِنْ كَثْرَةِ الْمَطَرِ",
       "hadithNums": [
         1017
@@ -87,7 +87,7 @@
     },
     {
       "num": 11,
-      "title": "The saying that \"The Prophet (pbuh) did not turn his cloak inside out during the invocation for rain on Friday.\"",
+      "title": "The report that the Prophet ﷺ did not invert his cloak during the invocation on Friday",
       "arabicTitle": "بَابُ مَا قِيلَ إِنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَمْ يُحَوِّلْ رِدَاءَهُ فِي الاِسْتِسْقَاءِ يَوْمَ الْجُمُعَةِ",
       "hadithNums": [
         1018
@@ -95,7 +95,7 @@
     },
     {
       "num": 12,
-      "title": "If the people request the Imam to invoke Allah for rain, the Imam should not refuse",
+      "title": "If the people request the Imam to invoke Allah for rain, he should not refuse them",
       "arabicTitle": "باب إِذَا اسْتَشْفَعُوا إِلَى الإِمَامِ لِيَسْتَسْقِيَ لَهُمْ لَمْ يَرُدُّهُمْ",
       "hadithNums": [
         1019
@@ -103,7 +103,7 @@
     },
     {
       "num": 13,
-      "title": "If Al-Mushrikun intercede the Muslim to invoke Allah for rain during drought",
+      "title": "When pagans request Muslims to invoke Allah for rain during severe famine",
       "arabicTitle": "باب إِذَا اسْتَشْفَعَ الْمُشْرِكُونَ بِالْمُسْلِمِينَ عِنْدَ الْقَحْطِ",
       "hadithNums": [
         1020
@@ -111,7 +111,7 @@
     },
     {
       "num": 14,
-      "title": "To say, \"Around us and not on us.\" when it rains excessively",
+      "title": "Supplicating: 'Around us and not upon us' when rain becomes destructive",
       "arabicTitle": "باب الدُّعَاءِ إِذَا كَثُرَ الْمَطَرُ حَوَالَيْنَا وَلاَ عَلَيْنَا",
       "hadithNums": [
         1021
@@ -119,7 +119,7 @@
     },
     {
       "num": 15,
-      "title": "To invoke Allah for rain while standing",
+      "title": "Supplicating for rain while standing",
       "arabicTitle": "باب الدُّعَاءِ فِي الاِسْتِسْقَاءِ قَائِمًا",
       "hadithNums": [
         1022,
@@ -128,7 +128,7 @@
     },
     {
       "num": 16,
-      "title": "To recite aloud while offering the prayer of  Istisqa'",
+      "title": "Reciting aloud while offering the Istisqa' prayer",
       "arabicTitle": "باب الْجَهْرِ بِالْقِرَاءَةِ فِي الاِسْتِسْقَاءِ",
       "hadithNums": [
         1024
@@ -136,7 +136,7 @@
     },
     {
       "num": 17,
-      "title": "How the Prophet (pbuh) turned his back towards the people [while offering the Salat (prayer) for rain]",
+      "title": "How the Prophet ﷺ turned his back to the people while supplicating for rain",
       "arabicTitle": "باب كَيْفَ حَوَّلَ النَّبِيُّ صلى الله عليه وسلم ظَهْرَهُ إِلَى النَّاسِ",
       "hadithNums": [
         1025
@@ -144,7 +144,7 @@
     },
     {
       "num": 18,
-      "title": "The  Istisqa' prayer consists of two Rak'a",
+      "title": "The Istisqa' prayer consists of two Rak'at",
       "arabicTitle": "باب صَلاَةِ الاِسْتِسْقَاءِ رَكْعَتَيْنِ",
       "hadithNums": [
         1026
@@ -152,7 +152,7 @@
     },
     {
       "num": 19,
-      "title": "To offer the  Istisqa' prayer at the Musalla",
+      "title": "Offering the Istisqa' prayer at the open Musalla",
       "arabicTitle": "باب الاِسْتِسْقَاءِ فِي الْمُصَلَّى",
       "hadithNums": [
         1027
@@ -160,7 +160,7 @@
     },
     {
       "num": 20,
-      "title": "Facing the Qiblah while offering the  Istisqa' prayer",
+      "title": "Facing the Qiblah while offering the Istisqa' prayer",
       "arabicTitle": "باب اسْتِقْبَالِ الْقِبْلَةِ فِي الاِسْتِسْقَاءِ",
       "hadithNums": [
         1028
@@ -168,7 +168,7 @@
     },
     {
       "num": 21,
-      "title": "While offering the  Istisqa' prayer, people should raise hands along with the Imam",
+      "title": "The people raising their hands together with the Imam during Istisqa'",
       "arabicTitle": "باب رَفْعِ النَّاسِ أَيْدِيَهُمْ مَعَ الإِمَامِ فِي الاِسْتِسْقَاءِ",
       "hadithNums": [
         1029,
@@ -177,7 +177,7 @@
     },
     {
       "num": 22,
-      "title": "The raising of both hands by the Imam during  Istisqa' while invoking Allah for rain",
+      "title": "The Imam raising both hands high during Istisqa' while beseeching Allah",
       "arabicTitle": "باب رَفْعِ الإِمَامِ يَدَهُ فِي الاِسْتِسْقَاءِ",
       "hadithNums": [
         1031
@@ -185,16 +185,18 @@
     },
     {
       "num": 23,
-      "title": "What should be said (or what to say) if it rains",
+      "title": "What should be said when rain begins to fall",
       "arabicTitle": "باب مَا يُقَالُ إِذَا أَمْطَرَتْ",
-      "introEnglish": "Ibn 'Abbas رضي الله عنه said regarding ka-sayyib-in, it is rain. Others said: saba yasubu, and (derived from it is) asaba.",
+      "introEnglish": "And Ibn Abbas said regarding the verse: \"Ka-sayyibin\" (2:19): \"It means rainfall.\"",
       "hadithNums": [
         1032
-      ]
+      ],
+      "introArabic": "وَقَالَ ابْنُ عَبَّاسٍ: كَصَيِّبٍ: الْمَطَرُ.",
+      "introHinglish": "Aur Hazrat Abdullah bin Abbas (رضي الله عنهما) ne Surah Al-Baqarah ki aayat 'Ka-sayyibin' ke baare mein farmaya: \"Sayyib se muraad barish hai.\""
     },
     {
       "num": 24,
-      "title": "One who stood in the rain till the water started trickling down his beard",
+      "title": "Standing in the rain until water trickles down one's beard",
       "arabicTitle": "باب مَنْ تَمَطَّرَ فِي الْمَطَرِ حَتَّى يَتَحَادَرَ عَلَى لِحْيَتِهِ",
       "hadithNums": [
         1033
@@ -202,7 +204,7 @@
     },
     {
       "num": 25,
-      "title": "If the wind blows (what should one do or say?)",
+      "title": "What should be done or felt when a fierce wind blows",
       "arabicTitle": "باب إِذَا هَبَّتِ الرِّيحُ",
       "hadithNums": [
         1034
@@ -210,7 +212,7 @@
     },
     {
       "num": 26,
-      "title": "\"I was granted victory with As-Saba\"",
+      "title": "The Prophet's ﷺ statement: 'I was granted victory with As-Saba'",
       "arabicTitle": "باب قَوْلِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ نُصِرْتُ بِالصَّبَا ‏\"‏",
       "hadithNums": [
         1035
@@ -218,7 +220,7 @@
     },
     {
       "num": 27,
-      "title": "Earthquakes and (other) signs (of the Day of Judgement)",
+      "title": "What is said regarding earthquakes and signs of the Last Hour",
       "arabicTitle": "باب مَا قِيلَ فِي الزَّلاَزِلِ وَالآيَاتِ",
       "hadithNums": [
         1036,
@@ -227,21 +229,25 @@
     },
     {
       "num": 28,
-      "title": "\"And instead for the provision He gives you, you deny\"",
+      "title": "The statement of Allah تعالى: 'And you make your provision that you deny'",
       "arabicTitle": "بَابُ قَوْلِ اللَّهِ تَعَالَى: {وَتَجْعَلُونَ رِزْقَكُمْ أَنَّكُمْ تُكَذِّبُونَ}",
-      "introEnglish": "Ibn 'Abbas رضي الله عنهما said that it means that you should be thankful to Allah (but instead of being grateful you are ungrateful to Allah). ​​",
+      "introEnglish": "Ibn Abbas said regarding \"And make your provision that you deny\" (56:82): \"It means: you make your gratitude into denial by attributing rain to constellations.\"",
       "hadithNums": [
         1038
-      ]
+      ],
+      "introArabic": "قَالَ ابْنُ عَبَّاسٍ: رِزْقَكُمْ: أَيْ شُكْرَكُمْ، أَنَّكُمْ تُكَذِّبُونَ: أَيْ تَقُولُونَ مُطِرْنَا بِنَوْءِ كَذَا وَكَذَا، وَقَالَ غَيْرُهُ: أَيْ تَجْعَلُونَ شُكْرَكُمْ أَنَّكُمْ تُكَذِّبُونَ.",
+      "introHinglish": "Hazrat Abdullah bin Abbas (رضي الله عنهما) ne Surah Al-Waqi'ah ki aayat ke muta'alliq farmaya: \"Iska mafhoom ye hai ke tum Allah ki di hui rozi par shukr karne ke bajaye ye keh kar jhutlaate ho ke hum par fulaan sitare ke asar se barish hui.\""
     },
     {
       "num": 29,
-      "title": "Except Allah nobody nobody knows when it will rain",
+      "title": "None knows when it will rain except Allah alone",
       "arabicTitle": "باب لاَ يَدْرِي مَتَى يَجِيءُ الْمَطَرُ إِلاَّ اللَّهُ",
-      "introEnglish": "And Abu Hurairah narrated that the Prophet ﷺ said, \"There are five things which nobody knows except Allah.\" ​​",
+      "introEnglish": "Due to the Statement of Allah تعالى: \"Indeed, Allah [alone] has knowledge of the Hour and sends down the rain...\" (31:34)",
       "hadithNums": [
         1039
-      ]
+      ],
+      "introArabic": "لِقَوْلِ اللَّهِ تَعَالَى: {إِنَّ اللَّهَ عِنْدَهُ عِلْمُ السَّاعَةِ وَيُنَزِّلُ الْغَيْثَ} [لقمان: 34].",
+      "introHinglish": "Aur Allah Ta'ala ka farman: \"Beshak Allah hi ke paas Qayamat ka ilm hai, aur wahi barish barsata hai...\" (Surah Luqman: 34)"
     }
   ],
   "hadiths": [
@@ -249,166 +255,166 @@
       "id": 1,
       "globalNum": 1005,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: `Abbad bin Tamim's uncle (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abbad bin Tamim's uncle (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Zaid bin Asim (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Zaid bin Asim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْ عَبَّادِ بْنِ تَمِيمٍ، عَنْ عَمِّهِ، قَالَ خَرَجَ النَّبِيُّ صلى الله عليه وسلم يَسْتَسْقِي وَحَوَّلَ رِدَاءَهُ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) went out to offer the Istisqa' namaz and turned (and put on) his cloak inside out</p>",
-      "englishText": "<p>The Prophet (ﷺ) went out to offer the Istisqa' prayer and turned (and put on) his cloak inside out</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Abbad bin Tamim apne chacha Hazrat Abdullah bin Zaid (رضi الله عنه) se riwayat karte hain:</p>\n<ul>\n  <li><strong>Namaz-e-Istisqa ke liye nikalna:</strong> \"Nabi Kareem ﷺ barish ki du'a (Istisqa) ke liye Eidgah tashreef le gaye, aur aap ﷺ ne (du'a karte hue faal-e-nek ke taur par) apni chaadar mubarak ko ulat kar phenta (turned his cloak inside out).\"</li>\n</ul>",
+      "englishText": "<p>Abbad bin Tamim narrated on the authority of his uncle, Abdullah bin Zaid (may Allah be pleased with him):</p>\n<ul>\n  <li><strong>Proceeding for Istisqa:</strong> \"The Prophet ﷺ went out to the prayer ground to pray for rain (Istisqa), and he inverted his cloak (turning it inside out as a hopeful omen for change in conditions).\"</li>\n</ul>",
+      "summaryMessage": "Barish talab karte waqt Namaz-e-Istisqa ada karna aur chaadar ko ulatna masnoon hai. Ye is baat ki nishani aur du'a hoti hai ke Allah Ta'ala qahat-saali ko khush-haali aur rehbar barish mein badal de.",
+      "summaryMessageEnglish": "Performing the Istisqa prayer and inverting one's cloak are established Sunnahs when seeking rain. This symbolic act expresses a heartfelt plea for Allah to transform drought into fertile relief.",
       "reference": "Sahih al-Bukhari 1005",
       "inBookRef": "Book 15, Hadith 1",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 1"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 1"
     },
     {
       "id": 2,
       "globalNum": 1006,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Abu Huraira; (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira; (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا مُغِيرَةُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا رَفَعَ رَأْسَهُ مِنَ الرَّكْعَةِ الآخِرَةِ يَقُولُ ‏\"‏ اللَّهُمَّ أَنْجِ عَيَّاشَ بْنَ أَبِي رَبِيعَةَ، اللَّهُمَّ أَنْجِ سَلَمَةَ بْنَ هِشَامٍ، اللَّهُمَّ أَنْجِ الْوَلِيدَ بْنَ الْوَلِيدِ، اللَّهُمَّ أَنْجِ الْمُسْتَضْعَفِينَ مِنَ الْمُؤْمِنِينَ، اللَّهُمَّ اشْدُدْ وَطْأَتَكَ عَلَى مُضَرَ، اللَّهُمَّ اجْعَلْهَا سِنِينَ كَسِنِي يُوسُفَ ‏\"‏‏.‏ وَأَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏\"‏ غِفَارُ غَفَرَ اللَّهُ لَهَا، وَأَسْلَمُ سَالَمَهَا اللَّهُ ‏\"‏‏.‏ قَالَ ابْنُ أَبِي الزِّنَادِ عَنْ أَبِيهِ هَذَا كُلُّهُ فِي الصُّبْحِ‏.‏",
-      "hinglishText": "<p>Whenever Nabi (ﷺ) lifted his head from the ruku in the last rak`a he used to say: \"O Allah!  Save `Aiyash bin Abi Rabi`a.  O Allah!  Save Salama bin Hisham.  O Allah!</p>\n<p>Save Walid bin Walid.  O Allah!  Save the weak faithful momino.  O Allah!  Be hard on the tribes of Mudar and send (famine) years on them like the famine years of (Prophet) Joseph .\" Nabi (ﷺ) further said, \"Allah forgive the tribes of Ghifar and save the tribes of Aslam.\" Abu Az-Zinad (a sub-narrator) said, \"The Qunut used to be recited by Nabi (ﷺ) in the Fajr namaz</p>",
-      "englishText": "<p>Whenever the Prophet (ﷺ) lifted his head from the bowing in the last rak`a he used to say: \"O Allah!  Save `Aiyash bin Abi Rabi`a.  O Allah!  Save Salama bin Hisham.  O Allah!</p>\n<p>Save Walid bin Walid.  O Allah!  Save the weak faithful believers.  O Allah!  Be hard on the tribes of Mudar and send (famine) years on them like the famine years of (Prophet) Joseph .\" The Prophet (ﷺ) further said, \"Allah forgive the tribes of Ghifar and save the tribes of Aslam.\" Abu Az-Zinad (a sub-narrator) said, \"The Qunut used to be recited by the Prophet (ﷺ) in the Fajr prayer</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Nabi Kareem ﷺ jab Fajr ki aakhri rakat ke ruku se sar uthate to (Qunut-e-Nazila mein) ye du'a farmaya karte the:</p>\n<ul>\n  <li><strong>Mazloom momineen ke liye nijaat ki du'a:</strong> \"Aye Allah! Ayyash bin Abi Rabi'ah ko nijaat ata farma! Aye Allah! Salama bin Hisham ko nijaat ata farma! Aye Allah! Waleed bin Waleed ko nijaat ata farma! Aye Allah! Tamaam kamzor aur be-bas musalmano ko zalimon ke narghe se nijaat ata farma!\"</li>\n  <li><strong>Zaalimon par qahat ki bad-du'a:</strong> \"Aye Allah! Qabeela-e-Muzar par apni pakad ko shadeed farma, aur un par Yusuf (عليه السلام) ke zamane jaisi (saat saala) qahat-saali musallat farma de!\"</li>\n</ul>",
+      "englishText": "<p>Whenever the Prophet ﷺ lifted his head from bowing in the final rak'a of dawn prayer, he supplicated:</p>\n<ul>\n  <li><strong>Praying for the oppressed:</strong> \"O Allah! Rescue 'Ayyash bin Abi Rabi'ah! O Allah! Rescue Salama bin Hisham! O Allah! Rescue Al-Walid bin Al-Walid! O Allah! Deliver the vulnerable and helpless believers!\"</li>\n  <li><strong>Invoking drought upon oppressors:</strong> \"O Allah! Tighten Your grip upon the tribe of Mudar, and afflict them with years of severe famine like the famine of the era of Prophet Yusuf (peace be upon him)!\"</li>\n</ul>",
+      "summaryMessage": "Qahat aur azaab sarkeash aur zalim logon ke jurm ki saza ban kar aate hain. Mazloom momineen ki khalasi ke liye du'a karna aur sarkeash zalimon ke shar ke khatme ki iltija karna shar'an jaiz hai.",
+      "summaryMessageEnglish": "Drought and calamity can descend as divine discipline upon stubborn transgressors. Praying for the deliverance of oppressed believers and beseeching divine intervention against oppressors is lawful.",
       "reference": "Sahih al-Bukhari 1006",
       "inBookRef": "Book 15, Hadith 2",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 2"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 2"
     },
     {
       "id": 3,
       "globalNum": 1007,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Masruq (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Masruq (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Mas'ud (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Mas'ud (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، قَالَ حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ أَبِي الضُّحَى، عَنْ مَسْرُوقٍ، قَالَ كُنَّا عِنْدَ عَبْدِ اللَّهِ فَقَالَ إِنَّ النَّبِيَّ صلى الله عليه وسلم لَمَّا رَأَى مِنَ النَّاسِ إِدْبَارًا قَالَ ‏\"‏ اللَّهُمَّ سَبْعٌ كَسَبْعِ يُوسُفَ ‏\"‏‏.‏ فَأَخَذَتْهُمْ سَنَةٌ حَصَّتْ كُلَّ شَىْءٍ حَتَّى أَكَلُوا الْجُلُودَ وَالْمَيْتَةَ وَالْجِيَفَ، وَيَنْظُرَ أَحَدُهُمْ إِلَى السَّمَاءِ فَيَرَى الدُّخَانَ مِنَ الْجُوعِ، فَأَتَاهُ أَبُو سُفْيَانَ فَقَالَ يَا مُحَمَّدُ إِنَّكَ تَأْمُرُ بِطَاعَةِ اللَّهِ وَبِصِلَةِ الرَّحِمِ وَإِنَّ قَوْمَكَ قَدْ هَلَكُوا، فَادْعُ اللَّهَ لَهُمْ قَالَ اللَّهُ تَعَالَى ‏{‏فَارْتَقِبْ يَوْمَ تَأْتِي السَّمَاءُ بِدُخَانٍ مُبِينٍ‏}‏ إِلَى قَوْلِهِ ‏{‏عَائِدُونَ * يَوْمَ نَبْطِشُ الْبَطْشَةَ الْكُبْرَى‏}‏ فَالْبَطْشَةُ يَوْمَ بَدْرٍ، وَقَدْ مَضَتِ الدُّخَانُ وَالْبَطْشَةُ وَاللِّزَامُ وَآيَةُ الرُّومِ‏.‏",
-      "hinglishText": "<p>We were with `Abdullah and</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"When Nabi (ﷺ) saw the refusal of the people to accept Islam Unhone farmaya,\"</li>\n</ul>",
-      "englishText": "<p>We were with `Abdullah and</p>\n<ul>\n  <li><strong>he said:</strong> \"When the Prophet (ﷺ) saw the refusal of the people to accept Islam he said,\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Masruq ne bataya ke hum Hazrat Abdullah bin Mas'ud (رضي الله عنه) ke paas baithe the, unhone farmaya:</p>\n<ul>\n  <li><strong>Quraish ka sarkashi ikhtiyar karna:</strong> \"Jab Rasoolullah ﷺ ne dekha ke Quraish ke log dawat-e-haq se munh mod rahe hain aur Islam qubool karne se inkar kar rahe hain, to aap ﷺ ne bad-du'a farmayi: 'Aye Allah! In par Yusuf (عليه السلام) ke zamane jaisi saat saal ki qahat-saali musallat farma de!'\"</li>\n  <li><strong>Qahat ki shiddat:</strong> \"Chunanche aisi shadeed qahat-saali aayi ke har cheez nest-o-nabood ho gayi, yahan tak ke log bhook ki wajah se murdaar, haddiyan aur chamda chabaane lage, aur aasmaan ki taraf dekhne par bhook ki shiddat se dhuan (smoke / dukhan) nazar aata tha.\"</li>\n</ul>",
+      "englishText": "<p>Masruq reported that while sitting with Abdullah bin Mas'ud (may Allah be pleased with him), he related:</p>\n<ul>\n  <li><strong>Defiance of Quraish:</strong> \"When Allah's Messenger ﷺ saw the stubborn refusal of Quraish to accept Islam, he supplicated: 'O Allah! Afflict them with seven years of drought like the years of Prophet Yusuf!'\"</li>\n  <li><strong>Severity of famine:</strong> \"A devastating famine struck them to the extent that everything withered, and people resorted to chewing dead animals, bones, and skins out of starvation, and looking towards the sky they saw only haze like smoke due to sheer hunger.\"</li>\n</ul>",
+      "summaryMessage": "Haq ke inkar aur deen ki dawat par zulm karne walon par dunya mein bhi azaab aa sakta hai. Quraish ke qahat ne unhein be-bas kar diya yahan tak ke unhone khud aakar reham ki bheek mangi.",
+      "summaryMessageEnglish": "Persistent defiance of divine guidance can invite worldly retribution. The catastrophic drought brought proud Quraish to their knees, forcing them to beg the Prophet ﷺ for intercession.",
       "reference": "Sahih al-Bukhari 1007",
       "inBookRef": "Book 15, Hadith 3",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 3"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 3"
     },
     {
       "id": 4,
       "globalNum": 1009,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: `Abdullah bin Dinar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin Dinar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ حَدَّثَنَا أَبُو قُتَيْبَةَ، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ أَبِيهِ، قَالَ سَمِعْتُ ابْنَ عُمَرَ، يَتَمَثَّلُ بِشِعْرِ أَبِي طَالِبٍ وَأَبْيَضَ يُسْتَسْقَى الْغَمَامُ بِوَجْهِهِ ثِمَالُ الْيَتَامَى عِصْمَةٌ لِلأَرَامِلِ وَقَالَ عُمَرُ بْنُ حَمْزَةَ حَدَّثَنَا سَالِمٌ، عَنْ أَبِيهِ، رُبَّمَا ذَكَرْتُ قَوْلَ الشَّاعِرِ وَأَنَا أَنْظُرُ، إِلَى وَجْهِ النَّبِيِّ صلى الله عليه وسلم يَسْتَسْقِي، فَمَا يَنْزِلُ حَتَّى يَجِيشَ كُلُّ مِيزَابٍ‏.‏ وَأَبْيَضَ يُسْتَسْقَى الْغَمَامُ بِوَجْهِهِ ثِمَالَ الْيَتَامَى عِصْمَةً لِلأَرَامِلِ وَهْوَ قَوْلُ أَبِي طَالِبٍ‏.‏",
-      "hinglishText": "<p>My father said, \"I heard Ibn `Umar reciting the poetic verses of Abu Talib: And a white (person) (i.e.  Nabi (ﷺ)) who is requested to pray for rain and who takes care of the orphans and is the guardian of widows.\" Salim's father (Ibn `Umar) said, \"The following poetic verse occurred to my mind while I was looking at the face of Nabi (ﷺ) while he was praying for rain.  He did not get down till the rain water flowed profusely from every roof-gutter: And a white (person) who is requested to pray for rain and who takes care of the orphans and is the guardian of widows .</p>\n<p>.  .  And these were the words of Abu Talib</p>",
-      "englishText": "<p>My father said, \"I heard Ibn `Umar reciting the poetic verses of Abu Talib: And a white (person) (i.e.  the Prophet) who is requested to pray for rain and who takes care of the orphans and is the guardian of widows.\" Salim's father (Ibn `Umar) said, \"The following poetic verse occurred to my mind while I was looking at the face of the Prophet (ﷺ) while he was praying for rain.  He did not get down till the rain water flowed profusely from every roof-gutter: And a white (person) who is requested to pray for rain and who takes care of the orphans and is the guardian of widows .</p>\n<p>.  .  And these were the words of Abu Talib</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Abdullah bin Dinar riwayat karte hain ke maine Hazrat Abdullah bin Umar (رضي الله عنهما) ko Abu Talib ka mashhoor shair padhte hue suna:</p>\n<ul>\n  <li><strong>Abu Talib ka shair:</strong> \"'Wo roshan chehre wale (Muhammad ﷺ) jin ke chehre ke waseele se badalon se barish talab ki jati hai; jo yateemon ke aasra aur bewaon ki panah hain!'\"</li>\n</ul>\n<p>Hazrat Ibn Umar (رضي الله عنهما) ne farmaya: \"Khuda ki qasam! Jab barish rukti thi aur Nabi Kareem ﷺ minbar par khade hokar du'a farmate the, to abhi aap ﷺ utarte bhi na the ke har parnale se paani behne lagta tha; tab mujhe Abu Talib ka yehi shair yaad aa jata tha.\"</p>",
+      "englishText": "<p>Abdullah bin Dinar reported that he heard Abdullah bin Umar (may Allah be pleased with both of them) reciting the poetic verse composed by Abu Talib:</p>\n<ul>\n  <li><strong>Abu Talib's poetic verse:</strong> \"'A noble luminous countenance (Muhammad ﷺ) through whose blessed face the clouds are beseeched for rain; the guardian of orphans and refuge of widows!'\"</li>\n</ul>\n<p>Ibn Umar said: \"By Allah, whenever drought afflicted the people and the Prophet ﷺ stood upon the pulpit supplicating for rain, he would not even descend until water poured from every roof-spout, bringing to mind this very poem of Abu Talib.\"</p>",
+      "summaryMessage": "Rasoolullah ﷺ ki du'aon ki taaseer aur maqbooliyat be-misaal thi. Aap ﷺ ne yateemon aur bewaon ke huqooq ki sar-parasti farmayi aur poori qaum ke liye rehamat ka zariya bane.",
+      "summaryMessageEnglish": "The immediate acceptance of the Prophet's ﷺ supplications manifests divine favor. His lifelong role as defender of the weak and catalyst for divine mercy brought continuous relief to humanity.",
       "reference": "Sahih al-Bukhari 1009",
       "inBookRef": "Book 15, Hadith 4",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 4"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 4"
     },
     {
       "id": 5,
       "globalNum": 1010,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا الْحَسَنُ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الأَنْصَارِيُّ، قَالَ حَدَّثَنِي أَبِي عَبْدُ اللَّهِ بْنُ الْمُثَنَّى، عَنْ ثُمَامَةَ بْنِ عَبْدِ اللَّهِ بْنِ أَنَسٍ، عَنْ أَنَسٍ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ ـ رضى الله عنه ـ كَانَ إِذَا قَحَطُوا اسْتَسْقَى بِالْعَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ فَقَالَ اللَّهُمَّ إِنَّا كُنَّا نَتَوَسَّلُ إِلَيْكَ بِنَبِيِّنَا فَتَسْقِينَا وَإِنَّا نَتَوَسَّلُ إِلَيْكَ بِعَمِّ نَبِيِّنَا فَاسْقِنَا‏.‏ قَالَ فَيُسْقَوْنَ‏.‏",
-      "hinglishText": "<p>Whenever drought threatened them, `Umar bin Al-Khattab, used to ask Al-Abbas bin `Abdul Muttalib to invoke Allah for rain.  He used to say, \"O Allah!  We used to ask our Prophet to invoke You for rain, and You would bless us with rain, and now we ask his uncle to invoke You for rain.</p>\n<p>O Allah !  Bless us with rain.\"(1) And so it would rain</p>",
-      "englishText": "<p>Whenever drought threatened them, `Umar bin Al-Khattab, used to ask Al-Abbas bin `Abdul Muttalib to invoke Allah for rain.  He used to say, \"O Allah!  We used to ask our Prophet to invoke You for rain, and You would bless us with rain, and now we ask his uncle to invoke You for rain.</p>\n<p>O Allah !  Bless us with rain.\"(1) And so it would rain</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Umar bin Khattab (رضي الله عنه) ke daur-e-khilafat mein jab qahat-saali (drought) aati, to wo Rasoolullah ﷺ ke chacha Hazrat Abbas bin Abdul Muttalib (رضي الله عنه) ke zariye barish ki du'a karwaya karte the:</p>\n<ul>\n  <li><strong>Umar (رضي الله عنه) ki du'a:</strong> \"Aye Allah! Jab hamare Nabi ﷺ hum mein hayat the to hum unke zariye tujh se du'a karwate the aur Tu humein sairab farmata tha; aur ab hum tere Nabi ﷺ ke chacha ke zariye tujh se ilteja karte hain, pas Tu hum par barish barsa de!\"</li>\n</ul>\n<p>Chunanche unki du'a se khoob barish barsayi jati thi.</p>",
+      "englishText": "<p>Whenever drought threatened during the caliphate of Umar bin Al-Khattab (may Allah be pleased with him), he would ask Al-Abbas bin Abdul-Muttalib (the Prophet's uncle) to supplicate Allah for rain:</p>\n<ul>\n  <li><strong>Umar's supplication:</strong> \"O Allah! We used to seek intercession through our Prophet ﷺ when he was among us and You granted us rain; now we ask through the uncle of our Prophet, so bless us with rain!\"</li>\n</ul>\n<p>And through his sincere prayer, heavy rain would promptly pour upon them.</p>",
+      "summaryMessage": "Nek aur buzurg logon se barish ya aafath ke waqt du'a karwana sunnat-e-sahaba hai. Hazrat Umar (رضي الله عنه) ka Hazrat Abbas se du'a karwana Aal-e-Nabi ki azmat aur aala adab ki misaal hai.",
+      "summaryMessageEnglish": "Requesting righteous living elders and relatives of the Prophet ﷺ to supplicate during distress is an authentic Sunnah, highlighting profound humility and honoring the prophetic household.",
       "reference": "Sahih al-Bukhari 1010",
       "inBookRef": "Book 15, Hadith 5",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 5"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 5"
     },
     {
       "id": 6,
       "globalNum": 1011,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: `Abdullah bin Zaid (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin Zaid (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Zaid bin Asim (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Zaid bin Asim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْحَاقُ، قَالَ حَدَّثَنَا وَهْبٌ، قَالَ أَخْبَرَنَا شُعْبَةُ، عَنْ مُحَمَّدِ بْنِ أَبِي بَكْرٍ، عَنْ عَبَّادِ بْنِ تَمِيمٍ، عَنْ عَبْدِ اللَّهِ بْنِ زَيْدٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم اسْتَسْقَى فَقَلَبَ رِدَاءَهُ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) turned his cloak inside out on Istisqa</p>",
-      "englishText": "<p>The Prophet (ﷺ) turned his cloak inside out on Istisqa</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Abdullah bin Zaid (رضي الله عنه) ne Namaz-e-Istisqa ka tareeqa bayaan farmaya:</p>\n<ul>\n  <li><strong>Chaadar ulatna:</strong> \"Nabi Kareem ﷺ ne barish ki du'a (Istisqa) ke mauqe par apni chaadar mubarak ko ulat kar pehna (turned his cloak inside out).\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Zaid (may Allah be pleased with him) narrated concerning the prayer for rain:</p>\n<ul>\n  <li><strong>Inverting the cloak:</strong> \"The Prophet ﷺ turned his outer cloak inside out during the Istisqa prayer for rain.\"</li>\n</ul>",
+      "summaryMessage": "Istisqa mein chaadar ulatna ek khusoosi sunnat hai jo haalat ke badalne aur mushkil ke aasani mein tabdeel hone ki iltija ko zaahir karti hai.",
+      "summaryMessageEnglish": "Turning the cloak inside out during Istisqa represents a special Sunnah, embodying a physical prayer for circumstances to shift from hardship to abundance.",
       "reference": "Sahih al-Bukhari 1011",
       "inBookRef": "Book 15, Hadith 6",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 6"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 6"
     },
     {
       "id": 7,
       "globalNum": 1012,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: `Abdullah bin Zaid (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin Zaid (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Zaid bin Asim (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Zaid bin Asim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا سُفْيَانُ، قَالَ عَبْدُ اللَّهِ بْنُ أَبِي بَكْرٍ أَنَّهُ سَمِعَ عَبَّادَ بْنَ تَمِيمٍ، يُحَدِّثُ أَبَاهُ عَنْ عَمِّهِ عَبْدِ اللَّهِ بْنِ زَيْدٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم خَرَجَ إِلَى الْمُصَلَّى فَاسْتَسْقَى، فَاسْتَقْبَلَ الْقِبْلَةَ، وَقَلَبَ رِدَاءَهُ، وَصَلَّى رَكْعَتَيْنِ‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ كَانَ ابْنُ عُيَيْنَةَ يَقُولُ هُوَ صَاحِبُ الأَذَانِ، وَلَكِنَّهُ وَهْمٌ، لأَنَّ هَذَا عَبْدُ اللَّهِ بْنُ زَيْدِ بْنِ عَاصِمٍ الْمَازِنِيُّ، مَازِنُ الأَنْصَارِ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) went towards the Musalla and invoked Allah for rain. He faced the Qibla and wore his cloak inside out, and offered two rak`at</p>",
-      "englishText": "<p>The Prophet (ﷺ) went towards the Musalla and invoked Allah for rain. He faced the Qibla and wore his cloak inside out, and offered two rak`at</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Nabi Kareem ﷺ Eidgah (Musalla) ki taraf tashreef le gaye aur barish ki du'a farmayi:</p>\n<ul>\n  <li><strong>Qibla rukh hona aur chaadar ulatna:</strong> \"Aap ﷺ ne Qibla rukh hokar du'a farmayi, apni chaadar ko ulat kar pehna, aur do rakat namaz ada farmayi.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ proceeded to the open prayer grounds (Musalla) to invoke Allah for rain:</p>\n<ul>\n  <li><strong>Facing Qiblah and inverting the mantle:</strong> \"He faced the Qiblah while supplicating, inverted his cloak inside out, and offered a two-rak'at prayer.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Istisqa do rakat hai jo khule maidan mein Qibla-rukh hokar ada ki jati hai aur uske saath azeem ijtemai du'a mangi jati hai.",
+      "summaryMessageEnglish": "The Istisqa prayer comprises two rak'at in an open prayer ground, accompanied by facing the Qiblah, inverting one's mantle, and sincere communal supplication.",
       "reference": "Sahih al-Bukhari 1012",
       "inBookRef": "Book 15, Hadith 7",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 7"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 7"
     },
     {
       "id": 8,
       "globalNum": 1013,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Sharik bin `Abdullah bin Abi Namir (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Sharik bin `Abdullah bin Abi Namir (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، قَالَ أَخْبَرَنَا أَبُو ضَمْرَةَ، أَنَسُ بْنُ عِيَاضٍ قَالَ حَدَّثَنَا شَرِيكُ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي نَمِرٍ، أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ، يَذْكُرُ أَنَّ رَجُلاً، دَخَلَ يَوْمَ الْجُمُعَةِ مِنْ باب كَانَ وُجَاهَ الْمِنْبَرِ، وَرَسُولُ اللَّهِ صلى الله عليه وسلم قَائِمٌ يَخْطُبُ فَاسْتَقْبَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم قَائِمًا فَقَالَ يَا رَسُولَ اللَّهِ، هَلَكَتِ الْمَوَاشِي وَانْقَطَعَتِ السُّبُلُ، فَادْعُ اللَّهَ يُغِيثُنَا‏.‏ قَالَ فَرَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَيْهِ فَقَالَ ‏\"‏ اللَّهُمَّ اسْقِنَا، اللَّهُمَّ اسْقِنَا، اللَّهُمَّ اسْقِنَا ‏\"‏‏.‏ قَالَ أَنَسٌ وَلاَ وَاللَّهِ مَا نَرَى فِي السَّمَاءِ مِنْ سَحَابٍ وَلاَ قَزَعَةً وَلاَ شَيْئًا، وَمَا بَيْنَنَا وَبَيْنَ سَلْعٍ مِنْ بَيْتٍ وَلاَ دَارٍ، قَالَ فَطَلَعَتْ مِنْ وَرَائِهِ سَحَابَةٌ مِثْلُ التُّرْسِ، فَلَمَّا تَوَسَّطَتِ السَّمَاءَ انْتَشَرَتْ ثُمَّ أَمْطَرَتْ‏.‏ قَالَ وَاللَّهِ مَا رَأَيْنَا الشَّمْسَ سِتًّا، ثُمَّ دَخَلَ رَجُلٌ مِنْ ذَلِكَ الْبَابِ فِي الْجُمُعَةِ الْمُقْبِلَةِ، وَرَسُولُ اللَّهِ صلى الله عليه وسلم قَائِمٌ يَخْطُبُ، فَاسْتَقْبَلَهُ قَائِمًا فَقَالَ يَا رَسُولَ اللَّهِ، هَلَكَتِ الأَمْوَالُ وَانْقَطَعَتِ السُّبُلُ، فَادْعُ اللَّهَ يُمْسِكْهَا، قَالَ فَرَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَيْهِ ثُمَّ قَالَ ‏\"‏ اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا، اللَّهُمَّ عَلَى الآكَامِ وَالْجِبَالِ وَالآجَامِ وَالظِّرَابِ وَالأَوْدِيَةِ وَمَنَابِتِ الشَّجَرِ ‏\"‏‏.‏ قَالَ فَانْقَطَعَتْ وَخَرَجْنَا نَمْشِي فِي الشَّمْسِ‏.‏ قَالَ شَرِيكٌ فَسَأَلْتُ أَنَسًا أَهُوَ الرَّجُلُ الأَوَّلُ قَالَ لاَ أَدْرِي‏.‏",
-      "hinglishText": "<p>I heard Anas bin Malik saying, \"On a Friday a person entered the main Masjid through the gate facing the pulpit while Allah ke Rasool (ﷺ) was delivering the Khutba.  The man stood in front of Allah ke Rasool (ﷺ) and said, 'O Allah ke Rasool (ﷺ)!  The livestock are dying and the roads are cut off; so please pray to Allah for rain.' \" Anas added, \"Allah ke Rasool (ﷺ) raised both his hands and said, 'O Allah!  Bless us with rain!  O Allah!  Bless us with rain!  O Allah!  Bless us with rain!' \" Anas added, \"By Allah, we could not see any trace of cloud in the sky and there was no building or a house between us and (the mountains of) Sila.\" Anas added, \"A heavy cloud like a shield appeared from behind it (i.e.  Sila' Mountain).</p>\n<p>When it came in the middle of the sky, it spread and then rained.\" Anas further said, \"By Allah!  We could not see the sun for a week.  Next Friday a person entered through the same gate and at that time Allah ke Rasool (ﷺ) was delivering the Friday's Khutba.  The man stood in front of him and said, 'O Allah ke Rasool (ﷺ)!  The livestock are dying and the roads are cut off, please pray to Allah to withhold rain.'\" Anas added, \"Allah ke Rasool (ﷺ) raised both his hands and said, 'O Allah!  Round about us and not on us.  O Allah!  On the plateaus, on the mountains, on the hills, in the valleys and on the places where trees grow.' So the rain stopped and we came out walking in the sun.\" Sharik asked Anas whether it was the same person who had asked for the rain (the last Friday).  Anas replied that he did not know</p>",
-      "englishText": "<p>I heard Anas bin Malik saying, \"On a Friday a person entered the main Mosque through the gate facing the pulpit while Allah's Messenger (ﷺ) was delivering the Khutba.  The man stood in front of Allah's Apostle and said, 'O Allah's Messenger (ﷺ)!  The livestock are dying and the roads are cut off; so please pray to Allah for rain.' \" Anas added, \"Allah's Messenger (ﷺ) raised both his hands and said, 'O Allah!  Bless us with rain!  O Allah!  Bless us with rain!  O Allah!  Bless us with rain!' \" Anas added, \"By Allah, we could not see any trace of cloud in the sky and there was no building or a house between us and (the mountains of) Sila.\" Anas added, \"A heavy cloud like a shield appeared from behind it (i.e.  Sila' Mountain).</p>\n<p>When it came in the middle of the sky, it spread and then rained.\" Anas further said, \"By Allah!  We could not see the sun for a week.  Next Friday a person entered through the same gate and at that time Allah's Messenger (ﷺ) was delivering the Friday's Khutba.  The man stood in front of him and said, 'O Allah's Messenger (ﷺ)!  The livestock are dying and the roads are cut off, please pray to Allah to withhold rain.'\" Anas added, \"Allah's Messenger (ﷺ) raised both his hands and said, 'O Allah!  Round about us and not on us.  O Allah!  On the plateaus, on the mountains, on the hills, in the valleys and on the places where trees grow.' So the rain stopped and we came out walking in the sun.\" Sharik asked Anas whether it was the same person who had asked for the rain (the last Friday).  Anas replied that he did not know</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Sharik bin Abdullah ne Hazrat Anas bin Malik (رضي الله عنه) se suna, unhone farmaya:</p>\n<ul>\n  <li><strong>Jumu'ah ke khutbah ke dauran faryad:</strong> \"Jumu'ah ke din ek dehati shakhs us darwaze se dakhil hua jo minbar ke samne tha, us waqt Rasoolullah ﷺ khutbah de rahe the. Us shakhs ne khade hokar arz kiya: 'Ya Rasoolullah! Maweshi (janwar) halak ho gaye aur raaste band ho gaye, pas aap Allah se du'a karein ke wo hum par barish barsaye!'\"</li>\n  <li><strong>Rasoolullah ﷺ ki du'a:</strong> \"Rasoolullah ﷺ ne dono haath uthaye aur teen baar farmaya: 'Aye Allah! Humein barish ata farma! Aye Allah! Humein barish ata farma! Aye Allah! Humein barish ata farma!'\"</li>\n  <li><strong>Fauraan badal aana:</strong> \"Khuda ki qasam! Us waqt aasmaan par na koi badal tha aur na badli ka tukda; achanak pahaad ke piche se dhaal jaisa badal utha aur aasmaan par phail kar aisi barish shuru hui jo agle Jumu'ah tak musalsal barsati rahi!\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (may Allah be pleased with him) related:</p>\n<ul>\n  <li><strong>Plea during the Friday sermon:</strong> \"On a Friday, a man entered through the gate facing the pulpit while Allah's Messenger ﷺ was delivering the sermon. The man cried out: 'O Messenger of Allah! Livestock are dying and trade routes are severed; please pray to Allah to bless us with rain!'\"</li>\n  <li><strong>The Prophet's ﷺ supplication:</strong> \"Allah's Messenger ﷺ raised both hands and prayed thrice: 'O Allah! Bless us with rain! O Allah! Bless us with rain! O Allah! Bless us with rain!'\"</li>\n  <li><strong>Immediate miraculous cloud formation:</strong> \"By Allah, there was not a trace of cloud in the sky; suddenly a cloud like a shield appeared from behind Mount Sila', spread across the entire sky, and rain poured incessantly until the following Friday!\"</li>\n</ul>",
+      "summaryMessage": "Jumu'ah ke khutbah ke dauran Imam ka barish ke liye du'a karna jaiz aur mustahab hai. Rasoolullah ﷺ ki du'a ke foran baad be-abr aasmaan par badalon ka umad aana aapka azeem mojiza tha.",
+      "summaryMessageEnglish": "Invoking rain during the Friday sermon without separate prayers is fully valid. The instant gathering of rainclouds upon the Prophet's ﷺ prayer remains an awe-inspiring prophetic miracle.",
       "reference": "Sahih al-Bukhari 1013",
       "inBookRef": "Book 15, Hadith 8",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 8"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 8"
     },
     {
       "id": 9,
       "globalNum": 1014,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Sharik (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Sharik (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قَالَ حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ شَرِيكٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَجُلاً، دَخَلَ الْمَسْجِدَ يَوْمَ جُمُعَةٍ مِنْ بَابٍ كَانَ نَحْوَ دَارِ الْقَضَاءِ، وَرَسُولُ اللَّهِ صلى الله عليه وسلم قَائِمٌ يَخْطُبُ، فَاسْتَقْبَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم قَائِمًا ثُمَّ قَالَ يَا رَسُولَ اللَّهِ هَلَكَتِ الأَمْوَالُ وَانْقَطَعَتِ السُّبُلُ، فَادْعُ اللَّهَ يُغِيثُنَا فَرَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَيْهِ ثُمَّ قَالَ ‏\"‏ اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا ‏\"‏‏.‏ قَالَ أَنَسٌ وَلاَ وَاللَّهِ مَا نَرَى فِي السَّمَاءِ مِنْ سَحَابٍ، وَلاَ قَزَعَةً، وَمَا بَيْنَنَا وَبَيْنَ سَلْعٍ مِنْ بَيْتٍ وَلاَ دَارٍ‏.‏ قَالَ فَطَلَعَتْ مِنْ وَرَائِهِ سَحَابَةٌ مِثْلُ التُّرْسِ، فَلَمَّا تَوَسَّطَتِ السَّمَاءَ انْتَشَرَتْ ثُمَّ أَمْطَرَتْ، فَلاَ وَاللَّهِ مَا رَأَيْنَا الشَّمْسَ سِتًّا، ثُمَّ دَخَلَ رَجُلٌ مِنْ ذَلِكَ الْبَابِ فِي الْجُمُعَةِ وَرَسُولُ اللَّهِ صلى الله عليه وسلم قَائِمٌ يَخْطُبُ، فَاسْتَقْبَلَهُ قَائِمًا فَقَالَ يَا رَسُولَ اللَّهِ هَلَكَتِ الأَمْوَالُ وَانْقَطَعَتِ السُّبُلُ، فَادْعُ اللَّهَ يُمْسِكْهَا عَنَّا‏.‏ قَالَ فَرَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَيْهِ ثُمَّ قَالَ ‏\"‏ اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا، اللَّهُمَّ عَلَى الآكَامِ وَالظِّرَابِ وَبُطُونِ الأَوْدِيَةِ وَمَنَابِتِ الشَّجَرِ ‏\"‏‏.‏ قَالَ فَأَقْلَعَتْ وَخَرَجْنَا نَمْشِي فِي الشَّمْسِ‏.‏ قَالَ شَرِيكٌ سَأَلْتُ أَنَسَ بْنَ مَالِكٍ أَهُوَ الرَّجُلُ الأَوَّلُ فَقَالَ مَا أَدْرِي‏.‏",
-      "hinglishText": "<p>Anas bin Malik said, \"A person entered the Masjid on a Friday through the gate facing the Daril- Qada' and Allah ke Rasool (ﷺ) was standing delivering the Khutba (sermon).  The man stood in front of Allah ke Rasool (ﷺ) and said, 'O Allah ke Rasool (ﷺ), livestock are dying and the roads are cut off; please pray to Allah for rain.' So Allah ke Rasool (ﷺ) raised both his hands and said, 'O Allah!  Bless us with rain.  O Allah!  Bless us with rain.  O Allah!  Bless us with rain!\" Anas added, \"By Allah, there were no clouds in the sky and there was no house or building between us and the mountain of Sila'.  Then a big cloud like a shield appeared from behind it (i.e.</p>\n<p>Sila' Mountain) and when it came in the middle of the sky, it spread and then rained.  By Allah!  We could not see the sun for a week.  The next Friday, a person entered through the same gate and Allah ke Rasool (ﷺ) was delivering the Friday Khutba and the man stood in front of him and said, 'O Allah ke Rasool (ﷺ)!  The livestock are dying and the roads are cut off; Please pray to Allah to withhold rain.' \" Anas added, \"Allah ke Rasool (ﷺ) raised both his hands and said, 'O Allah!  Round about us and not on us.  O Allah!' On the plateaus, on the mountains, on the hills, in the valleys and on the places where trees grow.' \" Anas added, \"The rain stopped and we came out, walking in the sun.\" Sharik asked Anas whether it was the same person who had asked for rain the previous Friday.  Anas replied that he did not know</p>",
-      "englishText": "<p>Anas bin Malik said, \"A person entered the Mosque on a Friday through the gate facing the Daril- Qada' and Allah's Messenger (ﷺ) was standing delivering the Khutba (sermon).  The man stood in front of Allah's Messenger (ﷺ) and said, 'O Allah's Messenger (ﷺ), livestock are dying and the roads are cut off; please pray to Allah for rain.' So Allah's Messenger (ﷺ) raised both his hands and said, 'O Allah!  Bless us with rain.  O Allah!  Bless us with rain.  O Allah!  Bless us with rain!\" Anas added, \"By Allah, there were no clouds in the sky and there was no house or building between us and the mountain of Sila'.  Then a big cloud like a shield appeared from behind it (i.e.</p>\n<p>Sila' Mountain) and when it came in the middle of the sky, it spread and then rained.  By Allah!  We could not see the sun for a week.  The next Friday, a person entered through the same gate and Allah's Messenger (ﷺ) was delivering the Friday Khutba and the man stood in front of him and said, 'O Allah's Messenger (ﷺ)!  The livestock are dying and the roads are cut off; Please pray to Allah to withhold rain.' \" Anas added, \"Allah's Messenger (ﷺ) raised both his hands and said, 'O Allah!  Round about us and not on us.  O Allah!' On the plateaus, on the mountains, on the hills, in the valleys and on the places where trees grow.' \" Anas added, \"The rain stopped and we came out, walking in the sun.\" Sharik asked Anas whether it was the same person who had asked for rain the previous Friday.  Anas replied that he did not know</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) ne farmaya ke ek shakhs Dar-ul-Qada ke samne wale darwaze se masjid mein dakhil hua jabke Rasoolullah ﷺ khutbah de rahe the:</p>\n<ul>\n  <li><strong>Du'a ki ilteja:</strong> \"Usne khade hokar arz kiya: 'Ya Rasoolullah! Maal-o-daulat aur maweshi halak ho gaye aur raaste band ho gaye, Allah se du'a kijiye.' Rasoolullah ﷺ ne haath uthaye aur du'a farmayi.\"</li>\n  <li><strong>Suraj ka na dikhna:</strong> \"Khuda ki qasam! Humne poora ek hafta suraj ki shua (dhoop) nahi dekhi, har taraf rehmat ki barish hoti rahi.\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (may Allah be pleased with him) stated that a man entered the mosque through the gate facing Dar al-Qada while Allah's Messenger ﷺ was delivering the Khutbah:</p>\n<ul>\n  <li><strong>Appeal for supplication:</strong> \"He called out: 'O Messenger of Allah! Property has perished and paths are cut off; pray to Allah for us.' Allah's Messenger ﷺ raised his hands and supplicated.\"</li>\n  <li><strong>Sun unseen for a week:</strong> \"By Allah, we did not see the sun for an entire week as continuous beneficial rain blanketed the land.\"</li>\n</ul>",
+      "summaryMessage": "Musibat ke waqt ahl-e-ilm aur sarbarah ke samne apni zaroorat pesh karna aur unse ijtemai du'a ki guzarish karna salaf ka mashhoor mamool raha hai.",
+      "summaryMessageEnglish": "Presenting communal distress to spiritual leaders and requesting public supplication during sermons is a venerable practice of the early believers.",
       "reference": "Sahih al-Bukhari 1014",
       "inBookRef": "Book 15, Hadith 9",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 9"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 9"
     },
     {
       "id": 10,
       "globalNum": 1015,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Qatada (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Qatada (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ بَيْنَمَا رَسُولُ اللَّهِ صلى الله عليه وسلم يَخْطُبُ يَوْمَ الْجُمُعَةِ إِذْ جَاءَ رَجُلٌ فَقَالَ يَا رَسُولَ اللَّهِ، قَحَطَ الْمَطَرُ فَادْعُ اللَّهَ أَنْ يَسْقِيَنَا‏.‏ فَدَعَا فَمُطِرْنَا، فَمَا كِدْنَا أَنْ نَصِلَ إِلَى مَنَازِلِنَا فَمَا زِلْنَا نُمْطَرُ إِلَى الْجُمُعَةِ الْمُقْبِلَةِ‏.‏ قَالَ فَقَامَ ذَلِكَ الرَّجُلُ أَوْ غَيْرُهُ فَقَالَ يَا رَسُولَ اللَّهِ ادْعُ اللَّهَ أَنْ يَصْرِفَهُ عَنَّا‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا ‏\"‏‏.‏ قَالَ فَلَقَدْ رَأَيْتُ السَّحَابَ يَتَقَطَّعُ يَمِينًا وَشِمَالاً يُمْطَرُونَ وَلاَ يُمْطَرُ أَهْلُ الْمَدِينَةِ‏.‏",
-      "hinglishText": "<p>Anas said, \"While Allah ke Rasool (ﷺ) was delivering the Friday Khutba (sermon) a man came and said, 'O Allah ke Rasool (ﷺ)!  Rain is scarce; please ask Allah to bless us with rain.' So he invoked Allah for it, and it rained so much that we could hardly reach our homes and it continued raining till the next Friday.\" Anas further said, \"Then the same or some other person stood up and said, 'O Allah ke Rasool (ﷺ)!</p>\n<p>Invoke Allah to withhold the rain.' On that, Allah ke Rasool (ﷺ) said, 'O Allah!  Round about us and not on us.'\" Anas added, \"I saw the clouds dispersing right and left and it continued to rain but not over Medina</p>",
-      "englishText": "<p>Anas said, \"While Allah's Messenger (ﷺ) was delivering the Friday Khutba (sermon) a man came and said, 'O Allah's Messenger (ﷺ)!  Rain is scarce; please ask Allah to bless us with rain.' So he invoked Allah for it, and it rained so much that we could hardly reach our homes and it continued raining till the next Friday.\" Anas further said, \"Then the same or some other person stood up and said, 'O Allah's Apostle!</p>\n<p>Invoke Allah to withhold the rain.' On that, Allah's Messenger (ﷺ) said, 'O Allah!  Round about us and not on us.'\" Anas added, \"I saw the clouds dispersing right and left and it continued to rain but not over Medina</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Qatada ne Hazrat Anas (رضي الله عنه) se riwayat kiya:</p>\n<ul>\n  <li><strong>Khutbah ke dauran faryad:</strong> \"Rasoolullah ﷺ Jumu'ah ka khutbah de rahe the ke ek shakhs ne aakar arz kiya: 'Ya Rasoolullah! Barish ruk gayi hai, Allah se du'a kijiye ke wo humein barish ata farmaye.' Aap ﷺ ne du'a farmayi aur aisi barish hui ke log apne gharon tak mushkil se pahunch sake, aur agle Jumu'ah tak barish jari rahi.\"</li>\n</ul>",
+      "englishText": "<p>Qatada narrated from Anas (may Allah be pleased with him):</p>\n<ul>\n  <li><strong>Supplication mid-sermon:</strong> \"While Allah's Messenger ﷺ was delivering the Friday Khutbah, a man entered and said: 'O Messenger of Allah! Rain has ceased; pray to Allah to bless us with rain.' The Prophet ﷺ prayed and it rained so profusely that people could barely reach their homes, and it continued until the next Friday.\"</li>\n</ul>",
+      "summaryMessage": "Allah Ta'ala apne bandon ki aah-o-faryad sunta hai aur Rasoolullah ﷺ ki du'a par aisi rehamat barsayi ke khushk zameen pal bhar mein zinda ho gayi.",
+      "summaryMessageEnglish": "Allah readily answers the prayers of His sincere servants; through the Prophet's ﷺ supplication, the parched earth was instantly revitalized with boundless water.",
       "reference": "Sahih al-Bukhari 1015",
       "inBookRef": "Book 15, Hadith 10",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 10"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 10"
     },
     {
       "id": 11,
       "globalNum": 1016,
       "chapterNum": 9,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ شَرِيكِ بْنِ عَبْدِ اللَّهِ، عَنْ أَنَسٍ، قَالَ جَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ هَلَكَتِ الْمَوَاشِي وَتَقَطَّعَتِ السُّبُلُ‏.‏ فَدَعَا، فَمُطِرْنَا مِنَ الْجُمُعَةِ إِلَى الْجُمُعَةِ، ثُمَّ جَاءَ فَقَالَ تَهَدَّمَتِ الْبُيُوتُ وَتَقَطَّعَتِ السُّبُلُ، وَهَلَكَتِ الْمَوَاشِي فَادْعُ اللَّهَ يُمْسِكْهَا‏.‏ فَقَامَ صلى الله عليه وسلم فَقَالَ ‏ \"‏ اللَّهُمَّ عَلَى الآكَامِ وَالظِّرَابِ وَالأَوْدِيَةِ وَمَنَابِتِ الشَّجَرِ ‏\"‏‏.‏ فَانْجَابَتْ عَنِ الْمَدِينَةِ انْجِيَابَ الثَّوْبِ‏.‏",
-      "hinglishText": "<p>Ek shakhs Nabi Kareem (ﷺ) ke paas aaya aur arz kiya, \"Livestock are destroyed and the roads are cut off.\" So Allah ke Rasool (ﷺ) invoked Allah for rain and it rained from that Friday till the next Friday.  The same person came again and said, \"Houses have collapsed, roads are cut off, and the livestock are destroyed.</p>\n<p>Please pray to Allah to withhold the rain.\" Allah ke Rasool (ﷺ) (stood up and) said, \"O Allah!  (Let it rain) on the plateaus, on the hills, in the valleys and over the places where trees grow.\" So the clouds cleared away from Medina as clothes are taken off</p>",
-      "englishText": "<p>A man came to the Prophet (ﷺ) and said, \"Livestock are destroyed and the roads are cut off.\" So Allah's Messenger (ﷺ) invoked Allah for rain and it rained from that Friday till the next Friday.  The same person came again and said, \"Houses have collapsed, roads are cut off, and the livestock are destroyed.</p>\n<p>Please pray to Allah to withhold the rain.\" Allah's Messenger (ﷺ) (stood up and) said, \"O Allah!  (Let it rain) on the plateaus, on the hills, in the valleys and over the places where trees grow.\" So the clouds cleared away from Medina as clothes are taken off</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Ek shakhs ne aakar Nabi Kareem ﷺ se arz kiya ke janwar halak ho gaye aur raaste band ho gaye, to aap ﷺ ne barish ki du'a farmayi aur musalsal ek hafte tak barish hoti rahi:</p>\n<ul>\n  <li><strong>Agle Jumu'ah dobara faryad:</strong> \"Agle Jumu'ah wahi shakhs (ya koi doosra shakhs) aaya aur arz karne laga: 'Makaan gir gaye, raaste munqata ho gaye aur maweshi doob gaye!'\"</li>\n  <li><strong>Barish ke rukh modne ki du'a:</strong> \"Nabi Kareem ﷺ ne muskurate hue haath uthaye aur farmaya: 'Aye Allah! Hamare ird-gird barsa, hamare upar (tabahi banakar) na barsa! Aye Allah! Tilon, pahaadon, ghaatiyon aur darakhton ke ugne ki jagahon par barsa!' Chunanche Madina se badal foran chhat gaye goya Madina ek taaj (crown) ke darmiyan khula maidan ban gaya.\"</li>\n</ul>",
+      "englishText": "<p>A man came to the Prophet ﷺ complaining of dead livestock and closed roads, so the Prophet ﷺ prayed for rain and it rained continuously for a whole week:</p>\n<ul>\n  <li><strong>Second complaint on next Friday:</strong> \"The following Friday, the same man (or another) arrived saying: 'Houses have collapsed, roads are submerged, and herds are drowning!'\"</li>\n  <li><strong>Praying for diversion of rainfall:</strong> \"The Prophet ﷺ smiled, raised his hands, and supplicated: 'O Allah! Around us and not upon us! O Allah! Upon the plateaus, the hills, the valleys, and the roots of trees!' Instantly the clouds cleared over Medina like the opening of a crown.\"</li>\n</ul>",
+      "summaryMessage": "Zyada barish se nuqsan ka andesha ho to barish ke khatme ya pahaadon aur jungle ki taraf rukh modne ki masnoon du'a (Hawalayna wa la 'Alayna) padhni chahiye.",
+      "summaryMessageEnglish": "When excessive rainfall poses danger of flooding, one should invoke the prophetic prayer ('Around us and not upon us'), redirecting water beneficially toward hills and vegetation.",
       "reference": "Sahih al-Bukhari 1016",
       "inBookRef": "Book 15, Hadith 11",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 11"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 11"
     },
     {
       "id": 12,
@@ -417,13 +423,13 @@
       "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ شَرِيكِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي نَمِرٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ، هَلَكَتِ الْمَوَاشِي وَانْقَطَعَتِ السُّبُلُ، فَادْعُ اللَّهَ، فَدَعَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَمُطِرُوا مِنْ جُمُعَةٍ إِلَى جُمُعَةٍ، فَجَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ، تَهَدَّمَتِ الْبُيُوتُ وَتَقَطَّعَتِ السُّبُلُ وَهَلَكَتِ الْمَوَاشِي‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ اللَّهُمَّ عَلَى رُءُوسِ الْجِبَالِ وَالآكَامِ وَبُطُونِ الأَوْدِيَةِ وَمَنَابِتِ الشَّجَرِ ‏\"‏‏.‏ فَانْجَابَتْ عَنِ الْمَدِينَةِ انْجِيَابَ الثَّوْبِ‏.‏",
-      "hinglishText": "<p>A man came to Allah ke Rasool (ﷺ) and said, \"O Allah ke Rasool (ﷺ)!  Livestock are destroyed and the roads are cut off.  So please invoke Allah.\" So Allah ke Rasool (ﷺ) prayed and it rained from that Friday to the next Friday.</p>\n<p>Then he came to Allah ke Rasool (ﷺ) and said, \"O Allah ke Rasool (ﷺ)!  Houses have collapsed, roads are cut off and the livestock are destroyed.\" So Allah ke Rasool (ﷺ) prayed, \"O Allah!  (Let it rain) on the tops of mountains, on the plateaus, in the valleys and over the places where trees grow.\" So the clouds cleared away from Medina as clothes are taken off</p>",
-      "englishText": "<p>A man came to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger (ﷺ)!  Livestock are destroyed and the roads are cut off.  So please invoke Allah.\" So Allah's Messenger (ﷺ) prayed and it rained from that Friday to the next Friday.</p>\n<p>Then he came to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger (ﷺ)!  Houses have collapsed, roads are cut off and the livestock are destroyed.\" So Allah's Messenger (ﷺ) prayed, \"O Allah!  (Let it rain) on the tops of mountains, on the plateaus, in the valleys and over the places where trees grow.\" So the clouds cleared away from Medina as clothes are taken off</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Ek shakhs ne Jumu'ah ke din hazir hokar qahat ki shikayat ki, to Rasoolullah ﷺ ne du'a farmayi aur ek Jumu'ah se doosre Jumu'ah tak barish hoti rahi:</p>\n<ul>\n  <li><strong>Agle Jumu'ah barish rokne ki darkhwast:</strong> \"Agle Jumu'ah wo shakhs phir aaya aur arz kiya: 'Makaan toot kar gir rahe hain aur musafir qaid hokar reh gaye hain!' Nabi Kareem ﷺ ne farmaya: 'Aye Allah! Hamare ird-gird pahaadon aur waadiyon par barsa, hamare upar na barsa!' Chunanche aasmaan Madina ke upar se saaf ho gaya aur ird-gird barish hoti rahi.\"</li>\n</ul>",
+      "englishText": "<p>A man arrived on a Friday complaining of drought, so Allah's Messenger ﷺ supplicated and rain poured continuously from that Friday to the next:</p>\n<ul>\n  <li><strong>Requesting relief from excess rain:</strong> \"On the next Friday, he returned saying: 'Houses are collapsing and travelers are stranded!' The Prophet ﷺ prayed: 'O Allah! Around us and not upon us—upon the mountains and valleys!' The sky immediately cleared directly over Medina while raining upon surrounding fields.\"</li>\n</ul>",
+      "summaryMessage": "Rasoolullah ﷺ ki du'a aisi qubool hui ke azaab-e-seelab se bachaane ke liye aasmaan Madina ke upar gol chhatri ki tarah saaf ho gaya.",
+      "summaryMessageEnglish": "The acceptance of the Prophet's ﷺ prayer was so instantaneous that the storm clouds parted in a precise circular halo over Medina, averting catastrophic flooding.",
       "reference": "Sahih al-Bukhari 1017",
       "inBookRef": "Book 15, Hadith 12",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 12"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 12"
     },
     {
       "id": 13,
@@ -432,13 +438,13 @@
       "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا الْحَسَنُ بْنُ بِشْرٍ، قَالَ حَدَّثَنَا مُعَافَى بْنُ عِمْرَانَ، عَنِ الأَوْزَاعِيِّ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَجُلاً، شَكَا إِلَى النَّبِيِّ صلى الله عليه وسلم هَلاَكَ الْمَالِ وَجَهْدَ الْعِيَالِ، فَدَعَا اللَّهَ يَسْتَسْقِي، وَلَمْ يَذْكُرْ أَنَّهُ حَوَّلَ رِدَاءَهُ وَلاَ اسْتَقْبَلَ الْقِبْلَةَ‏.‏",
-      "hinglishText": "<p>A man complained to Nabi (ﷺ) about the destruction of livestock and property and the hunger of the offspring.  So he invoked (Allah for rain.</p>\n<p>The narrator (Anas) did not mention that Nabi (ﷺ) had worn his cloak inside out or faced the Qibla</p>",
-      "englishText": "<p>A man complained to the Prophet (ﷺ) about the destruction of livestock and property and the hunger of the offspring.  So he invoked (Allah for rain.</p>\n<p>The narrator (Anas) did not mention that the Prophet (ﷺ) had worn his cloak inside out or faced the Qibla</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Ek shakhs ne Rasoolullah ﷺ ke samne maweshiyon ki halakat aur ahl-o-ayaal ki bhook ki faryad ki, to aap ﷺ ne barish ki du'a farmayi:</p>\n<ul>\n  <li><strong>Jumu'ah ke khutbah mein Istisqa:</strong> \"Hazrat Anas (رضي الله عنه) ne bayaan kiya ke is mauqe par Nabi Kareem ﷺ ne na to apni chaadar ulti thi aur na hi Qibla ki taraf rukh phaira tha (balki khutbah ke dauran minbar par khade khade hi du'a farma li thi).\"</li>\n</ul>",
+      "englishText": "<p>A man complained to Allah's Messenger ﷺ regarding the destruction of herds and the starvation of families, so he supplicated for rain:</p>\n<ul>\n  <li><strong>Istisqa during the Friday sermon:</strong> \"Anas (may Allah be pleased with him) noted that on this occasion the Prophet ﷺ neither inverted his cloak nor turned his back to the congregation to face Qiblah (rather he supplicated directly while standing on the pulpit).\"</li>\n</ul>",
+      "summaryMessage": "Agar Jumu'ah ke khutbah ke andar hi barish ki du'a ki jaye to chaadar ulatna ya Qibla ki taraf rukh karna zaroori nahi hota; minbar par dono haath utha kar du'a karna kafi hai.",
+      "summaryMessageEnglish": "When rain is sought during the Friday sermon, turning the cloak or turning away from the congregation toward the Qiblah is not required; raising both hands upon the pulpit suffices.",
       "reference": "Sahih al-Bukhari 1018",
       "inBookRef": "Book 15, Hadith 13",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 13"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 13"
     },
     {
       "id": 14,
@@ -447,148 +453,148 @@
       "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ شَرِيكِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي نَمِرٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّهُ قَالَ جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ هَلَكَتِ الْمَوَاشِي، وَتَقَطَّعَتِ السُّبُلُ، فَادْعُ اللَّهَ‏.‏ فَدَعَا اللَّهَ، فَمُطِرْنَا مِنَ الْجُمُعَةِ إِلَى الْجُمُعَةِ، فَجَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ، تَهَدَّمَتِ الْبُيُوتُ وَتَقَطَّعَتِ السُّبُلُ وَهَلَكَتِ الْمَوَاشِي‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ اللَّهُمَّ عَلَى ظُهُورِ الْجِبَالِ وَالآكَامِ وَبُطُونِ الأَوْدِيَةِ وَمَنَابِتِ الشَّجَرِ ‏\"‏‏.‏ فَانْجَابَتْ عَنِ الْمَدِينَةِ انْجِيَابَ الثَّوْبِ‏.‏",
-      "hinglishText": "<p>A man came to Allah ke Rasool (ﷺ) and said, \"O Allah ke Rasool (ﷺ)!  Livestock are destroyed and the roads are cut off; so please invoke Allah.\" So Allah ke Rasool (ﷺ) prayed for rain and it rained from that Friday till the next Friday.  Then Ek shakhs Nabi Kareem (ﷺ) ke paas aaya aur arz kiya, \"O Allah ke Rasool (ﷺ)!</p>\n<p>The houses have collapsed, roads are cut off and the livestock are destroyed.\" So Allah ke Rasool (ﷺ) said, \"O Allah !  (Let it rain) on the tops of the mountains, on the plateaus, in the valleys and over the places where trees grow.\" So the clouds cleared away from Medina as clothes are taken off</p>",
-      "englishText": "<p>A man came to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger (ﷺ)! Livestock are destroyed and the roads are cut off; so please invoke Allah.\" So Allah's Messenger (ﷺ) prayed for rain and it rained from that Friday till the next Friday. Then a man came to the Prophet (ﷺ) and said, \"O Allah's Messenger (ﷺ)! The houses have collapsed, roads are cut off and the livestock are destroyed.\" So</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"O Allah ! (Let it rain) on the tops of the mountains, on the plateaus, in the valleys and over the places where trees grow.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Ek shakhs ne Jumu'ah ke din aakar arz kiya: \"Ya Rasoolullah! Maweshi tabah ho gaye aur aamad-o-raft band ho gayi, Allah se du'a kijiye.\"</p>\n<ul>\n  <li><strong>Musalsal barish aur du'a-e-takhfeef:</strong> \"Rasoolullah ﷺ ne du'a farmayi aur ek Jumu'ah se doosre Jumu'ah tak barish hoti rahi. Agle Jumu'ah usne aakar arz kiya: 'Makaan dharashayi ho gaye aur raste band ho gaye!' Aap ﷺ ne farmaya: 'Aye Allah! Hamare ird-gird barsa, hamare upar na barsa!' To badal foran Madina ke upar se phat gaye.\"</li>\n</ul>",
+      "englishText": "<p>A man entered on a Friday and pleaded: \"O Messenger of Allah! Livestock are destroyed and transit routes are blocked; please invoke Allah for us.\"</p>\n<ul>\n  <li><strong>Prolonged rainfall and supplication for mitigation:</strong> \"Allah's Messenger ﷺ prayed, and rain poured from that Friday to the next. The following Friday he returned crying: 'Houses have crumbled and roads are impassable!' The Prophet ﷺ prayed: 'O Allah! Around us and not upon us!' And the clouds immediately parted from over Medina.\"</li>\n</ul>",
+      "summaryMessage": "Imam aur rehnuma ko awam ki pareshaniyon par foran Allah ki taraf ruju karna chahiye aur shariat ke adab ke mutabiq du'a mangni chahiye.",
+      "summaryMessageEnglish": "Leaders must respond with immediate divine reliance when the public suffers hardship, turning to Allah with authentic prophetic prayers.",
       "reference": "Sahih al-Bukhari 1019",
       "inBookRef": "Book 15, Hadith 14",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 14"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 14"
     },
     {
       "id": 15,
       "globalNum": 1020,
       "chapterNum": 13,
-      "narrator": "Riwayat hai: Masruq (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Masruq (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Mas'ud (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Mas'ud (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، عَنْ سُفْيَانَ، حَدَّثَنَا مَنْصُورٌ، وَالأَعْمَشُ، عَنْ أَبِي الضُّحَى، عَنْ مَسْرُوقٍ، قَالَ أَتَيْتُ ابْنَ مَسْعُودٍ فَقَالَ إِنَّ قُرَيْشًا أَبْطَئُوا عَنِ الإِسْلاَمِ،، فَدَعَا عَلَيْهِمُ النَّبِيُّ صلى الله عليه وسلم فَأَخَذَتْهُمْ سَنَةٌ حَتَّى هَلَكُوا فِيهَا وَأَكَلُوا الْمَيْتَةَ وَالْعِظَامَ، فَجَاءَهُ أَبُو سُفْيَانَ فَقَالَ يَا مُحَمَّدُ، جِئْتَ تَأْمُرُ بِصِلَةِ الرَّحِمِ، وَإِنَّ قَوْمَكَ هَلَكُوا، فَادْعُ اللَّهَ‏.‏ فَقَرَأَ ‏{‏فَارْتَقِبْ يَوْمَ تَأْتِي السَّمَاءُ بِدُخَانٍ مُبِينٍ‏}‏ ثُمَّ عَادُوا إِلَى كُفْرِهِمْ فَذَلِكَ قَوْلُهُ تَعَالَى ‏{‏يَوْمَ نَبْطِشُ الْبَطْشَةَ الْكُبْرَى‏}‏ يَوْمَ بَدْرٍ‏.‏ قَالَ وَزَادَ أَسْبَاطٌ عَنْ مَنْصُورٍ فَدَعَا رَسُولُ اللَّهِ صلى الله عليه وسلم، فَسُقُوا الْغَيْثَ، فَأَطْبَقَتْ عَلَيْهِمْ سَبْعًا، وَشَكَا النَّاسُ كَثْرَةَ الْمَطَرِ فَقَالَ ‏\"‏ اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا ‏\"‏‏.‏ فَانْحَدَرَتِ السَّحَابَةُ عَنْ رَأْسِهِ، فَسُقُوا النَّاسُ حَوْلَهُمْ‏.‏",
-      "hinglishText": "<p>One day I went to Ibn Mas`ud who said, \"When Quraish delayed in embracing Islam, Nabi (ﷺ) invoked Allah to curse them, so they were afflicted with a (famine) year because of which many of them died and they ate the carcasses and Abu Sufyan came to Nabi (ﷺ) and said, 'O Muhammad!  You came to order people to keep good relation with kith and kin and your nation is being destroyed, so invoke Allah.' So Nabi (ﷺ) recited the Holy verses of Surat-Ad-Dukhan: 'Then watch you For the day that The sky will Bring forth a kind Of smoke Plainly visible.' (44.10) When the famine was taken off, the people renegade once again as nonbelievers.  The statement of Allah, (in Sura \"Ad- Dukhan\"-44) refers to that: 'On the day when We shall seize You with a mighty grasp.' (44.16) And that was what happened on the day of the battle of Badr.\" Asbat added on the authority of Mansur, \"Allah ke Rasool (ﷺ) prayed for them and it rained heavily for seven days.</p>\n<p>So the people complained of the excessive rain.  Nabi (ﷺ) ne farmaya, 'O Allah!  (Let it rain) around us and not on us.' So the clouds dispersed over his head and it rained over the surroundings</p>",
-      "englishText": "<p>One day I went to Ibn Mas`ud who said, \"When Quraish delayed in embracing Islam, the Prophet (ﷺ) invoked Allah to curse them, so they were afflicted with a (famine) year because of which many of them died and they ate the carcasses and Abu Sufyan came to the Prophet (ﷺ) and said, 'O Muhammad!  You came to order people to keep good relation with kith and kin and your nation is being destroyed, so invoke Allah.' So the Prophet (ﷺ) recited the Holy verses of Surat-Ad-Dukhan: 'Then watch you For the day that The sky will Bring forth a kind Of smoke Plainly visible.' (44.10) When the famine was taken off, the people renegade once again as nonbelievers.  The statement of Allah, (in Sura \"Ad- Dukhan\"-44) refers to that: 'On the day when We shall seize You with a mighty grasp.' (44.16) And that was what happened on the day of the battle of Badr.\" Asbat added on the authority of Mansur, \"Allah's Messenger (ﷺ) prayed for them and it rained heavily for seven days.</p>\n<p>So the people complained of the excessive rain.  The Prophet (ﷺ) said, 'O Allah!  (Let it rain) around us and not on us.' So the clouds dispersed over his head and it rained over the surroundings</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Masruq ne bataya ke main Hazrat Abdullah bin Mas'ud (رضي الله عنه) ki khidmat mein hazir hua to unhone farmaya:</p>\n<ul>\n  <li><strong>Quraish ka qahat aur Abu Sufyan ki darkhwast:</strong> \"Jab Quraish ne Islam qubool karne mein sarkashi dikhayi, to Nabi Kareem ﷺ ne un par bad-du'a farmayi, chunanche aisi qahat-saali aayi ke log murdaar khane lage. Tab Abu Sufyan aapke paas aaye aur kehne lage: 'Aye Muhammad! Aap to rishtedaari jodne (sila-rahmi) ka hukm dete hain, jabke aapki qaum halak ho rahi hai! Pas aap Allah se du'a kijiye!'\"</li>\n  <li><strong>Rasoolullah ﷺ ki aali-zarfi:</strong> \"Rasoolullah ﷺ ne unki darkhwast par Allah se du'a farmayi aur Allah Ta'ala ne barish barsa kar qahat ko door farma diya.\"</li>\n</ul>",
+      "englishText": "<p>Masruq reported that he visited Abdullah bin Mas'ud (may Allah be pleased with him), who said:</p>\n<ul>\n  <li><strong>Famine upon Quraish and Abu Sufyan's appeal:</strong> \"When Quraish persisted in rebellion against Islam, the Prophet ﷺ supplicated against them, and they suffered such agonizing famine that they consumed carcasses. Then Abu Sufyan came to him pleading: 'O Muhammad! You enjoin the maintenance of kinship, yet your own kinsmen are perishing! Pray to Allah for them!'\"</li>\n  <li><strong>Prophetic magnanimity:</strong> \"Allah's Messenger ﷺ graciously prayed for them, and Allah sent pouring rain, dispelling the famine.\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem ﷺ ki azeem rahamat aur aali-zarfi thi ke dushmanon ke zulm aur takleefon ke bawajood jab unhone reham ki faryad ki, to aap ﷺ ne unke liye bhi barish aur khush-haali ki du'a farmayi.",
+      "summaryMessageEnglish": "The Prophet's ﷺ sublime mercy and magnanimity shone brightly when he graciously prayed for his bitterest persecutors as soon as they humbled themselves and begged for relief.",
       "reference": "Sahih al-Bukhari 1020",
       "inBookRef": "Book 15, Hadith 15",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 15"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 15"
     },
     {
       "id": 16,
       "globalNum": 1021,
       "chapterNum": 14,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي بَكْرٍ، حَدَّثَنَا مُعْتَمِرٌ، عَنْ عُبَيْدِ اللَّهِ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَخْطُبُ يَوْمَ جُمُعَةٍ، فَقَامَ النَّاسُ فَصَاحُوا فَقَالُوا يَا رَسُولَ اللَّهِ، قَحَطَ الْمَطَرُ وَاحْمَرَّتِ الشَّجَرُ وَهَلَكَتِ الْبَهَائِمُ، فَادْعُ اللَّهَ يَسْقِينَا‏.‏ فَقَالَ ‏\"‏ اللَّهُمَّ اسْقِنَا ‏\"‏‏.‏ مَرَّتَيْنِ، وَايْمُ اللَّهِ مَا نَرَى فِي السَّمَاءِ قَزَعَةً مِنْ سَحَابٍ، فَنَشَأَتْ سَحَابَةٌ وَأَمْطَرَتْ، وَنَزَلَ عَنِ الْمِنْبَرِ فَصَلَّى، فَلَمَّا انْصَرَفَ لَمْ تَزَلْ تُمْطِرُ إِلَى الْجُمُعَةِ الَّتِي تَلِيهَا، فَلَمَّا قَامَ النَّبِيُّ صلى الله عليه وسلم يَخْطُبُ صَاحُوا إِلَيْهِ تَهَدَّمَتِ الْبُيُوتُ وَانْقَطَعَتِ السُّبُلُ، فَادْعُ اللَّهَ يَحْبِسُهَا عَنَّا‏.‏ فَتَبَسَّمَ النَّبِيُّ صلى الله عليه وسلم ثُمَّ قَالَ ‏\"‏ اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا ‏\"‏‏.‏ فَكُشِطَتِ الْمَدِينَةُ، فَجَعَلَتْ تُمْطِرُ حَوْلَهَا وَلاَ تَمْطُرُ بِالْمَدِينَةِ قَطْرَةً، فَنَظَرْتُ إِلَى الْمَدِينَةِ وَإِنَّهَا لَفِي مِثْلِ الإِكْلِيلِ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) was delivering the Khutba (sermon) on a Friday when the people stood up, shouted and said, \"O Allah ke Rasool (ﷺ)!  There is no rain (drought), the trees have dried and the livestock are destroyed; Please pray to Allah for rain.\" So Allah ke Rasool (ﷺ) said twice, \"O Allah!  Bless us with rain.\" By Allah, there was no trace of cloud in the sky and suddenly the sky became overcast with clouds and it started raining.  Nabi (ﷺ) came down the pulpit and offered the namaz.</p>\n<p>When he came back from the namaz (to his house) it was raining and it rained continuously till the next Friday.  When Nabi (ﷺ) started delivering the Friday Khutba (sermon), the people started shouting and said to him, \"The houses have collapsed and the roads are cut off; so please pray to Allah to withhold the rain.\" So Nabi (ﷺ) smiled and said, \"O Allah!  Round about us and not on us.\" So the sky became clear over Medina but it kept on raining over the outskirts (of Medina) and not a single drop of rain fell over Medina.  I looked towards the sky which was as bright and clear as a crown</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) was delivering the Khutba (sermon) on a Friday when the people stood up, shouted and said, \"O Allah's Messenger (ﷺ)!  There is no rain (drought), the trees have dried and the livestock are destroyed; Please pray to Allah for rain.\" So Allah's Messenger (ﷺ) said twice, \"O Allah!  Bless us with rain.\" By Allah, there was no trace of cloud in the sky and suddenly the sky became overcast with clouds and it started raining.  The Prophet (ﷺ) came down the pulpit and offered the prayer.</p>\n<p>When he came back from the prayer (to his house) it was raining and it rained continuously till the next Friday.  When the Prophet started delivering the Friday Khutba (sermon), the people started shouting and said to him, \"The houses have collapsed and the roads are cut off; so please pray to Allah to withhold the rain.\" So the Prophet (ﷺ) smiled and said, \"O Allah!  Round about us and not on us.\" So the sky became clear over Medina but it kept on raining over the outskirts (of Medina) and not a single drop of rain fell over Medina.  I looked towards the sky which was as bright and clear as a crown</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Rasoolullah ﷺ Jumu'ah ka khutbah de rahe the ke log khade ho gaye aur pukaar kar arz karne lage:</p>\n<ul>\n  <li><strong>Ijtemai faryad:</strong> \"'Ya Rasoolullah! Barish ruk gayi hai, darakht sookh gaye aur maweshi halak ho gaye; hamare liye Allah se du'a kijiye!'\"</li>\n  <li><strong>Dono haath utha kar du'a:</strong> \"Aap ﷺ ne dono haath uthaye aur du'a farmayi: 'Aye Allah! Humein barish ata farma!' Aasmaan bilkul saaf tha, achanak hawa chali aur badal jama hue, phir aisi barish barsi ke agle Jumu'ah tak jari rahi.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger ﷺ was delivering the Friday sermon when the people stood up, crying out:</p>\n<ul>\n  <li><strong>Collective plea:</strong> \"'O Messenger of Allah! Drought has struck, trees have withered, and livestock are dying; pray to Allah to send us rain!'\"</li>\n  <li><strong>Supplication with raised hands:</strong> \"He raised both hands and invoked: 'O Allah! Bless us with rain!' The sky was cloudless, but winds stirred, clouds amassed, and rainfall continued unbroken until the following Friday.\"</li>\n</ul>",
+      "summaryMessage": "Du'a ke waqt dono haath buland karna sunnat hai, aur qahat ke waqt poori jamat ka milkar faryad karna Allah ki rehamat ko mutawajjih karta hai.",
+      "summaryMessageEnglish": "Raising both hands during supplication is an established Sunnah, and collective earnest appeals during distress swiftly invoke divine mercy.",
       "reference": "Sahih al-Bukhari 1021",
       "inBookRef": "Book 15, Hadith 16",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 16"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 16"
     },
     {
       "id": 17,
       "globalNum": 1022,
       "chapterNum": 15,
-      "narrator": "Riwayat hai:",
-      "narratorEnglish": "Narrated:",
+      "narrator": "Riwayat hai: Abdullah bin Yazid al-Ansari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Yazid al-Ansari (may Allah be pleased with him):",
       "arabicText": "وَقَالَ لَنَا أَبُو نُعَيْمٍ عَنْ زُهَيْرٍ، عَنْ أَبِي إِسْحَاقَ، خَرَجَ عَبْدُ اللَّهِ بْنُ يَزِيدَ الأَنْصَارِيُّ وَخَرَجَ مَعَهُ الْبَرَاءُ بْنُ عَازِبٍ وَزَيْدُ بْنُ أَرْقَمَ رضى الله عنهم فَاسْتَسْقَى، فَقَامَ بِهِمْ عَلَى رِجْلَيْهِ عَلَى غَيْرِ مِنْبَرٍ فَاسْتَغْفَرَ، ثُمَّ صَلَّى رَكْعَتَيْنِ يَجْهَرُ بِالْقِرَاءَةِ وَلَمْ يُؤَذِّنْ، وَلَمْ يُقِمْ‏.‏ قَالَ أَبُو إِسْحَاقَ وَرَأَى عَبْدُ اللَّهِ بْنُ يَزِيدَ النَّبِيَّ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>Narrated 'Abdullah bin Yazid Al-Ansari that he went out with Al-Bara' bin 'Azib, and Zaid bin Arqam and invoked for rain.  He ('Abdullah bin Yazid) stood up but not on a pulpit and invoked Allah for rain and then offered two Rak'a namazein with loud recitation without pronouncing Adhan or Iqama.</p>\n<p>Abu Ishaq said that 'Abdullah bin Yazid had seen Nabi (ﷺ) (doing the same)</p>",
-      "englishText": "<p>Narrated 'Abdullah bin Yazid Al-Ansari that he went out with Al-Bara' bin 'Azib, and Zaid bin Arqam and invoked for rain.  He ('Abdullah bin Yazid) stood up but not on a pulpit and invoked Allah for rain and then offered two Rak'a prayers with loud recitation without pronouncing Adhan or Iqama.</p>\n<p>Abu Ishaq said that 'Abdullah bin Yazid had seen the Prophet (ﷺ) (doing the same)</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Abu Is-haq ne bataya ke Hazrat Abdullah bin Yazid al-Ansari (رضي الله عنه) barish ki du'a ke liye bahar nikle aur unke hamrah Hazrat Al-Bara' bin Azib aur Hazrat Zaid bin Arqam (رضي الله عنهما) the:</p>\n<ul>\n  <li><strong>Bila-minbar du'a aur namaz:</strong> \"Unhone baghair minbar ke khade hokar Allah Ta'ala se barish ki du'a mangi, phir do rakat namaz ada karwayi aur dono rakaton mein buland aawaz (jahar) se qirat farmayi.\"</li>\n</ul>",
+      "englishText": "<p>Abu Ishaq reported that Abdullah bin Yazid al-Ansari (may Allah be pleased with him) went out to pray for rain, accompanied by Al-Bara' bin 'Azib and Zaid bin Arqam (may Allah be pleased with them):</p>\n<ul>\n  <li><strong>Supplication without a pulpit and audible prayer:</strong> \"He stood on the ground without a wooden pulpit and supplicated Allah for rain, then led a two-rak'at prayer with audible Quranic recitation.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Istisqa mein minbar ka istemal nahi kiya jata, balki zameen par tawazu aur aaji-zi ke saath khade hokar du'a ki jati hai aur do rakat jahar (loud recitation) ke saath padhi jati hai.",
+      "summaryMessageEnglish": "The Istisqa prayer avoids formal pulpits, embodying utter humbleness upon the earth, accompanied by two rak'at with audible recitation.",
       "reference": "Sahih al-Bukhari 1022",
       "inBookRef": "Book 15, Hadith 17",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 17"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 17"
     },
     {
       "id": 18,
       "globalNum": 1023,
       "chapterNum": 15,
-      "narrator": "Riwayat hai: `Abbad bin Tamim (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abbad bin Tamim (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Zaid bin Asim (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Zaid bin Asim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ حَدَّثَنِي عَبَّادُ بْنُ تَمِيمٍ، أَنَّ عَمَّهُ ـ وَكَانَ مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم أَخْبَرَهُ أَنَّ النَّبِيَّ صلى الله عليه وسلم خَرَجَ بِالنَّاسِ يَسْتَسْقِي لَهُمْ، فَقَامَ فَدَعَا اللَّهَ قَائِمًا، ثُمَّ تَوَجَّهَ قِبَلَ الْقِبْلَةِ، وَحَوَّلَ رِدَاءَهُ فَأُسْقُوا‏.‏",
-      "hinglishText": "<p>that his uncle (who was one of the sahaba of Nabi (ﷺ)) had told him, \"Nabi (ﷺ) went out with the people to invoke Allah for rain for them. He stood up and invoked Allah for rain, then faced the Qibla and turned his cloak (inside out) and it rained</p>",
-      "englishText": "<p>that his uncle (who was one of the companions of the Prophet) had told him, \"The Prophet (ﷺ) went out with the people to invoke Allah for rain for them. He stood up and invoked Allah for rain, then faced the Qibla and turned his cloak (inside out) and it rained</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Abbad bin Tamim apne chacha Hazrat Abdullah bin Zaid (رضي الله عنه) se riwayat karte hain:</p>\n<ul>\n  <li><strong>Namaz-e-Istisqa ki kaifiyat:</strong> \"Nabi Kareem ﷺ logon ke hamrah barish ki du'a ke liye bahar tashreef laye; aap ﷺ khade hue aur Allah se barish talab farmayi, phir Qibla rukh hue aur apni chaadar ko ulat kar do rakat namaz padhayi.\"</li>\n</ul>",
+      "englishText": "<p>Abbad bin Tamim narrated that his uncle, Abdullah bin Zaid (may Allah be pleased with him), reported:</p>\n<ul>\n  <li><strong>Manner of the Istisqa gathering:</strong> \"The Prophet ﷺ went out with the people to invoke Allah for rain; he stood and supplicated Allah, then faced the Qiblah, inverted his cloak, and led a two-rak'at prayer.\"</li>\n</ul>",
+      "summaryMessage": "Istisqa mein khade hokar du'a karna, Qibla ki taraf rukh karna aur chaadar ulatna Rasoolullah ﷺ ki confirmed sunnat hai.",
+      "summaryMessageEnglish": "Standing during supplication, facing the Qiblah, and inverting the outer cloak represent confirmed prophetic elements of the prayer for rain.",
       "reference": "Sahih al-Bukhari 1023",
       "inBookRef": "Book 15, Hadith 18",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 18"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 18"
     },
     {
       "id": 19,
       "globalNum": 1024,
       "chapterNum": 16,
-      "narrator": "Riwayat hai: `Abbad bin Tamim (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abbad bin Tamim (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Zaid bin Asim (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Zaid bin Asim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنِ الزُّهْرِيِّ، عَنْ عَبَّادِ بْنِ تَمِيمٍ، عَنْ عَمِّهِ، قَالَ خَرَجَ النَّبِيُّ صلى الله عليه وسلم يَسْتَسْقِي فَتَوَجَّهَ إِلَى الْقِبْلَةِ يَدْعُو، وَحَوَّلَ رِدَاءَهُ، ثُمَّ صَلَّى رَكْعَتَيْنِ جَهَرَ فِيهِمَا بِالْقِرَاءَةِ‏.‏",
-      "hinglishText": "<p>from his uncle who said, \"Nabi (ﷺ) went out to invoke Allah for rain.  He faced the Qibla invoking Allah.</p>\n<p>He turned over his cloak (inside out) and then offered two rak`at and recited the Qur'an aloud in them</p>",
-      "englishText": "<p>from his uncle who said, \"The Prophet (ﷺ) went out to invoke Allah for rain.  He faced the Qibla invoking Allah.</p>\n<p>He turned over his cloak (inside out) and then offered two rak`at and recited the Qur'an aloud in them</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Abdullah bin Zaid (رضي الله عنه) ne bayaan farmaya:</p>\n<ul>\n  <li><strong>Buland qirat:</strong> \"Nabi Kareem ﷺ barish talab karne nikle, Qibla-rukh hokar du'a farmayi, chaadar mubarak ko ulta, aur phir do rakat namaz ada karwayi jismein aawaz se (jahran) qirat farmayi.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Zaid (may Allah be pleased with him) related:</p>\n<ul>\n  <li><strong>Audible recitation:</strong> \"The Prophet ﷺ went out to invoke Allah for rain, faced the Qiblah in supplication, inverted his cloak, and led two rak'at reciting the Quran aloud.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Istisqa mein din ka waqt hone ke bawajood qirat jahar (aawaz ke saath) padhi jati hai, goya ye Eid aur Jumu'ah ki tarah ek azeem ijtemai namaz hai.",
+      "summaryMessageEnglish": "Despite occurring in daylight, the recitation in the Istisqa prayer is recited aloud, mirroring the grand communal nature of Eid and Friday prayers.",
       "reference": "Sahih al-Bukhari 1024",
       "inBookRef": "Book 15, Hadith 19",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 19"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 19"
     },
     {
       "id": 20,
       "globalNum": 1025,
       "chapterNum": 17,
-      "narrator": "Riwayat hai: `Abbad bin Tamim from his uncle (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abbad bin Tamim from his uncle (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Zaid bin Asim (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Zaid bin Asim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنِ الزُّهْرِيِّ، عَنْ عَبَّادِ بْنِ تَمِيمٍ، عَنْ عَمِّهِ، قَالَ رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يَوْمَ خَرَجَ يَسْتَسْقِي قَالَ فَحَوَّلَ إِلَى النَّاسِ ظَهْرَهُ، وَاسْتَقْبَلَ الْقِبْلَةَ يَدْعُو، ثُمَّ حَوَّلَ رِدَاءَهُ، ثُمَّ صَلَّى لَنَا رَكْعَتَيْنِ جَهَرَ فِيهِمَا بِالْقِرَاءَةِ‏.‏",
-      "hinglishText": "<p>\"I saw Nabi (ﷺ) on the day when he went out to offer the Istisqa' namaz.  He turned his back towards the people and faced the Qibla and asked Allah for rain.</p>\n<p>Then he turned his cloak inside out and led us in a two rak`at namaz and recited the Qur'an aloud in them</p>",
-      "englishText": "<p>\"I saw the Prophet (ﷺ) on the day when he went out to offer the Istisqa' prayer.  He turned his back towards the people and faced the Qibla and asked Allah for rain.</p>\n<p>Then he turned his cloak inside out and led us in a two rak`at prayer and recited the Qur'an aloud in them</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Abdullah bin Zaid (رضي الله عنه) ne farmaya:</p>\n<ul>\n  <li><strong>Logon ki taraf peeth phairna:</strong> \"Maine Nabi Kareem ﷺ ko us din dekha jab aap barish ki du'a ke liye nikle the; aap ﷺ ne apni peeth logon ki taraf ki aur Qibla ki taraf rukh karke Allah se barish mangi, phir chaadar ko ulta aur humein do rakat namaz padhayi jismein buland aawaz se qirat farmayi.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Zaid (may Allah be pleased with him) recounted:</p>\n<ul>\n  <li><strong>Turning back toward congregation:</strong> \"I observed the Prophet ﷺ on the day he went out to pray for rain: he turned his back to the people, faced the Qiblah beseeching Allah for rain, inverted his cloak, and led us in two rak'at reciting aloud.\"</li>\n</ul>",
+      "summaryMessage": "Du'a ke dauran Imam ka logon ki taraf se rukh mod kar poore itminan ke saath Qibla ki samt mutawajjih hona dua ki qubooliyat ke ahem aadaab mein se hai.",
+      "summaryMessageEnglish": "The Imam turning away from the congregation to face the Qiblah while supplicating reflects profound devotion and standard etiquette for supplication.",
       "reference": "Sahih al-Bukhari 1025",
       "inBookRef": "Book 15, Hadith 20",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 20"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 20"
     },
     {
       "id": 21,
       "globalNum": 1026,
       "chapterNum": 18,
-      "narrator": "Riwayat hai: `Abbad bin Tamim from his uncle who said (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abbad bin Tamim from his uncle who said (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Zaid bin Asim (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Zaid bin Asim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْ عَبَّادِ بْنِ تَمِيمٍ، عَنْ عَمِّهِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم اسْتَسْقَى فَصَلَّى رَكْعَتَيْنِ، وَقَلَبَ رِدَاءَهُ‏.‏",
-      "hinglishText": "<p>\"Nabi (ﷺ) invoked Allah for rain and offered a two rak`at namaz and he put his cloak inside out</p>",
-      "englishText": "<p>\"The Prophet (ﷺ) invoked Allah for rain and offered a two rak`at prayer and he put his cloak inside out</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Abdullah bin Zaid (رضي الله عنه) ne farmaya:</p>\n<ul>\n  <li><strong>Do rakat aur chaadar ka badalna:</strong> \"Nabi Kareem ﷺ ne Allah se barish talab farmayi, do rakat namaz ada ki aur apni chaadar ko ulat kar pehna.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Zaid (may Allah be pleased with him) reported:</p>\n<ul>\n  <li><strong>Two rak'at and cloak inversion:</strong> \"The Prophet ﷺ beseeched Allah for rain, offered a two-rak'at prayer, and turned his cloak inside out.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Istisqa ka do rakat hona aur chaadar ka ulatna qata'i aur mutawatir sunnat se saabit hai.",
+      "summaryMessageEnglish": "Offering two rak'at and inverting one's mantle are decisively affirmed aspects of the prophetic prayer for rain.",
       "reference": "Sahih al-Bukhari 1026",
       "inBookRef": "Book 15, Hadith 21",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 21"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 21"
     },
     {
       "id": 22,
       "globalNum": 1027,
       "chapterNum": 19,
-      "narrator": "Riwayat hai: `Abbad bin Tamim from his uncle who said (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abbad bin Tamim from his uncle who said (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Zaid bin Asim (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Zaid bin Asim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، سَمِعَ عَبَّادَ بْنَ تَمِيمٍ، عَنْ عَمِّهِ، قَالَ خَرَجَ النَّبِيُّ صلى الله عليه وسلم إِلَى الْمُصَلَّى يَسْتَسْقِي، وَاسْتَقْبَلَ الْقِبْلَةَ فَصَلَّى رَكْعَتَيْنِ، وَقَلَبَ رِدَاءَهُ‏.‏ قَالَ سُفْيَانُ فَأَخْبَرَنِي الْمَسْعُودِيُّ عَنْ أَبِي بَكْرٍ قَالَ جَعَلَ الْيَمِينَ عَلَى الشِّمَالِ‏.‏",
-      "hinglishText": "<p>\"Nabi (ﷺ) went out to the Musalla to offer the Istisqa' namaz, faced the Qibla and offered a two rak`at namaz and turned his cloak inside out.\" Narrated Abu Bakr, \"Nabi (ﷺ) put the right side of his cloak on his left side</p>",
-      "englishText": "<p>\"The Prophet (ﷺ) went out to the Musalla to offer the Istisqa' prayer, faced the Qibla and offered a two rak`at prayer and turned his cloak inside out.\" Narrated Abu Bakr, \"The Prophet (ﷺ) put the right side of his cloak on his left side</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Abdullah bin Zaid (رضي الله عنه) ne farmaya ke Nabi Kareem ﷺ Namaz-e-Istisqa ke liye Eidgah tashreef le gaye, Qibla ki taraf rukh kiya, do rakat namaz ada farmayi aur apni chaadar ko ulta.</p>\n<ul>\n  <li><strong>Chaadar ulatne ka tareeqa:</strong> \"Aap ﷺ ne apni chaadar ke daayein (right) hisse ko baayein (left) kandhe par aur baayein hisse ko daayein kandhe par daal liya.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Zaid (may Allah be pleased with him) narrated that the Prophet ﷺ went out to the Musalla for Istisqa, faced the Qiblah, offered two rak'at, and inverted his cloak:</p>\n<ul>\n  <li><strong>Method of inverting the cloak:</strong> \"He placed the right side of his mantle upon his left shoulder, and the left side upon his right shoulder.\"</li>\n</ul>",
+      "summaryMessage": "Chaadar ulatne ka masnoon tareeqa ye hai ke daayaan palla baayein kandhe par aur baayaan palla daayein kandhe par daal diya jaye.",
+      "summaryMessageEnglish": "The Sunnah manner of inverting the mantle is to drape the right edge across the left shoulder and the left edge across the right.",
       "reference": "Sahih al-Bukhari 1027",
       "inBookRef": "Book 15, Hadith 22",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 22"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 22"
     },
     {
       "id": 23,
       "globalNum": 1028,
       "chapterNum": 20,
-      "narrator": "Riwayat hai: `Abdullah bin Zaid Al-Ansari (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin Zaid Al-Ansari (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Zaid bin Asim (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abdullah bin Zaid bin Asim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، قَالَ أَخْبَرَنَا عَبْدُ الْوَهَّابِ، قَالَ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قَالَ أَخْبَرَنِي أَبُو بَكْرِ بْنُ مُحَمَّدٍ، أَنَّ عَبَّادَ بْنَ تَمِيمٍ، أَخْبَرَهُ أَنَّ عَبْدَ اللَّهِ بْنَ زَيْدٍ الأَنْصَارِيَّ أَخْبَرَهُ أَنَّ النَّبِيَّ صلى الله عليه وسلم خَرَجَ إِلَى الْمُصَلَّى يُصَلِّي، وَأَنَّهُ لَمَّا دَعَا ـ أَوْ أَرَادَ أَنْ يَدْعُوَ ـ اسْتَقْبَلَ الْقِبْلَةَ وَحَوَّلَ رِدَاءَهُ‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ ابْنُ زَيْدٍ هَذَا مَازِنِيٌّ، وَالأَوَّلُ كُوفِيٌّ هُوَ ابْنُ يَزِيدَ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) went out towards the Musalla in order to offer the Istisqa' namaz and when he intended to invoke (Allah) or started invoking, he faced the Qibla and turned his cloak inside out</p>",
-      "englishText": "<p>The Prophet (ﷺ) went out towards the Musalla in order to offer the Istisqa' prayer and when he intended to invoke (Allah) or started invoking, he faced the Qibla and turned his cloak inside out</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Nabi Kareem ﷺ Namaz-e-Istisqa ada karne ke liye Eidgah tashreef le gaye:</p>\n<ul>\n  <li><strong>Du'a ka aaghaz:</strong> \"Jab aap ﷺ ne du'a karne ka iraada farmaya (ya du'a shuru farmayi), to aapne Qibla rukh hokar apni chaadar ko ulat liya.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ set out towards the Musalla to offer the prayer for rain:</p>\n<ul>\n  <li><strong>Commencing the supplication:</strong> \"When he intended to supplicate (or began invoking), he turned to face the Qiblah and inverted his cloak.\"</li>\n</ul>",
+      "summaryMessage": "Du'a mangte waqt Qibla-rukh hona adab-e-du'a ka ahem sutoon hai jo qubooliyat ki ummeed ko badhata hai.",
+      "summaryMessageEnglish": "Orienting oneself toward the Qiblah during prayer represents an essential etiquette of supplication that enhances spiritual receptivity.",
       "reference": "Sahih al-Bukhari 1028",
       "inBookRef": "Book 15, Hadith 23",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 23"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 23"
     },
     {
       "id": 24,
@@ -597,28 +603,28 @@
       "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "قَالَ أَيُّوبُ بْنُ سُلَيْمَانَ حَدَّثَنِي أَبُو بَكْرِ بْنُ أَبِي أُوَيْسٍ، عَنْ سُلَيْمَانَ بْنِ بِلاَلٍ، قَالَ يَحْيَى بْنُ سَعِيدٍ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، قَالَ أَتَى رَجُلٌ أَعْرَابِيٌّ مِنْ أَهْلِ الْبَدْوِ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم يَوْمَ الْجُمُعَةِ فَقَالَ يَا رَسُولَ اللَّهِ، هَلَكَتِ الْمَاشِيَةُ هَلَكَ الْعِيَالُ هَلَكَ النَّاسُ‏.‏ فَرَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَيْهِ يَدْعُو، وَرَفَعَ النَّاسُ أَيْدِيَهُمْ مَعَهُ يَدْعُونَ، قَالَ فَمَا خَرَجْنَا مِنَ الْمَسْجِدِ حَتَّى مُطِرْنَا، فَمَا زِلْنَا نُمْطَرُ حَتَّى كَانَتِ الْجُمُعَةُ الأُخْرَى، فَأَتَى الرَّجُلُ إِلَى نَبِيِّ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ، بَشِقَ الْمُسَافِرُ، وَمُنِعَ الطَّرِيقُ‏.‏",
-      "hinglishText": "<p>A bedouin came to Allah ke Rasool (ﷺ) on a Friday and said, \"O Allah ke Rasool (ﷺ) !  The livestock, the offspring, and the people have perished.\" So, Allah ke Rasool (ﷺ) raised both his hands invoking Allah (for rain) and the people too raised their hands with Allah ke Rasool (ﷺ) invoking Allah (for rain).  We had not left the Masjid when it started raining.</p>\n<p>It rained till the next Friday when the same man came to Allah ke Rasool (ﷺ) and said, \"O Allah ke Rasool (ﷺ)!  The travelers are compelled to postpone their journeys (because of excessive rain) and the roads are overflowed</p>",
-      "englishText": "<p>A bedouin came to Allah's Messenger (ﷺ) on a Friday and said, \"O Allah's Messenger !  The livestock, the offspring, and the people have perished.\" So, Allah's Messenger (ﷺ) raised both his hands invoking Allah (for rain) and the people too raised their hands with Allah's Messenger (ﷺ) invoking Allah (for rain).  We had not left the mosque when it started raining.</p>\n<p>It rained till the next Friday when the same man came to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger!  The travelers are compelled to postpone their journeys (because of excessive rain) and the roads are overflowed</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) ne farmaya ke Jumu'ah ke din ek dehati shakhs hazir hua aur arz kiya: \"Ya Rasoolullah! Maweshi tabah ho gaye, baal-bachhe bhooke mar rahe hain aur log be-haal hain!\"</p>\n<ul>\n  <li><strong>Haath utha kar faryad:</strong> \"Rasoolullah ﷺ ne apne dono haath itne buland uthaye ke aapki baghalon ki safaidi zaahir hone lagi, aur aasmaan par us waqt badli ka ek dhabba bhi na tha.\"</li>\n  <li><strong>Pahaadon jaisa badal aur reesh-e-mubarak:</strong> \"Usi lamhe badal pahaadon ki tarah umad aaye, aur abhi aap ﷺ minbar se utare bhi na the ke maine dekha ke barish ka paani aapki daadhi mubarak se qatra qatra beh raha tha!\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (may Allah be pleased with him) reported that a bedouin arrived on Friday crying out: \"O Messenger of Allah! Livestock are ruined, families are starving, and people are destitute!\"</p>\n<ul>\n  <li><strong>Raising hands in intense supplication:</strong> \"Allah's Messenger ﷺ raised both hands so high that the whiteness of his armpits became visible, while not a speck of cloud existed in the heavens.\"</li>\n  <li><strong>Mountainous clouds and drenched beard:</strong> \"Instantly, dense clouds amassed like mountains, and before he even stepped down from the pulpit, I saw rain trickling down his noble beard!\"</li>\n</ul>",
+      "summaryMessage": "Istisqa mein haath intehayi bulandi tak utha kar gir-gira kar du'a mangna sunnat hai. Rasoolullah ﷺ ki daadhi mubarak se barish ka tapakna rehamat-e-ilahi ki jeeti jagti tasveer tha.",
+      "summaryMessageEnglish": "Raising one's hands high with profound desperation during Istisqa is an authentic practice; rain pouring upon the Prophet's ﷺ beard visibly manifested descending divine mercy.",
       "reference": "Sahih al-Bukhari 1029",
       "inBookRef": "Book 15, Hadith 24",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 24"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 24"
     },
     {
       "id": 25,
       "globalNum": 1030,
       "chapterNum": 21,
-      "narrator": "Riwayat hai:",
-      "narratorEnglish": "Narrated:",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "وَقَالَ الأُوَيْسِيُّ حَدَّثَنِي مُحَمَّدُ بْنُ جَعْفَرٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، وَشَرِيكٍ، سَمِعَا أَنَسًا، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ رَفَعَ يَدَيْهِ حَتَّى رَأَيْتُ بَيَاضَ إِبْطَيْهِ‏.‏",
-      "hinglishText": "<p>The narrator Anas added that Nabi (ﷺ) raised his hands (during the invocation) to such an extent that the whiteness of his armpits was visible</p>",
-      "englishText": "<p>The narrator Anas added that the Prophet (ﷺ) raised his hands (during the invocation) to such an extent that the whiteness of his armpits was visible</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) ne riwayat farmayi:</p>\n<ul>\n  <li><strong>Baghalon ki safaidi:</strong> \"Nabi Kareem ﷺ ne barish ki du'a (Istisqa) ke mauqe par apne dono haath itne oonche uthaye ke aapki baghalon (armpits) ki safaidi saaf nazar aane lagi.\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (may Allah be pleased with him) narrated:</p>\n<ul>\n  <li><strong>Whiteness of armpits visible:</strong> \"The Prophet ﷺ raised both his hands in supplication for rain until the whiteness of his armpits was clearly visible.\"</li>\n</ul>",
+      "summaryMessage": "Badi aafaton aur qahat ke waqt aam du'aon se zyada haath buland karke khuloos-e-dil se Allah ki bargah mein iltija karni chahiye.",
+      "summaryMessageEnglish": "During severe tribulations, raising hands substantially higher than usual reflects total dependency and earnest submission to the Almighty.",
       "reference": "Sahih al-Bukhari 1030",
       "inBookRef": "Book 15, Hadith 25",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 25"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 25"
     },
     {
       "id": 26,
@@ -627,28 +633,28 @@
       "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى، وَابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم لاَ يَرْفَعُ يَدَيْهِ فِي شَىْءٍ مِنْ دُعَائِهِ إِلاَّ فِي الاِسْتِسْقَاءِ، وَإِنَّهُ يَرْفَعُ حَتَّى يُرَى بَيَاضُ إِبْطَيْهِ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) never raised his hands for any invocation except for that of Istisqa' and he used to raise them so much that the whiteness of his armpits became visible.  (Note: It may be that Anas did not see Nabi (ﷺ) raising his hands, but it is narrated that Nabi (ﷺ) used to raise his hands for invocations other than Istisqa.  See Hadith No.</p>\n<p>807 & 808 and also see Hadith No.  612, Vol</p>",
-      "englishText": "<p>The Prophet (ﷺ) never raised his hands for any invocation except for that of Istisqa' and he used to raise them so much that the whiteness of his armpits became visible.  (Note: It may be that Anas did not see the Prophet (ﷺ) raising his hands, but it is narrated that the Prophet (ﷺ) used to raise his hands for invocations other than Istisqa.  See Hadith No.</p>\n<p>807 & 808 and also see Hadith No.  612, Vol</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) ne farmaya:</p>\n<ul>\n  <li><strong>Istisqa ki khususiyaat:</strong> \"Nabi Kareem ﷺ apni aam du'aon mein is had tak haath buland nahi farmate the jis tarah Istisqa (barish talab karne) mein buland karte the; aap ﷺ apne dono haath itne oonche uthate ke aapki dono baghalon ki safaidi dikhayi dene lagti thi.\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (may Allah be pleased with him) explained:</p>\n<ul>\n  <li><strong>Distinctive gesture of Istisqa:</strong> \"The Prophet ﷺ did not raise his hands as high in any of his routine supplications as he did during the prayer for rain (Istisqa); he elevated his hands so intensely that the whiteness of his armpits was visible.\"</li>\n</ul>",
+      "summaryMessage": "Istisqa mein haath itni bulandi par uthaye jate hain ke hatheliyon ki pusht aasmaan ki taraf hoti hai, jo qahat aur azaab ke dafe hone ki nishani hai.",
+      "summaryMessageEnglish": "In Istisqa, hands are elevated higher than in ordinary prayers, symbolizing absolute helplessness and urgent petition for lifting calamities.",
       "reference": "Sahih al-Bukhari 1031",
       "inBookRef": "Book 15, Hadith 26",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 26"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 26"
     },
     {
       "id": 27,
       "globalNum": 1032,
       "chapterNum": 23,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ ـ هُوَ ابْنُ مُقَاتِلٍ أَبُو الْحَسَنِ الْمَرْوَزِيُّ ـ قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا رَأَى الْمَطَرَ قَالَ ‏ \"‏ صَيِّبًا نَافِعًا ‏\"‏‏.‏ تَابَعَهُ الْقَاسِمُ بْنُ يَحْيَى عَنْ عُبَيْدِ اللَّهِ‏.‏ وَرَوَاهُ الأَوْزَاعِيُّ وَعُقَيْلٌ عَنْ نَافِعٍ‏.‏",
-      "hinglishText": "<p>Whenever Allah ke Rasool (ﷺ) saw the rain, he used to say, \"O Allah! Let it be a strong fruitful rain</p>",
-      "englishText": "<p>Whenever Allah's Messenger (ﷺ) saw the rain, he used to say, \"O Allah! Let it be a strong fruitful rain</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Ummul Mo'mineen Sayyida Aisha (رضي الله عنها) ne farmaya:</p>\n<ul>\n  <li><strong>Barish dekhne par masnoon du'a:</strong> \"Rasoolullah ﷺ jab bhi barish barsati dekhte, to ye du'a farmaya karte the: 'Allahumma sayyiban naafi'an' (Aye Allah! Is barish ko khoob barasne wali aur mufeed o ba-barkat bana!).\"</li>\n</ul>",
+      "englishText": "<p>Ummul Mo'mineen Aisha (may Allah be pleased with her) stated:</p>\n<ul>\n  <li><strong>Prophetic prayer upon seeing rain:</strong> \"Whenever Allah's Messenger ﷺ saw the rain descending, he would invoke: 'Allahumma sayyiban nafi'an' (O Allah! Make it an abundant, beneficial, and fruitful rain!).\"</li>\n</ul>",
+      "summaryMessage": "Barish shuru hone par 'Allahumma sayyiban naafi'an' kehna masnoon hai. Barish tabahi ka sabab bhi ban sakti hai, isliye hamesha nafe aur barkat ki du'a mangni chahiye.",
+      "summaryMessageEnglish": "Saying 'Allahumma sayyiban nafi'an' at the onset of rain is an authentic Sunnah, pleading that precipitation brings agricultural flourishing rather than flooding or destruction.",
       "reference": "Sahih al-Bukhari 1032",
       "inBookRef": "Book 15, Hadith 27",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 27"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 27"
     },
     {
       "id": 28,
@@ -657,73 +663,73 @@
       "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، قَالَ أَخْبَرَنَا الأَوْزَاعِيُّ، قَالَ حَدَّثَنَا إِسْحَاقُ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ الأَنْصَارِيُّ، قَالَ حَدَّثَنِي أَنَسُ بْنُ مَالِكٍ، قَالَ أَصَابَتِ النَّاسَ سَنَةٌ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَبَيْنَا رَسُولُ اللَّهِ صلى الله عليه وسلم يَخْطُبُ عَلَى الْمِنْبَرِ يَوْمَ الْجُمُعَةِ قَامَ أَعْرَابِيٌّ فَقَالَ يَا رَسُولَ اللَّهِ، هَلَكَ الْمَالُ وَجَاعَ الْعِيَالُ، فَادْعُ اللَّهَ لَنَا أَنْ يَسْقِيَنَا‏.‏ قَالَ فَرَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَيْهِ، وَمَا فِي السَّمَاءِ قَزَعَةٌ، قَالَ فَثَارَ سَحَابٌ أَمْثَالُ الْجِبَالِ، ثُمَّ لَمْ يَنْزِلْ عَنْ مِنْبَرِهِ حَتَّى رَأَيْتُ الْمَطَرَ يَتَحَادَرُ عَلَى لِحْيَتِهِ، قَالَ فَمُطِرْنَا يَوْمَنَا ذَلِكَ، وَفِي الْغَدِ وَمِنْ بَعْدِ الْغَدِ وَالَّذِي يَلِيهِ إِلَى الْجُمُعَةِ الأُخْرَى، فَقَامَ ذَلِكَ الأَعْرَابِيُّ أَوْ رَجُلٌ غَيْرُهُ فَقَالَ يَا رَسُولَ اللَّهِ، تَهَدَّمَ الْبِنَاءُ وَغَرِقَ الْمَالُ، فَادْعُ اللَّهَ لَنَا‏.‏ فَرَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَيْهِ وَقَالَ ‏ \"‏ اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا ‏\"‏‏.‏ قَالَ فَمَا جَعَلَ يُشِيرُ بِيَدِهِ إِلَى نَاحِيَةٍ مِنَ السَّمَاءِ إِلاَّ تَفَرَّجَتْ حَتَّى صَارَتِ الْمَدِينَةُ فِي مِثْلِ الْجَوْبَةِ، حَتَّى سَالَ الْوَادِي ـ وَادِي قَنَاةَ ـ شَهْرًا‏.‏ قَالَ فَلَمْ يَجِئْ أَحَدٌ مِنْ نَاحِيَةٍ إِلاَّ حَدَّثَ بِالْجَوْدِ‏.‏",
-      "hinglishText": "<p>In the lifetime of Allah ke Rasool (ﷺ) the people were afflicted with a (famine) year.  While Nabi (ﷺ) was delivering the Khutba (sermon) on the pulpit on a Friday, a Bedouin stood up and said, \"O Allah ke Rasool (ﷺ)!  The livestock are dying and the families (offspring) are hungry: please pray to Allah to bless us with rain.\" Allah ke Rasool (ﷺ) raised both his hands towards the sky and at that time there was not a trace of cloud in the sky.  Then the clouds started gathering like mountains.  Before he got down from the pulpit I saw rainwater trickling down his beard.</p>\n<p>It rained that day, the next day, the third day, the fourth day and till the next Friday, when the same Bedouin or some other person stood up (during the Friday Khutba) and said, \"O Allah ke Rasool (ﷺ)!  The houses have collapsed and the livestock are drowned.  Please invoke Allah for us.\" So Allah ke Rasool (ﷺ) raised both his hands and said, \"O Allah!  Around us and not on us.\" Whichever side Nabi (ﷺ) directed his hand, the clouds dispersed from there till a hole (in the clouds) was formed over Medina.  The valley of Qanat remained flowing (with water) for one month and none, came from outside who didn't talk about the abundant rain</p>",
-      "englishText": "<p>In the lifetime of Allah's Messenger (ﷺ) the people were afflicted with a (famine) year.  While the Prophet was delivering the Khutba (sermon) on the pulpit on a Friday, a Bedouin stood up and said, \"O Allah's Messenger (ﷺ)!  The livestock are dying and the families (offspring) are hungry: please pray to Allah to bless us with rain.\" Allah's Messenger (ﷺ) raised both his hands towards the sky and at that time there was not a trace of cloud in the sky.  Then the clouds started gathering like mountains.  Before he got down from the pulpit I saw rainwater trickling down his beard.</p>\n<p>It rained that day, the next day, the third day, the fourth day and till the next Friday, when the same Bedouin or some other person stood up (during the Friday Khutba) and said, \"O Allah's Messenger (ﷺ)!  The houses have collapsed and the livestock are drowned.  Please invoke Allah for us.\" So Allah's Messenger (ﷺ) raised both his hands and said, \"O Allah!  Around us and not on us.\" Whichever side the Prophet (ﷺ) directed his hand, the clouds dispersed from there till a hole (in the clouds) was formed over Medina.  The valley of Qanat remained flowing (with water) for one month and none, came from outside who didn't talk about the abundant rain</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Rasoolullah ﷺ ke zamane mein Madina mein qahat-saali aayi. Jumu'ah ke din ek dehati ne khade hokar arz kiya: \"Ya Rasoolullah! Maweshi mar gaye aur ahl-o-ayaal be-haal hain, barish ki du'a kijiye!\"</p>\n<ul>\n  <li><strong>Du'a aur seelab:</strong> \"Aap ﷺ ne dono haath uthaye aur du'a farmayi; aasmaan par foran badal chha gaye aur musalsal ek hafte tak barish hoti rahi.\"</li>\n  <li><strong>Agle hafte rukh modne ki du'a:</strong> \"Agle Jumu'ah usne aakar arz kiya: 'Ya Rasoolullah! Makaan gir gaye aur raaste doob gaye!' Aap ﷺ ne dono haath uthaye aur du'a farmayi: 'Aye Allah! Hamare ird-gird pahaadon, tilon aur jungle ke darakhton par barsa, hamare upar na barsa!' To badal Madina se daire ki shakal mein phat gaye aur dhoop nikal aayi.\"</li>\n</ul>",
+      "englishText": "<p>During a year of severe drought, a bedouin stood up while the Prophet ﷺ was delivering the Friday sermon and pleaded: \"O Messenger of Allah! Herds are perishing and families are ruined; pray for rain!\"</p>\n<ul>\n  <li><strong>Supplication and downpour:</strong> \"He raised both hands and supplicated; stormclouds instantly gathered and rain showered relentlessly for an entire week.\"</li>\n  <li><strong>Diverting the rain clouds:</strong> \"The following Friday the man cried: 'Houses have collapsed and roads are submerged!' The Prophet ﷺ lifted his hands and prayed: 'O Allah! Around us and not upon us—upon the hills, mountains, and trees!' The clouds immediately split in a circular formation around Medina, and bright sunlight beamed down.\"</li>\n</ul>",
+      "summaryMessage": "Allah Ta'ala ki qudrat aur Rasoolullah ﷺ ki du'a ka azeem karishma tha ke jis shehar par musalsal toofan tha, du'a ke lafz nikalte hi wahan dhoop khil gayi aur ird-gird khet sairab hone lage.",
+      "summaryMessageEnglish": "A tremendous testament to divine power and prophetic prayer: the moment the words were uttered, the stormy skies parted over Medina into radiant sunshine while enriching the surrounding valleys.",
       "reference": "Sahih al-Bukhari 1033",
       "inBookRef": "Book 15, Hadith 28",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 28"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 28"
     },
     {
       "id": 29,
       "globalNum": 1034,
       "chapterNum": 25,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، قَالَ أَخْبَرَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ أَخْبَرَنِي حُمَيْدٌ، أَنَّهُ سَمِعَ أَنَسًا، يَقُولُ كَانَتِ الرِّيحُ الشَّدِيدَةُ إِذَا هَبَّتْ عُرِفَ ذَلِكَ فِي وَجْهِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>Whenever a strong wind blew, anxiety appeared on the face of Nabi (ﷺ)</p>",
-      "englishText": "<p>Whenever a strong wind blew, anxiety appeared on the face of the Prophet (fearing that wind might be a sign of Allah's wrath)</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Hazrat Anas bin Malik (رضي الله عنه) ne bayaan farmaya:</p>\n<ul>\n  <li><strong>Tez andhi par khauf-e-khuda:</strong> \"Jab bhi tez andhi ya toofani hawa chalti, to Nabi Kareem ﷺ ke chehra-e-aqdas par gham aur khauf ke asraat zaahir ho jate the (is andeshe se ke kahin ye kisi azaab ka pesh-khema na ho).\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (may Allah be pleased with him) reported:</p>\n<ul>\n  <li><strong>Fear of Allah during violent winds:</strong> \"Whenever a violent wind or storm blew, signs of deep apprehension and concern became visibly apparent upon the Prophet's ﷺ face (fearing it might herald divine wrath as occurred to past nations).\"</li>\n</ul>",
+      "summaryMessage": "Qudrati aafaat, tez andhi aur toofan dekh kar Allah ke azaab se darna aur tauba-o-istighfar karna momin ka shiaar hai.",
+      "summaryMessageEnglish": "Witnessing fierce gales and natural upheavals should evoke deep reverence, humility, and immediate repentance before Allah.",
       "reference": "Sahih al-Bukhari 1034",
       "inBookRef": "Book 15, Hadith 29",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 29"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 29"
     },
     {
       "id": 30,
       "globalNum": 1035,
       "chapterNum": 26,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Abbas (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا مُسْلِمٌ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ نُصِرْتُ بِالصَّبَا، وَأُهْلِكَتْ عَادٌ بِالدَّبُورِ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"I was granted victory with As-Saba and the nation of 'Ad was destroyed by Ad- Dabur (westerly wind)\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"I was granted victory with As-Saba and the nation of 'Ad was destroyed by Ad- Dabur (westerly wind)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne mukhtalif hawaon ki haqeeqat bayaan karte hue farmaya:</p>\n<ul>\n  <li><strong>Baad-e-Saba aur Baad-e-Daboor:</strong> \"Meri madad 'Saba' (mashriqi purwayi narm hawa) ke zariye farmayi gayi, jabke qaum-e-Aad ko 'Daboor' (maghribi toofani halak-kun hawa) ke zariye tabah-o-barbad kar diya gaya.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ explained the distinct nature of divine winds:</p>\n<ul>\n  <li><strong>Saba and Dabur winds:</strong> \"I was granted divine victory through As-Saba (the gentle easterly breeze), whereas the ancient nation of 'Ad was utterly annihilated by Ad-Dabur (the ferocious westerly hurricane).\"</li>\n</ul>",
+      "summaryMessage": "Hawayein Allah Ta'ala ke hukm ki tabe hain; wahi hawa Allah ke doston ke liye fatah aur madadgar banti hai aur sarkashon ke liye azaab ban jati hai.",
+      "summaryMessageEnglish": "Winds operate under divine command; the very breeze that serves as an instrument of mercy and victory for believers can become a devastating instrument of punishment for tyrants.",
       "reference": "Sahih al-Bukhari 1035",
       "inBookRef": "Book 15, Hadith 30",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 30"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 30"
     },
     {
       "id": 31,
       "globalNum": 1036,
       "chapterNum": 27,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Hurairah (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، قَالَ أَخْبَرَنَا أَبُو الزِّنَادِ، عَنْ عَبْدِ الرَّحْمَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى يُقْبَضَ الْعِلْمُ، وَتَكْثُرَ الزَّلاَزِلُ، وَيَتَقَارَبَ الزَّمَانُ، وَتَظْهَرَ الْفِتَنُ، وَيَكْثُرَ الْهَرْجُ ـ وَهْوَ الْقَتْلُ الْقَتْلُ ـ حَتَّى يَكْثُرَ فِيكُمُ الْمَالُ فَيَفِيضُ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Qayamat ki Ghadi (Last Day) will not be established until (religious) ilm will be taken away (by the death of religious learned men), earthquakes will be very frequent, time will pass quickly, afflictions will appear, murders will increase and money will overflow amongst you.\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"The Hour (Last Day) will not be established until (religious) knowledge will be taken away (by the death of religious learned men), earthquakes will be very frequent, time will pass quickly, afflictions will appear, murders will increase and money will overflow amongst you.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne Qayamat ki ahem alamaton ki peshangoee farmate hue irshad farmaya:</p>\n<ul>\n  <li><strong>Qayamat ki nishaniyan:</strong> \"Qayamat us waqt tak qaayam nahi hogi jab tak ke:\n    <br/>1. Ilm-e-deen uth na jaye (ulama ki wafat ke zariye),\n    <br/>2. Zalzaley (earthquakes) kasrat se na aane lagein,\n    <br/>3. Zamana qareeb na ho jaye (waqt mein tezi se barkat khatam ho jaye),\n    <br/>4. Fitne aam na ho jayen,\n    <br/>5. Aur 'Harj' (qatal-o-gharatgiri) ki kasrat na ho jaye yahan tak ke maal ki aisi farawani ho jaye ke koi zakat lene wala na mile.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ foretold significant signs of the Final Hour:</p>\n<ul>\n  <li><strong>Signs of the Last Day:</strong> \"The Hour shall not be established until:\n    <br/>1. Religious knowledge is taken away (through the passing of righteous scholars),\n    <br/>2. Earthquakes become exceptionally frequent,\n    <br/>3. Time contracts and passes with rapid swiftness,\n    <br/>4. Trials and tribulations become widespread,\n    <br/>5. And 'Harj' (senseless bloodshed and killing) multiplies profusely until wealth overflows beyond need.\"</li>\n</ul>",
+      "summaryMessage": "Zalzaley aur qudrati aafaat Qayamat ki ahem nishaniyan aur insaniyat ke liye ghaflat se bedar hone ki nishaniyan hain. Ilm-e-deen ki hifazat aur qatal-o-fasad se bachna har momin par wajib hai.",
+      "summaryMessageEnglish": "Frequent earthquakes and escalating tribulations serve as awakening alarms for humanity. Preserving authentic religious scholarship and shunning social violence are vital duties for believers.",
       "reference": "Sahih al-Bukhari 1036",
       "inBookRef": "Book 15, Hadith 31",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 31"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 31"
     },
     {
       "id": 32,
       "globalNum": 1037,
       "chapterNum": 27,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا حُسَيْنُ بْنُ الْحَسَنِ، قَالَ حَدَّثَنَا ابْنُ عَوْنٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ اللَّهُمَّ بَارِكْ لَنَا فِي شَامِنَا وَفِي يَمَنِنَا‏.‏ قَالَ قَالُوا وَفِي نَجْدِنَا قَالَ قَالَ اللَّهُمَّ بَارِكْ لَنَا فِي شَامِنَا وَفِي يَمَنِنَا‏.‏ قَالَ قَالُوا وَفِي نَجْدِنَا قَالَ قَالَ هُنَاكَ الزَّلاَزِلُ وَالْفِتَنُ، وَبِهَا يَطْلُعُ قَرْنُ الشَّيْطَانِ‏.‏",
-      "hinglishText": "<p>(Nabi (ﷺ)) said, \"O Allah! Bless our Sham and our Yemen.\" People said, \"Our Najd as well.\" Nabi (ﷺ) again said, \"O Allah! Bless our Sham and Yemen.\" Unhone arz kiya again, \"Our Najd as well.\" On that</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"There will appear earthquakes and afflictions, and from there will come out the side of the head of Satan\"</li>\n</ul>",
-      "englishText": "<p>(The Prophet) said, \"O Allah! Bless our Sham and our Yemen.\" People said, \"Our Najd as well.\" The Prophet again said, \"O Allah! Bless our Sham and Yemen.\" They said again, \"Our Najd as well.\" On that</p>\n<ul>\n  <li><strong>the Prophet (ﷺ) said:</strong> \"There will appear earthquakes and afflictions, and from there will come out the side of the head of Satan\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne du'a farmayi: \"Aye Allah! Hamare Shaam mein barkat ata farma! Aye Allah! Hamare Yaman mein barkat ata farma!\"</p>\n<ul>\n  <li><strong>Najd ke muta'alliq sawal:</strong> \"Logon ne arz kiya: 'Ya Rasoolullah! Aur hamare Najd ke liye bhi?' Aap ﷺ ne dobara farmaya: 'Aye Allah! Hamare Shaam aur Yaman mein barkat ata farma!' Logon ne phir arz kiya: 'Aur hamare Najd ke liye bhi?'\"</li>\n  <li><strong>Nabi Kareem ﷺ ka irshad:</strong> \"Aap ﷺ ne farmaya: 'Wahan to zalzaley aur fitne peda honge, aur wahan se Shaitan ka seeng (firqa-wariyat aur fasad ka sar) ubhrega.'\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ supplicated: \"O Allah! Bestow Your blessings upon our Sham (Levant) and upon our Yemen!\"</p>\n<ul>\n  <li><strong>Inquiry regarding Najd:</strong> \"The people said: 'O Messenger of Allah, and upon our Najd as well?' The Prophet ﷺ repeated: 'O Allah! Bestow Your blessings upon our Sham and upon our Yemen!' They again requested: 'And upon our Najd as well?'\"</li>\n  <li><strong>The Prophet's ﷺ declaration:</strong> \"He ﷺ said: 'There shall emerge earthquakes and tribulations, and from there shall rise the horn of Satan (discord and factional strife).'\"</li>\n</ul>",
+      "summaryMessage": "Fitnon aur fasad ke marakiz se aagah rehna aur deen mein ittehad-o-aman ki raah ikhtiyar karna laazmi hai.",
+      "summaryMessageEnglish": "Remaining vigilant against centers of ideological extremism and societal discord is essential for maintaining communal unity and peace.",
       "reference": "Sahih al-Bukhari 1037",
       "inBookRef": "Book 15, Hadith 32",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 32"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 32"
     },
     {
       "id": 33,
@@ -732,28 +738,28 @@
       "narrator": "Riwayat hai: Zaid bin Khalid Al-Juhani (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Zaid bin Khalid Al-Juhani (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ، حَدَّثَنِي مَالِكٌ، عَنْ صَالِحِ بْنِ كَيْسَانَ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ، عَنْ زَيْدِ بْنِ خَالِدٍ الْجُهَنِيِّ، أَنَّهُ قَالَ صَلَّى لَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم صَلاَةَ الصُّبْحِ بِالْحُدَيْبِيَةِ عَلَى إِثْرِ سَمَاءٍ كَانَتْ مِنَ اللَّيْلَةِ، فَلَمَّا انْصَرَفَ النَّبِيُّ صلى الله عليه وسلم أَقْبَلَ عَلَى النَّاسِ فَقَالَ ‏\"‏ هَلْ تَدْرُونَ مَاذَا قَالَ رَبُّكُمْ ‏\"‏‏.‏ قَالُوا اللَّهُ وَرَسُولُهُ أَعْلَمُ‏.‏ قَالَ ‏\"‏ أَصْبَحَ مِنْ عِبَادِي مُؤْمِنٌ بِي وَكَافِرٌ، فَأَمَّا مَنْ قَالَ مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ‏.‏ فَذَلِكَ مُؤْمِنٌ بِي كَافِرٌ بِالْكَوْكَبِ، وَأَمَّا مَنْ قَالَ بِنَوْءِ كَذَا وَكَذَا‏.‏ فَذَلِكَ كَافِرٌ بِي مُؤْمِنٌ بِالْكَوْكَبِ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) led the morning namaz in Al-Hudaibiya and it had rained the previous night. When Nabi (ﷺ) had finished the namaz he faced the people and said, \"Do you know what your Lord has said?\" They replied, \"Allah and His Apostle know better.\" (Nabi (ﷺ) ne farmaya), \"Allah says, 'In this morning some of My worshipers remained as true momino and some became non-momino; he who said that it had rained with the blessing and mercy of Allah is the one who believes in Me and does not believe in star, but he who said it had rained because of such and such (star) is a kafir in Me and is a momin in star</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) led the morning prayer in Al-Hudaibiya and it had rained the previous night. When the Prophet (ﷺ) had finished the prayer he faced the people and said, \"Do you know what your Lord has said?\" They replied, \"Allah and His Apostle know better.\" (The Prophet (ﷺ) said), \"Allah says, 'In this morning some of My worshipers remained as true believers and some became non-believers; he who said that it had rained with the blessing and mercy of Allah is the one who believes in Me and does not believe in star, but he who said it had rained because of such and such (star) is a disbeliever in Me and is a believer in star</p>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Rasoolullah ﷺ ne Hudaibiya ke muqaam par subah ki namaz padhayi, raat ko khoob barish hui thi. Namaz se farigh hokar aap ﷺ logon ki taraf mutawajjih hue aur farmaya:</p>\n<ul>\n  <li><strong>Rabb Ta'ala ka farman:</strong> \"Aap ﷺ ne pucha: 'Kya tum jaante ho tumhare Rab ne kya farmaya hai?' Sahaba ne arz kiya: 'Allah aur uske Rasool behtar jaante hain.' Aap ﷺ ne farmaya: 'Allah Ta'ala ne farmaya: Mere bandon mein se kuch mujh par imaan laane wale bane aur kuch kufr karne wale bane!'\"</li>\n  <li><strong>Shukr-guzari banam shirk:</strong> \"Jisne kaha ke hum par Allah ke fazl aur uski rehamat se barish hui, wo mujh par imaan laya aur sitaron (astrology) ka munkir hua; aur jisne kaha ke fulaan sitare (nakshatra / nau') ki gardish ki wajah se barish hui, usne mere saath kufr kiya aur sitaron par aiteqad rakha.'\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger ﷺ led the morning prayer at Al-Hudaybiyyah following a night of heavy rain. Upon concluding the prayer, he turned to the congregation and asked:</p>\n<ul>\n  <li><strong>Divine proclamation:</strong> \"'Do you know what your Lord has declared?' The companions replied: 'Allah and His Messenger know best.' He ﷺ said: 'Allah stated: This morning, some of My servants became believers in Me, and others became disbelievers!'\"</li>\n  <li><strong>True gratitude vs. superstition:</strong> \"'Whoever said: We were blessed with rain by the grace and mercy of Allah, that person believes in Me and rejects superstitious faith in the stars; but whoever said: Rain was caused by such-and-such astral constellation, has disbelieved in Me and put faith in the stars.'\"</li>\n</ul>",
+      "summaryMessage": "Barish, rizq aur naimatein sirf aur sirf Allah Ta'ala ke fazl-o-karam se aati hain. Qudrati asbaab ya sitaron ko asle khaliq ya wajah samajhna shirk aur kufr-e-ni'mat hai.",
+      "summaryMessageEnglish": "Rain, provision, and divine sustenance emanate purely from Allah's sovereign grace. Attributing life-giving rainfall to celestial horoscopes or stellar movements is a grave compromise of pure Monotheism (Tawhid).",
       "reference": "Sahih al-Bukhari 1038",
       "inBookRef": "Book 15, Hadith 33",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 33"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 33"
     },
     {
       "id": 34,
       "globalNum": 1039,
       "chapterNum": 29,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مِفْتَاحُ الْغَيْبِ خَمْسٌ لاَ يَعْلَمُهَا إِلاَّ اللَّهُ لاَ يَعْلَمُ أَحَدٌ مَا يَكُونُ فِي غَدٍ، وَلاَ يَعْلَمُ أَحَدٌ مَا يَكُونُ فِي الأَرْحَامِ، وَلاَ تَعْلَمُ نَفْسٌ مَاذَا تَكْسِبُ غَدًا، وَمَا تَدْرِي نَفْسٌ بِأَىِّ أَرْضٍ تَمُوتُ، وَمَا يَدْرِي أَحَدٌ مَتَى يَجِيءُ الْمَطَرُ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"Keys of the unseen ilm are five which nobody knows but Allah .  .</p>\n<p>.  nobody knows what will happen tomorrow; nobody knows what is in the womb; nobody knows what he will gain tomorrow; nobody knows at what place he will die; and nobody knows when it will rain</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Keys of the unseen knowledge are five which nobody knows but Allah . . . nobody knows what will happen tomorrow; nobody knows what is in the womb; nobody knows what he will gain tomorrow; nobody knows at what place he will die; and nobody knows when it will rain\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Barish Ki Dua ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Invoking Allah for Rain (Istisqaa).",
+      "hinglishText": "<p>Rasoolullah ﷺ ne Ilm-e-Ghaib ki ahem buniyad bayaan farmate hue irshad farmaya:</p>\n<ul>\n  <li><strong>Ghaib ki panch kilippan (Mafaateeh-ul-Ghaib):</strong> \"Ghaib ki kunjiyaan paanch hain jinhein Allah ke siwa koi nahi jaanta:\n    <br/>1. Koi nahi jaanta ke kal kya hoga,\n    <br/>2. Koi nahi jaanta ke maa ke pet (reham) mein kya kami-beshi hai,\n    <br/>3. Koi jaan nahi jaanti ke wo kal kya kamayi karegi,\n    <br/>4. Koi jaan nahi jaanti ke wo kis zameen par maregi,\n    <br/>5. Aur koi nahi jaanta ke barish kab aayegi siwaye Allah Ta'ala ke.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger ﷺ detailed the five exclusive keys of the Unseen:</p>\n<ul>\n  <li><strong>The Five Keys of the Unseen (Mafaatih al-Ghayb):</strong> \"The keys of the unseen are five, which none knows except Allah:\n    <br/>1. None knows what tomorrow will bring,\n    <br/>2. None knows what is hidden in the wombs,\n    <br/>3. No soul knows what earnings it will acquire tomorrow,\n    <br/>4. No soul knows in what land it will die,\n    <br/>5. And none knows when it will rain except Allah.\"</li>\n</ul>",
+      "summaryMessage": "Mutlaq Ilm-e-Ghaib sirf Allah Ta'ala ki zaat ke saath makhsoos hai. Barish ka theek waqt, aane wale kal ke haalaat aur mout ki jagah sirf Allah ke ilm mein hai.",
+      "summaryMessageEnglish": "Absolute knowledge of the unseen belongs exclusively to Allah. The precise timing of rainfall, future destinies, and the exact hour and place of death remain entirely within divine knowledge.",
       "reference": "Sahih al-Bukhari 1039",
       "inBookRef": "Book 15, Hadith 34",
-      "uscMsaRef": "Vol. 1, Book 15, Hadith 34"
+      "uscMsaRef": "Vol. 2, Book 15, Hadith 34"
     }
   ]
 }

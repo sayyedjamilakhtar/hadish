@@ -2,7 +2,7 @@
   "bookNum": 16,
   "title": "Eclipses",
   "arabicTitle": "كتاب الكسوف",
-  "hinglishTitle": "Surya Grahan Ki Namaz",
+  "hinglishTitle": "Grahan Ki Namaz (Kitab-ul-Kusoof)",
   "chapters": [
     {
       "num": 1,
@@ -17,7 +17,7 @@
     },
     {
       "num": 2,
-      "title": "To give Sadaqa during the eclipse",
+      "title": "To give Sadaqah (charity) during an eclipse",
       "arabicTitle": "باب الصَّدَقَةِ فِي الْكُسُوفِ",
       "hadithNums": [
         1044
@@ -25,7 +25,7 @@
     },
     {
       "num": 3,
-      "title": "Making a loud announcement of As-Salat (the prayer) in congregation for eclipse",
+      "title": "Making a public announcement of 'As-Salatu Jami'ah' for the eclipse prayer",
       "arabicTitle": "باب النِّدَاءِ بِالصَّلاَةُ جَامِعَةٌ فِي الْكُسُوفِ",
       "hadithNums": [
         1045
@@ -33,34 +33,40 @@
     },
     {
       "num": 4,
-      "title": "A Khutba (delivered) by the Imam on the eclipse",
+      "title": "A Khutbah (sermon) delivered by the Imam on the occasion of an eclipse",
       "arabicTitle": "باب خُطْبَةِ الإِمَامِ فِي الْكُسُوفِ",
-      "introEnglish": "'Aishah and Asma' رضي الله عنهما said that the Prophet ﷺ delivered a Khutba (religious talk) (on such an occasion). ​​",
+      "introEnglish": "And Aisha and Asma' said: \"The Prophet ﷺ delivered a sermon after the eclipse prayer.\"",
       "hadithNums": [
         1046
-      ]
+      ],
+      "introArabic": "وَقَالَتْ عَائِشَةُ، وَأَسْمَاءُ: خَطَبَ النَّبِيُّ صلى الله عليه وسلم.",
+      "introHinglish": "Aur Sayyida Aisha aur Sayyida Asma' (رضي الله عنهما) ne farmaya: \"Nabi Kareem ﷺ ne Namaz-e-Kusoof ke baad khutbah irshad farmaya.\""
     },
     {
       "num": 5,
-      "title": "Should one say: The sun Kasafat or Khasafat?",
+      "title": "Should one say: 'Kasafat-ish-shamsu' or 'Khasafat'?",
       "arabicTitle": "بَابُ هَلْ يَقُولُ كَسَفَتِ الشَّمْسُ أَوْ خَسَفَتْ؟",
-      "introEnglish": "Allah تعالى says: “And the moon Khasafat (eclipsed).” (V.75:8)",
+      "introEnglish": "And Ibn Mas'ud said: \"Kasafat (the sun eclipsed)\", and Abu Hurairah said: \"Khasafat\", and both words are used in the Qur'an and Sunnah.",
       "hadithNums": [
         1047
-      ]
+      ],
+      "introArabic": "وَقَالَ عَبْدُ اللَّهِ بْنُ مَسْعُودٍ: كَسَفَتْ، وَقَالَ أَبُو هُرَيْرَةَ: خَسَفَتْ، وَقَالَ أَبُو مُوسَى، وَعَائِشَةُ: كَسَفَتْ وَخَسَفَتْ، وَكُلُّهُ فِي الْقُرْآنِ وَالسُّنَّةِ جَائِزٌ.",
+      "introHinglish": "Aur Ibn Mas'ud ne farmaya: \"Kasafat\", aur Abu Hurairah ne farmaya: \"Khasafat\" — aur dono alfaaz Quran o Sunnat mein suraj aur chand ke grahan ke liye mustamal hain."
     },
     {
       "num": 6,
-      "title": "\"Allah frightens His slaves with Kusuf (eclipse)",
-      "arabicTitle": "باب قَوْلِ النَّبِيِّ صلى الله عليه وسلم ‏: «يُخَوِّفُ اللَّهُ عِبَادَهُ بِالْكُسُوفِ»",
-      "introEnglish": "And this has been narrated by Abu Musa from the Prophet ﷺ. ​​",
+      "title": "The statement of the Prophet ﷺ: 'Allah frightens His servants with eclipses'",
+      "arabicTitle": "باب قَوْلِ النَّبِيِّ صلى الله عليه وسلم: «يُخَوِّفُ اللَّهُ عِبَادَهُ بِالْكُسُوفِ»",
+      "introEnglish": "Narrated by Abu Musa and Abu Bakra from the Prophet ﷺ.",
       "hadithNums": [
         1048
-      ]
+      ],
+      "introArabic": "رَوَاهُ أَبُو مُوسَى، وَأَبُو بَكْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم.",
+      "introHinglish": "Ise Hazrat Abu Musa aur Hazrat Abu Bakra (رضي الله عنهما) ne Nabi Kareem ﷺ se riwayat kiya."
     },
     {
       "num": 7,
-      "title": "To seek refuge with Allah from the torment in the grave during eclipse",
+      "title": "To seek refuge with Allah from the torment of the grave during an eclipse",
       "arabicTitle": "باب التَّعَوُّذِ مِنْ عَذَابِ الْقَبْرِ فِي الْكُسُوفِ",
       "hadithNums": [
         1050
@@ -68,7 +74,7 @@
     },
     {
       "num": 8,
-      "title": "To prolong the prostrations in the eclipse Salat",
+      "title": "To prolong the prostrations in the eclipse prayer",
       "arabicTitle": "باب طُولِ السُّجُودِ فِي الْكُسُوفِ",
       "hadithNums": [
         1051
@@ -76,16 +82,18 @@
     },
     {
       "num": 9,
-      "title": "To offer the Eclipse Salat (prayer) in congregation",
+      "title": "To offer the eclipse prayer in congregation",
       "arabicTitle": "باب صَلاَةِ الْكُسُوفِ جَمَاعَةً",
-      "introEnglish": "Ibn 'Abbas رضي الله عنهما offered the eclipse prayer with the people (in congregation) by the side of the Zamzam well. 'Ali bin 'Abdullah bin 'Abbas رضي الله عنهم also offered that Salat in congregation and Ibn 'Umar رضي الله عنهما also offered it (in the same way). ​​",
+      "introEnglish": "And Ibn Abbas led the people in congregation with long bowings, and Ali prayed two rak'at with four bowings in each rak'a.",
       "hadithNums": [
         1052
-      ]
+      ],
+      "introArabic": "وَصَلَّى ابْنُ عَبَّاسٍ لَهُمْ فِي صِفَّةٍ بِصَلَاةٍ خَمْسَ رَكَعَاتٍ فِي كُلِّ رَكْعَةٍ سَجْدَتَيْنِ، وَصَلَّى عَلِيٌّ رَكْعَتَيْنِ فِي كُلِّ رَكْعَةٍ أَرْبَعَ رَكَعَاتٍ، وَصَلَّى أُبَيُّ بْنُ كَعْبٍ نَحْوَ ذَلِكَ.",
+      "introHinglish": "Aur Hazrat Abdullah bin Abbas (رضي الله عنهما) ne logon ko jama'at se Namaz-e-Kusoof padhayi, aur Ali (رضي الله عنه) ne bhi jama'at se ada farmayi."
     },
     {
       "num": 10,
-      "title": "Offering of Eclipse prayer by women along with men",
+      "title": "Offering of eclipse prayer by women along with men in the mosque",
       "arabicTitle": "باب صَلاَةِ النِّسَاءِ مَعَ الرِّجَالِ فِي الْكُسُوفِ",
       "hadithNums": [
         1053
@@ -93,7 +101,7 @@
     },
     {
       "num": 11,
-      "title": "Manumision (of slaves) during the solar eclipse",
+      "title": "Emancipation of slaves (al-'Ataaqah) during a solar eclipse",
       "arabicTitle": "باب مَنْ أَحَبَّ الْعَتَاقَةَ فِي كُسُوفِ الشَّمْسِ",
       "hadithNums": [
         1054
@@ -101,7 +109,7 @@
     },
     {
       "num": 12,
-      "title": "To offer the eclipse prayer in the mosque",
+      "title": "To offer the eclipse prayer inside the mosque",
       "arabicTitle": "باب صَلاَةِ الْكُسُوفِ فِي الْمَسْجِدِ",
       "hadithNums": [
         1056
@@ -111,33 +119,39 @@
       "num": 13,
       "title": "The solar eclipse does not occur because of someone's death or life",
       "arabicTitle": "باب لاَ تَنْكَسِفُ الشَّمْسُ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ",
-      "introEnglish": "And this has been narrated by Abu Bakra, Al-Mughira, Abu Musa, Ibn 'Abbas, and Ibn 'Umar رضي الله عنهم. ​​",
+      "introEnglish": "Narrated by Abu Bakra, Al-Mughira, Abu Mas'ud, Ibn Umar, and Ibn Abbas (may Allah be pleased with them).",
       "hadithNums": [
         1057,
         1058
-      ]
+      ],
+      "introArabic": "رَوَاهُ أَبُو بَكْرَةَ، وَالْمُغِيرَةُ، وَأَبُو مَسْعُودٍ، وَابْنُ عُمَرَ، وَابْنُ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمْ.",
+      "introHinglish": "Ise Hazrat Abu Bakra, Mugheera bin Shuba, Abu Mas'ud, Ibn Umar aur Ibn Abbas (رضي الله عنهم) ne riwayat farmaya."
     },
     {
       "num": 14,
-      "title": "To remember Allah during the eclipse",
+      "title": "To remember Allah and hasten to His remembrance during an eclipse",
       "arabicTitle": "باب الذِّكْرِ فِي الْكُسُوفِ",
-      "introEnglish": "This is narrated by Ibn 'Abbas رضي الله عنهما. ​​",
+      "introEnglish": "Narrated by Abu Musa and Aisha (may Allah be pleased with them) from the Prophet ﷺ.",
       "hadithNums": [
         1059
-      ]
+      ],
+      "introArabic": "رَوَاهُ أَبُو مُوسَى، وَعَائِشَةُ رَضِيَ اللَّهُ عَنْهُمَا عَنِ النَّبِيِّ صلى الله عليه وسلم.",
+      "introHinglish": "Ise Hazrat Abu Musa aur Sayyida Aisha (رضي الله عنهما) ne Nabi Kareem ﷺ se riwayat kiya."
     },
     {
       "num": 15,
-      "title": "Invocation during the eclipse",
+      "title": "Supplication during an eclipse until it clears",
       "arabicTitle": "باب الدُّعَاءِ فِي الْخُسُوفِ",
-      "introEnglish": "And this is narrated by Abu Musa and 'Aishah رضي الله عنهما from the Prophet ﷺ. ​​",
+      "introEnglish": "Narrated by Abu Musa and Aisha from the Prophet ﷺ.",
       "hadithNums": [
         1060
-      ]
+      ],
+      "introArabic": "رَوَاهُ أَبُو مُوسَى، وَعَائِشَةُ عَنِ النَّبِيِّ صلى الله عليه وسلم.",
+      "introHinglish": "Ise Hazrat Abu Musa aur Sayyida Aisha (رضي الله عنهما) ne Nabi ﷺ se riwayat kiya."
     },
     {
       "num": 16,
-      "title": "The saying of Amma ba'du during the Khutba of the eclipse",
+      "title": "The saying of 'Amma Ba'du' during the sermon of the eclipse",
       "arabicTitle": "باب قَوْلِ الإِمَامِ فِي خُطْبَةِ الْكُسُوفِ أَمَّا بَعْدُ",
       "hadithNums": [
         1061
@@ -145,7 +159,7 @@
     },
     {
       "num": 17,
-      "title": "The prayer f the lunar eclipse",
+      "title": "The prayer for a lunar eclipse (Kusoof al-Qamar)",
       "arabicTitle": "باب الصَّلاَةِ فِي كُسُوفِ الْقَمَرِ",
       "hadithNums": [
         1062,
@@ -154,7 +168,7 @@
     },
     {
       "num": 18,
-      "title": "The first Rak'a of the eclipse prayer is longer",
+      "title": "The first rak'a of the eclipse prayer is longer than the second",
       "arabicTitle": "باب الرَّكْعَةُ الأُولَى فِي الْكُسُوفِ أَطْوَلُ",
       "hadithNums": [
         1064
@@ -162,7 +176,7 @@
     },
     {
       "num": 19,
-      "title": "To recite aloud in the eclipse Salat",
+      "title": "To recite aloud in the eclipse prayer",
       "arabicTitle": "باب الْجَهْرِ بِالْقِرَاءَةِ فِي الْكُسُوفِ",
       "hadithNums": [
         1066
@@ -177,118 +191,118 @@
       "narrator": "Riwayat hai: Abu Bakra (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Bakra (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَمْرُو بْنُ عَوْنٍ، قَالَ حَدَّثَنَا خَالِدٌ، عَنْ يُونُسَ، عَنِ الْحَسَنِ، عَنْ أَبِي بَكْرَةَ، قَالَ كُنَّا عِنْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَانْكَسَفَتِ الشَّمْسُ، فَقَامَ النَّبِيُّ صلى الله عليه وسلم يَجُرُّ رِدَاءَهُ حَتَّى دَخَلَ الْمَسْجِدَ، فَدَخَلْنَا فَصَلَّى بِنَا رَكْعَتَيْنِ، حَتَّى انْجَلَتِ الشَّمْسُ فَقَالَ صلى الله عليه وسلم ‏ \"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ، فَإِذَا رَأَيْتُمُوهُمَا فَصَلُّوا، وَادْعُوا، حَتَّى يُكْشَفَ مَا بِكُمْ ‏\"‏‏.‏",
-      "hinglishText": "<p>Hum Allah ke Rasool (ﷺ) ke saath the jab suraj grahan (solar eclipse) laga. Allah ke Rasool (ﷺ) apni chadar (cloak) kheenchte hue ghabra kar uthe aur seedha Masjid mein daakhil hue. Aap (ﷺ) ne hamein do rakat namaz padhayi yahan tak ke suraj grahan se bilkul saaf ho gaya.</p>\n<ul>\n  <li><strong>Phir Nabi (ﷺ) ne farmaya:</strong> \"Beshak suraj aur chand kisi ki maut ya paidaish ki wajah se grahan nahi hote. Isliye jab bhi tum grahan dekho toh namaz padho aur Allah se dua maango jab tak ke grahan khatam na ho jaye\"</li>\n</ul>",
-      "englishText": "<p>We were with Allah's Messenger (ﷺ) when the sun eclipsed. Allah's Messenger (ﷺ) stood up dragging his cloak till he entered the Mosque. He led us in a two-rak`at prayer till the sun (eclipse) had cleared.</p>\n<ul>\n  <li><strong>Then the Prophet (ﷺ) said:</strong> \"The sun and the moon do not eclipse because of someone's death. So whenever you see these eclipses pray and invoke (Allah) till the eclipse is over\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Hum Rasoolullah ﷺ ke paas maujood the ke suraj grahan (solar eclipse / kusoof) shuru ho gaya. Rasoolullah ﷺ ghabra kar is tarah khade hue ke jaldi mein apni chaadar ghaseet-te hue masjid mein dakhil hue:</p>\n<ul>\n  <li><strong>Do rakat Namaz-e-Kusoof:</strong> \"Aap ﷺ ne humein do rakat namaz padhayi yahan tak ke suraj grahan saaf ho gaya aur dhoop nikal aayi.\"</li>\n  <li><strong>Grahan ki shar'i haqeeqat:</strong> \"Namaz ke baad Rasoolullah ﷺ ne farmaya: 'Suraj aur chand Allah Ta'ala ki qudrat ki nishaniyon mein se do azeem nishaniyan hain; ye kisi shakhs ki mout ya paidaish ki wajah se be-noor nahi hote. Pas jab tum grahan dekho to namaz padho aur Allah se du'a karo yahan tak ke tum par se ye kaifiyat door ho jaye.'\"</li>\n</ul>",
+      "englishText": "<p>We were in the company of Allah's Messenger ﷺ when a solar eclipse occurred. Allah's Messenger ﷺ stood up in haste, dragging his mantle until he entered the Mosque:</p>\n<ul>\n  <li><strong>Two rak'at of Eclipse prayer:</strong> \"He led us in a two-rak'at prayer until the solar eclipse cleared and full daylight returned.\"</li>\n  <li><strong>The religious reality of eclipses:</strong> \"The Prophet ﷺ then proclaimed: 'The sun and the moon are two signs among the cosmic signs of Allah; they never eclipse on account of the death or birth of any mortal. Therefore, whenever you witness an eclipse, offer prayer and beseech Allah until your distress is lifted.'\"</li>\n</ul>",
+      "summaryMessage": "Suraj aur chand grahan kisi ki mout ya zindagi se nahi hote balki Allah ki qudrat ki nishaniyan hain. Grahan ke waqt ghabra kar masjid ki taraf daudna aur namaz o du'a mein mashghool ho jana sunnat-e-nabawi hai.",
+      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs, utterly disconnected from human mortality or birth. Rushing to the mosque in humble prayer, remembrance, and supplication is the prescribed Sunnah during eclipses.",
       "reference": "Sahih al-Bukhari 1040",
       "inBookRef": "Book 16, Hadith 1",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 1"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 1"
     },
     {
       "id": 2,
       "globalNum": 1041,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Abu Mas`ud (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Mas`ud (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Mas'ud Al-Ansari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Mas'ud Al-Ansari (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا شِهَابُ بْنُ عَبَّادٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ حُمَيْدٍ، عَنْ إِسْمَاعِيلَ، عَنْ قَيْسٍ، قَالَ سَمِعْتُ أَبَا مَسْعُودٍ، يَقُولُ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ مِنَ النَّاسِ، وَلَكِنَّهُمَا آيَتَانِ مِنْ آيَاتِ اللَّهِ، فَإِذَا رَأَيْتُمُوهُمَا فَقُومُوا فَصَلُّوا ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"The sun and the moon do not eclipse because of the death of someone from the people but they are two signs amongst the signs of Allah. When you see them stand up and pray\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"The sun and the moon do not eclipse because of the death of someone from the people but they are two signs amongst the signs of Allah. When you see them stand up and pray\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne suraj aur chand grahan ki haqeeqat bayaan karte hue irshad farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Beshak suraj aur chand logon mein se kisi ki mout ki wajah se grahan nahi hote, balki ye dono Allah Ta'ala ki qudrat ki nishaniyon mein se do nishaniyan hain. Pas jab tum inhein grahan-zada dekho to foran khade hokar namaz ada karo.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ elucidated the spiritual truth of celestial eclipses:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ said:</strong> \"Indeed, the sun and the moon do not eclipse because of the death of anyone among the people, but rather they are two signs among the divine signs of Allah. Whenever you witness them eclipsing, immediately stand and offer prayer.\"</li>\n</ul>",
+      "summaryMessage": "Zamana-e-Jahiliyat ke tohamat (superstitions) ko todte hue Islam ne wazeh kiya ke qainaat ke nizam ka taalluq kisi insan ki hayat ya mout se nahi, balki khaliq-e-kainat ke hukm se hai.",
+      "summaryMessageEnglish": "Shattering pagan superstitions, Islam established that celestial bodies move under divine decree alone, completely independent of human fate or tragedy.",
       "reference": "Sahih al-Bukhari 1041",
       "inBookRef": "Book 16, Hadith 2",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 2"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 2"
     },
     {
       "id": 3,
       "globalNum": 1042,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا أَصْبَغُ، قَالَ أَخْبَرَنِي ابْنُ وَهْبٍ، قَالَ أَخْبَرَنِي عَمْرٌو، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، حَدَّثَهُ عَنْ أَبِيهِ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّهُ كَانَ يُخْبِرُ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ ‏ \"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَخْسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، وَلَكِنَّهُمَا آيَتَانِ مِنْ آيَاتِ اللَّهِ، فَإِذَا رَأَيْتُمُوهَا فَصَلُّوا ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"The sun and the moon do not eclipse because of the death or life (i.e. birth) of someone but they are two signs amongst the signs of Allah. When you see them offer the namaz\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"The sun and the moon do not eclipse because of the death or life (i.e. birth) of someone but they are two signs amongst the signs of Allah. When you see them offer the prayer\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne suraj aur chand grahan ke baare mein irshad farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Suraj aur chand kisi ki mout ya zindagi (paidaish) ki wajah se be-noor nahi hote, balki ye dono Allah ki nishaniyon mein se nishaniyan hain. Pas jab tum inhein grahan hota dekho to namaz ada karo.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ taught concerning solar and lunar eclipses:</p>\n<ul>\n  <li><strong>The Prophet ﷺ said:</strong> \"The sun and the moon do not eclipse because of the death or life (birth) of any person, but rather they are two signs among the signs of Allah. Whenever you witness them, establish prayer.\"</li>\n</ul>",
+      "summaryMessage": "Grahan ke waqt darr aur khushu ke saath Allah ki bargah mein sajda-raiz hona chahiye, kyunki aisi nishaniyan Qayamat ki aamad aur azaab-e-ilahi ki yaad dilati hain.",
+      "summaryMessageEnglish": "Eclipses are awe-inspiring reminders of cosmic order and the Day of Judgment, demanding sincere repentance and prayer before the Creator.",
       "reference": "Sahih al-Bukhari 1042",
       "inBookRef": "Book 16, Hadith 3",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 3"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 3"
     },
     {
       "id": 4,
       "globalNum": 1043,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Al-Mughira bin Shu`ba (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Mughira bin Shu`ba (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Al-Mughira bin Shu'ba (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Al-Mughira bin Shu'ba (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا هَاشِمُ بْنُ الْقَاسِمِ، قَالَ حَدَّثَنَا شَيْبَانُ أَبُو مُعَاوِيَةَ، عَنْ زِيَادِ بْنِ عِلاَقَةَ، عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، قَالَ كَسَفَتِ الشَّمْسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم يَوْمَ مَاتَ إِبْرَاهِيمُ، فَقَالَ النَّاسُ كَسَفَتِ الشَّمْسُ لِمَوْتِ إِبْرَاهِيمَ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، فَإِذَا رَأَيْتُمْ فَصَلُّوا وَادْعُوا اللَّهَ ‏\"‏‏.‏",
-      "hinglishText": "<p>\"The sun eclipsed in the lifetime of Allah ke Rasool (ﷺ) on the day when (his son) Ibrahim died.  So the Log kehne lage ke Ibrahim ke inteqal ki wajah se suraj grahan laga hai.  Allah ke Rasool (ﷺ) said, \"The sun and the moon do not eclipse because of the death or life (i.e.</p>\n<p>birth) of someone.  When you see the eclipse pray and invoke Allah</p>",
-      "englishText": "<p>\"The sun eclipsed in the lifetime of Allah's Messenger (ﷺ) on the day when (his son) Ibrahim died. So the people said that the sun had eclipsed because of the death of Ibrahim.</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"The sun and the moon do not eclipse because of the death or life (i.e. birth) of someone. When you see the eclipse pray and invoke Allah\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Rasoolullah ﷺ ke laadlay farzand Hazrat Ibrahim (رضي الله عنه) ki wafat ke din ittefaq se suraj grahan ho gaya, to logon ne aapas mein kehna shuru kiya ke suraj Hazrat Ibrahim ki wafat ke gham mein be-noor hua hai:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ka khutbah:</strong> \"Rasoolullah ﷺ ne farmaya: 'Suraj aur chand Allah ki nishaniyon mein se do nishaniyan hain; ye kisi shakhs ki mout ya zindagi ki wajah se grahan nahi hote. Pas jab tum grahan dekho to Allah se du'a karo aur namaz padho yahan tak ke wo grahan saaf ho jaye.'\"</li>\n</ul>",
+      "englishText": "<p>A solar eclipse coincided with the day the Prophet's ﷺ beloved infant son, Ibrahim, passed away. The people began whispering that the sun had darkened in mourning over Ibrahim's demise:</p>\n<ul>\n  <li><strong>Prophetic address:</strong> \"Allah's Messenger ﷺ firmly stated: 'The sun and the moon are two signs among the signs of Allah; they never eclipse for the death or life of anyone. When you witness an eclipse, supplicate Allah and offer prayer until it clears.'\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem ﷺ ne shadeed sadme aur bete ki wafat ke gham ke bawajood aam logon ke ghalat aiteqad aur shirk-aamez tohamaat ka foran radd farmaya aur khalisa Touheed ka dars diya.",
+      "summaryMessageEnglish": "Even amidst deep personal grief over the death of his son, the Prophet ﷺ instantly dismantled religious misconceptions and superstitions, maintaining immaculate monotheistic purity.",
       "reference": "Sahih al-Bukhari 1043",
       "inBookRef": "Book 16, Hadith 4",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 4"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 4"
     },
     {
       "id": 5,
       "globalNum": 1044,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّهَا قَالَتْ خَسَفَتِ الشَّمْسُ فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم بِالنَّاسِ، فَقَامَ فَأَطَالَ الْقِيَامَ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ، ثُمَّ قَامَ فَأَطَالَ الْقِيَامَ وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ، وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ سَجَدَ فَأَطَالَ السُّجُودَ، ثُمَّ فَعَلَ فِي الرَّكْعَةِ الثَّانِيَةِ مِثْلَ مَا فَعَلَ فِي الأُولَى، ثُمَّ انْصَرَفَ وَقَدِ انْجَلَتِ الشَّمْسُ، فَخَطَبَ النَّاسَ، فَحَمِدَ اللَّهَ، وَأَثْنَى عَلَيْهِ ثُمَّ قَالَ ‏\"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ، لاَ يَنْخَسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، فَإِذَا رَأَيْتُمْ ذَلِكَ فَادْعُوا اللَّهَ وَكَبِّرُوا، وَصَلُّوا وَتَصَدَّقُوا ‏\"‏‏.‏ ثُمَّ قَالَ ‏\"‏ يَا أُمَّةَ مُحَمَّدٍ، وَاللَّهِ مَا مِنْ أَحَدٍ أَغْيَرُ مِنَ اللَّهِ أَنْ يَزْنِيَ عَبْدُهُ أَوْ تَزْنِيَ أَمَتُهُ، يَا أُمَّةَ مُحَمَّدٍ، وَاللَّهِ لَوْ تَعْلَمُونَ مَا أَعْلَمُ لَضَحِكْتُمْ قَلِيلاً وَلَبَكَيْتُمْ كَثِيرًا ‏\"‏‏.‏",
-      "hinglishText": "<p>In the lifetime of Allah ke Rasool (ﷺ) the sun eclipsed, so he led the people in namaz, and stood up and performed a long Qiyam, then bowed for a long while. He stood up again and performed a long Qiyam but this time the period of standing was shorter than the first. He bowed again for a long time but shorter than the first one, then he prostrated and prolonged the sajda. He did the same in the second rak`a as he did in the first and then finished the namaz; by then the sun (eclipse) had cleared. He delivered the Khutba (sermon) and after praising and glorifying Allah</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Suraj aur chand Allah ki azeem nishaniyon (signs) mein se do nishaniyan hain; they do not eclipse on the death or life of anyone. So when you see the eclipse, remember Allah and say Takbir, pray and give Sadaqa.\"</li>\n</ul>",
-      "englishText": "<p>In the lifetime of Allah's Messenger (ﷺ) the sun eclipsed, so he led the people in prayer, and stood up and performed a long Qiyam, then bowed for a long while. He stood up again and performed a long Qiyam but this time the period of standing was shorter than the first. He bowed again for a long time but shorter than the first one, then he prostrated and prolonged the prostration. He did the same in the second rak`a as he did in the first and then finished the prayer; by then the sun (eclipse) had cleared. He delivered the Khutba (sermon) and after praising and glorifying Allah</p>\n<ul>\n  <li><strong>he said:</strong> \"The sun and the moon are two signs amongst the signs of Allah; they do not eclipse on the death or life of anyone. So when you see the eclipse, remember Allah and say Takbir, pray and give Sadaqa.\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Rasoolullah ﷺ ke zamane mein suraj grahan hua, to aap ﷺ ne logon ko jama karke Namaz-e-Kusoof padhayi:</p>\n<ul>\n  <li><strong>Pehli rakat ka lamba qiyam aur ruku:</strong> \"Aap ﷺ khade hue aur nihayat taweel qiyam farmaya, phir lamba ruku kiya; phir ruku se sar utha kar dobara taweel qiyam kiya jo pehle qiyam se thoda mukhtasar tha, phir doosra taweel ruku kiya jo pehle ruku se thoda mukhtasar tha; phir sar utha kar do lambe sajde kiye.\"</li>\n  <li><strong>Doosri rakat aur salam:</strong> \"Doosri rakat mein bhi aap ﷺ ne isi tarah do lambe qiyam aur do lambe ruku kiye; yahan tak ke namaz se farigh hote hi suraj bilkul roshan ho chuka tha.\"</li>\n  <li><strong>Khutbah aur naseehat:</strong> \"Phir aap ﷺ ne khutbah diya, Allah ki tareef o sana bayaan farmayi aur farmaya: 'Suraj aur chand Allah ki nishaniyon mein se hain... jab tum grahan dekho to Takbeer kaho, du'a mango, namaz ada karo aur sadqah o khairat kiya karo!'\"</li>\n</ul>",
+      "englishText": "<p>During the lifetime of Allah's Messenger ﷺ, the sun eclipsed, so he led the congregation in the Eclipse prayer:</p>\n<ul>\n  <li><strong>First rak'a with two bowings:</strong> \"He stood and made a very long standing (Qiyam), then bowed in an extended Ruku'; then raised his head and made a second long standing slightly shorter than the first, then made a second long Ruku' slightly shorter than the previous, followed by two prolonged prostrations.\"</li>\n  <li><strong>Second rak'a and clearance:</strong> \"In the second rak'a, he repeated the identical procedure with two long standings and two long bowings; by the time he completed the prayer, the eclipse had completely cleared.\"</li>\n  <li><strong>Sermon and virtues:</strong> \"He delivered a sermon praising Allah, then instructed: 'The sun and moon are signs of Allah... When you see an eclipse, proclaim Takbir, supplicate Allah, establish prayer, and give generous charity!'\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Kusoof ki har rakat mein do qiyam aur do ruku (kul 4 ruku aur 4 sajde) sunnat hain. Grahan ke waqt namaz ke saath sadqah o khairat karna azaab ke dafe hone ka ahem zariya hai.",
+      "summaryMessageEnglish": "The Sunnah manner of the Eclipse prayer involves two standings and two bowings in each rak'a (four bowings and four prostrations in total). Combining prayer with generous charity dispels divine wrath.",
       "reference": "Sahih al-Bukhari 1044",
       "inBookRef": "Book 16, Hadith 5",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 5"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 5"
     },
     {
       "id": 6,
       "globalNum": 1045,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: `Abdullah bin `Amr (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin `Amr (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Amr bin al-Aas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Amr bin al-Aas (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا إِسْحَاقُ، قَالَ أَخْبَرَنَا يَحْيَى بْنُ صَالِحٍ، قَالَ حَدَّثَنَا مُعَاوِيَةُ بْنُ سَلاَّمِ بْنِ أَبِي سَلاَّمٍ الْحَبَشِيُّ الدِّمَشْقِيُّ، قَالَ حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، قَالَ أَخْبَرَنِي أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ الزُّهْرِيُّ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو ـ رضى الله عنهما ـ قَالَ لَمَّا كَسَفَتِ الشَّمْسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم نُودِيَ إِنَّ الصَّلاَةَ جَامِعَةٌ‏.‏",
-      "hinglishText": "<p>\"When the sun eclipsed in the lifetime of Allah ke Rasool (ﷺ) an announcement was made that a namaz was to be offered in congregation</p>",
-      "englishText": "<p>\"When the sun eclipsed in the lifetime of Allah's Messenger (ﷺ) an announcement was made that a prayer was to be offered in congregation</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Hazrat Abdullah bin Amr (رضي الله عنهما) ne riwayat farmayi:</p>\n<ul>\n  <li><strong>Assalatu Jami'ah ki nida:</strong> \"Rasoolullah ﷺ ke zamane mein jab suraj grahan hua, to logon mein ye ailaan kiya gaya: 'As-Salatu Jami'ah' (Namaz-e-ba-jama'at ke liye jama ho jao!).\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Amr bin al-Aas (may Allah be pleased with both of them) narrated:</p>\n<ul>\n  <li><strong>The public summons:</strong> \"When the sun eclipsed during the lifetime of Allah's Messenger ﷺ, a public call was proclaimed throughout the city: 'As-Salatu Jami'ah' (Assemble for congregational prayer!).\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Kusoof ke liye azaan ya iqamat nahi hoti, balki logon ko jama karne ke liye 'As-Salatu Jami'ah' pukaarna masnoon hai.",
+      "summaryMessageEnglish": "Neither Adhan nor Iqama is called for the Eclipse prayer; rather, gathering the faithful is accomplished by the traditional proclamation 'As-Salatu Jami'ah'.",
       "reference": "Sahih al-Bukhari 1045",
       "inBookRef": "Book 16, Hadith 6",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 6"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 6"
     },
     {
       "id": 7,
       "globalNum": 1046,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ حَدَّثَنِي اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، ح وَحَدَّثَنِي أَحْمَدُ بْنُ صَالِحٍ، قَالَ حَدَّثَنَا عَنْبَسَةُ، قَالَ حَدَّثَنَا يُونُسُ، عَنِ ابْنِ شِهَابٍ، حَدَّثَنِي عُرْوَةُ، عَنْ عَائِشَةَ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم قَالَتْ خَسَفَتِ الشَّمْسُ فِي حَيَاةِ النَّبِيِّ صلى الله عليه وسلم فَخَرَجَ إِلَى الْمَسْجِدِ فَصَفَّ النَّاسُ وَرَاءَهُ، فَكَبَّرَ فَاقْتَرَأَ رَسُولُ اللَّهِ صلى الله عليه وسلم قِرَاءَةً طَوِيلَةً، ثُمَّ كَبَّرَ فَرَكَعَ رُكُوعًا طَوِيلاً، ثُمَّ قَالَ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ‏.‏ فَقَامَ وَلَمْ يَسْجُدْ، وَقَرَأَ قِرَاءَةً طَوِيلَةً، هِيَ أَدْنَى مِنَ الْقِرَاءَةِ الأُولَى، ثُمَّ كَبَّرَ وَرَكَعَ رُكُوعًا طَوِيلاً، وَهْوَ أَدْنَى مِنَ الرُّكُوعِ الأَوَّلِ، ثُمَّ قَالَ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، رَبَّنَا وَلَكَ الْحَمْدُ‏.‏ ثُمَّ سَجَدَ، ثُمَّ قَالَ فِي الرَّكْعَةِ الآخِرَةِ مِثْلَ ذَلِكَ، فَاسْتَكْمَلَ أَرْبَعَ رَكَعَاتٍ فِي أَرْبَعِ سَجَدَاتٍ، وَانْجَلَتِ الشَّمْسُ قَبْلَ أَنْ يَنْصَرِفَ، ثُمَّ قَامَ فَأَثْنَى عَلَى اللَّهِ بِمَا هُوَ أَهْلُهُ ثُمَّ قَالَ ‏ \"‏ هُمَا آيَتَانِ مِنْ آيَاتِ اللَّهِ، لاَ يَخْسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، فَإِذَا رَأَيْتُمُوهُمَا فَافْزَعُوا إِلَى الصَّلاَةِ ‏\"‏‏.‏ وَكَانَ يُحَدِّثُ كَثِيرُ بْنُ عَبَّاسٍ أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ ـ رضى الله عنهما ـ كَانَ يُحَدِّثُ يَوْمَ خَسَفَتِ الشَّمْسُ بِمِثْلِ حَدِيثِ عُرْوَةَ عَنْ عَائِشَةَ‏.‏ فَقُلْتُ لِعُرْوَةَ إِنَّ أَخَاكَ يَوْمَ خَسَفَتْ بِالْمَدِينَةِ لَمْ يَزِدْ عَلَى رَكْعَتَيْنِ مِثْلَ الصُّبْحِ‏.‏ قَالَ أَجَلْ لأَنَّهُ أَخْطَأَ السُّنَّةَ‏.‏",
-      "hinglishText": "<p>(the wife of Nabi (ﷺ) In the lifetime of Nabi (ﷺ) the sun eclipsed and he went to the Masjid and the people aligned behind him.  Unhone farmaya the Takbir (starting the namaz) and prolonged the recitation (from the Qur'an) and then said Takbir and performed a prolonged ruku; then he (lifted his head and) said, \"Sami allahu liman hamidah\" (Allah heard him who sent his praises to Him).  He then did not prostrate but stood up and recited a prolonged recitation which was shorter than the first recitation.  He again said Takbir and then bowed a prolonged ruku but shorter than the first one and then said, \"Sami`a l-lahu Lyman hamidah Rabbana walak-lhamd, (Allah heard him who sent his praises to Him.  O our Sustainer!  All the praises are for You)\" and then prostrated and did the same in the second rak`a; thus he completed four ruku and four sajde.</p>\n<p>The sun (eclipse) had cleared before he finished the namaz.  (After the namaz) he stood up, glorified and praised Allah as He deserved and then said, \"The sun and the moon are two of the signs of Allah.  They do not eclipse because of the death or the life (i.e.  birth) of someone.  When you see them make haste for the namaz.\" Narrated Az-Zuhri: Maine arz kiya to 'Urwa, \"When the sun eclipsed at Medina your brother (`Abdullah bin Az-Zubair) offered only a two-rak`at namaz like that of the morning (Fajr) namaz.\" 'Urwa replied, \"Yes, for he missed Nabi (ﷺ)'s tradition (concerning this matter)</p>",
-      "englishText": "<p>(the wife of the Prophet (ﷺ) In the lifetime of the Prophet (ﷺ) the sun eclipsed and he went to the Mosque and the people aligned behind him.  He said the Takbir (starting the prayer) and prolonged the recitation (from the Qur'an) and then said Takbir and performed a prolonged bowing; then he (lifted his head and) said, \"Sami allahu liman hamidah\" (Allah heard him who sent his praises to Him).  He then did not prostrate but stood up and recited a prolonged recitation which was shorter than the first recitation.  He again said Takbir and then bowed a prolonged bowing but shorter than the first one and then said, \"Sami`a l-lahu Lyman hamidah Rabbana walak-lhamd, (Allah heard him who sent his praises to Him.  O our Sustainer!  All the praises are for You)\" and then prostrated and did the same in the second rak`a; thus he completed four bowing and four prostrations.</p>\n<p>The sun (eclipse) had cleared before he finished the prayer.  (After the prayer) he stood up, glorified and praised Allah as He deserved and then said, \"The sun and the moon are two of the signs of Allah.  They do not eclipse because of the death or the life (i.e.  birth) of someone.  When you see them make haste for the prayer.\" Narrated Az-Zuhri: I said to 'Urwa, \"When the sun eclipsed at Medina your brother (`Abdullah bin Az-Zubair) offered only a two-rak`at prayer like that of the morning (Fajr) prayer.\" 'Urwa replied, \"Yes, for he missed the Prophet's tradition (concerning this matter)</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Rasoolullah ﷺ ke zamane mein suraj grahan hua, to aap ﷺ ne masnoon tareeqe par namaz padhayi:</p>\n<ul>\n  <li><strong>Ailaan karwana:</strong> \"Aap ﷺ ne manadi karne wale ko bheja jisne ailaan kiya: 'As-Salatu Jami'ah', log jama ho gaye aur safein banayin.\"</li>\n  <li><strong>Chaar ruku aur chaar sajde:</strong> \"Aap ﷺ ne do rakaton mein chaar ruku aur chaar sajde ada farmaye.\"</li>\n</ul>",
+      "englishText": "<p>During the lifetime of the Prophet ﷺ the sun eclipsed, so he led the prayer according to established Sunnah:</p>\n<ul>\n  <li><strong>Sending the crier:</strong> \"He dispatched a caller who proclaimed: 'As-Salatu Jami'ah', whereupon the believers assembled and formed rows.\"</li>\n  <li><strong>Four bowings and four prostrations:</strong> \"He led them in a two-rak'at prayer containing four bowings and four prostrations.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Kusoof jamat ke saath masjid mein ada karna ahem sunnat hai, aur iska makhsoos tareeqa do rakat mein chaar ruku hain.",
+      "summaryMessageEnglish": "Performing the Eclipse prayer in congregation at the central mosque with four bowings across two rak'at is an authentic Sunnah.",
       "reference": "Sahih al-Bukhari 1046",
       "inBookRef": "Book 16, Hadith 7",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 7"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 7"
     },
     {
       "id": 8,
       "globalNum": 1047,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا سَعِيدُ بْنُ عُفَيْرٍ، قَالَ حَدَّثَنَا اللَّيْثُ، حَدَّثَنِي عُقَيْلٌ، عَنِ ابْنِ شِهَابٍ، قَالَ أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم أَخْبَرَتْهُ‏.‏ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم صَلَّى يَوْمَ خَسَفَتِ الشَّمْسُ، فَقَامَ فَكَبَّرَ، فَقَرَأَ قِرَاءَةً طَوِيلَةً، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، ثُمَّ رَفَعَ رَأْسَهُ، فَقَالَ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ‏.‏ وَقَامَ كَمَا هُوَ، ثُمَّ قَرَأَ قِرَاءَةً طَوِيلَةً، وَهْىَ أَدْنَى مِنَ الْقِرَاءَةِ الأُولَى، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، وَهْىَ أَدْنَى مِنَ الرَّكْعَةِ الأُولَى، ثُمَّ سَجَدَ سُجُودًا طَوِيلاً، ثُمَّ فَعَلَ فِي الرَّكْعَةِ الآخِرَةِ مِثْلَ ذَلِكَ، ثُمَّ سَلَّمَ وَقَدْ تَجَلَّتِ الشَّمْسُ، فَخَطَبَ النَّاسَ، فَقَالَ فِي كُسُوفِ الشَّمْسِ وَالْقَمَرِ ‏ \"‏ إِنَّهُمَا آيَتَانِ مِنْ آيَاتِ اللَّهِ، لاَ يَخْسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، فَإِذَا رَأَيْتُمُوهُمَا فَافْزَعُوا إِلَى الصَّلاَةِ ‏\"‏‏.‏",
-      "hinglishText": "<p>(the wife of Nabi (ﷺ)) On the day when the sun Khasafat (eclipsed) Allah ke Rasool (ﷺ) prayed; he stood up and said Takbir and recited a prolonged recitation, then he performed a prolonged ruku, then he raised his head and said, \"Sami`a l-lahu Lyman Hamidah,\" and then remained standing and recited a prolonged recitation which was shorter than the first.  Then he performed a prolonged ruku which was shorter than the first.  Then he prostrated and prolonged the sajda and he did the same in the second rak`a as in the first and then finished the namaz with Taslim.</p>\n<p>By that time the sun (eclipse) had cleared He addressed the people and said, \"The sun and the moon are two of the signs of Allah; they do not eclipse (Yakhsifan) because of the death or the life (i.e.  birth) of someone.  So when you see them make haste for the namaz</p>",
-      "englishText": "<p>(the wife of the Prophet) On the day when the sun Khasafat (eclipsed) Allah's Messenger (ﷺ) prayed; he stood up and said Takbir and recited a prolonged recitation, then he performed a prolonged bowing, then he raised his head and said, \"Sami`a l-lahu Lyman Hamidah,\" and then remained standing and recited a prolonged recitation which was shorter than the first.  Then he performed a prolonged bowing which was shorter than the first.  Then he prostrated and prolonged the prostration and he did the same in the second rak`a as in the first and then finished the prayer with Taslim.</p>\n<p>By that time the sun (eclipse) had cleared He addressed the people and said, \"The sun and the moon are two of the signs of Allah; they do not eclipse (Yakhsifan) because of the death or the life (i.e.  birth) of someone.  So when you see them make haste for the prayer</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Sayyida Aisha (رضي الله عنها) ne grahan ki namaz ki tafseel bayaan karte hue farmaya:</p>\n<ul>\n  <li><strong>Qirat aur ruku ki tawaalat:</strong> \"Rasoolullah ﷺ ne pehli rakat mein Surah Al-Baqarah jitna taweel qiyam farmaya, phir nihayat lamba ruku kiya; phir sar utha kar dobara lamba qiyam kiya, phir doosra ruku kiya aur do lambe sajde kiye.\"</li>\n  <li><strong>Jannat aur Jahannam ka mushahida:</strong> \"Namaz ke dauran Rasoolullah ﷺ ko Jannat aur Jahannam dikhayi gayi, yahan tak ke aap aage badhe jaise Jannat ka angoor ka guchha todna chah rahe hon, phir piche hate jab Jahannam ki aag ki laptein dekhein.\"</li>\n</ul>",
+      "englishText": "<p>Ummul Mo'mineen Aisha (may Allah be pleased with her) detailed the profound spiritual experience of the Eclipse prayer:</p>\n<ul>\n  <li><strong>Prolonged standing and bowing:</strong> \"Allah's Messenger ﷺ stood in the first standing reciting as long as Surah Al-Baqarah, then performed a tremendously long Ruku'; then rose for a second long standing, bowed in a second long Ruku', and offered two deep prostrations.\"</li>\n  <li><strong>Vision of Paradise and Hellfire:</strong> \"During the prayer, Paradise and Hellfire were displayed to the Prophet ﷺ, such that he stepped forward to pluck a cluster of grapes from Paradise, then drew back when the raging flames of Hell were shown to him.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Kusoof mein Rasoolullah ﷺ ko aalam-e-barzakh, aazaab-e-jahannam aur jannat ki naimaton ka ruyat-e-basari (ankhon dekha mushahida) karwaya gaya, jo momin ke dil mein aakhirat ka khauf aur shauq bedar karta hai.",
+      "summaryMessageEnglish": "During the Eclipse prayer, the unseen realms of Paradise and the torments of Hellfire were visually manifested to the Prophet ﷺ, awakening intense vigilance and awe for the Day of Accountability.",
       "reference": "Sahih al-Bukhari 1047",
       "inBookRef": "Book 16, Hadith 8",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 8"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 8"
     },
     {
       "id": 9,
@@ -297,178 +311,178 @@
       "narrator": "Riwayat hai: Abu Bakra (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Bakra (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قَالَ حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ يُونُسَ، عَنِ الْحَسَنِ، عَنْ أَبِي بَكْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ، لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ، وَلَكِنَّ اللَّهَ تَعَالَى يُخَوِّفُ بِهَا عِبَادَهُ ‏\"‏‏.‏ وَقَالَ أَبُو عَبْدِ اللَّهِ لَمْ يَذْكُرْ عَبْدُ الْوَارِثِ وَشُعْبَةُ وَخَالِدُ بْنُ عَبْدِ اللَّهِ وَحَمَّادُ بْنُ سَلَمَةَ عَنْ يُونُسَ ‏\"‏ يُخَوِّفُ بِهَا عِبَادَهُ ‏\"‏‏.‏ وَتَابَعَهُ مُوسَى عَنْ مُبَارَكٍ عَنِ الْحَسَنِ قَالَ أَخْبَرَنِي أَبُو بَكْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ ‏\"‏ إِنَّ اللَّهَ تَعَالَى يُخَوِّفُ بِهِمَا عِبَادَهُ ‏\"‏‏.‏ وَتَابَعَهُ أَشْعَثُ عَنِ الْحَسَنِ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said: \"Suraj aur chand Allah ki azeem nishaniyon (signs) mein se do nishaniyan hain and they do not eclipse because of the death of someone but Allah frightens His devotees with them</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"The sun and the moon are two signs amongst the signs of Allah and they do not eclipse because of the death of someone but Allah frightens His devotees with them\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Rasoolullah ﷺ ne suraj aur chand grahan ki asal wajah bayaan karte hue irshad farmaya:</p>\n<ul>\n  <li><strong>Bandon ko khabardaar karna:</strong> \"Beshak suraj aur chand Allah ki nishaniyon mein se do nishaniyan hain, ye kisi ki mout ya paidaish ki wajah se be-noor nahi hote; balki Allah Ta'ala inke zariye apne bandon ko khabardaar karta aur darata hai taake wo gunaahon se tauba karein.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger ﷺ revealed the underlying divine purpose behind celestial eclipses:</p>\n<ul>\n  <li><strong>A divine warning to humanity:</strong> \"Indeed, the sun and the moon are two signs among the signs of Allah; they never eclipse for the death or birth of anyone; rather, Allah uses them to instill awe and reverent fear in His servants so that they turn back in repentance.\"</li>\n</ul>",
+      "summaryMessage": "Grahan aam science ke sath sath Allah Ta'ala ki taraf se ghafil insaniyat ke liye ek roohani intibah (warning alarm) hai, taake log apne aamaal ka muhasaba karein.",
+      "summaryMessageEnglish": "Beyond astronomical mechanics, eclipses serve as divine wake-up calls designed to shock human hearts out of heedlessness and summon them to moral reckoning.",
       "reference": "Sahih al-Bukhari 1048",
       "inBookRef": "Book 16, Hadith 9",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 9"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 9"
     },
     {
       "id": 10,
       "globalNum": 1050,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: `Amra bint `Abdur-Rahman (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated `Amra bint `Abdur-Rahman (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ بِنْتِ عَبْدِ الرَّحْمَنِ، عَنْ عَائِشَةَ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم أَنَّ يَهُودِيَّةً جَاءَتْ تَسْأَلُهَا فَقَالَتْ لَهَا أَعَاذَكِ اللَّهُ مِنْ عَذَابِ الْقَبْرِ‏.‏ فَسَأَلَتْ عَائِشَةُ ـ رضى الله عنها ـ رَسُولَ اللَّهِ صلى الله عليه وسلم أَيُعَذَّبُ النَّاسُ فِي قُبُورِهِمْ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَائِذًا بِاللَّهِ مِنْ ذَلِكَ‏.‏ ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم ذَاتَ غَدَاةٍ مَرْكَبًا، فَخَسَفَتِ الشَّمْسُ، فَرَجَعَ ضُحًى، فَمَرَّ رَسُولُ اللَّهِ صلى الله عليه وسلم بَيْنَ ظَهْرَانَىِ الْحُجَرِ، ثُمَّ قَامَ يُصَلِّي، وَقَامَ النَّاسُ وَرَاءَهُ، فَقَامَ قِيَامًا طَوِيلاً، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، ثُمَّ رَفَعَ فَقَامَ قِيَامًا طَوِيلاً، وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ رَفَعَ فَسَجَدَ، ثُمَّ قَامَ فَقَامَ قِيَامًا طَوِيلاً، وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ قَامَ قِيَامًا طَوِيلاً وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ رَفَعَ فَسَجَدَ وَانْصَرَفَ، فَقَالَ مَا شَاءَ اللَّهُ أَنْ يَقُولَ، ثُمَّ أَمَرَهُمْ أَنْ يَتَعَوَّذُوا مِنْ عَذَابِ الْقَبْرِ‏.‏",
-      "hinglishText": "<p>A Jewess came to ask `Aisha (the wife of Nabi (ﷺ)) about something.  Unhone farmaya to her, \"May Allah give you refuge from the punishment of the grave.\" So `Aisha ' asked Allah ke Rasool (ﷺ) \"Would the people be punished in their graves?\" Allah ke Rasool (ﷺ) after seeking refuge with Allah from the punishment of the grave (and thus replied in the affirmative).  Then one day, Allah ke Rasool (ﷺ) rode to go to some place but the sun eclipsed.  He returned in the forenoon and passed through the rear of the dwellings (of his wives) and stood for the (eclipse) namaz, and the people stood behind him.  He stood up for a long period and then performed a prolonged ruku which was shorter than the first ruku.  Then he raised his head and prostrated.  Then he stood up (for the second rak`a) for a long while but the standing was shorter than that of the first rak`a.</p>\n<p>Then he performed a prolonged ruku which was shorter than the first one.  Then he raised his head and prostrated.  Then he stood up for a long time but shorter than the first.  Then he performed a prolonged ruku but shorter than the first.  Then he raised his head and prostrated and finished the namaz and (then delivered the sermon and) said as much as Allah wished.  And then he ordered the people to seek refuge with Allah from the punishment of the grave</p>",
-      "englishText": "<p>A Jewess came to ask `Aisha (the wife of the Prophet) about something.  She said to her, \"May Allah give you refuge from the punishment of the grave.\" So `Aisha ' asked Allah's Messenger (ﷺ) \"Would the people be punished in their graves?\" Allah's Messenger (ﷺ) after seeking refuge with Allah from the punishment of the grave (and thus replied in the affirmative).  Then one day, Allah's Messenger (ﷺ) rode to go to some place but the sun eclipsed.  He returned in the forenoon and passed through the rear of the dwellings (of his wives) and stood for the (eclipse) prayer, and the people stood behind him.  He stood up for a long period and then performed a prolonged bowing which was shorter than the first bowing.  Then he raised his head and prostrated.  Then he stood up (for the second rak`a) for a long while but the standing was shorter than that of the first rak`a.</p>\n<p>Then he performed a prolonged bowing which was shorter than the first one.  Then he raised his head and prostrated.  Then he stood up for a long time but shorter than the first.  Then he performed a prolonged bowing but shorter than the first.  Then he raised his head and prostrated and finished the prayer and (then delivered the sermon and) said as much as Allah wished.  And then he ordered the people to seek refuge with Allah from the punishment of the grave</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Amra bint Abdur Rahman ne riwayat kiya ke Madina ki ek Yahudi aurat Sayyida Aisha (رضي الله عنها) ke paas aayi aur kehne lagi: \"Allah aapko azaab-e-qabr se mehfooz rakhe!\"</p>\n<ul>\n  <li><strong>Sayyida Aisha ka sawal:</strong> \"Sayyida Aisha ne Rasoolullah ﷺ se daryaft kiya: 'Kya logon ko unki qabron mein azaab diya jata hai?'\"</li>\n  <li><strong>Nabi Kareem ﷺ ki tasdeeq:</strong> \"Rasoolullah ﷺ ne farmaya: 'Haan, azaab-e-qabr haq hai.' Aur iske baad jab suraj grahan hua to aap ﷺ ne namaz ke baad azaab-e-qabr se panah mangi aur logon ko bhi azaab-e-qabr se panah mangne ka hukm farmaya.\"</li>\n</ul>",
+      "englishText": "<p>'Amra bint Abdur-Rahman narrated that a Jewish woman visited Aisha (may Allah be pleased with her) and said: \"May Allah protect you from the punishment of the grave!\"</p>\n<ul>\n  <li><strong>Aisha's inquiry:</strong> \"Aisha asked Allah's Messenger ﷺ: 'Are people truly punished in their graves?'\"</li>\n  <li><strong>The Prophet's ﷺ confirmation:</strong> \"Allah's Messenger ﷺ affirmed: 'Yes, the torment of the grave is true.' Thereafter, following the solar eclipse prayer, he explicitly sought refuge from the punishment of the grave and commanded the believers to do likewise.\"</li>\n</ul>",
+      "summaryMessage": "Azaab-e-qabr haq hai aur is se panah mangna har namaz aur khas taur par Namaz-e-Kusoof ke aadaab mein shamil hai.",
+      "summaryMessageEnglish": "The punishment of the grave is an undeniable reality of Islamic creed; seeking divine protection from it is especially urged following the Eclipse prayer.",
       "reference": "Sahih al-Bukhari 1050",
       "inBookRef": "Book 16, Hadith 10",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 10"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 10"
     },
     {
       "id": 11,
       "globalNum": 1051,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: `Abdullah bin `Amr (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin `Amr (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Amr bin al-Aas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Amr bin al-Aas (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، أَنَّهُ قَالَ لَمَّا كَسَفَتِ الشَّمْسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم نُودِيَ إِنَّ الصَّلاَةَ جَامِعَةٌ فَرَكَعَ النَّبِيُّ صلى الله عليه وسلم رَكْعَتَيْنِ فِي سَجْدَةٍ ثُمَّ قَامَ فَرَكَعَ رَكْعَتَيْنِ فِي سَجْدَةٍ، ثُمَّ جَلَسَ، ثُمَّ جُلِّيَ عَنِ الشَّمْسِ‏.‏ قَالَ وَقَالَتْ عَائِشَةُ ـ رضى الله عنها ـ مَا سَجَدْتُ سُجُودًا قَطُّ كَانَ أَطْوَلَ مِنْهَا‏.‏",
-      "hinglishText": "<p>When the sun eclipsed in the lifetime of Allah ke Rasool (ﷺ) and an announcement was made that the namaz was to be held in congregation.  Nabi (ﷺ) performed two ruku in one rak`a.</p>\n<p>Then he stood up and performed two ruku in one rak`a.  Then he sat down and finished the namaz; and by then the (eclipse) had cleared `Aisha said, \"I had never performed such a long sajda</p>",
-      "englishText": "<p>When the sun eclipsed in the lifetime of Allah's Messenger (ﷺ) and an announcement was made that the prayer was to be held in congregation.  The Prophet (ﷺ) performed two bowing in one rak`a.</p>\n<p>Then he stood up and performed two bowing in one rak`a.  Then he sat down and finished the prayer; and by then the (eclipse) had cleared `Aisha said, \"I had never performed such a long prostration</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Hazrat Abdullah bin Amr (رضي الله عنهما) ne Namaz-e-Kusoof ke lambe sajdon ka zikr karte hue farmaya:</p>\n<ul>\n  <li><strong>Sajde ki tawaalat:</strong> \"Rasoolullah ﷺ ne suraj grahan ki namaz mein itna taweel sajda kiya ke goya lagta tha ke aap sar nahi uthayenge; aap ﷺ sajde mein phoonk maarte aur rote the aur farmate the: 'Aye mere Rab! Kya Tune mujh se wada nahi farmaya tha ke jab tak main un mein maujood hoon Tu unhein azaab nahi dega? Aur jab tak wo maghfirat talab karte rahenge Tu unhein azaab nahi dega?'\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Amr bin al-Aas (may Allah be pleased with both of them) narrated concerning the deep prostrations of the Eclipse prayer:</p>\n<ul>\n  <li><strong>The extended prostration and weeping:</strong> \"Allah's Messenger ﷺ prostrated so long in the eclipse prayer that it seemed he would never raise his head; he wept and pleaded: 'O my Lord! Did You not promise me that You would not punish them while I am among them? And that You would not punish them while they seek forgiveness?'\"</li>\n</ul>",
+      "summaryMessage": "Rasoolullah ﷺ ki ummat ke liye be-panah shafqat aur fikar thi. Grahan ke waqt aap ﷺ ne azaab-e-ilahi se bachne ke liye gir-gira kar ummat ki bakhshish ki iltija farmayi.",
+      "summaryMessageEnglish": "The Prophet's ﷺ boundlessly compassionate heart wept in prolonged prostration for the salvation of his Ummah, invoking the Quranic promise that divine punishment is averted through his presence and continuous Istighfar.",
       "reference": "Sahih al-Bukhari 1051",
       "inBookRef": "Book 16, Hadith 11",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 11"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 11"
     },
     {
       "id": 12,
       "globalNum": 1052,
       "chapterNum": 9,
-      "narrator": "Riwayat hai: `Abdullah bin `Abbas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin `Abbas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Abbas (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، قَالَ انْخَسَفَتِ الشَّمْسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم، فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم، فَقَامَ قِيَامًا طَوِيلاً نَحْوًا مِنْ قِرَاءَةِ سُورَةِ الْبَقَرَةِ، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، ثُمَّ رَفَعَ فَقَامَ قِيَامًا طَوِيلاً، وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ سَجَدَ، ثُمَّ قَامَ قِيَامًا طَوِيلاً وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ رَفَعَ فَقَامَ قِيَامًا طَوِيلاً، وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ سَجَدَ، ثُمَّ انْصَرَفَ وَقَدْ تَجَلَّتِ الشَّمْسُ، فَقَالَ صلى الله عليه وسلم ‏\"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ، لاَ يَخْسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، فَإِذَا رَأَيْتُمْ ذَلِكَ فَاذْكُرُوا اللَّهَ ‏\"‏‏.‏ قَالُوا يَا رَسُولَ اللَّهِ، رَأَيْنَاكَ تَنَاوَلْتَ شَيْئًا فِي مَقَامِكَ، ثُمَّ رَأَيْنَاكَ كَعْكَعْتَ‏.‏ قَالَ صلى الله عليه وسلم ‏\"‏ إِنِّي رَأَيْتُ الْجَنَّةَ، فَتَنَاوَلْتُ عُنْقُودًا، وَلَوْ أَصَبْتُهُ لأَكَلْتُمْ مِنْهُ مَا بَقِيَتِ الدُّنْيَا، وَأُرِيتُ النَّارَ، فَلَمْ أَرَ مَنْظَرًا كَالْيَوْمِ قَطُّ أَفْظَعَ، وَرَأَيْتُ أَكْثَرَ أَهْلِهَا النِّسَاءَ ‏\"‏‏.‏ قَالُوا بِمَ يَا رَسُولَ اللَّهِ قَالَ ‏\"‏ بِكُفْرِهِنَّ ‏\"‏‏.‏ قِيلَ يَكْفُرْنَ بِاللَّهِ قَالَ ‏\"‏ يَكْفُرْنَ الْعَشِيرَ، وَيَكْفُرْنَ الإِحْسَانَ، لَوْ أَحْسَنْتَ إِلَى إِحْدَاهُنَّ الدَّهْرَ كُلَّهُ، ثُمَّ رَأَتْ مِنْكَ شَيْئًا قَالَتْ مَا رَأَيْتُ مِنْكَ خَيْرًا قَطُّ ‏\"‏‏.‏",
-      "hinglishText": "<p>The sun eclipsed in the lifetime of Nabi (ﷺ) . Allah ke Rasool (ﷺ) offered the eclipse namaz and stood for a long period equal to the period in which one could recite Surat-al-Baqara. Then he bowed for a long time and then stood up for a long period which was shorter than that of the first standing, then bowed again for a long time but for a shorter period than the first; then he prostrated twice and then stood up for a long period which was shorter than that of the first standing; then he bowed for a long time which was shorter than the previous one, and then he raised his head and stood up for a long period which was shorter than the first standing, then he bowed for a long time which was shorter than the first ruku, and then prostrated (twice) and finished the namaz. By then, the sun (eclipse) had cleared. Nabi (ﷺ) then said, \"The sun and the moon are two of the signs of Allah. They eclipse neither because of the death of somebody nor because of his life (i.e. birth). So when you see them, remember Allah.\" The people said, \"O Allah ke Rasool (ﷺ)! We saw you taking something from your place and then we saw you retreating.\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"I saw Jannat and stretched my hands towards a bunch (of its fruits) and had I taken it, you would have eaten from it as long as the world remains. I also saw the Jahannam-fire and I had never seen such a horrible sight. I saw that most of the inhabitants were women.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Because of their ungratefulness.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"They are ungrateful to their sahaba of life (husbands) and ungrateful to nek aamaal. If you are benevolent to one of them throughout the life and if she sees anything (undesirable) in you, she will say, 'I have never had any good from you\"</li>\n</ul>",
-      "englishText": "<p>The sun eclipsed in the lifetime of the Prophet (ﷺ) .  Allah's Messenger (ﷺ) offered the eclipse prayer and stood for a long period equal to the period in which one could recite Surat-al-Baqara.  Then he bowed for a long time and then stood up for a long period which was shorter than that of the first standing, then bowed again for a long time but for a shorter period than the first; then he prostrated twice and then stood up for a long period which was shorter than that of the first standing; then he bowed for a long time which was shorter than the previous one, and then he raised his head and stood up for a long period which was shorter than the first standing, then he bowed for a long time which was shorter than the first bowing, and then prostrated (twice) and finished the prayer.  By then, the sun (eclipse) had cleared.  The Prophet (ﷺ) then said, \"The sun and the moon are two of the signs of Allah.  They eclipse neither because of the death of somebody nor because of his life (i.e.  birth).</p>\n<p>So when you see them, remember Allah.\" The people said, \"O Allah's Messenger (ﷺ)!  We saw you taking something from your place and then we saw you retreating.\" The Prophet (ﷺ) replied, \"I saw Paradise and stretched my hands towards a bunch (of its fruits) and had I taken it, you would have eaten from it as long as the world remains.  I also saw the Hell-fire and I had never seen such a horrible sight.  I saw that most of the inhabitants were women.\" The people asked, \"O Allah's Messenger (ﷺ)!  Why is it so?\" The Prophet (ﷺ) replied, \"Because of their ungratefulness.\" It was asked whether they are ungrateful to Allah.  The Prophet said, \"They are ungrateful to their companions of life (husbands) and ungrateful to good deeds.  If you are benevolent to one of them throughout the life and if she sees anything (undesirable) in you, she will say, 'I have never had any good from you</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Hazrat Abdullah bin Abbas (رضي الله عنهما) ne Namaz-e-Kusoof ki tafseel bayaan farmayi:</p>\n<ul>\n  <li><strong>Surah Baqarah jaisi qirat:</strong> \"Rasoolullah ﷺ ne suraj grahan ke din khade hokar itna taweel qiyam kiya jitni der mein Surah Al-Baqarah padhi ja sakti hai, phir nihayat lamba ruku kiya, phir sar utha kar dobara lamba qiyam kiya jo pehle se thoda kam tha, phir lamba ruku kiya jo pehle se thoda kam tha, phir sajda kiya.\"</li>\n  <li><strong>Doosri rakat aur khutbah:</strong> \"Doosri rakat mein bhi isi tarah do lambe qiyam aur do lambe ruku kiye; jab namaz se farigh hue to suraj saaf ho chuka tha. Phir aap ﷺ ne farmaya: 'Suraj aur chand Allah ki nishaniyan hain... jab tum ye dekho to Allah ka zikr karo!'\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Abbas (may Allah be pleased with both of them) described the comprehensive structure of the Eclipse prayer:</p>\n<ul>\n  <li><strong>Recitation comparable to Surah Al-Baqarah:</strong> \"The Prophet ﷺ stood in the first standing reciting as long as Surah Al-Baqarah, then performed a prolonged Ruku'; then stood again for a long standing slightly shorter than the first, bowed in a second long Ruku', and then prostrated.\"</li>\n  <li><strong>Second rak'a and post-prayer sermon:</strong> \"In the second rak'a he performed two long standings and two long bowings; by the conclusion of the prayer, the sun had fully cleared. He then addressed the people: 'The sun and the moon are signs of Allah... When you witness them, engage in the remembrance of Allah!'\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Kusoof do rakat par mushtamil hoti hai jismein kul chaar ruku aur chaar lambe qiyam hote hain, aur namaz ke ikhtetaam par Imam ka wa'z o naseehat karna sunnat hai.",
+      "summaryMessageEnglish": "The Eclipse prayer consists of two rak'at with four bowings and four standings, concluded by an admonishing sermon reminding believers of divine grandeur.",
       "reference": "Sahih al-Bukhari 1052",
       "inBookRef": "Book 16, Hadith 12",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 12"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 12"
     },
     {
       "id": 13,
       "globalNum": 1053,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: Fatima bint Al-Mundhir (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated Fatima bint Al-Mundhir (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Asma bint Abi Bakr (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Asma bint Abi Bakr (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنِ امْرَأَتِهِ، فَاطِمَةَ بِنْتِ الْمُنْذِرِ عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ ـ رضى الله عنهما ـ أَنَّهَا قَالَتْ أَتَيْتُ عَائِشَةَ ـ رضى الله عنها ـ زَوْجَ النَّبِيِّ صلى الله عليه وسلم حِينَ خَسَفَتِ الشَّمْسُ، فَإِذَا النَّاسُ قِيَامٌ يُصَلُّونَ، وَإِذَا هِيَ قَائِمَةٌ تُصَلِّي فَقُلْتُ مَا لِلنَّاسِ فَأَشَارَتْ بِيَدِهَا إِلَى السَّمَاءِ، وَقَالَتْ سُبْحَانَ اللَّهِ‏.‏ فَقُلْتُ آيَةٌ فَأَشَارَتْ أَىْ نَعَمْ‏.‏ قَالَتْ فَقُمْتُ حَتَّى تَجَلاَّنِي الْغَشْىُ، فَجَعَلْتُ أَصُبُّ فَوْقَ رَأْسِي الْمَاءَ، فَلَمَّا انْصَرَفَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَمِدَ اللَّهَ وَأَثْنَى عَلَيْهِ ثُمَّ قَالَ ‏ \"‏ مَا مِنْ شَىْءٍ كُنْتُ لَمْ أَرَهُ إِلاَّ قَدْ رَأَيْتُهُ فِي مَقَامِي هَذَا حَتَّى الْجَنَّةَ وَالنَّارَ، وَلَقَدْ أُوحِيَ إِلَىَّ أَنَّكُمْ تُفْتَنُونَ فِي الْقُبُورِ مِثْلَ ـ أَوْ قَرِيبًا مِنْ ـ فِتْنَةِ الدَّجَّالِ ـ لاَ أَدْرِي أَيَّتَهُمَا قَالَتْ أَسْمَاءُ ـ يُؤْتَى أَحَدُكُمْ فَيُقَالُ لَهُ مَا عِلْمُكَ بِهَذَا الرَّجُلِ فَأَمَّا الْمُؤْمِنُ ـ أَوِ الْمُوقِنُ لاَ أَدْرِي أَىَّ ذَلِكَ قَالَتْ أَسْمَاءُ ـ فَيَقُولُ مُحَمَّدٌ رَسُولُ اللَّهِ صلى الله عليه وسلم جَاءَنَا بِالْبَيِّنَاتِ وَالْهُدَى، فَأَجَبْنَا وَآمَنَّا وَاتَّبَعْنَا‏.‏ فَيُقَالُ لَهُ نَمْ صَالِحًا، فَقَدْ عَلِمْنَا إِنْ كُنْتَ لَمُوقِنًا‏.‏ وَأَمَّا الْمُنَافِقُ ـ أَوِ الْمُرْتَابُ لاَ أَدْرِي أَيَّتَهُمَا قَالَتْ أَسْمَاءُ ـ فَيَقُولُ لاَ أَدْرِي، سَمِعْتُ النَّاسَ يَقُولُونَ شَيْئًا فَقُلْتُهُ ‏\"‏‏.‏",
-      "hinglishText": "<p>Asma' bint Abu Bakr said, \"I came to `Aisha the wife of Nabi (ﷺ) during the solar eclipse.  The people were standing and offering the namaz and she was also praying too.  Maine pucha her, 'What has happened to the people?' She pointed out with her hand towards the sky and said, 'Subhan-Allah'.  Maine arz kiya, 'Is there a sign?' She pointed out in the affirmative.\" Asma' further said, \"I too then stood up for the namaz till I fainted and then poured water on my head.  When Allah ke Rasool (ﷺ) had finished his namaz, he thanked and praised Allah and said, 'I have seen at this place of mine what I have never seen even Jannat and Jahannam.</p>\n<p>No doubt, it has been inspired to me that you will be put to trial in the graves like or nearly like the trial of (Masih) Ad-Dajjal.  (I do not know which one of the two Asma' said.) (The angels) will come to everyone of you and will ask what do you know about this man (i.e.  Muhammad).  The momin or a firm momin (I do not know which word Asma' said) will reply, 'He is Muhammad, Allah ke Rasool (ﷺ) who came to us with clear evidences and guidance, so we accepted his teachings, believed and followed him.' The angels will then say to him, 'Sleep peacefully as we knew surely that you were a firm momin.' The munafiq or doubtful person (I do not know which word Asma' said) will say, 'I do not know.  I heard the people saying something so Maine arz kiya it (the same)</p>",
-      "englishText": "<p>Asma' bint Abu Bakr said, \"I came to `Aisha the wife of the Prophet (ﷺ) during the solar eclipse.  The people were standing and offering the prayer and she was also praying too.  I asked her, 'What has happened to the people?' She pointed out with her hand towards the sky and said, 'Subhan-Allah'.  I said, 'Is there a sign?' She pointed out in the affirmative.\" Asma' further said, \"I too then stood up for the prayer till I fainted and then poured water on my head.  When Allah's Messenger (ﷺ) had finished his prayer, he thanked and praised Allah and said, 'I have seen at this place of mine what I have never seen even Paradise and Hell.</p>\n<p>No doubt, it has been inspired to me that you will be put to trial in the graves like or nearly like the trial of (Masih) Ad-Dajjal.  (I do not know which one of the two Asma' said.) (The angels) will come to everyone of you and will ask what do you know about this man (i.e.  Muhammad).  The believer or a firm believer (I do not know which word Asma' said) will reply, 'He is Muhammad, Allah's Messenger (ﷺ) who came to us with clear evidences and guidance, so we accepted his teachings, believed and followed him.' The angels will then say to him, 'Sleep peacefully as we knew surely that you were a firm believer.' The hypocrite or doubtful person (I do not know which word Asma' said) will say, 'I do not know.  I heard the people saying something so I said it (the same)</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Fatima bint al-Mundhir ne Sayyida Asma bint Abi Bakr (رضي الله عنها) se riwayat kiya:</p>\n<ul>\n  <li><strong>Sayyida Aisha ke paas aana:</strong> \"Main apni behen Sayyida Aisha (رضي الله عنها) ke paas aayi jabke suraj grahan hua tha aur log masjid mein khade hokar namaz padh rahe the, aur Aisha bhi khadi namaz padh rahi theen. Maine pucha: 'Logon ko kya hua hai?'\"</li>\n  <li><strong>Aasmaan ki taraf ishara:</strong> \"Sayyida Aisha ne namaz hi ki halat mein aasmaan ki taraf haath se ishara kiya aur farmaya: 'Subhanallah!' Maine pucha: 'Kya ye koi azeem nishani (alamath) hai?' Unhone apne sar se haan mein ishara kiya.\"</li>\n  <li><strong>Ghashi aur paani daalna:</strong> \"Main bhi unke saath namaz mein khadi ho gayi, yahan tak ke qiyam ki tawaalat ki wajah se mujh par ghashi (fainting) taari hone lagi to maine apne sar par paani daalna shuru kiya.\"</li>\n</ul>",
+      "englishText": "<p>Fatima bint al-Mundhir reported that Asma bint Abi Bakr (may Allah be pleased with her) narrated:</p>\n<ul>\n  <li><strong>Entering upon Aisha:</strong> \"I entered upon Aisha (may Allah be pleased with her) while a solar eclipse was taking place, and the believers were standing in intense prayer in the mosque, and Aisha was praying as well. I asked: 'What has happened to the people?'\"</li>\n  <li><strong>Gesturing towards the heavens:</strong> \"Aisha pointed her hand toward the sky while in prayer and said: 'Subhanallah!' I asked: 'Is it a divine sign?' She nodded her head in affirmation.\"</li>\n  <li><strong>Prolonged standing and fainting:</strong> \"I joined the prayer alongside them, until due to the sheer length of standing I began to feel faint, so I began pouring water over my head to sustain consciousness.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Kusoof mein khawateen ka mardon ke peeche masjid mein shareek hona aur nihayat taweel qiyam mein hissa lena sahaba aur sahabiyaat ka azeem jazba-e-ibadat zahir karta hai.",
+      "summaryMessageEnglish": "Women participating alongside men in the Eclipse prayer and persevering through arduous standing demonstrates the profound spiritual devotion and dedication of the early female companions.",
       "reference": "Sahih al-Bukhari 1053",
       "inBookRef": "Book 16, Hadith 13",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 13"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 13"
     },
     {
       "id": 14,
       "globalNum": 1054,
       "chapterNum": 11,
-      "narrator": "Riwayat hai: Asma (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated Asma (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Asma bint Abi Bakr (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Asma bint Abi Bakr (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا رَبِيعُ بْنُ يَحْيَى، قَالَ حَدَّثَنَا زَائِدَةُ، عَنْ هِشَامٍ، عَنْ فَاطِمَةَ، عَنْ أَسْمَاءَ، قَالَتْ لَقَدْ أَمَرَ النَّبِيُّ صلى الله عليه وسلم بِالْعَتَاقَةِ فِي كُسُوفِ الشَّمْسِ‏.‏",
-      "hinglishText": "<p>No doubt Nabi (ﷺ) ordered people to manumit slaves during the solar eclipse</p>",
-      "englishText": "<p>No doubt the Prophet (ﷺ) ordered people to manumit slaves during the solar eclipse</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Sayyida Asma bint Abi Bakr (رضي الله عنها) ne riwayat farmayi:</p>\n<ul>\n  <li><strong>Ghulam azaad karne ka hukm:</strong> \"Nabi Kareem ﷺ ne suraj grahan ke mauqe par ghulamon ko azaad karne (al-'Ataaqah) ka hukm farmaya.\"</li>\n</ul>",
+      "englishText": "<p>Asma bint Abi Bakr (may Allah be pleased with her) narrated:</p>\n<ul>\n  <li><strong>Commanding manumission:</strong> \"The Prophet ﷺ commanded the emancipation and liberation of slaves during solar eclipses.\"</li>\n</ul>",
+      "summaryMessage": "Grahan ke waqt namaz aur sadqah ke sath sath ghulamon ko azaad karna aur be-sahara logon ki madad karna azaab-e-ilahi se nijaat aur azeem sawab ka sabab hai.",
+      "summaryMessageEnglish": "Emancipating slaves and liberating the oppressed alongside prayer during eclipses serves as a profound means of averting divine punishment and earning immense grace.",
       "reference": "Sahih al-Bukhari 1054",
       "inBookRef": "Book 16, Hadith 14",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 14"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 14"
     },
     {
       "id": 15,
       "globalNum": 1056,
       "chapterNum": 12,
-      "narrator": "Riwayat hai: `Amra bint `Abdur-Rahman (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated `Amra bint `Abdur-Rahman (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ بِنْتِ عَبْدِ الرَّحْمَنِ، عَنْ عَائِشَةَ ـ رضى الله عنها أَنَّ يَهُودِيَّةً، جَاءَتْ تَسْأَلُهَا فَقَالَتْ أَعَاذَكِ اللَّهُ مِنْ عَذَابِ الْقَبْرِ‏.‏ فَسَأَلَتْ عَائِشَةُ رَسُولَ اللَّهِ صلى الله عليه وسلم أَيُعَذَّبُ النَّاسُ فِي قُبُورِهِمْ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَائِذًا بِاللَّهِ مِنْ ذَلِكَ‏.‏ ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم ذَاتَ غَدَاةٍ مَرْكَبًا، فَكَسَفَتِ الشَّمْسُ فَرَجَعَ ضُحًى، فَمَرَّ رَسُولُ اللَّهِ صلى الله عليه وسلم بَيْنَ ظَهْرَانَىِ الْحُجَرِ، ثُمَّ قَامَ فَصَلَّى، وَقَامَ النَّاسُ وَرَاءَهُ، فَقَامَ قِيَامًا طَوِيلاً، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، ثُمَّ رَفَعَ فَقَامَ قِيَامًا طَوِيلاً، وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ رَفَعَ فَسَجَدَ سُجُودًا طَوِيلاً ثُمَّ قَامَ فَقَامَ قِيَامًا طَوِيلاً، وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ قَامَ قِيَامًا طَوِيلاً، وَهْوَ دُونَ الْقِيَامِ الأَوَّلِ، ثُمَّ رَكَعَ رُكُوعًا طَوِيلاً، وَهْوَ دُونَ الرُّكُوعِ الأَوَّلِ، ثُمَّ سَجَدَ وَهْوَ دُونَ السُّجُودِ الأَوَّلِ، ثُمَّ انْصَرَفَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم مَا شَاءَ اللَّهُ أَنْ يَقُولَ، ثُمَّ أَمَرَهُمْ أَنْ يَتَعَوَّذُوا مِنْ عَذَابِ الْقَبْرِ",
-      "hinglishText": "<p>A Jewess came to `Aisha to ask her about something and then</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"May Allah give you refuge from the punishment of the grave.\"</li>\n</ul>",
-      "englishText": "<p>A Jewess came to `Aisha to ask her about something and then</p>\n<ul>\n  <li><strong>she said:</strong> \"May Allah give you refuge from the punishment of the grave.\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Amra bint Abdur Rahman ne riwayat kiya ke Madina ki ek Yahudi aurat ne Sayyida Aisha (رضي الله عنها) se kuch mangte hue kaha: \"Allah aapko azaab-e-qabr se bachaye!\"</p>\n<ul>\n  <li><strong>Sayyida Aisha ka istifsaar:</strong> \"Sayyida Aisha ne Rasoolullah ﷺ se pucha: 'Ya Rasoolullah! Kya qabr mein azaab diya jayega?'\"</li>\n  <li><strong>Rasoolullah ﷺ ka irshad:</strong> \"Aap ﷺ ne farmaya: 'Allah ki panah!' Phir jab suraj grahan hua to aap ﷺ ne lambi namaz padhayi, aur farigh hokar azaab-e-qabr se panah mangne ka hukm farmaya.\"</li>\n</ul>",
+      "englishText": "<p>'Amra bint Abdur-Rahman reported that a Jewish woman begging from Aisha (may Allah be pleased with her) said: \"May Allah save you from the torment of the grave!\"</p>\n<ul>\n  <li><strong>Aisha's inquiry:</strong> \"Aisha asked Allah's Messenger ﷺ: 'O Messenger of Allah, will people truly be tormented in their graves?'\"</li>\n  <li><strong>The Prophet's ﷺ refuge:</strong> \"He ﷺ said: 'Allah forbid!' Thereafter, when the sun eclipsed, he led a prolonged prayer, and upon completing it, he commanded the community to seek refuge from the punishment of the grave.\"</li>\n</ul>",
+      "summaryMessage": "Azaab-e-qabr ek musallama deeni haqeeqat hai jis se hamesha panah mangte rehna chahiye.",
+      "summaryMessageEnglish": "The torment of the grave is an affirmed theological reality from which believers must continually seek divine sanctuary.",
       "reference": "Sahih al-Bukhari 1056",
       "inBookRef": "Book 16, Hadith 15",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 15"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 15"
     },
     {
       "id": 16,
       "globalNum": 1057,
       "chapterNum": 13,
-      "narrator": "Riwayat hai: Abu Mas`ud (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Mas`ud (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Mas'ud Al-Ansari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Mas'ud Al-Ansari (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ إِسْمَاعِيلَ، قَالَ حَدَّثَنِي قَيْسٌ، عَنْ أَبِي مَسْعُودٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ الشَّمْسُ وَالْقَمَرُ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، وَلَكِنَّهُمَا آيَتَانِ مِنْ آيَاتِ اللَّهِ، فَإِذَا رَأَيْتُمُوهُمَا فَصَلُّوا ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"Beshak suraj aur chand kisi ki maut ya paidaish ki wajah se grahan nahi hote or life but they are two signs amongst the signs of Allah, so pray whenever you see them</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"The sun and the moon do not eclipse because of someone's death or life but they are two signs amongst the signs of Allah, so pray whenever you see them\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne suraj aur chand grahan ke muta'alliq irshad farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Suraj aur chand logon mein se kisi ki mout ki wajah se be-noor nahi hote, balki ye Allah Ta'ala ki qudrat ki nishaniyon mein se do nishaniyan hain. Pas jab tum inhein grahan hota dekho to khade ho jao aur namaz ada karo.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ declared regarding eclipses:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ said:</strong> \"The sun and the moon do not eclipse because of the death of anyone among the people, but rather they are two signs among the cosmic signs of Allah. Whenever you witness them eclipsing, stand and establish prayer.\"</li>\n</ul>",
+      "summaryMessage": "Qudrati nizaam sirf Allah ke darr aur uski qudrat ka bayaan hai; momin ka kaam har aisi nishani par namaz aur tauba ki taraf daudna hai.",
+      "summaryMessageEnglish": "Cosmic events reflect divine majesty; believers respond to extraordinary signs through prompt prayer and repentance.",
       "reference": "Sahih al-Bukhari 1057",
       "inBookRef": "Book 16, Hadith 16",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 16"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 16"
     },
     {
       "id": 17,
       "globalNum": 1058,
       "chapterNum": 13,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا هِشَامٌ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، وَهِشَامِ بْنِ عُرْوَةَ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ كَسَفَتِ الشَّمْسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَامَ النَّبِيُّ صلى الله عليه وسلم فَصَلَّى بِالنَّاسِ، فَأَطَالَ الْقِرَاءَةَ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ، ثُمَّ رَفَعَ رَأْسَهُ فَأَطَالَ الْقِرَاءَةَ، وَهْىَ دُونَ قِرَاءَتِهِ الأُولَى، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ دُونَ رُكُوعِهِ الأَوَّلِ، ثُمَّ رَفَعَ رَأْسَهُ فَسَجَدَ سَجْدَتَيْنِ، ثُمَّ قَامَ فَصَنَعَ فِي الرَّكْعَةِ الثَّانِيَةِ مِثْلَ ذَلِكَ، ثُمَّ قَامَ فَقَالَ ‏ \"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَخْسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، وَلَكِنَّهُمَا آيَتَانِ مِنْ آيَاتِ اللَّهِ يُرِيهِمَا عِبَادَهُ، فَإِذَا رَأَيْتُمْ ذَلِكَ فَافْزَعُوا إِلَى الصَّلاَةِ ‏\"‏‏.‏",
-      "hinglishText": "<p>In the lifetime of Nabi (ﷺ) the sun eclipsed and Nabi (ﷺ) stood up to offer the namaz with the people and recited a long recitation, then he performed a prolonged ruku, and then lifted his head and recited a prolonged recitation which was shorter than the first.  Then he performed a prolonged ruku which was shorter than the first and then lifted his head and performed two sajde.  He then stood up for the second rak`a and offered it like the first.</p>\n<p>Then he stood up and said, \"The sun and the moon do not eclipse because of someone's life or death but they are two signs amongst the signs of Allah which He shows to His worshipers.  So whenever you see them, make haste for the namaz</p>",
-      "englishText": "<p>In the lifetime of the Prophet (ﷺ) the sun eclipsed and the Prophet (ﷺ) stood up to offer the prayer with the people and recited a long recitation, then he performed a prolonged bowing, and then lifted his head and recited a prolonged recitation which was shorter than the first.  Then he performed a prolonged bowing which was shorter than the first and then lifted his head and performed two prostrations.  He then stood up for the second rak`a and offered it like the first.</p>\n<p>Then he stood up and said, \"The sun and the moon do not eclipse because of someone's life or death but they are two signs amongst the signs of Allah which He shows to His worshipers.  So whenever you see them, make haste for the prayer</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Sayyida Aisha (رضي الله عنها) ne riwayat farmayi:</p>\n<ul>\n  <li><strong>Chaar ruku aur chaar sajde:</strong> \"Nabi Kareem ﷺ ne suraj grahan ki do rakat namaz mein chaar ruku aur chaar sajde ada farmaye; pehli rakat doosri rakat se zyada taweel thi.\"</li>\n</ul>",
+      "englishText": "<p>Ummul Mo'mineen Aisha (may Allah be pleased with her) narrated:</p>\n<ul>\n  <li><strong>Four bowings and four prostrations:</strong> \"The Prophet ﷺ led the two-rak'at solar eclipse prayer performing four bowings and four prostrations; the first rak'a was significantly longer than the second.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Kusoof ki pehli rakat doosri rakat se lambi hoti hai, aur har rakat mein do ruku kiye jate hain.",
+      "summaryMessageEnglish": "The first rak'a of the Eclipse prayer is structurally longer than the second, with each rak'a featuring two full bowings.",
       "reference": "Sahih al-Bukhari 1058",
       "inBookRef": "Book 16, Hadith 17",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 17"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 17"
     },
     {
       "id": 18,
       "globalNum": 1059,
       "chapterNum": 14,
-      "narrator": "Riwayat hai: Abu Musa (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Musa (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Musa al-Ash'ari (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Musa al-Ash'ari (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلاَءِ، قَالَ حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ بُرَيْدِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ خَسَفَتِ الشَّمْسُ، فَقَامَ النَّبِيُّ صلى الله عليه وسلم فَزِعًا، يَخْشَى أَنْ تَكُونَ السَّاعَةُ، فَأَتَى الْمَسْجِدَ، فَصَلَّى بِأَطْوَلِ قِيَامٍ وَرُكُوعٍ وَسُجُودٍ رَأَيْتُهُ قَطُّ يَفْعَلُهُ وَقَالَ ‏ \"‏ هَذِهِ الآيَاتُ الَّتِي يُرْسِلُ اللَّهُ لاَ تَكُونُ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، وَلَكِنْ يُخَوِّفُ اللَّهُ بِهِ عِبَادَهُ، فَإِذَا رَأَيْتُمْ شَيْئًا مِنْ ذَلِكَ فَافْزَعُوا إِلَى ذِكْرِهِ وَدُعَائِهِ وَاسْتِغْفَارِهِ ‏\"‏‏.‏",
-      "hinglishText": "<p>The sun eclipsed and Nabi (ﷺ) got up, being afraid that it might be Qayamat ki Ghadi (i.e. Qayamat ka Din). He went to the Masjid and offered the namaz with the longest Qiyam, ruku and sajda that I had ever seen him doing. Then</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"These signs which Allah sends do not occur because of the life or death of somebody, but Allah makes His worshipers afraid by them. So when you see anything thereof, proceed to remember Allah, invoke Him and ask for His maghfirat (maafi)\"</li>\n</ul>",
-      "englishText": "<p>The sun eclipsed and the Prophet (ﷺ) got up, being afraid that it might be the Hour (i.e. Day of Judgment). He went to the Mosque and offered the prayer with the longest Qiyam, bowing and prostration that I had ever seen him doing. Then</p>\n<ul>\n  <li><strong>he said:</strong> \"These signs which Allah sends do not occur because of the life or death of somebody, but Allah makes His worshipers afraid by them. So when you see anything thereof, proceed to remember Allah, invoke Him and ask for His forgiveness\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Ek martaba suraj grahan hua to Nabi Kareem ﷺ is khauf aur ghabrahat ke saath khade hue ke kahin Qayamat na aa gayi ho! Aap ﷺ daudte hue masjid tashreef laye:</p>\n<ul>\n  <li><strong>Taweel tareen namaz:</strong> \"Aap ﷺ ne aisi lambi namaz padhayi jismein qiyam, ruku aur sajde itne taweel the ke maine aapko kabhi aisi lambi namaz padhte nahi dekha tha.\"</li>\n  <li><strong>Darr aur zikr ki hidayat:</strong> \"Namaz ke baad aap ﷺ ne farmaya: 'Ye nishaniyan jo Allah bhejta hai kisi ki mout ya zindagi se nahi aateen, balki Allah inke zariye apne bandon ko darata hai. Pas jab tum aisi koi cheez dekho to foran Allah ke zikr, us se du'a aur istighfar ki taraf jaldi karo!'\"</li>\n</ul>",
+      "englishText": "<p>The sun eclipsed and the Prophet ﷺ stood up in great trepidation, fearing that the Final Hour had arrived! He rushed to the Mosque:</p>\n<ul>\n  <li><strong>The most prolonged prayer:</strong> \"He offered the prayer with the longest standing, the longest bowing, and the longest prostrations that I had ever seen him perform.\"</li>\n  <li><strong>Urging remembrance and Istighfar:</strong> \"He then proclaimed: 'These signs which Allah dispatches do not occur for the death or life of anyone; rather, Allah frightens His servants with them. Therefore, whenever you witness anything of this nature, hasten urgently to His remembrance, supplication, and seeking His forgiveness!'\"</li>\n</ul>",
+      "summaryMessage": "Grahan Qayamat ka naqsha pesh karta hai. Rasoolullah ﷺ ke dil mein Allah ka aisa khauf tha ke aap foran masjid jakar aansuon ke saath tauba o istighfar mein mashghool ho gaye.",
+      "summaryMessageEnglish": "Eclipses mirror the cosmic convulsions of the Last Day. The Prophet's ﷺ awe-struck reverence impelled him to rush to the mosque in prolonged tears, prayer, and repentance.",
       "reference": "Sahih al-Bukhari 1059",
       "inBookRef": "Book 16, Hadith 18",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 18"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 18"
     },
     {
       "id": 19,
       "globalNum": 1060,
       "chapterNum": 15,
-      "narrator": "Riwayat hai: Al-Mughira bin Shu`ba (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Mughira bin Shu`ba (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Al-Mughira bin Shu'ba (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Al-Mughira bin Shu'ba (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، قَالَ حَدَّثَنَا زَائِدَةُ، قَالَ حَدَّثَنَا زِيَادُ بْنُ عِلاَقَةَ، قَالَ سَمِعْتُ الْمُغِيرَةَ بْنَ شُعْبَةَ، يَقُولُ انْكَسَفَتِ الشَّمْسُ يَوْمَ مَاتَ إِبْرَاهِيمُ، فَقَالَ النَّاسُ انْكَسَفَتْ لِمَوْتِ إِبْرَاهِيمَ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ، لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ، فَإِذَا رَأَيْتُمُوهُمَا فَادْعُوا اللَّهَ وَصَلُّوا حَتَّى يَنْجَلِيَ ‏\"‏‏.‏",
-      "hinglishText": "<p>On the day of Ibrahim's death, the sun eclipsed and the people said that the eclipse was due to the death of Ibrahim (the son of Nabi (ﷺ)).  Allah ke Rasool (ﷺ) said, \"Suraj aur chand Allah ki azeem nishaniyon (signs) mein se do nishaniyan hain.</p>\n<p>They do not eclipse because of someone's death or life.  So when you see them, invoke Allah and pray till the eclipse is clear</p>",
-      "englishText": "<p>On the day of Ibrahim's death, the sun eclipsed and the people said that the eclipse was due to the death of Ibrahim (the son of the Prophet).</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"The sun and the moon are two signs amongst the signs of Allah. They do not eclipse because of someone's death or life. So when you see them, invoke Allah and pray till the eclipse is clear\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Hazrat Ibrahim (رضي الله عنه) ki wafat ke din suraj grahan hua to logon ne kaha ke ye Ibrahim ki mout ki wajah se hua hai:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Suraj aur chand Allah ki nishaniyon mein se do nishaniyan hain, ye kisi ki mout ya paidaish ki wajah se be-noor nahi hote. Pas jab tum inhein grahan dekho to Allah se du'a karo aur namaz padho yahan tak ke ye roshan ho jaye.\"</li>\n</ul>",
+      "englishText": "<p>On the day the Prophet's son Ibrahim died, the sun eclipsed and people remarked that it was due to Ibrahim's death:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ said:</strong> \"The sun and the moon are two signs among the signs of Allah; they never eclipse for the death or life of anyone. When you see them, supplicate Allah and pray until the eclipse passes.\"</li>\n</ul>",
+      "summaryMessage": "Shariat mein aqeedah ki hifazat sabse ahem hai; Nabi ﷺ ne apne bete ke gham ke waqt bhi logon ke aqeede ki foran islaah farma kar tauheed ko roshan kiya.",
+      "summaryMessageEnglish": "Protecting theological orthodoxy is paramount in Islam; even in personal tragedy, the Prophet ﷺ instantly safeguarded monotheistic clarity against pagan assumptions.",
       "reference": "Sahih al-Bukhari 1060",
       "inBookRef": "Book 16, Hadith 19",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 19"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 19"
     },
     {
       "id": 20,
       "globalNum": 1061,
       "chapterNum": 16,
-      "narrator": "Riwayat hai:",
-      "narratorEnglish": "Narrated:",
+      "narrator": "Riwayat hai: Asma bint Abi Bakr (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Asma bint Abi Bakr (may Allah be pleased with her):",
       "arabicText": "وَقَالَ أَبُو أُسَامَةَ حَدَّثَنَا هِشَامٌ، قَالَ أَخْبَرَتْنِي فَاطِمَةُ بِنْتُ الْمُنْذِرِ، عَنْ أَسْمَاءَ، قَالَتْ فَانْصَرَفَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَقَدْ تَجَلَّتِ الشَّمْسُ فَخَطَبَ، فَحَمِدَ اللَّهَ بِمَا هُوَ أَهْلُهُ ثُمَّ قَالَ ‏ \"‏ أَمَّا بَعْدُ ‏\"‏‏.‏",
-      "hinglishText": "<p>And this was narrated by Asma' who said, \"Allah ke Rasool (ﷺ) finished the eclipse namaz and by then the sun (eclipse) had cleared. Then he delivered the Khutba (religious talk) and praised Allah as He deserved and then said Amma ba'du</p>",
-      "englishText": "<p>And this was narrated by Asma' who said, \"Allah's Messenger (ﷺ) finished the eclipse prayer and by then the sun (eclipse) had cleared. Then he delivered the Khutba (religious talk) and praised Allah as He deserved and then said Amma ba'du</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Hazrat Asma bint Abi Bakr (رضي الله عنها) ne riwayat farmayi:</p>\n<ul>\n  <li><strong>Khutbah aur Amma Ba'du:</strong> \"Rasoolullah ﷺ Namaz-e-Kusoof se farigh hue to suraj saaf ho chuka tha; phir aap ﷺ ne khutbah diya, Allah ki shayan-e-shaan hamd-o-sana bayaan ki aur 'Amma Ba'du' (hamd-o-salat ke baad) keh kar naseehat irshad farmayi.\"</li>\n</ul>",
+      "englishText": "<p>Asma bint Abi Bakr (may Allah be pleased with her) narrated:</p>\n<ul>\n  <li><strong>Sermon and 'Amma Ba'du':</strong> \"Allah's Messenger ﷺ concluded the eclipse prayer as the sun fully reappeared; he then delivered a sermon, praised Allah as He deserved, and said 'Amma Ba'du' (to proceed after praise) before imparting reminders.\"</li>\n</ul>",
+      "summaryMessage": "Khutbah ke dauran Allah ki tareef ke baad 'Amma Ba'du' kehna Rasoolullah ﷺ ki masnoon aadat thi.",
+      "summaryMessageEnglish": "Commencing the sermon after divine glorification with 'Amma Ba'du' (now to proceed) is an authentic Sunnah of prophetic oration.",
       "reference": "Sahih al-Bukhari 1061",
       "inBookRef": "Book 16, Hadith 20",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 20"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 20"
     },
     {
       "id": 21,
@@ -477,13 +491,13 @@
       "narrator": "Riwayat hai: Abu Bakra (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Bakra (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مَحْمُودٌ، قَالَ حَدَّثَنَا سَعِيدُ بْنُ عَامِرٍ، عَنْ شُعْبَةَ، عَنْ يُونُسَ، عَنِ الْحَسَنِ، عَنْ أَبِي بَكْرَةَ ـ رضى الله عنه ـ قَالَ انْكَسَفَتِ الشَّمْسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَصَلَّى رَكْعَتَيْنِ‏.‏",
-      "hinglishText": "<p>In the lifetime of Nabi (ﷺ) the sun eclipsed and then he offered a two rak`at namaz</p>",
-      "englishText": "<p>In the lifetime of the Prophet (ﷺ) the sun eclipsed and then he offered a two rak`at prayer</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Hazrat Abu Bakra (رضي الله عنه) ne farmaya:</p>\n<ul>\n  <li><strong>Do rakat Namaz-e-Kusoof:</strong> \"Nabi Kareem ﷺ ke zamane mein suraj grahan hua to aap ﷺ ne humein do rakat namaz ada karwayi.\"</li>\n</ul>",
+      "englishText": "<p>Abu Bakra (may Allah be pleased with him) reported:</p>\n<ul>\n  <li><strong>Two rak'at of eclipse prayer:</strong> \"The sun eclipsed during the lifetime of the Prophet ﷺ, so he led us in a two-rak'at prayer.\"</li>\n</ul>",
+      "summaryMessage": "Suraj grahan ki namaz do rakat par mushtamil hoti hai jo aam nafl se mukhtalif lambe qiyam aur ruku ke saath ada ki jati hai.",
+      "summaryMessageEnglish": "The Eclipse prayer comprises two rak'at, distinguished by extended standings and bowings in congregation.",
       "reference": "Sahih al-Bukhari 1062",
       "inBookRef": "Book 16, Hadith 21",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 21"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 21"
     },
     {
       "id": 22,
@@ -492,43 +506,43 @@
       "narrator": "Riwayat hai: Abu Bakra (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Bakra (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو مَعْمَرٍ، قَالَ حَدَّثَنَا عَبْدُ الْوَارِثِ، قَالَ حَدَّثَنَا يُونُسُ، عَنِ الْحَسَنِ، عَنْ أَبِي بَكْرَةَ، قَالَ خَسَفَتِ الشَّمْسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَخَرَجَ يَجُرُّ رِدَاءَهُ حَتَّى انْتَهَى إِلَى الْمَسْجِدِ، وَثَابَ النَّاسُ إِلَيْهِ فَصَلَّى بِهِمْ رَكْعَتَيْنِ، فَانْجَلَتِ الشَّمْسُ فَقَالَ ‏ \"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ، وَإِنَّهُمَا لاَ يَخْسِفَانِ لِمَوْتِ أَحَدٍ، وَإِذَا كَانَ ذَاكَ فَصَلُّوا وَادْعُوا حَتَّى يُكْشَفَ مَا بِكُمْ ‏\"‏‏.‏ وَذَاكَ أَنَّ ابْنًا لِلنَّبِيِّ صلى الله عليه وسلم مَاتَ، يُقَالُ لَهُ إِبْرَاهِيمُ، فَقَالَ النَّاسُ فِي ذَاكَ‏.‏",
-      "hinglishText": "<p>In the lifetime of Allah ke Rasool (ﷺ) the sun eclipsed and he went out dragging his clothes till he reached the Masjid. Log aapke ird-gird jama ho gaye and he led them and offered two rak`at. When the sun (eclipse) cleared,</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Suraj aur chand Allah ki azeem nishaniyon (signs) mein se do nishaniyan hain; they do not eclipse because of the death of someone, and so when an eclipse occurs, pray and invoke Allah till the eclipse is over.\"</li>\n</ul>",
-      "englishText": "<p>In the lifetime of Allah's Messenger (ﷺ) the sun eclipsed and he went out dragging his clothes till he reached the Mosque. The people gathered around him and he led them and offered two rak`at. When the sun (eclipse) cleared,</p>\n<ul>\n  <li><strong>he said:</strong> \"The sun and the moon are two signs amongst the signs of Allah; they do not eclipse because of the death of someone, and so when an eclipse occurs, pray and invoke Allah till the eclipse is over.\"</li>\n</ul>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Rasoolullah ﷺ ke zamane mein suraj grahan hua, to aap ﷺ apni chaadar sambhalte hue daud kar masjid pahunche; log jama ho gaye aur aap ﷺ ne do rakat namaz padhayi:</p>\n<ul>\n  <li><strong>Grahan khulna aur khutbah:</strong> \"Jab suraj roshan ho gaya to aap ﷺ ne farmaya: 'Suraj aur chand Allah ki nishaniyon mein se do nishaniyan hain... jab tum inhein grahan hota dekho to namaz padho aur du'a karo yahan tak ke ye roshan ho jaye.'\"</li>\n</ul>",
+      "englishText": "<p>The sun eclipsed during the lifetime of Allah's Messenger ﷺ, so he hastened to the Mosque dragging his mantle; the believers assembled and he led them in two rak'at:</p>\n<ul>\n  <li><strong>Clearance and exhortation:</strong> \"When the sun cleared, he addressed them: 'The sun and the moon are two signs of Allah... When you see them eclipse, pray and supplicate until it clears.'\"</li>\n</ul>",
+      "summaryMessage": "Grahan khatam hone tak namaz aur du'a jari rakhna chahiye taake Allah ki rehamat naseeb ho.",
+      "summaryMessageEnglish": "Devoting oneself to prayer and supplication until the eclipse fully clears aligns with authentic prophetic instructions.",
       "reference": "Sahih al-Bukhari 1063",
       "inBookRef": "Book 16, Hadith 22",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 22"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 22"
     },
     {
       "id": 23,
       "globalNum": 1064,
       "chapterNum": 18,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مَحْمُودٌ، قَالَ حَدَّثَنَا أَبُو أَحْمَدَ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ يَحْيَى، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها أَنَّ النَّبِيَّ صلى الله عليه وسلم صَلَّى بِهِمْ فِي كُسُوفِ الشَّمْسِ أَرْبَعَ رَكَعَاتٍ فِي سَجْدَتَيْنِ، الأَوَّلُ الأَوَّلُ أَطْوَلُ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) led us and performed four ruku in two rak`at during the solar eclipse and the first rak`a was longer</p>",
-      "englishText": "<p>The Prophet (ﷺ) led us and performed four bowing in two rak`at during the solar eclipse and the first rak`a was longer</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Sayyida Aisha (رضي الله عنها) ne riwayat farmayi:</p>\n<ul>\n  <li><strong>Chaar ruku aur pehli rakat ki tawaalat:</strong> \"Nabi Kareem ﷺ ne suraj grahan ki namaz padhayi to do rakaton mein chaar ruku kiye, aur pehli rakat doosri rakat se zyada taweel thi.\"</li>\n</ul>",
+      "englishText": "<p>Ummul Mo'mineen Aisha (may Allah be pleased with her) narrated:</p>\n<ul>\n  <li><strong>Four bowings and longer first rak'a:</strong> \"The Prophet ﷺ led us in the solar eclipse prayer performing four bowings in two rak'at, and the first rak'a was longer.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Kusoof ki har rakat mein do ruku kiye jate hain aur pehli rakat ko zyada lamba kiya jata hai.",
+      "summaryMessageEnglish": "The Eclipse prayer uniquely incorporates two bowings per rak'a, with the first rak'a intentionally prolonged.",
       "reference": "Sahih al-Bukhari 1064",
       "inBookRef": "Book 16, Hadith 23",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 23"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 23"
     },
     {
       "id": 24,
       "globalNum": 1066,
       "chapterNum": 19,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مِهْرَانَ، قَالَ حَدَّثَنَا الْوَلِيدُ، قَالَ أَخْبَرَنَا ابْنُ نَمِرٍ، سَمِعَ ابْنَ شِهَابٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ جَهَرَ النَّبِيُّ صلى الله عليه وسلم فِي صَلاَةِ الْخُسُوفِ بِقِرَاءَتِهِ، فَإِذَا فَرَغَ مِنْ قِرَاءَتِهِ كَبَّرَ فَرَكَعَ، وَإِذَا رَفَعَ مِنَ الرَّكْعَةِ قَالَ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، رَبَّنَا وَلَكَ الْحَمْدُ‏.‏ ثُمَّ يُعَاوِدُ الْقِرَاءَةَ فِي صَلاَةِ الْكُسُوفِ، أَرْبَعَ رَكَعَاتٍ فِي رَكْعَتَيْنِ وَأَرْبَعَ سَجَدَاتٍ‏.‏ وَقَالَ الأَوْزَاعِيُّ وَغَيْرُهُ سَمِعْتُ الزُّهْرِيَّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ أَنَّ الشَّمْسَ، خَسَفَتْ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَبَعَثَ مُنَادِيًا بِالصَّلاَةُ جَامِعَةٌ، فَتَقَدَّمَ فَصَلَّى أَرْبَعَ رَكَعَاتٍ فِي رَكْعَتَيْنِ وَأَرْبَعَ سَجَدَاتٍ‏.‏ وَأَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ نَمِرٍ سَمِعَ ابْنَ شِهَابٍ مِثْلَهُ‏.‏ قَالَ الزُّهْرِيُّ فَقُلْتُ مَا صَنَعَ أَخُوكَ ذَلِكَ، عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ مَا صَلَّى إِلاَّ رَكْعَتَيْنِ مِثْلَ الصُّبْحِ إِذْ صَلَّى بِالْمَدِينَةِ‏.‏ قَالَ أَجَلْ، إِنَّهُ أَخْطَأَ السُّنَّةَ‏.‏ تَابَعَهُ سُفْيَانُ بْنُ حُسَيْنٍ وَسُلَيْمَانُ بْنُ كَثِيرٍ عَنِ الزُّهْرِيِّ فِي الْجَهْرِ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) recited (the Qur'an) aloud during the eclipse namaz and when he had finished the eclipse namaz Unhone farmaya the Takbir and bowed.  When he stood straight from ruku he would say \"Sami 'allahu liman hamidah Rabbana wa laka l-hamd.\" And he would again start reciting.  In the eclipse namaz there are four ruku and four sajde in two rak`at.  Al-Auza'i and others said that they had heard Az-Zuhri from 'Urwa from `Aisha saying, \"In the lifetime of Allah ke Rasool (ﷺ) the sun eclipsed, and he made a person to announce: 'namaz in congregation.' He led the namaz and performed four ruku and four sajde in two rak`at.\" Narrated Al-Walid that `Abdur-Rahman bin Namir had informed him that he had heard the same.</p>\n<p>Ibn Shihab heard the same.  Az-Zuhri said, \"Maine pucha ('Urwa), 'What did your brother `Abdullah bin Az-Zubair do?  He prayed two rak`at (of the eclipse namaz) like the morning namaz, when he offered the (eclipse) namaz in Medina.' 'Urwa replied that he had missed (i.e.  did not pray according to) Nabi (ﷺ)'s tradition.\" Sulaiman bin Kathir and Sufyan bin Husain narrated from Az-Zuhri that the namaz for the eclipse used to be offered with loud recitation</p>",
-      "englishText": "<p>The Prophet (ﷺ) recited (the Qur'an) aloud during the eclipse prayer and when he had finished the eclipse prayer he said the Takbir and bowed.  When he stood straight from bowing he would say \"Sami 'allahu liman hamidah Rabbana wa laka l-hamd.\" And he would again start reciting.  In the eclipse prayer there are four bowing and four prostrations in two rak`at.  Al-Auza'i and others said that they had heard Az-Zuhri from 'Urwa from `Aisha saying, \"In the lifetime of Allah's Messenger (ﷺ) the sun eclipsed, and he made a person to announce: 'Prayer in congregation.' He led the prayer and performed four bowing and four prostrations in two rak`at.\" Narrated Al-Walid that `Abdur-Rahman bin Namir had informed him that he had heard the same.</p>\n<p>Ibn Shihab heard the same.  Az-Zuhri said, \"I asked ('Urwa), 'What did your brother `Abdullah bin Az-Zubair do?  He prayed two rak`at (of the eclipse prayer) like the morning prayer, when he offered the (eclipse) prayer in Medina.' 'Urwa replied that he had missed (i.e.  did not pray according to) the Prophet's tradition.\" Sulaiman bin Kathir and Sufyan bin Husain narrated from Az-Zuhri that the prayer for the eclipse used to be offered with loud recitation</p>",
-      "summaryMessage": "Suraj ya chand grahan kisi shakhs ki maut ya kisi bad-shuguni ki wajah se nahi lagta, balki yeh Allah ki qudrat ki nishaniyan hain. Aise mauqe par weham karne ke bajaye Namaz aur Dua mein mashghool hona Sunnat hai.",
-      "summaryMessageEnglish": "Solar and lunar eclipses are divine signs of Allah's supreme power, not omens linked to human mortality. During eclipses, believers are guided to turn to prayer, charity, and supplication.",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne suraj grahan ki namaz mein buland aawaz (jahar) se qirat farmayi:</p>\n<ul>\n  <li><strong>Tasmee' aur Tehmeed:</strong> \"Aap ﷺ ne qirat ke baad Takbeer keh kar ruku kiya; ruku se sar uthaya to 'Sami'allahu liman hamidah, Rabbana wa lakal hamd' kaha; phir dobara qirat shuru ki aur ruku kiya; is tarah do rakaton mein chaar ruku aur chaar sajde ada farmaye.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ recited the Quran aloud during the solar eclipse prayer:</p>\n<ul>\n  <li><strong>Tasmee' and Tahmeed:</strong> \"Following recitation, he pronounced Takbir and bowed; when rising from Ruku' he said 'Sami'allahu liman hamidah, Rabbana wa laka al-hamd'; then resumed recitation and bowed a second time, thus completing four bowings and four prostrations across two rak'at.\"</li>\n</ul>",
+      "summaryMessage": "Namaz-e-Kusoof mein qirat jahar (aawaz se) padhna aur ruku se uthte waqt tasmee' o tehmeed kehna sunnat hai.",
+      "summaryMessageEnglish": "Reciting the Quran aloud and pronouncing Tasmee' and Tahmeed upon rising from each bowing is the established Sunnah of the Eclipse prayer.",
       "reference": "Sahih al-Bukhari 1066",
       "inBookRef": "Book 16, Hadith 24",
-      "uscMsaRef": "Vol. 1, Book 16, Hadith 24"
+      "uscMsaRef": "Vol. 2, Book 16, Hadith 24"
     }
   ]
 }

@@ -11,7 +11,9 @@
       "introEnglish": "The Statement of Allah تعالى: “Then tell Me about the seed that you sow in the ground, is it you that make it to grow, or are We the grower? Were it Our Will, We could crumble it to dry pieces...” (V.56:63-65)",
       "hadithNums": [
         2320
-      ]
+      ],
+      "titleHinglish": "Beej bona aur darakht lagane ki azeem fazilat",
+      "introHinglish": "Allah Ta'ala ka farman: 'Bhala dekho to sahi jo beej tum zameen me bote ho, kya tum use ugate ho ya Ham use ugane wale hain? Agar Ham chahein to use raiza raiza kar dalein...' (Surah Al-Waqi'ah 56:63-65)."
     },
     {
       "num": 2,
@@ -19,7 +21,8 @@
       "arabicTitle": "بَابُ مَا يُحْذَرُ مِنْ عَوَاقِبِ الاِشْتِغَالِ بِآلَةِ الزَّرْعِ أَوْ مُجَاوَزَةِ الْحَدِّ الَّذِي أُمِرَ بِهِ",
       "hadithNums": [
         2321
-      ]
+      ],
+      "titleHinglish": "Kheti-baari ke aalaat me hadd se zyada mashghool hone se bachaav"
     },
     {
       "num": 3,
@@ -28,7 +31,8 @@
       "hadithNums": [
         2322,
         2323
-      ]
+      ],
+      "titleHinglish": "Kheti aur maweshiyon ki hifazat ke liye kutta paalna"
     },
     {
       "num": 4,
@@ -36,7 +40,8 @@
       "arabicTitle": "باب اسْتِعْمَالِ الْبَقَرِ لِلْحِرَاثَةِ",
       "hadithNums": [
         2324
-      ]
+      ],
+      "titleHinglish": "Kheti me hal chalane ke liye bailon ka istemaal"
     },
     {
       "num": 5,
@@ -44,7 +49,8 @@
       "arabicTitle": "باب إِذَا قَالَ اكْفِنِي مَئُونَةَ النَّخْلِ أَوْ غَيْرِهِ، وَتُشْرِكُنِي فِي الثَّمَرِ",
       "hadithNums": [
         2325
-      ]
+      ],
+      "titleHinglish": "Jab koi kahe ke mere khajoor ke darakhton ki dekhbhaal karo aur phal me shareek raho"
     },
     {
       "num": 6,
@@ -53,15 +59,18 @@
       "introEnglish": "Anas said, “The Prophet ﷺ ordered that the date-palm trees be cut down and they were cut down.”",
       "hadithNums": [
         2326
-      ]
+      ],
+      "titleHinglish": "Darakhton aur khajoor ke pedon ka katna",
+      "introHinglish": "Hazrat Anas (رضي الله عنه) ne farmaya ke Nabi Kareem (ﷺ) ne khajoor ke ped kaatne ka hukm farmaya to unhe kaat diya gaya."
     },
     {
       "num": 7,
-      "title": "",
+      "title": "Prohibition of stipulating specific parcel yields in share-cropping",
       "arabicTitle": "باب",
       "hadithNums": [
         2327
-      ]
+      ],
+      "titleHinglish": "Zameen ke kisi makhsoos hisse ki paidaawar par batai lagane ki mumanat"
     },
     {
       "num": 8,
@@ -70,7 +79,9 @@
       "introEnglish": "Narrated Abu Ja‘far: All the emigrants in Al-Madina used to cultivate the land (for the Ansar) on the condition of having one-third or one-fourth of the yield. ‘Ali, Sa‘d bin Malik, ‘Abdullah bin Mas‘ud, ‘Umar bin ‘Abdul ‘Aziz, Al-Qasim, ‘Urwa and the families of Abu Bakr, of ‘Umar and of ‘Ali, and Ibn Sirin cultivated the land of ‘Abdur-Rahman bin Yazid on the basis of taking a portion of the yield. ‘Umar made a deal with the people that if he provided the seeds, he would get half of the yield, and if they provided the seeds, they would get so-and-so much. Al-Hasan said, “There is no harm if the land belongs to one, but both spend on it and the yield is divided between them.” Az-Zuhri had the same opinion. Al-Hasan said, “There is no harm if cotton is picked on the condition of having half the yield.” Ibrahim, Ibn Sirin, ‘Ata, Al-Hakam, Az-Zuhri and Qatada said, “There is no harm in giving the yarn to the weaver to weave into cloth on the basis that one-third of the cloth is given to the weaver for his labour.” Ma‘mar said, “There is no harm in hiring animals for a definite (fixed) period on the basis that one-third or one-fourth of the products carried by the animals is given to the owner of the animals.”",
       "hadithNums": [
         2328
-      ]
+      ],
+      "titleHinglish": "Aadhi, ek-tihai ya ek-chothai paidaawar par batai (Muzara'ah) ka maahida",
+      "introHinglish": "Abu Ja'far ne riwayat kiya ke Madinah me Muhajireen Ansaar ki zameen par ek-tihai ya ek-chothai paidaawar par kheti kiya karte the. Hazrat Ali, Sa'd bin Malik, Abdullah bin Mas'ud, Umar bin Abdul Aziz, Qasim, Urwah aur Abu Bakr-o-Umar-o-Ali ke gharane hissa lekar kheti karte the. Hazrat Umar ne shart rakhi ke agar beej wo dein to aadhi fasal unki hogi. Hasan Basri ne farmaya ke isme koi haraj nahi ke zameen ek ki ho aur kharch dono karein aur paidaawar aapas me baant lein."
     },
     {
       "num": 9,
@@ -78,15 +89,17 @@
       "arabicTitle": "باب إِذَا لَمْ يَشْتَرِطِ السِّنِينَ فِي الْمُزَارَعَةِ",
       "hadithNums": [
         2329
-      ]
+      ],
+      "titleHinglish": "Muzara'ah me saalon ki muddat tay na karne ka hukm"
     },
     {
       "num": 10,
-      "title": "",
+      "title": "Loaning land gratis versus share-cropping",
       "arabicTitle": "باب",
       "hadithNums": [
         2330
-      ]
+      ],
+      "titleHinglish": "Bhai ko muft zameen dene ki fazilat aur batai ka hukm"
     },
     {
       "num": 11,
@@ -94,7 +107,8 @@
       "arabicTitle": "باب الْمُزَارَعَةِ مَعَ الْيَهُودِ",
       "hadithNums": [
         2331
-      ]
+      ],
+      "titleHinglish": "Khaibar ke Yahood ke sath nisf paidaawar par batai ka maahida"
     },
     {
       "num": 12,
@@ -102,7 +116,8 @@
       "arabicTitle": "باب مَا يُكْرَهُ مِنَ الشُّرُوطِ فِي الْمُزَارَعَةِ",
       "hadithNums": [
         2332
-      ]
+      ],
+      "titleHinglish": "Kheti aur batai me makrooh shartein"
     },
     {
       "num": 13,
@@ -110,7 +125,8 @@
       "arabicTitle": "باب إِذَا زَرَعَ بِمَالِ قَوْمٍ بِغَيْرِ إِذْنِهِمْ وَكَانَ فِي ذَلِكَ صَلاَحٌ لَهُمْ",
       "hadithNums": [
         2333
-      ]
+      ],
+      "titleHinglish": "Doosron ke maal ko unki ijazat ke baghair bhalai ke liye kheti me lagana"
     },
     {
       "num": 14,
@@ -119,7 +135,9 @@
       "introEnglish": "The Prophet ﷺ said to ‘Umar, “Give those trees as a whole in charity (as Waqf) so that those might not be sold but their fruits can be spent and given in charity.” So, ‘Umar gave those trees in charity.",
       "hadithNums": [
         2334
-      ]
+      ],
+      "titleHinglish": "Sahaba-e-Karam ke Awqaf, Khiraaji zameen aur unke zaraati muamlaat",
+      "introHinglish": "Nabi Kareem (ﷺ) ne Hazrat Umar (رضي الله عنه) se farmaya: 'In darakhton ko asil taur par waqf kar do taake na beche jayein na hiba hon, balke unka phal kharch aur sadqah kiya jaye.' Chunanche Hazrat Umar ne unhe waqf kar diya."
     },
     {
       "num": 15,
@@ -128,16 +146,19 @@
       "introEnglish": "‘Ali رضي الله عنه had the same opinion concerning such land in Kufa. ‘Umar said, “Whoever cultivates uncultivated land (belonging to nobody) will possess it.” ‘Umar and Ibn ‘Auf narrated the same from the Prophet ﷺ adding, “… provided that the land does not belong to any Muslim; otherwise one has no right to plant anything in it oppressively.”",
       "hadithNums": [
         2335
-      ]
+      ],
+      "titleHinglish": "Ghair-aabaad aur banjar zameen ko zinda (aabaad) karna",
+      "introHinglish": "Hazrat Ali (رضي الله عنه) ne Kufa ki banjar zameeno ke baare me yehi raye qayam farmai. Hazrat Umar (رضي الله عنه) ne farmaya: 'Jo kisi laa-waris banjar zameen ko aabaad kare wo usi ki ho jayegi.' Nabi Kareem (ﷺ) ne farmaya: 'Bashart-e-ke wo kisi musalman ki zameen na ho aur zulm ke sath na boya gaya ho.'"
     },
     {
       "num": 16,
-      "title": "",
+      "title": "Blessed terrains and valleys for worship and halt",
       "arabicTitle": "باب",
       "hadithNums": [
         2336,
         2337
-      ]
+      ],
+      "titleHinglish": "Wadi-e-Aqiq aur mubarak sar-zameen me thehrna aur namaz padhna"
     },
     {
       "num": 17,
@@ -145,7 +166,8 @@
       "arabicTitle": "بَابُ إِذَا قَالَ رَبُّ الأَرْضِ أُقِرُّكَ مَا أَقَرَّكَ اللَّهُ وَلَمْ يَذْكُرْ أَجَلاً مَعْلُومًا فَهُمَا عَلَى تَرَاضِيهِمَا",
       "hadithNums": [
         2338
-      ]
+      ],
+      "titleHinglish": "Dono fareeqon ki riza-mandi se zameen ki muddat barqarar rehna"
     },
     {
       "num": 18,
@@ -157,7 +179,8 @@
         2342,
         2344,
         2345
-      ]
+      ],
+      "titleHinglish": "Sahaba-e-Karam ka kheti aur phal me aapas me hamdardi aur eesaar karna"
     },
     {
       "num": 19,
@@ -166,15 +189,18 @@
       "introEnglish": "Ibn ‘Abbās said, “The best thing to do is to take the uncultivated land on a yearly rental basis.”",
       "hadithNums": [
         2347
-      ]
+      ],
+      "titleHinglish": "Sonay aur chandi (naqad dirham-o-dinaar) ke badle zameen kiraye par dena",
+      "introHinglish": "Hazrat Ibn Abbas (رضي الله عنهما) ne farmaya: 'Behtareen tareeqah yeh hai ke ghair-mazrooa zameen ko saalana naqad kiraye par liya jaye.'"
     },
     {
       "num": 20,
-      "title": "",
+      "title": "Agriculture in Paradise",
       "arabicTitle": "باب",
       "hadithNums": [
         2348
-      ]
+      ],
+      "titleHinglish": "Jannat me kheti-baari ki khwahish ka bayan"
     },
     {
       "num": 21,
@@ -183,7 +209,8 @@
       "hadithNums": [
         2349,
         2350
-      ]
+      ],
+      "titleHinglish": "Darakht lagane ki azeem fazilat aur uske ajar ka bayan"
     }
   ],
   "hadiths": [
@@ -194,10 +221,10 @@
       "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو عَوَانَةَ، ح وَحَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ الْمُبَارَكِ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا، أَوْ يَزْرَعُ زَرْعًا، فَيَأْكُلُ مِنْهُ طَيْرٌ أَوْ إِنْسَانٌ أَوْ بَهِيمَةٌ، إِلاَّ كَانَ لَهُ بِهِ صَدَقَةٌ ‏\"‏‏.‏ وَقَالَ لَنَا مُسْلِمٌ حَدَّثَنَا أَبَانُ، حَدَّثَنَا قَتَادَةُ، حَدَّثَنَا أَنَسٌ، عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"There is none amongst the Muslims who plants a tree or sows seeds, and then a bird, or a person or an animal eats from it, but is regarded as a charitable gift for him</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"There is none amongst the Muslims who plants a tree or sows seeds, and then a bird, or a person or an animal eats from it, but is regarded as a charitable gift for him\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne kheti-baari aur darakht lagane ki fazilat bayan farmai:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Jo musalman bhi koi poda lagata hai ya fasal bota hai, phir usme se koi parinda, insaan ya janwar kuch khata hai, to wo us shakhs ke liye azeem sadqah ban jata hai.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) stated regarding the spiritual rewards of planting and agriculture:</p>\n<ul>\n  <li><strong>He (ﷺ) said:</strong> \"There is no Muslim who plants a tree or sows seeds, and then a bird, a human being, or an animal eats from it, except that it is counted for him as a continuing act of charity (Sadaqah).\"</li>\n</ul>",
+      "summaryMessage": "Poday lagana aur zameen aabad karna sadqah-e-jariya hai; makhlooq ka isse faida uthana ajar ka baais banta hai.",
+      "summaryMessageEnglish": "Cultivating flora and crops is a perpetual charity; any creature that benefits from it yields ongoing divine rewards for the planter.",
       "reference": "Sahih al-Bukhari 2320",
       "inBookRef": "Book 41, Hadith 1",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 1"
@@ -206,13 +233,13 @@
       "id": 2,
       "globalNum": 2321,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Abu Umama al-Bahili (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Umamah Al-Bahili (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Umama al-Bahili (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَالِمٍ الْحِمْصِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ زِيَادٍ الأَلْهَانِيُّ، عَنْ أَبِي أُمَامَةَ الْبَاهِلِيِّ،، قَالَ ـ وَرَأَى سِكَّةً وَشَيْئًا مِنْ آلَةِ الْحَرْثِ، فَقَالَ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ لاَ يَدْخُلُ هَذَا بَيْتَ قَوْمٍ إِلاَّ أُدْخِلَهُ الذُّلُّ ‏\"‏‏.‏ قَالَ أَبُو عَبْد اللَّهِ وَاسْمُ أَبِي أُمَامَةَ صُدَيُّ بْنُ عَجْلَانَ",
-      "hinglishText": "<p>I saw some agricultural equipment and said: \"I heard Nabi (ﷺ) saying: \"There is no house in which these equipment enters except that Allah will cause humiliation to enter it</p>",
-      "englishText": "<p>I saw some agricultural equipment and said: \"I heard the Prophet (ﷺ) saying: \"There is no house in which these equipment enters except that Allah will cause humiliation to enter it</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Hazrat Abu Umamah Al-Bahili (رضي الله عنه) ne kheti-baari ke aalaat (hal waghera) dekhe to farmaya:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ka farman:</strong> \"Maine Nabi Kareem (ﷺ) ko farmate hue suna hai: 'Yeh aalaat jis qaum ke ghar me dakhil ho jayein (aur wo jihaad aur aala maqasid chhod kar sirf inhi me masroof ho jayein), to Allah Ta'ala usme zillat dakhil farma deta hai.'\"</li>\n</ul>",
+      "englishText": "<p>Abu Umamah Al-Bahili (رضي الله عنه) noticed some agricultural implements (such as ploughshares) and remarked:</p>\n<ul>\n  <li><strong>Prophetic warning:</strong> \"I heard the Prophet (ﷺ) say: 'These tools do not enter the homes of a people (such that they become wholly engrossed in worldly farming while abandoning noble defense and Jihaad) except that Allah causes humiliation to enter therein.'\"</li>\n</ul>",
+      "summaryMessage": "Dunyawe mashaghal me is qadar magan ho jana ke deen, aakhirat aur difa-e-ummat se ghaflat ho jaye, qaumon ke zawal ka baais banta hai.",
+      "summaryMessageEnglish": "Excessive worldly preoccupation that crowds out religious duties and noble communal preparedness leads to social decline.",
       "reference": "Sahih al-Bukhari 2321",
       "inBookRef": "Book 41, Hadith 2",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 2"
@@ -221,13 +248,13 @@
       "id": 3,
       "globalNum": 2322,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُعَاذُ بْنُ فَضَالَةَ، حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مَنْ أَمْسَكَ كَلْبًا فَإِنَّهُ يَنْقُصُ كُلَّ يَوْمٍ مِنْ عَمَلِهِ قِيرَاطٌ، إِلاَّ كَلْبَ حَرْثٍ أَوْ مَاشِيَةٍ ‏\"‏‏.‏ قَالَ ابْنُ سِيرِينَ وَأَبُو صَالِحٍ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ إِلاَّ كَلْبَ غَنَمٍ أَوْ حَرْثٍ أَوْ صَيْدٍ ‏\"‏‏.‏ وَقَالَ أَبُو حَازِمٍ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ كَلْبَ صَيْدٍ أَوْ مَاشِيَةٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"Whoever keeps a dog, one Qirat of the reward of his nek aamaal is deducted daily, unless the dog is used for guarding a farm or cattle.\" Abu Huraira (in another narration) said from Nabi (ﷺ), \"unless it is used for guarding sheep or farms, or for hunting.\" Narrated Abu Hazim from Abu Huraira:</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"A dog for guarding cattle or for hunting\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Whoever keeps a dog, one Qirat of the reward of his good deeds is deducted daily, unless the dog is used for guarding a farm or cattle.\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"A dog for guarding cattle or for hunting\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne bila-zaroorat kutta paalne ke nuqsanat bayan farmaye:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Jo shakhs kutta paale, uske nek aamaal ke ajar me se rozana ek Qeeraat (pahad barabar sawab) kam kar diya jata hai; siwaye us kutte ke jo kheti ki nigehbani ya maweshiyon ki hifazat ke liye rakha gaya ho.\"</li>\n  <li><strong>Mazeed wazahat:</strong> \"Ek doosri riwayat me shikar ke kutte ki bhi ijazat aayi hai.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger (ﷺ) stated concerning keeping dogs without necessity:</p>\n<ul>\n  <li><strong>He (ﷺ) said:</strong> \"Whoever keeps a dog loses one Qirat of the reward of his righteous deeds daily, unless it is a dog kept specifically for guarding crops or herding livestock.\"</li>\n  <li><strong>Additional exception:</strong> \"In another narration, hunting dogs were also granted exemption.\"</li>\n</ul>",
+      "summaryMessage": "Bila-zaroorat shauqia kutta paalna sawab me kami ka baais hai, jabki kheti, maweshi aur shikar ke liye paalna jaiz hai.",
+      "summaryMessageEnglish": "Retaining dogs unnecessarily deducts daily spiritual merits, whereas keeping them for farm security, herding, or hunting is permitted.",
       "reference": "Sahih al-Bukhari 2322",
       "inBookRef": "Book 41, Hadith 3",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 3"
@@ -236,13 +263,13 @@
       "id": 4,
       "globalNum": 2323,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: As-Sa'ib bin Yazid (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: As-Sa'ib bin Yazid (رضي الله عنه) se, Abu Sufyan bin Abu Zuhair (رضي الله عنه) se:",
       "narratorEnglish": "Narrated As-Sa'ib bin Yazid (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ يَزِيدَ بْنِ خُصَيْفَةَ، أَنَّ السَّائِبَ بْنَ يَزِيدَ، حَدَّثَهُ أَنَّهُ، سَمِعَ سُفْيَانَ بْنَ أَبِي زُهَيْرٍ ـ رَجُلاً مِنْ أَزْدِ شَنُوءَةَ ـ وَكَانَ مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَنِ اقْتَنَى كَلْبًا لاَ يُغْنِي عَنْهُ زَرْعًا وَلاَ ضَرْعًا، نَقَصَ كُلَّ يَوْمٍ مِنْ عَمَلِهِ قِيرَاطٌ ‏\"‏‏.‏ قُلْتُ أَنْتَ سَمِعْتَ هَذَا مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ إِي وَرَبِّ هَذَا الْمَسْجِدِ‏.‏",
-      "hinglishText": "<p>Abu Sufyan bin Abu Zuhair, a man from Azd Shanu'a and one of the sahaba of</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"I heard Allah ke Rasool (ﷺ) saying, 'If one keeps a dog which is meant for guarding neither a farm nor cattle, one Qirat of the reward of his nek aamaal is deducted daily.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"Yes, by the Lord of this Masjid\"</li>\n</ul>",
-      "englishText": "<p>Abu Sufyan bin Abu Zuhair, a man from Azd Shanu'a and one of the companions of</p>\n<ul>\n  <li><strong>the Prophet (ﷺ) said:</strong> \"I heard Allah's Messenger (ﷺ) saying, 'If one keeps a dog which is meant for guarding neither a farm nor cattle, one Qirat of the reward of his good deeds is deducted daily.\"</li>\n  <li><strong>He said:</strong> \"Yes, by the Lord of this Mosque\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Azd Shanu'ah qabeele ke Sahabi Abu Sufyan bin Abu Zuhair (رضي الله عنه) ne farmaya:</p>\n<ul>\n  <li><strong>Hifazat ke kutton ka bayan:</strong> \"Maine Rasoolullah (ﷺ) ko farmate hue suna: 'Jo shakhs aisa kutta paale jo na kheti ki hifazat ke liye ho aur na maweshiyon ke liye, to uske sawab me se har roz ek Qeeraat kam hota rehta hai.' As-Sa'ib ne daryaft kiya: 'Kya aapne yeh khud Rasoolullah se suna?' Unhone farmaya: 'Haan! Is masjid (Masjid-e-Nabawi) ke Rab ki qasam!'\"</li>\n</ul>",
+      "englishText": "<p>Abu Sufyan bin Abu Zuhair (رضي الله عنه) of the Azd Shanu'ah tribe testified:</p>\n<ul>\n  <li><strong>The sanction regarding working dogs:</strong> \"I heard Allah's Messenger (ﷺ) saying: 'If someone keeps a dog that is neither intended for guarding agriculture nor herding livestock, one Qirat is deducted daily from his righteous reward.' As-Sa'ib asked: 'Did you hear this directly from the Prophet?' He swore: 'Yes, by the Lord of this holy Mosque!'\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Karam Hadees-e-Rasool ki riwayat me nihayat mohtat the aur qasam kha kar tasdeeq farmate the.",
+      "summaryMessageEnglish": "The Prophet's companions exercised extreme precision in transmitting hadiths, reverently swearing by Allah when verifying declarations.",
       "reference": "Sahih al-Bukhari 2323",
       "inBookRef": "Book 41, Hadith 4",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 4"
@@ -251,13 +278,13 @@
       "id": 5,
       "globalNum": 2324,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا غُنْدَرٌ، حَدَّثَنَا شُعْبَةُ، عَنْ سَعْدٍ، سَمِعْتُ أَبَا سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ بَيْنَمَا رَجُلٌ رَاكِبٌ عَلَى بَقَرَةٍ الْتَفَتَتْ إِلَيْهِ‏.‏ فَقَالَتْ لَمْ أُخْلَقْ لِهَذَا، خُلِقْتُ لِلْحِرَاثَةِ، قَالَ آمَنْتُ بِهِ أَنَا وَأَبُو بَكْرٍ وَعُمَرُ، وَأَخَذَ الذِّئْبُ شَاةً فَتَبِعَهَا الرَّاعِي، فَقَالَ الذِّئْبُ مَنْ لَهَا يَوْمَ السَّبُعِ، يَوْمَ لاَ رَاعِيَ لَهَا غَيْرِي‏.‏ قَالَ آمَنْتُ بِهِ أَنَا وَأَبُو بَكْرٍ وَعُمَرُ ‏\"‏‏.‏ قَالَ أَبُو سَلَمَةَ مَا هُمَا يَوْمَئِذٍ فِي الْقَوْمِ‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"While a man was riding a cow, it turned towards him and said, 'I have not been created for this purpose (i.e. carrying), I have been created for ploughing.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"I, Abu Bakr and `Umar too believe it.\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"While a man was riding a cow, it turned towards him and said, 'I have not been created for this purpose (i.e. carrying), I have been created for ploughing.\"</li>\n  <li><strong>the Prophet (ﷺ) said:</strong> \"I, Abu Bakr and `Umar too believe it.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne ek hairat-angez waqia bayan farmaya:</p>\n<ul>\n  <li><strong>Gaaye ki guftagu:</strong> \"Ek shakhs ek gaaye par sawar ho kar use haank raha tha, to gaaye ne uski taraf rukh kar ke kaha: 'Main sawari ke liye nahi paida ki gayi, main to kheti me hal chalane ke liye paida ki gayi hoon!' Logon ne ta'ajjub se kaha: 'Subhanallah! Gaaye baat karti hai?!' Is par Nabi Kareem (ﷺ) ne farmaya: 'Main, Abu Bakr aur Umar is par imaan rakhte hain (halanki Abu Bakr aur Umar wahan majlis me maujood na the).'\"</li>\n</ul>",
+      "englishText": "<p>The Prophet (ﷺ) narrated an extraordinary occurrence:</p>\n<ul>\n  <li><strong>The speaking bovine:</strong> \"While a man was riding a cow, striking it, it turned to him and spoke: 'I was not created for this riding; I was created for ploughing the soil!' The astonished people exclaimed: 'Subhanallah! A cow speaks?!' The Prophet (ﷺ) proclaimed: 'Verily, I, Abu Bakr, and 'Umar firmly believe in this (even though Abu Bakr and 'Umar were absent from the gathering).'\"</li>\n</ul>",
+      "summaryMessage": "Janwaron se unki fitrat ke mutabiq kaam lena chahiye; aur Hazrat Abu Bakr-o-Umar ka imaan sabse aala aur kamil tha.",
+      "summaryMessageEnglish": "Animals should be utilized according to their created purpose; the prophetic testimony highlighted the profound faith of Abu Bakr and 'Umar.",
       "reference": "Sahih al-Bukhari 2324",
       "inBookRef": "Book 41, Hadith 5",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 5"
@@ -266,13 +293,13 @@
       "id": 6,
       "globalNum": 2325,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا الْحَكَمُ بْنُ نَافِعٍ، أَخْبَرَنَا شُعَيْبٌ، حَدَّثَنَا أَبُو الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَتِ الأَنْصَارُ لِلنَّبِيِّ صلى الله عليه وسلم اقْسِمْ بَيْنَنَا وَبَيْنَ إِخْوَانِنَا النَّخِيلَ‏.‏ قَالَ ‏ \"‏ لاَ ‏\"‏‏.‏ فَقَالُوا تَكْفُونَا الْمَئُونَةَ وَنُشْرِكُكُمْ فِي الثَّمَرَةِ‏.‏ قَالُوا سَمِعْنَا وَأَطَعْنَا‏.‏",
-      "hinglishText": "<p>The Ansar said to Nabi (ﷺ) \"Distribute the date palm trees between us and our emigrant brothers.\"</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"No.\"</li>\n</ul>",
-      "englishText": "<p>The Ansar said to the Prophet (ﷺ) \"Distribute the date palm trees between us and our emigrant brothers.\"</p>\n<ul>\n  <li><strong>He replied:</strong> \"No.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Ansaar-e-Madinah ne Nabi Kareem (ﷺ) se azeem eesaar ki peshkash ki:</p>\n<ul>\n  <li><strong>Khajoor ke baaghaat ki peshkash:</strong> \"Ansaar ne arz kiya: 'Ya Rasoolullah! Hamare aur hamare Muhajir bhaiyon ke darmiyan khajoor ke baaghaat aadhay aadhay taqseem farma dijiye.' Aap (ﷺ) ne farmaya: 'Nahi (aisa na karo).' Tab Ansaar ne Muhajireen se kaha: 'Aap log hamari kheti aur drakhton ki dekhbhaal aur mehnat me hamara haath batayein, aur hum phal me aapko barabar ka shareek banate hain.' Muhajireen ne kaha: 'Humne suna aur itaat ki.'\"</li>\n</ul>",
+      "englishText": "<p>Abu Hurairah (رضي الله عنه) reported regarding the monumental generosity of the Ansar of Medina:</p>\n<ul>\n  <li><strong>Sharing date groves:</strong> \"The Ansar petitioned the Prophet (ﷺ): 'Divide our date-palm groves equally between us and our Emigrant brethren.' He (ﷺ) replied: 'No.' Thereupon the Ansar proposed to the Emigrants: 'Spare us the manual labor of watering and tending the groves, and we will share the fruit yields equally with you.' The Emigrants accepted gladly: 'We hear and obey.'\"</li>\n</ul>",
+      "summaryMessage": "Batai aur hisse-daari (Muzara'ah/Musaqah) aapas ki hamdardi aur maashi ta'awun ka nihayat mufeed tareeqah hai.",
+      "summaryMessageEnglish": "Crop-sharing and orchard maintenance contracts foster communal solidarity and equitable economic cooperation.",
       "reference": "Sahih al-Bukhari 2325",
       "inBookRef": "Book 41, Hadith 6",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 6"
@@ -281,13 +308,13 @@
       "id": 7,
       "globalNum": 2326,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: `Abdullah (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated `Abdullah (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا جُوَيْرِيَةُ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ حَرَّقَ نَخْلَ بَنِي النَّضِيرِ وَقَطَعَ، وَهْىَ الْبُوَيْرَةُ، وَلَهَا يَقُولُ حَسَّانُ وَهَانَ عَلَى سَرَاةِ بَنِي لُؤَىٍّ حَرِيقٌ بِالْبُوَيْرَةِ مُسْتَطِيرٌ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) got the date palm trees of the tribe of Bani-An-Nadir burnt and the trees cut down at a place called Al-Buwaira . Hassan bin Thabit said in a poetic verse: \"The chiefs of Bani Lu'ai found it easy to watch fire spreading at Al-Buwaira</p>",
-      "englishText": "<p>The Prophet (ﷺ) got the date palm trees of the tribe of Bani-An-Nadir burnt and the trees cut down at a place called Al-Buwaira . Hassan bin Thabit said in a poetic verse: \"The chiefs of Bani Lu'ai found it easy to watch fire spreading at Al-Buwaira</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Ghazwa-e-Bani Nadir ke waqt dushman ki ghaas-baans aur drakhton ke mutalliq:</p>\n<ul>\n  <li><strong>Buwairah ke drakht:</strong> \"Nabi Kareem (ﷺ) ne Buwairah ke maqam par Bani Nadir ke khajoor ke drakhton ko jalane aur kaatne ka hukm farmaya (taake dushman ki panah-gah khatam ho). Is par Hazrat Hassan bin Thabit ne ashaar padhe the.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Umar (رضي الله عنهما) reported:</p>\n<ul>\n  <li><strong>Cutting trees at Buwairah:</strong> \"The Prophet (ﷺ) ordered the date palms of the hostile tribe of Banu An-Nadir to be burned and cut down at a location known as Al-Buwairah to break their fortified resistance.\"</li>\n</ul>",
+      "summaryMessage": "Jang ke dauran agar dushman ki kashi-kashi aur hila-baazi ko todne ke liye drakht kaatna ya jalana zaroori ho to yeh jaiz hai.",
+      "summaryMessageEnglish": "Tactical military necessity permitting the clearing of enemy foliage to overcome treasonous fortifications is legally recognized.",
       "reference": "Sahih al-Bukhari 2326",
       "inBookRef": "Book 41, Hadith 7",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 7"
@@ -296,13 +323,13 @@
       "id": 8,
       "globalNum": 2327,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Rafi` bin Khadij (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Rafi' bin Khadij (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Rafi` bin Khadij (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ حَنْظَلَةَ بْنِ قَيْسٍ الأَنْصَارِيِّ، سَمِعَ رَافِعَ بْنَ خَدِيجٍ، قَالَ كُنَّا أَكْثَرَ أَهْلِ الْمَدِينَةِ مُزْدَرَعًا، كُنَّا نُكْرِي الأَرْضَ بِالنَّاحِيَةِ مِنْهَا مُسَمًّى لِسَيِّدِ الأَرْضِ، قَالَ فَمِمَّا يُصَابُ ذَلِكَ وَتَسْلَمُ الأَرْضُ، وَمِمَّا يُصَابُ الأَرْضُ وَيَسْلَمُ ذَلِكَ، فَنُهِينَا، وَأَمَّا الذَّهَبُ وَالْوَرِقُ فَلَمْ يَكُنْ يَوْمَئِذٍ‏.‏",
-      "hinglishText": "<p>We worked on farms more than anybody else in Medina.  We used to rent the land at the yield of specific delimited portion of it to be given to the landlord.  Sometimes the vegetation of that portion was affected by blights etc., while the rest remained safe and vice versa, so Nabi (ﷺ) forbade this practice.</p>\n<p>At that time gold or silver were not used (for renting the land).  If they provided the seeds, they would get so-and-so much</p>",
-      "englishText": "<p>We worked on farms more than anybody else in Medina.  We used to rent the land at the yield of specific delimited portion of it to be given to the landlord.  Sometimes the vegetation of that portion was affected by blights etc., while the rest remained safe and vice versa, so the Prophet (ﷺ) forbade this practice.</p>\n<p>At that time gold or silver were not used (for renting the land).  If they provided the seeds, they would get so-and-so much</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Madinah Munawwarah me kheti-baari ki purani galat rasm ke mutalliq:</p>\n<ul>\n  <li><strong>Makhsoos tukde par batai ki mumanat:</strong> \"Hum ehle Madinah me sabse zyada kheti karne wale the. Hum zameen is shart par batai par dete the ke zameen ke falaan makhsoos hisse ki paidaawar zameen ke maalik ki hogi aur baaqi kheti-har ki. Kabhi us hisse me aafat aa jaati aur baaqi bach jaata, aur kabhi ulta hota. Chunanche Nabi Kareem (ﷺ) ne is tarah ki shart wali batai se mana farmaya.\"</li>\n</ul>",
+      "englishText": "<p>Rafi' bin Khadij (رضي الله عنه) reported regarding pre-Islamic agricultural contracts in Medina:</p>\n<ul>\n  <li><strong>Banning specific parcel reservations:</strong> \"We farmed land extensively in Medina. We used to lease fields stipulating that the harvest of one designated parcel would belong exclusively to the landlord and the remainder to the tenant. Frequently, that designated parcel failed while the rest thrived, or vice versa, causing strife. Consequently, the Prophet (ﷺ) forbade this inequitable practice.\"</li>\n</ul>",
+      "summaryMessage": "Batai par kheti dete waqt kisi makhsoos hisse ya kyari ki shart lagana mamnoo hai; poori fasal ka fi-sadi (percentage) hissa tay hona chahiye.",
+      "summaryMessageEnglish": "Stipulating yield from an isolated physical section of a field is prohibited; crop-sharing must be based on a fixed proportional share of total output.",
       "reference": "Sahih al-Bukhari 2327",
       "inBookRef": "Book 41, Hadith 8",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 8"
@@ -311,13 +338,13 @@
       "id": 9,
       "globalNum": 2328,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: `Abdullah bin `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated `Abdullah bin `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ، حَدَّثَنَا أَنَسُ بْنُ عِيَاضٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ ـ رضى الله عنهما ـ أَخْبَرَهُ أَنَّ النَّبِيَّ صلى الله عليه وسلم عَامَلَ خَيْبَرَ بِشَطْرِ مَا يَخْرُجُ مِنْهَا مِنْ ثَمَرٍ أَوْ زَرْعٍ، فَكَانَ يُعْطِي أَزْوَاجَهُ مِائَةَ وَسْقٍ ثَمَانُونَ وَسْقَ تَمْرٍ وَعِشْرُونَ وَسْقَ شَعِيرٍ، فَقَسَمَ عُمَرُ خَيْبَرَ، فَخَيَّرَ أَزْوَاجَ النَّبِيِّ صلى الله عليه وسلم أَنْ يُقْطِعَ لَهُنَّ مِنَ الْمَاءِ وَالأَرْضِ، أَوْ يُمْضِيَ لَهُنَّ، فَمِنْهُنَّ مَنِ اخْتَارَ الأَرْضَ وَمِنْهُنَّ مَنِ اخْتَارَ الْوَسْقَ، وَكَانَتْ عَائِشَةُ اخْتَارَتِ الأَرْضَ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) concluded a contract with the people of Khaibar to utilize the land on the condition that half the products of fruits or vegetation would be their share.  Nabi (ﷺ) used to give his wives one hundred Wasqs each, eighty Wasqs of dates and twenty Wasqs of barley.</p>\n<p>(When `Umar became the Caliph) he gave the wives of Nabi (ﷺ) the option of either having the land and water as their shares, or carrying on the previous practice.  Some of them chose the land and some chose the Wasqs, and `Aisha chose the land</p>",
-      "englishText": "<p>The Prophet (ﷺ) concluded a contract with the people of Khaibar to utilize the land on the condition that half the products of fruits or vegetation would be their share.  The Prophet (ﷺ) used to give his wives one hundred Wasqs each, eighty Wasqs of dates and twenty Wasqs of barley.</p>\n<p>(When `Umar became the Caliph) he gave the wives of the Prophet (ﷺ) the option of either having the land and water as their shares, or carrying on the previous practice.  Some of them chose the land and some chose the Wasqs, and `Aisha chose the land</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Khaibar ki zameen par batai ka ahed aur Azwaj-e-Mutahharat ka hissa:</p>\n<ul>\n  <li><strong>Muzara'at ka muahida:</strong> \"Nabi Kareem (ﷺ) ne Khaibar ke logon se is shart par muahida farmaya ke wo zameen me mehnat karenge aur wahan ke phal aur fasal ka aadha hissa unka hoga. Nabi Kareem (ﷺ) apni azwaj-e-mutahharat ko har saal sau (100) wasaq anaaj ata farmate the (assi wasaq khajoor aur bees wasaq jau).\"</li>\n  <li><strong>Hazrat Umar ka ikhtiyar:</strong> \"Jab Hazrat Umar khalifah bane to unhone azwaj-e-mutahharat ko ikhtiyar diya ke chahein to zameen aur paani ka hissa le lein ya wasaq lete rahein. Baaz ne zameen li aur baaz ne wasaq; Hazrat Aisha (رضي الله عنها) ne zameen ka hissa chun liya.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Umar (رضي الله عنهما) reported:</p>\n<ul>\n  <li><strong>The Khaibar agrarian treaty:</strong> \"The Prophet (ﷺ) contracted with the inhabitants of Khaibar to cultivate the land on the basis that half of all yields of fruit and harvest would belong to them. From this revenue, the Prophet allocated one hundred Wasqs annually to his wives (eighty Wasqs of dates and twenty of barley).\"</li>\n  <li><strong>'Umar's allocation choice:</strong> \"During his caliphate, 'Umar gave the Mothers of the Believers the choice of either owning designated plots of land and water or continuing their fixed Wasq yields. Some chose land while others chose produce; 'Aisha opted for direct land ownership.\"</li>\n</ul>",
+      "summaryMessage": "Aadhi paidaawar par zameen kheti ke liye dena bil-ittefaq jaiz hai, aur shar'i ahed ko khulafa ne bhi baqadastgi se qayam rakha.",
+      "summaryMessageEnglish": "Sharecropping based on a uniform percentage (such as half) is thoroughly authenticated and respected across caliphal administrations.",
       "reference": "Sahih al-Bukhari 2328",
       "inBookRef": "Book 41, Hadith 9",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 9"
@@ -326,13 +353,13 @@
       "id": 10,
       "globalNum": 2329,
       "chapterNum": 9,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عُبَيْدِ اللَّهِ، حَدَّثَنِي نَافِعٌ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ قَالَ عَامَلَ النَّبِيُّ صلى الله عليه وسلم خَيْبَرَ بِشَطْرِ مَا يَخْرُجُ مِنْهَا مِنْ ثَمَرٍ أَوْ زَرْعٍ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) made a deal with the people of Khaibar that they would have half the fruits and vegetation of the land they cultivated</p>",
-      "englishText": "<p>The Prophet (ﷺ) made a deal with the people of Khaibar that they would have half the fruits and vegetation of the land they cultivated</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Khaibar ki zameen ke silsile me:</p>\n<ul>\n  <li><strong>Nisf paidaawar par batai:</strong> \"Nabi Kareem (ﷺ) ne Khaibar walon se muamla tay farmaya ke wo zameen me kheti karenge aur uski paidaawar aur phal ka aadha hissa unhe milega.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Umar (رضي الله عنهما) narrated:</p>\n<ul>\n  <li><strong>Fifty-percent yield sharing:</strong> \"The Prophet (ﷺ) entered into a contract with the people of Khaibar that they should retain half of all vegetation and dates yielded from the land they cultivated.\"</li>\n</ul>",
+      "summaryMessage": "Muzara'at (share-cropping) me paidaawar ka feesad muqarrar karna jaiz tijarat ka hissa hai.",
+      "summaryMessageEnglish": "Contracting agrarian labor in exchange for a specified percentage of total harvest is fully valid under Islamic law.",
       "reference": "Sahih al-Bukhari 2329",
       "inBookRef": "Book 41, Hadith 10",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 10"
@@ -341,13 +368,13 @@
       "id": 11,
       "globalNum": 2330,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: `Amr (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Amr bin Dinar (رحمه الله) se, Tawus (رحمه الله) se, Hazrat Ibn Abbas (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated `Amr (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا سُفْيَانُ، قَالَ عَمْرٌو قُلْتُ لِطَاوُسٍ لَوْ تَرَكْتَ الْمُخَابَرَةَ فَإِنَّهُمْ يَزْعُمُونَ أَنَّ النَّبِيَّ صلى الله عليه وسلم نَهَى عَنْهُ‏.‏ قَالَ أَىْ عَمْرُو، إِنِّي أُعْطِيهِمْ وَأُغْنِيهِمْ، وَإِنَّ أَعْلَمَهُمْ أَخْبَرَنِي ـ يَعْنِي ابْنَ عَبَّاسٍ ـ رضى الله عنهما ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم لَمْ يَنْهَ عَنْهُ، وَلَكِنْ قَالَ ‏ \"‏ أَنْ يَمْنَحَ أَحَدُكُمْ أَخَاهُ خَيْرٌ لَهُ مِنْ أَنْ يَأْخُذَ عَلَيْهِ خَرْجًا مَعْلُومًا ‏\"‏‏.‏",
-      "hinglishText": "<p>Maine arz kiya to Tawus, \"I wish you would give up Mukhabara (Sharecropping), for the people say that Nabi (ﷺ) forbade it.\" On that Tawus replied, \"O `Amr!  I give the land to sharecroppers and help them.</p>\n<p>No doubt; the most learned man, namely Ibn `Abbas told me that Nabi (ﷺ) had not forbidden it but said, 'It is more beneficial for one to give his land free to one's brother than to charge him a fixed rental</p>",
-      "englishText": "<p>I said to Tawus, \"I wish you would give up Mukhabara (Sharecropping), for the people say that the Prophet forbade it.\" On that Tawus replied, \"O `Amr!  I give the land to sharecroppers and help them.</p>\n<p>No doubt; the most learned man, namely Ibn `Abbas told me that the Prophet (ﷺ) had not forbidden it but said, 'It is more beneficial for one to give his land free to one's brother than to charge him a fixed rental</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Hazrat Tawus (رحمه الله) aur Mukhabarah (batai) ke mutalliq guftagu:</p>\n<ul>\n  <li><strong>Tawus ka bayaan:</strong> \"Maine Tawus se kaha: 'Kaash aap Mukhabarah (batai par kheti karwana) chhod dete, kyunki log kehte hain ke Nabi (ﷺ) ne isse mana farmaya hai.' Tawus ne farmaya: 'Aye Amr! Main to kisanon ko zameen dekar unki imdad karta hoon. Sabse bade aalim Hazrat Ibn Abbas ne mujhe bataya ke Nabi (ﷺ) ne ise qatai haraam nahi kiya tha, balke farmaya tha: Kisi shakhs ka apne bhai ko muft zameen kheti ke liye dena usse behtar hai ke wo uspar muqarrar kiraya wasool kare.'\"</li>\n</ul>",
+      "englishText": "<p>'Amr bin Dinar reported that he discussed Mukhabarah (crop-sharing) with Tawus:</p>\n<ul>\n  <li><strong>Tawus's exposition:</strong> \"I suggested to Tawus: 'I wish you would abandon Mukhabarah, for some people claim the Prophet prohibited it.' Tawus replied: 'O 'Amr, I grant farmers land to empower them. The most knowledgeable scholar, Ibn 'Abbas, informed me that the Prophet did not declare it forbidden, but rather exhorted: It is more virtuous for a man to lend agricultural land gratis to his Muslim brother than to charge him a fixed fee.'\"</li>\n</ul>",
+      "summaryMessage": "Bhai-chare aur ehsan ke tehat bila-kiraya zameen dena aala fazilat hai, jabki hisse-daari par dena bhi bila-shubha jaiz hai.",
+      "summaryMessageEnglish": "Lending arable acreage gratis to a fellow believer represents supreme altruism, while sharecropping remains legally permissible.",
       "reference": "Sahih al-Bukhari 2330",
       "inBookRef": "Book 41, Hadith 11",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 11"
@@ -356,13 +383,13 @@
       "id": 12,
       "globalNum": 2331,
       "chapterNum": 11,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا ابْنُ مُقَاتِلٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَعْطَى خَيْبَرَ الْيَهُودَ عَلَى أَنْ يَعْمَلُوهَا وَيَزْرَعُوهَا، وَلَهُمْ شَطْرُ مَا خَرَجَ مِنْهَا‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) gave the land of Khaibar to the Jew's on the condition that they work on it and cultivate it, and be given half of its yield</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) gave the land of Khaibar to the Jew's on the condition that they work on it and cultivate it, and be given half of its yield</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Khaibar ki zameen aur kheti ke mutalliq riwayat:</p>\n<ul>\n  <li><strong>Khaibar ka ahed:</strong> \"Rasoolullah (ﷺ) ne Khaibar ki zameen wahan ke Yahood ko is shart par saupi ke wo isme mehnat aur kheti-baari karenge aur pedawaar ka aadha hissa unhe diya jayega.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Umar (رضي الله عنهما) reported:</p>\n<ul>\n  <li><strong>The Khaibar agricultural covenant:</strong> \"Allah's Messenger (ﷺ) handed over the land of Khaibar to its Jewish farmers on the condition that they work and cultivate it, and receive half of whatever yield it produced.\"</li>\n</ul>",
+      "summaryMessage": "Ghair-muslim rehaishiyon ke sath maashi aur zaraati muahide karna Islami tareekh ka mashhoor hissa hai.",
+      "summaryMessageEnglish": "Entering into mutually advantageous agricultural partnerships with non-Muslim subjects is well established in the Sunnah.",
       "reference": "Sahih al-Bukhari 2331",
       "inBookRef": "Book 41, Hadith 12",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 12"
@@ -371,13 +398,13 @@
       "id": 13,
       "globalNum": 2332,
       "chapterNum": 12,
-      "narrator": "Riwayat hai: Rafi` (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Rafi' bin Khadij (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Rafi` (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا صَدَقَةُ بْنُ الْفَضْلِ، أَخْبَرَنَا ابْنُ عُيَيْنَةَ، عَنْ يَحْيَى، سَمِعَ حَنْظَلَةَ الزُّرَقِيَّ، عَنْ رَافِعٍ ـ رضى الله عنه ـ قَالَ كُنَّا أَكْثَرَ أَهْلِ الْمَدِينَةِ حَقْلاً، وَكَانَ أَحَدُنَا يُكْرِي أَرْضَهُ، فَيَقُولُ هَذِهِ الْقِطْعَةُ لِي وَهَذِهِ لَكَ، فَرُبَّمَا أَخْرَجَتْ ذِهِ وَلَمْ تُخْرِجْ ذِهِ، فَنَهَاهُمُ النَّبِيُّ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>We worked on farms more than anybody else in Medina.  We used to rent the land and say to the owner, \"The yield of this portion is for us and the yield of that portion is for you (as the rent).\" One of those portions might yield something and the other might not.</p>\n<p>So, Nabi (ﷺ) forbade us to do so</p>",
-      "englishText": "<p>We worked on farms more than anybody else in Medina.  We used to rent the land and say to the owner, \"The yield of this portion is for us and the yield of that portion is for you (as the rent).\" One of those portions might yield something and the other might not.</p>\n<p>So, the Prophet (ﷺ) forbade us to do so</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Madinah me zameen kiraye par lene ki ghalat sharton ki mumanat:</p>\n<ul>\n  <li><strong>Jhagdhe ka sabab:</strong> \"Hum Madinah me sabse zyada kheti karte the. Hum zameen is tarah kiraye par lete the ke maalik se kehte: 'Is hisse ki fasal hamari hogi aur us hisse ki fasal tumhari.' Hota yeh tha ke ek hisse me khoob fasal hoti aur doosra sookh jata. Is wajah se jhagde paida hote the, isliye Nabi Kareem (ﷺ) ne is tareeqe se mana farmaya.\"</li>\n</ul>",
+      "englishText": "<p>Rafi' bin Khadij (رضي الله عنه) reported:</p>\n<ul>\n  <li><strong>The source of dispute:</strong> \"We were the biggest agriculturalists in Medina. We would lease land stating to the landowner: 'The yield of this plot belongs to us and that plot to you.' Often one plot flourished while the other perished entirely. Due to resulting disputes, the Prophet (ﷺ) strictly prohibited this unequal partitioning.\"</li>\n</ul>",
+      "summaryMessage": "Jahan nuqsan aur gharar (uncertainty) ka khatra ho wahan aisi shartein lagana mana hai jo fasad aur ranjish ka baais banein.",
+      "summaryMessageEnglish": "Agricultural contracts harboring ambiguous risk and speculative partition of field sections are forbidden to prevent grievance.",
       "reference": "Sahih al-Bukhari 2332",
       "inBookRef": "Book 41, Hadith 13",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 13"
@@ -386,13 +413,13 @@
       "id": 14,
       "globalNum": 2333,
       "chapterNum": 13,
-      "narrator": "Riwayat hai: `Abdullah bin `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated `Abdullah bin `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ، حَدَّثَنَا أَبُو ضَمْرَةَ، حَدَّثَنَا مُوسَى بْنُ عُقْبَةَ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ بَيْنَمَا ثَلاَثَةُ نَفَرٍ يَمْشُونَ أَخَذَهُمُ الْمَطَرُ، فَأَوَوْا إِلَى غَارٍ فِي جَبَلٍ، فَانْحَطَّتْ عَلَى فَمِ غَارِهِمْ صَخْرَةٌ مِنَ الْجَبَلِ فَانْطَبَقَتْ عَلَيْهِمْ، فَقَالَ بَعْضُهُمْ لِبَعْضٍ انْظُرُوا أَعْمَالاً عَمِلْتُمُوهَا صَالِحَةً لِلَّهِ فَادْعُوا اللَّهَ بِهَا لَعَلَّهُ يُفَرِّجُهَا عَنْكُمْ‏.‏ قَالَ أَحَدُهُمُ اللَّهُمَّ إِنَّهُ كَانَ لِي وَالِدَانِ شَيْخَانِ كَبِيرَانِ، وَلِي صِبْيَةٌ صِغَارٌ كُنْتُ أَرْعَى عَلَيْهِمْ، فَإِذَا رُحْتُ عَلَيْهِمْ حَلَبْتُ، فَبَدَأْتُ بِوَالِدَىَّ أَسْقِيهِمَا قَبْلَ بَنِيَّ، وَإِنِّي اسْتَأْخَرْتُ ذَاتَ يَوْمٍ فَلَمْ آتِ حَتَّى أَمْسَيْتُ، فَوَجَدْتُهُمَا نَامَا، فَحَلَبْتُ كَمَا كُنْتُ أَحْلُبُ، فَقُمْتُ عِنْدَ رُءُوسِهِمَا، أَكْرَهُ أَنْ أُوقِظَهُمَا، وَأَكْرَهُ أَنْ أَسْقِيَ الصِّبْيَةَ، وَالصِّبْيَةُ يَتَضَاغَوْنَ عِنْدَ قَدَمَىَّ، حَتَّى طَلَعَ الْفَجْرُ، فَإِنْ كُنْتَ تَعْلَمُ أَنِّي فَعَلْتُهُ ابْتِغَاءَ وَجْهِكَ فَافْرُجْ لَنَا فَرْجَةً نَرَى مِنْهَا السَّمَاءَ‏.‏ فَفَرَجَ اللَّهُ فَرَأَوُا السَّمَاءَ‏.‏ وَقَالَ الآخَرُ اللَّهُمَّ إِنَّهَا كَانَتْ لِي بِنْتُ عَمٍّ أَحْبَبْتُهَا كَأَشَدِّ مَا يُحِبُّ الرِّجَالُ النِّسَاءَ، فَطَلَبْتُ مِنْهَا فَأَبَتْ حَتَّى أَتَيْتُهَا بِمِائَةِ دِينَارٍ، فَبَغَيْتُ حَتَّى جَمَعْتُهَا، فَلَمَّا وَقَعْتُ بَيْنَ رِجْلَيْهَا قَالَتْ يَا عَبْدَ اللَّهِ اتَّقِ اللَّهَ، وَلاَ تَفْتَحِ الْخَاتَمَ إِلاَّ بِحَقِّهِ، فَقُمْتُ، فَإِنْ كُنْتَ تَعْلَمُ أَنِّي فَعَلْتُهُ ابْتِغَاءَ وَجْهِكَ فَافْرُجْ عَنَّا فَرْجَةً‏.‏ فَفَرَجَ‏.‏ وَقَالَ الثَّالِثُ اللَّهُمَّ إِنِّي اسْتَأْجَرْتُ أَجِيرًا بِفَرَقِ أَرُزٍّ، فَلَمَّا قَضَى عَمَلَهُ قَالَ أَعْطِنِي حَقِّي‏.‏ فَعَرَضْتُ عَلَيْهِ، فَرَغِبَ عَنْهُ، فَلَمْ أَزَلْ أَزْرَعُهُ حَتَّى جَمَعْتُ مِنْهُ بَقَرًا وَرَاعِيهَا فَجَاءَنِي فَقَالَ اتَّقِ اللَّهَ‏.‏ فَقُلْتُ اذْهَبْ إِلَى ذَلِكَ الْبَقَرِ وَرُعَاتِهَا فَخُذْ‏.‏ فَقَالَ اتَّقِ اللَّهَ وَلاَ تَسْتَهْزِئْ بِي‏.‏ فَقُلْتُ إِنِّي لاَ أَسْتَهْزِئُ بِكَ فَخُذْ‏.‏ فَأَخَذَهُ، فَإِنْ كُنْتَ تَعْلَمُ أَنِّي فَعَلْتُ ذَلِكَ ابْتِغَاءَ وَجْهِكَ فَافْرُجْ مَا بَقِيَ، فَفَرَجَ اللَّهُ ‏\"‏‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ وَقَالَ ابْنُ عُقْبَةَ عَنْ نَافِعٍ فَسَعَيْتُ‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"While three men were walking, It started raining and they took shelter (refuge) in a cave in a mountain. A big rock rolled down from the mountain and closed the mouth of the cave. Unhone arz kiya to each other,\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"While three men were walking, It started raining and they took shelter (refuge) in a cave in a mountain. A big rock rolled down from the mountain and closed the mouth of the cave. They said to each other,\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Teen afraad ghaar me band ho gaye to unhone apne aamaal ka waseela diya:</p>\n<ul>\n  <li><strong>Zira'at aur mehnatkash ki ujrat:</strong> \"Teesre shakhs ne arz kiya: 'Aye Allah! Maine chawal ke ek faraq (paimane) ke badle ek mazdoor rakha tha. Jab usne kaam pura kiya to usne apni ujrat maangi. Maine pesh ki magar usne lene se inkar kar diya aur naraz ho kar chala gaya. Maine uske chawal ko kheti me boya aur usse fasal ugate ugate itna nafa hua ke maine bohot se gaaye-bail aur unke charwahe khareed liye. Barson baad wo aaya aur kehne laga: Allah se daro aur mera haq do! Maine kaha: In saari gaayon aur charwahon ko le jao. Usne kaha: Mazaq na karo! Maine kaha: Mazaq nahi kar raha, yeh sab tumhara hai. Chunanche wo sab le gaya. Aye Allah! Agar maine yeh Teri raza ke liye kiya to ghaar ka baaqi pathar hata de!' Chunanche Allah ne pathar poora hata diya aur wo sab baher nikal aaye.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Umar (رضي الله عنهما) narrated the narrative of the three men trapped in a cave by a falling rock:</p>\n<ul>\n  <li><strong>Cultivating the laborer's wage:</strong> \"The third man prayed: 'O Allah, I hired a laborer for a measure (Faraq) of rice. When his work was done he demanded his wage, but disdained it and departed. I continuously sowed and cultivated that rice until its proceeds enabled me to acquire a herd of cattle and their herdsmen. Years later he returned demanding his due. I told him: Drive away all those cattle and herdsmen, they are yours! He pleaded: Fear Allah and do not mock me! I replied: I am not mocking you; take it all! He drove them all away leaving nothing. If I did that seeking Your Countenance, relieve the remaining rock!' Thereupon Allah removed the rock entirely, and they walked out free.\"</li>\n</ul>",
+      "summaryMessage": "Doosron ke chhodhe hue maal ko amanatdari ke sath kheti aur tijarat me laga kar badhana aur unke lautne par poora sonp dena azeem neki hai.",
+      "summaryMessageEnglish": "Cultivating and multiplying an abandoned employee's trust with immaculate integrity brings miraculous divine deliverance from hardship.",
       "reference": "Sahih al-Bukhari 2333",
       "inBookRef": "Book 41, Hadith 14",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 14"
@@ -401,13 +428,13 @@
       "id": 15,
       "globalNum": 2334,
       "chapterNum": 14,
-      "narrator": "Riwayat hai: Zaid bin Aslam from his father (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Zaid bin Aslam (رحمه الله) apne walid se, Hazrat Umar bin Al-Khattab (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Zaid bin Aslam from his father (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا صَدَقَةُ، أَخْبَرَنَا عَبْدُ الرَّحْمَنِ، عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِيهِ، قَالَ قَالَ عُمَرُ ـ رضى الله عنه ـ لَوْلاَ آخِرُ الْمُسْلِمِينَ مَا فَتَحْتُ قَرْيَةً إِلاَّ قَسَمْتُهَا بَيْنَ أَهْلِهَا كَمَا قَسَمَ النَّبِيُّ صلى الله عليه وسلم خَيْبَرَ‏.‏",
-      "hinglishText": "<p>`Umar said, \"But for the future Muslim generations, I would have distributed the land of the villages I conquer among the soldiers as Nabi (ﷺ) distributed the land of Khaibar</p>",
-      "englishText": "<p>`Umar said, \"But for the future Muslim generations, I would have distributed the land of the villages I conquer among the soldiers as the Prophet (ﷺ) distributed the land of Khaibar</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Hazrat Umar bin Al-Khattab (رضي الله عنه) ne fatah shuda zameeno ke baare me farmaya:</p>\n<ul>\n  <li><strong>Mustaqbil ki nasal ka haq:</strong> \"Agar aane wali musalman naslon ka khayal na hota, to main jo bhi basti ya ilaqah fatah karta uski saari zameen mujahideen me taqseem kar deta jaise Nabi Kareem (ﷺ) ne Khaibar ki zameen taqseem farmai thi (magar maine zameen ko aam bait-ul-maal aur aainda naslon ke faide ke liye waqf rakha).\"</li>\n</ul>",
+      "englishText": "<p>Zaid bin Aslam related from his father that 'Umar bin Al-Khattab (رضي الله عنه) declared:</p>\n<ul>\n  <li><strong>Protecting future generations:</strong> \"Were it not for the sake of future Muslim generations, I would have apportioned every conquered province and township directly among the fighters, just as the Prophet (ﷺ) apportioned Khaibar; yet I preserved it as a collective endowment (Kharaj/Waqf) for the enduring benefit of generations to come.\"</li>\n</ul>",
+      "summaryMessage": "Qaumi asason aur zameeno ko zaati taqseem ke bajaye mustaqbil ki naslon ke aam faide ke liye mehfooz rakhna aala hikmat-e-amli hai.",
+      "summaryMessageEnglish": "Preserving conquered agricultural territory as a perpetual communal public trust guarantees long-term welfare for future generations.",
       "reference": "Sahih al-Bukhari 2334",
       "inBookRef": "Book 41, Hadith 15",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 15"
@@ -416,13 +443,13 @@
       "id": 16,
       "globalNum": 2335,
       "chapterNum": 15,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي جَعْفَرٍ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ أَعْمَرَ أَرْضًا لَيْسَتْ لأَحَدٍ فَهْوَ أَحَقُّ ‏\"‏‏.‏ قَالَ عُرْوَةُ قَضَى بِهِ عُمَرُ ـ رضى الله عنه ـ فِي خِلاَفَتِهِ‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"He who cultivates land that does not belong to anybody is more rightful (to own it).\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"He who cultivates land that does not belong to anybody is more rightful (to own it).\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Banjarr aur ghair-abaad zameen ko zinda karne ke mutalliq Nabi Kareem (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Ihya-ul-Mawat:</strong> \"Jis shakhs ne kisi aisi banjar zameen ko aabaad kiya jo kisi ki milkiyat na ho, to wo us zameen ka sabse zyada haqdaar (maalik) hai.\"</li>\n</ul>",
+      "englishText": "<p>Ummul Momineen 'Aisha (رضي الله عنها) reported that the Prophet (ﷺ) stated:</p>\n<ul>\n  <li><strong>Reviving barren soil (Ihya-ul-Mawat):</strong> \"Whoever rehabilitates and cultivates unowned barren land that belongs to nobody has the superior right to its ownership.\"</li>\n</ul>",
+      "summaryMessage": "Banjarr aur laa-waris zameen ko kheti ya tameer ke zariye aabaad karne wale ko uski milkiyat mil jati hai.",
+      "summaryMessageEnglish": "Cultivating and bringing productivity to abandoned unowned land rightfully confers legal ownership upon the developer.",
       "reference": "Sahih al-Bukhari 2335",
       "inBookRef": "Book 41, Hadith 16",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 16"
@@ -431,13 +458,13 @@
       "id": 17,
       "globalNum": 2336,
       "chapterNum": 16,
-      "narrator": "Riwayat hai: `Abdullah bin `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Salim apne walid Hazrat Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated `Abdullah bin `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ بْنِ عُمَرَ، عَنْ أَبِيهِ ـ رضى الله عنه ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم أُرِيَ وَهْوَ فِي مُعَرَّسِهِ مِنْ ذِي الْحُلَيْفَةِ فِي بَطْنِ الْوَادِي، فَقِيلَ لَهُ إِنَّكَ بِبَطْحَاءَ مُبَارَكَةٍ‏.‏ فَقَالَ مُوسَى وَقَدْ أَنَاخَ بِنَا سَالِمٌ بِالْمُنَاخِ الَّذِي كَانَ عَبْدُ اللَّهِ يُنِيخُ بِهِ، يَتَحَرَّى مُعَرَّسَ رَسُولِ اللَّهِ صلى الله عليه وسلم وَهْوَ أَسْفَلُ مِنَ الْمَسْجِدِ الَّذِي بِبَطْنِ الْوَادِي، بَيْنَهُ وَبَيْنَ الطَّرِيقِ وَسَطٌ مِنْ ذَلِكَ‏.‏",
-      "hinglishText": "<p>While Nabi (ﷺ) was passing the night at his place of rest in Dhul-Hulaifa in the bottom of the valley (of Aqiq), he saw a dream and it was said to him, \"You are in a blessed valley.\" Musa said, \"Salim let our camels kneel at the place where `Abdullah used to make his camel kneel, seeking the place where Allah ke Rasool (ﷺ) used to take a rest, which is situated below the Masjid which is in the bottom of the valley; it is midway between the Masjid and the road</p>",
-      "englishText": "<p>While the Prophet (ﷺ) was passing the night at his place of rest in Dhul-Hulaifa in the bottom of the valley (of Aqiq), he saw a dream and it was said to him, \"You are in a blessed valley.\" Musa said, \"Salim let our camels kneel at the place where `Abdullah used to make his camel kneel, seeking the place where Allah's Messenger (ﷺ) used to take a rest, which is situated below the mosque which is in the bottom of the valley; it is midway between the mosque and the road</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Zul-Hulaifah me wadi-e-Aqiq ke mubarak maqam ke silsile me:</p>\n<ul>\n  <li><strong>Mubarak Zameen:</strong> \"Nabi Kareem (ﷺ) ne Zul-Hulaifah ki wadi me raat guzari to khwab me farmaya gaya: 'Aap ek mubarak maidaan (wadi-e-mubarakah) me thehre hue hain.'\"</li>\n</ul>",
+      "englishText": "<p>Salim reported from his father Abdullah bin 'Umar (رضي الله عنهما):</p>\n<ul>\n  <li><strong>The blessed valley:</strong> \"While the Prophet (ﷺ) was resting overnight at Dhul-Hulaifah in the basin of the valley of Al-'Aqiq, he was informed in a dream: 'You are halting in a blessed, fertile valley.'\"</li>\n</ul>",
+      "summaryMessage": "Mubarak zameeno aur wadiyon me qayam karna aur wahan ibadat karna barkat ka baais hai.",
+      "summaryMessageEnglish": "Halting and supplicating in spiritually blessed terrains confers profound divine barakah.",
       "reference": "Sahih al-Bukhari 2336",
       "inBookRef": "Book 41, Hadith 17",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 17"
@@ -446,13 +473,13 @@
       "id": 18,
       "globalNum": 2337,
       "chapterNum": 16,
-      "narrator": "Riwayat hai: `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Umar bin Al-Khattab (رضي الله عنه) se:",
       "narratorEnglish": "Narrated `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا شُعَيْبُ بْنُ إِسْحَاقَ، عَنِ الأَوْزَاعِيِّ، قَالَ حَدَّثَنِي يَحْيَى، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنْ عُمَرَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ اللَّيْلَةَ أَتَانِي آتٍ مِنْ رَبِّي وَهْوَ بِالْعَقِيقِ أَنْ صَلِّ فِي هَذَا الْوَادِي الْمُبَارَكِ وَقُلْ عُمْرَةٌ فِي حَجَّةٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>While Nabi (ﷺ) was in Al-`Aqiq</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Someone (meaning Jibreel (عليه السلام)) came to me from my Lord tonight (in my dream) and said, 'Offer the namaz in this blessed valley and say (I intend to perform) `Umra along with Hajj (together)\"</li>\n</ul>",
-      "englishText": "<p>While the Prophet (ﷺ) was in Al-`Aqiq</p>\n<ul>\n  <li><strong>he said:</strong> \"Someone (meaning Gabriel) came to me from my Lord tonight (in my dream) and said, 'Offer the prayer in this blessed valley and say (I intend to perform) `Umra along with Hajj (together)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Hazrat Umar (رضي الله عنه) ne farmaya ke Nabi Kareem (ﷺ) jab Wadi-e-Aqiq me the to farmaya:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Aaj raat mere Rab ki taraf se aane wale (Jibreel) ne aakar kaha: 'Is mubarak wadi me namaz padhein aur kahein ke Umrah Hajj me shamil hai.'\"</li>\n</ul>",
+      "englishText": "<p>'Umar bin Al-Khattab (رضي الله عنه) reported that the Prophet (ﷺ) stated while resting in Al-'Aqiq:</p>\n<ul>\n  <li><strong>The heavenly instruction:</strong> \"Tonight a messenger (Gabriel) arrived from my Lord commanding: 'Perform prayer in this blessed valley and declare: An 'Umrah combined with Hajj.'\"</li>\n</ul>",
+      "summaryMessage": "Wadi-e-Aqiq ki sar-zameen Allah ke nazdeek mubarak hai aur wahan namaz ki azeem fazilat hai.",
+      "summaryMessageEnglish": "The valley of Al-'Aqiq holds sacred dignity, sanctified as a blessed station for prayer and pilgrimage declarations.",
       "reference": "Sahih al-Bukhari 2337",
       "inBookRef": "Book 41, Hadith 18",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 18"
@@ -461,13 +488,13 @@
       "id": 19,
       "globalNum": 2338,
       "chapterNum": 17,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَحْمَدُ بْنُ الْمِقْدَامِ، حَدَّثَنَا فُضَيْلُ بْنُ سُلَيْمَانَ، حَدَّثَنَا مُوسَى، أَخْبَرَنَا نَافِعٌ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم‏.‏ وَقَالَ عَبْدُ الرَّزَّاقِ أَخْبَرَنَا ابْنُ جُرَيْجٍ قَالَ حَدَّثَنِي مُوسَى بْنُ عُقْبَةَ عَنْ نَافِعٍ عَنِ ابْنِ عُمَرَ أَنَّ عُمَرَ بْنَ الْخَطَّابِ ـ رضى الله عنهما ـ أَجْلَى الْيَهُودَ وَالنَّصَارَى مِنْ أَرْضِ الْحِجَازِ، وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَمَّا ظَهَرَ عَلَى خَيْبَرَ أَرَادَ إِخْرَاجَ الْيَهُودِ مِنْهَا، وَكَانَتِ الأَرْضُ حِينَ ظَهَرَ عَلَيْهَا لِلَّهِ وَلِرَسُولِهِ صلى الله عليه وسلم وَلِلْمُسْلِمِينَ، وَأَرَادَ إِخْرَاجَ الْيَهُودِ، مِنْهَا فَسَأَلَتِ الْيَهُودُ رَسُولَ اللَّهِ صلى الله عليه وسلم لِيُقِرَّهُمْ بِهَا أَنْ يَكْفُوا عَمَلَهَا وَلَهُمْ نِصْفُ الثَّمَرِ، فَقَالَ لَهُمْ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ نُقِرُّكُمْ بِهَا عَلَى ذَلِكَ مَا شِئْنَا ‏\"‏‏.‏ فَقَرُّوا بِهَا حَتَّى أَجْلاَهُمْ عُمَرُ إِلَى تَيْمَاءَ وَأَرِيحَاءَ‏.‏",
-      "hinglishText": "<p>`Umar expelled the Jews and the Christians from Hijaz.  When Allah ke Rasool (ﷺ) had conquered Khaibar, he wanted to expel the Jews from it as its land became the property of Allah, His Apostle, and the Muslims.  Allah ke Rasool (ﷺ) intended to expel the Jews but they requested him to let them stay there on the condition that they would do the labor and get half of the fruits.</p>\n<p>Allah ke Rasool (ﷺ) told them, \"We will let you stay on this condition, as long as we wish.\" So, they (i.e.  Jews) kept on living there until `Umar forced them to go towards Taima' and Ariha</p>",
-      "englishText": "<p>`Umar expelled the Jews and the Christians from Hijaz.  When Allah's Messenger (ﷺ) had conquered Khaibar, he wanted to expel the Jews from it as its land became the property of Allah, His Apostle, and the Muslims.  Allah's Messenger (ﷺ) intended to expel the Jews but they requested him to let them stay there on the condition that they would do the labor and get half of the fruits.</p>\n<p>Allah's Messenger (ﷺ) told them, \"We will let you stay on this condition, as long as we wish.\" So, they (i.e.  Jews) kept on living there until `Umar forced them to go towards Taima' and Ariha</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Khaibar ke Yahood ki zameen aur unki jala-watani ke mutalliq:</p>\n<ul>\n  <li><strong>Khaibar ka ahed aur jala-watani:</strong> \"Jab Rasoolullah (ﷺ) ne Khaibar fatah farmaya to Yahood ne darkhwast ki ke unhe zameen par rehne diya jaye taake wo kheti karein aur aadhi fasal lein. Aap (ﷺ) ne farmaya: 'Hum tumhe us waqt tak rehne denge jab tak Allah chahega.' Phir Hazrat Umar (رضي الله عنه) ne apne daur-e-khilafat me unhe Hijaz se nikal diya jab unhone fasaad kiya.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Umar (رضي الله عنهما) reported:</p>\n<ul>\n  <li><strong>The Khaibar lease and evacuation:</strong> \"When Allah's Messenger (ﷺ) conquered Khaibar, the Jews appealed to remain working the fields for half the harvest. The Prophet permitted: 'We settle you upon these terms for as long as Allah wills.' Later, Caliph 'Umar evacuated them when they caused civil discord and breach of trust.\"</li>\n</ul>",
+      "summaryMessage": "Muahide me 'jab tak munasib samjha jaye' ki shart jaiz hai; aur bad-ahdi par muahida khatam kiya ja sakta hai.",
+      "summaryMessageEnglish": "Tenancy agreements may stipulate discretionary termination; treason or hostility justifies the revocation of residential treaties.",
       "reference": "Sahih al-Bukhari 2338",
       "inBookRef": "Book 41, Hadith 19",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 19"
@@ -476,13 +503,13 @@
       "id": 20,
       "globalNum": 2339,
       "chapterNum": 18,
-      "narrator": "Riwayat hai: Rafi` bin Khadij (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Rafi' bin Khadij (رضي الله عنه) apne chacha Zuhair (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Rafi` bin Khadij (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا الأَوْزَاعِيُّ، عَنْ أَبِي النَّجَاشِيِّ، مَوْلَى رَافِعِ بْنِ خَدِيجٍ سَمِعْتُ رَافِعَ بْنَ خَدِيجِ بْنِ رَافِعٍ، عَنْ عَمِّهِ، ظُهَيْرِ بْنِ رَافِعٍ قَالَ ظُهَيْرٌ لَقَدْ نَهَانَا رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ أَمْرٍ كَانَ بِنَا رَافِقًا‏.‏ قُلْتُ مَا قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَهْوَ حَقٌّ‏.‏ قَالَ دَعَانِي رَسُولُ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ مَا تَصْنَعُونَ بِمَحَاقِلِكُمْ ‏\"‏‏.‏ قُلْتُ نُؤَاجِرُهَا عَلَى الرُّبُعِ وَعَلَى الأَوْسُقِ مِنَ التَّمْرِ وَالشَّعِيرِ‏.‏ قَالَ ‏\"‏ لا تَفْعَلُوا ازْرَعُوهَا أَوْ أَزْرِعُوهَا أَوْ أَمْسِكُوهَا ‏\"‏‏.‏ قَالَ رَافِعٌ قُلْتُ سَمْعًا وَطَاعَةً‏.‏",
-      "hinglishText": "<p>My uncle Zuhair said, \"Allah ke Rasool (ﷺ) forbade us to do a thing which was a source of help to us.\" Maine arz kiya, \"Whatever Allah ke Rasool (ﷺ) said was right.\"</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Allah ke Rasool (ﷺ) sent for me and asked, 'What are you doing with your farms?' I replied, 'We give our farms on rent on the basis that we get the yield produced at the banks of the water streams (rivers) for the rent, or rent it for some Wasqs of barley and dates.' Allah ke Rasool (ﷺ) said, 'Do not do so, but cultivate (the land) yourselves or let it be cultivated by others gratis, or keep it uncultivated.' Maine arz kiya, 'We hear and obey\"</li>\n</ul>",
-      "englishText": "<p>My uncle Zuhair said, \"Allah's Messenger (ﷺ) forbade us to do a thing which was a source of help to us.\" I said, \"Whatever Allah's Messenger (ﷺ) said was right.\"</p>\n<ul>\n  <li><strong>He said:</strong> \"Allah's Messenger (ﷺ) sent for me and asked, 'What are you doing with your farms?' I replied, 'We give our farms on rent on the basis that we get the yield produced at the banks of the water streams (rivers) for the rent, or rent it for some Wasqs of barley and dates.' Allah's Messenger (ﷺ) said, 'Do not do so, but cultivate (the land) yourselves or let it be cultivated by others gratis, or keep it uncultivated.' I said, 'We hear and obey\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Zuhair (رضي الله عنه) ne farmaya ke Rasoolullah (ﷺ) ne hamein ek aisi cheez se mana farmaya jo hamare liye nafa-bakhsh thi. Maine kaha: 'Jo Rasoolullah (ﷺ) farmayein wahi barhaq hai.'</p>\n<ul>\n  <li><strong>Nehron ke kinaray ki fasal ki shart:</strong> \"Unhone bataya: 'Rasoolullah (ﷺ) ne mujhe bulaya aur pucha: Tum apni zameeno ka kya karte ho? Maine arz kiya: Hum zameen is shart par dete hain ke nehron ke kinaray ki fasal ya kuch wasaq khajoor-o-jau hum lenge. Aap (ﷺ) ne farmaya: Aisa na karo; ya to khud kheti karo ya apne kisi bhai ko muft kheti karne do, warna zameen ko khali rehne do!' Maine arz kiya: Humne suna aur itaat ki.'\"</li>\n</ul>",
+      "englishText": "<p>Rafi' bin Khadij related from his uncle Zuhair (رضي الله عنه):</p>\n<ul>\n  <li><strong>Prohibiting stream-bank reservations:</strong> \"Zuhair stated: 'Allah's Messenger (ﷺ) summoned me and asked how we leased our fields. I replied: We lease them on condition of reserving the harvest bordering watercourses, or for specific Wasqs of dates and barley. The Prophet (ﷺ) instructed: Do not do so; either cultivate it yourselves or grant it gratis to your brethren, or leave it untilled. I replied: We hear and obey.'\"</li>\n</ul>",
+      "summaryMessage": "Kisan par aisi shartein lagana jisse sara nafa malik ka ho aur sara nuqsan kisan ka, shariat me sakht mamnoo hai.",
+      "summaryMessageEnglish": "Imposing exploitative conditions wherein landlords claim secure canal banks while leaving drought-prone zones to tenants is strictly prohibited.",
       "reference": "Sahih al-Bukhari 2339",
       "inBookRef": "Book 41, Hadith 20",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 20"
@@ -491,13 +518,13 @@
       "id": 21,
       "globalNum": 2341,
       "chapterNum": 18,
-      "narrator": "Riwayat hai: Jabir (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Jabir bin Abdullah aur Abu Hurairah (رضي الله عنهم) se:",
       "narratorEnglish": "Narrated Jabir (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، أَخْبَرَنَا الأَوْزَاعِيُّ، عَنْ عَطَاءٍ، عَنْ جَابِرٍ ـ رضى الله عنه ـ قَالَ كَانُوا يَزْرَعُونَهَا بِالثُّلُثِ وَالرُّبُعِ وَالنِّصْفِ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ مَنْ كَانَتْ لَهُ أَرْضٌ فَلْيَزْرَعْهَا أَوْ لِيَمْنَحْهَا، فَإِنْ لَمْ يَفْعَلْ فَلْيُمْسِكْ أَرْضَهُ ‏\"‏‏.‏ وَقَالَ الرَّبِيعُ بْنُ نَافِعٍ أَبُو تَوْبَةَ حَدَّثَنَا مُعَاوِيَةُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مَنْ كَانَتْ لَهُ أَرْضٌ فَلْيَزْرَعْهَا أَوْ لِيَمْنَحْهَا أَخَاهُ، فَإِنْ أَبَى فَلْيُمْسِكْ أَرْضَهُ ‏\"‏‏.‏",
-      "hinglishText": "<p>The people used to rent their land for cultivation for one-third, one-fourth or half its yield.</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Whoever has land should cultivate it himself or give it to his (Muslim) brother gratis; otherwise keep it uncultivated.\"</li>\n</ul>",
-      "englishText": "<p>The people used to rent their land for cultivation for one-third, one-fourth or half its yield. The Prophet said, \"Whoever has land should cultivate it himself or give it to his (Muslim) brother gratis; otherwise keep it uncultivated.\" Narrated Abu Huraira:</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Whoever has land should cultivate it himself or give it to his (Muslim) brother gratis; otherwise he should keep it uncultivated\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Sahaba-e-Karam zameen ek-tihai (1/3), ek-chothai (1/4) ya aadhi paidaawar par diya karte the:</p>\n<ul>\n  <li><strong>Hukm-e-Nabawi:</strong> \"Nabi Kareem (ﷺ) ne farmaya: 'Jiske paas fazaaye zameen ho use chahiye ke wo khud uspar kheti kare ya apne musalman bhai ko bila-muawza kheti karne ke liye de de; agar yeh na kare to apni zameen ko roke rakhe (kheti na kare).'\"</li>\n</ul>",
+      "englishText": "<p>Jabir bin 'Abdullah and Abu Hurairah (رضي الله عنهم) reported:</p>\n<ul>\n  <li><strong>Exhortation to generous sharing:</strong> \"People used to lease lands for a third, a fourth, or half of their yields. The Prophet (ﷺ) declared: 'Whoever owns land should cultivate it himself or offer it gratis to his brother; otherwise, let him retain it uncultivated.'\"</li>\n</ul>",
+      "summaryMessage": "Zameen ko bila-ujrat apne kisi ghareeb bhai ke hawale karna azeem sakhawat aur sadqah hai.",
+      "summaryMessageEnglish": "Loaning surplus arable acreage without cost to an impoverished believer constitutes exceptional benevolence.",
       "reference": "Sahih al-Bukhari 2341",
       "inBookRef": "Book 41, Hadith 21",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 21"
@@ -506,13 +533,13 @@
       "id": 22,
       "globalNum": 2342,
       "chapterNum": 18,
-      "narrator": "Riwayat hai: `Amr (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Amr bin Dinar (رحمه الله) se, Tawus (رحمه الله) se, Hazrat Ibn Abbas (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated `Amr (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قَبِيصَةُ، حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، قَالَ ذَكَرْتُهُ لِطَاوُسٍ فَقَالَ يُزْرِعُ، قَالَ ابْنُ عَبَّاسٍ ـ رضى الله عنهما ـ إِنَّ النَّبِيَّ صلى الله عليه وسلم لَمْ يَنْهَ عَنْهُ وَلَكِنْ قَالَ ‏ \"‏ أَنْ يَمْنَحَ أَحَدُكُمْ أَخَاهُ خَيْرٌ لَهُ مِنْ أَنْ يَأْخُذَ شَيْئًا مَعْلُومًا ‏\"‏‏.‏",
-      "hinglishText": "<p>When I mentioned it (i.e. the narration of Rafi` 'bin Khadij: no. 532) to Tawus,</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"It is permissible to rent the land for cultivation, for Ibn `Abbas said, 'Nabi (ﷺ) did not forbid that, but said: One had better give the land to one's brother gratis rather than charge a certain amount for it\"</li>\n</ul>",
-      "englishText": "<p>When I mentioned it (i.e. the narration of Rafi` 'bin Khadij: no. 532) to Tawus,</p>\n<ul>\n  <li><strong>he said:</strong> \"It is permissible to rent the land for cultivation, for Ibn `Abbas said, 'The Prophet (ﷺ) did not forbid that, but said: One had better give the land to one's brother gratis rather than charge a certain amount for it\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Jab maine Hazrat Rafi' bin Khadij ki riwayat ka tazkira Hazrat Tawus se kiya:</p>\n<ul>\n  <li><strong>Ibn Abbas ki wazahat:</strong> \"Tawus ne farmaya: 'Zameen batai par dena bilkul jaiz hai. Hazrat Ibn Abbas (رضي الله عنهما) ne farmaya ke Nabi Kareem (ﷺ) ne ise qatai tor par haraam nahi farmaya tha, balke Aap (ﷺ) ne bhalai ki targheeb dete hue farmaya tha ke: Agar koi apne bhai ko muft zameen kheti ke liye de de to yeh usse behtar hai ke wo usse makhsoos ujrat ya hissa le.'\"</li>\n</ul>",
+      "englishText": "<p>'Amr bin Dinar related that upon quoting Rafi' bin Khadij's hadith to Tawus:</p>\n<ul>\n  <li><strong>Clarification by Ibn 'Abbas:</strong> \"Tawus commented: 'Renting land on shares is permissible. Ibn 'Abbas clarified that the Prophet did not declare it absolutely prohibited, but remarked as a moral preference: It is far better for a person to grant land gratis to his brother than to take a stipulated charge for it.'\"</li>\n</ul>",
+      "summaryMessage": "Batai par zameen dena jaiz hai, albatta baghair kiraye ke muft dena ajar-o-sawab ke aetibar se afzal hai.",
+      "summaryMessageEnglish": "Crop-sharing agreements are legally valid; however, offering land gratis to a brother yields superior heavenly reward.",
       "reference": "Sahih al-Bukhari 2342",
       "inBookRef": "Book 41, Hadith 22",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 22"
@@ -521,13 +548,13 @@
       "id": 23,
       "globalNum": 2344,
       "chapterNum": 18,
-      "narrator": "Riwayat hai: Nafi` (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Nafi' (رحمه الله) se, Hazrat Ibn Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Nafi` (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ نَافِعٍ، أَنَّ ابْنَ عُمَرَ ـ رضى الله عنهما ـ كَانَ يُكْرِي مَزَارِعَهُ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم وَأَبِي بَكْرٍ وَعُمَرَ وَعُثْمَانَ وَصَدْرًا مِنْ إِمَارَةِ مُعَاوِيَةَ‏.‏ ثُمَّ حُدِّثَ عَنْ رَافِعِ بْنِ خَدِيجٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم نَهَى عَنْ كِرَاءِ الْمَزَارِعِ، فَذَهَبَ ابْنُ عُمَرَ إِلَى رَافِعٍ فَذَهَبْتُ مَعَهُ، فَسَأَلَهُ فَقَالَ نَهَى النَّبِيُّ صلى الله عليه وسلم عَنْ كِرَاءِ الْمَزَارِعِ‏.‏ فَقَالَ ابْنُ عُمَرَ قَدْ عَلِمْتَ أَنَّا كُنَّا نُكْرِي مَزَارِعَنَا عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم بِمَا عَلَى الأَرْبِعَاءِ وَبِشَىْءٍ مِنَ التِّبْنِ‏.‏",
-      "hinglishText": "<p>Ibn `Umar used to rent his farms in the time of Abu Bakr, `Umar, `Uthman, and in the early days of Muawiya.  Then he was told the narration of Rafi` 'bin Khadij that Nabi (ﷺ) had forbidden the renting of farms.  Ibn `Umar went to Rafi` and I accompanied him.</p>\n<p>Unhone pucha Rafi` who replied that Nabi (ﷺ) had forbidden the renting of farms.  Ibn `Umar said, \"You know that we used to rent our farms in the lifetime of Allah ke Rasool (ﷺ) for the yield of the banks of the water streams (rivers) and for certain amount of figs</p>",
-      "englishText": "<p>Ibn `Umar used to rent his farms in the time of Abu Bakr, `Umar, `Uthman, and in the early days of Muawiya.  Then he was told the narration of Rafi` 'bin Khadij that the Prophet (ﷺ) had forbidden the renting of farms.  Ibn `Umar went to Rafi` and I accompanied him.</p>\n<p>He asked Rafi` who replied that the Prophet had forbidden the renting of farms.  Ibn `Umar said, \"You know that we used to rent our farms in the lifetime of Allah's Messenger (ﷺ) for the yield of the banks of the water streams (rivers) and for certain amount of figs</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Hazrat Ibn Umar (رضي الله عنهما) Hazrat Abu Bakr, Hazrat Umar, Hazrat Usman aur shuru-e-Muawiyah ke daur me zameen kiraye par diya karte the:</p>\n<ul>\n  <li><strong>Rafi' bin Khadij se daryaft:</strong> \"Jab unhe Rafi' bin Khadij ki hadees maloom hui to wo khud Rafi' ke paas daryaft karne gaye. Rafi' ne bataya ke Nabi (ﷺ) ne nehron ke kinaray ki fasal aur anjeer ki makhsoos sharton par zameen dene se mana farmaya tha. Is par Hazrat Ibn Umar ne ahtiyatan zameen kiraye par dena chhod diya.\"</li>\n</ul>",
+      "englishText": "<p>Nafi' reported that Ibn 'Umar (رضي الله عنهما) used to lease his agricultural land during the caliphates of Abu Bakr, 'Umar, 'Uthman, and early Mu'awiyah:</p>\n<ul>\n  <li><strong>Inquiring from Rafi' bin Khadij:</strong> \"When informed of Rafi's narration, Ibn 'Umar went directly to verify with him. Rafi' clarified that the Prophet prohibited contracts stipulating the yields of streamside crops or fixed quantities of produce. To uphold rigorous piety, Ibn 'Umar thereafter ceased renting out his land.\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Karam shariat ke ehkamat sunte hi ahtiyaat par amal karte hue mashkook muamlaat ko foran chhod diya karte the.",
+      "summaryMessageEnglish": "The Prophet's companions immediately exercised rigorous pious caution, forsaking questionable transactions upon hearing prophetic warnings.",
       "reference": "Sahih al-Bukhari 2344",
       "inBookRef": "Book 41, Hadith 23",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 23"
@@ -536,13 +563,13 @@
       "id": 24,
       "globalNum": 2345,
       "chapterNum": 18,
-      "narrator": "Riwayat hai: Salim (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Salim apne walid Hazrat Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Salim (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، أَخْبَرَنِي سَالِمٌ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ ـ رضى الله عنهما ـ قَالَ كُنْتُ أَعْلَمُ فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم أَنَّ الأَرْضَ تُكْرَى‏.‏ ثُمَّ خَشِيَ عَبْدُ اللَّهِ أَنْ يَكُونَ النَّبِيُّ صلى الله عليه وسلم قَدْ أَحْدَثَ فِي ذَلِكَ شَيْئًا لَمْ يَكُنْ يَعْلَمُهُ، فَتَرَكَ كِرَاءَ الأَرْضِ‏.‏",
-      "hinglishText": "<p>`Abdullah bin `Umar said, \"I knew that the land was rented for cultivation in the lifetime of Allah ke Rasool (ﷺ) .\" Later on Ibn `Umar was afraid that Nabi (ﷺ) had forbidden it, and he had no ilm of it, so he gave up renting his land</p>",
-      "englishText": "<p>`Abdullah bin `Umar said, \"I knew that the land was rented for cultivation in the lifetime of Allah's Apostle .\" Later on Ibn `Umar was afraid that the Prophet (ﷺ) had forbidden it, and he had no knowledge of it, so he gave up renting his land</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Hazrat Abdullah bin Umar (رضي الله عنهما) ke zameen kiraye par dene ke mutalliq:</p>\n<ul>\n  <li><strong>Ahtiyaat ka rawayya:</strong> \"Hazrat Abdullah bin Umar ne farmaya ke mujhe khoob maloom tha ke Nabi (ﷺ) ke zamane me zameen kheti ke liye di jaati thi, lekin baad me unhe andesha hua ke kahin Nabi (ﷺ) ne isme koi aisi baat mana na farmai ho jiska unhe ilm na ho, isliye unhone ahtiyatan zameen kiraye par dena band kar diya.\"</li>\n</ul>",
+      "englishText": "<p>Salim reported from his father Abdullah bin 'Umar (رضي الله عنهما):</p>\n<ul>\n  <li><strong>Precautionary abstention:</strong> \"'Abdullah bin 'Umar acknowledged that farmland was routinely leased during the lifetime of the Prophet; yet out of profound piety and concern lest the Prophet had forbidden aspects unknown to him, he abandoned renting his land.\"</li>\n</ul>",
+      "summaryMessage": "Taqwa aur ahtiyaat ka taqaza yeh hai ke agar kisi muamle me ikhtilaf ya shubha paida ho to insaan usse parhez kare.",
+      "summaryMessageEnglish": "Exemplary piety encourages refraining from matters enveloped in scholarly doubt to safeguard one's spiritual integrity.",
       "reference": "Sahih al-Bukhari 2345",
       "inBookRef": "Book 41, Hadith 24",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 24"
@@ -551,13 +578,13 @@
       "id": 25,
       "globalNum": 2347,
       "chapterNum": 19,
-      "narrator": "Riwayat hai: Hanzala bin Qais (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hanzalah bin Qais (رحمه الله) se, Hazrat Rafi' bin Khadij (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Hanzala bin Qais (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ، حَدَّثَنَا اللَّيْثُ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ حَنْظَلَةَ بْنِ قَيْسٍ، عَنْ رَافِعِ بْنِ خَدِيجٍ، قَالَ حَدَّثَنِي عَمَّاىَ، أَنَّهُمْ كَانُوا يُكْرُونَ الأَرْضَ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم بِمَا يَنْبُتُ عَلَى الأَرْبِعَاءِ أَوْ شَىْءٍ يَسْتَثْنِيهِ صَاحِبُ الأَرْضِ فَنَهَى النَّبِيُّ صلى الله عليه وسلم عَنْ ذَلِكَ فَقُلْتُ لِرَافِعٍ فَكَيْفَ هِيَ بِالدِّينَارِ وَالدِّرْهَمِ فَقَالَ رَافِعٌ لَيْسَ بِهَا بَأْسٌ بِالدِّينَارِ وَالدِّرْهَمِ‏.‏ وَقَالَ اللَّيْثُ وَكَانَ الَّذِي نُهِيَ عَنْ ذَلِكَ مَا لَوْ نَظَرَ فِيهِ ذَوُو الْفَهْمِ بِالْحَلاَلِ وَالْحَرَامِ لَمْ يُجِيزُوهُ، لِمَا فِيهِ مِنَ الْمُخَاطَرَةِ‏.‏",
-      "hinglishText": "<p>Rafi` bin Khadij said, \"My two uncles told me that they (i.e. the sahaba of Nabi (ﷺ)) used to rent the land in the lifetime of Nabi (ﷺ) for the yield on the banks of water streams (rivers) or for a portion of the yield stipulated by the owner of the land. Nabi (ﷺ) forbade it.\" Maine arz kiya to Rafi`, \"What about renting the land for Dinars and Dirhams?\"</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"There is no harm in renting for Dinars- Dirhams. Al-Laith said,\"</li>\n</ul>",
-      "englishText": "<p>Rafi` bin Khadij said, \"My two uncles told me that they (i.e. the companions of the Prophet) used to rent the land in the lifetime of the Prophet (ﷺ) for the yield on the banks of water streams (rivers) or for a portion of the yield stipulated by the owner of the land. The Prophet (ﷺ) forbade it.\" I said to Rafi`, \"What about renting the land for Dinars and Dirhams?\"</p>\n<ul>\n  <li><strong>He replied:</strong> \"There is no harm in renting for Dinars- Dirhams. Al-Laith said,\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Hazrat Rafi' bin Khadij (رضي الله عنه) ne farmaya ke mere chachaon ne bataya ke log nehron ke kinaray ki fasal ki shart par zameen kiraye par dete the jisse Nabi (ﷺ) ne mana farmaya:</p>\n<ul>\n  <li><strong>Dinaar aur Dirham par kiraya:</strong> \"Maine Hazrat Rafi' se daryaft kiya: 'Dinaar aur Dirham (naqad sonay-chandi) ke ewaz zameen kiraye par dene ke baare me kya hukm hai?' Unhone farmaya: 'Dinaar aur Dirham naqad kiraye par zameen dene me koi haraj nahi hai (yeh bilkul jaiz hai).'\"</li>\n</ul>",
+      "englishText": "<p>Hanzalah bin Qais reported from Rafi' bin Khadij (رضي الله عنه):</p>\n<ul>\n  <li><strong>Leasing land for currency:</strong> \"Rafi' related that his uncles were prohibited by the Prophet from leasing land for specific stream-side yields. I inquired from Rafi': 'What is the ruling on renting land for gold dinars and silver dirhams?' He replied: 'There is no harm whatsoever in leasing land for dinars and dirhams (cash rental is wholly permissible).'\"</li>\n</ul>",
+      "summaryMessage": "Zameen ko naqad paison (dinaar/dirham) ke badle saalana kiraye par dena bil-ittifaq jaiz aur be-shubha hai.",
+      "summaryMessageEnglish": "Renting agricultural land for fixed monetary currency (dinars and dirhams) is unanimously approved and completely free of ambiguity.",
       "reference": "Sahih al-Bukhari 2347",
       "inBookRef": "Book 41, Hadith 25",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 25"
@@ -566,13 +593,13 @@
       "id": 26,
       "globalNum": 2348,
       "chapterNum": 20,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ سِنَانٍ، حَدَّثَنَا فُلَيْحٌ، حَدَّثَنَا هِلاَلٌ، وَحَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا فُلَيْحٌ، عَنْ هِلاَلِ بْنِ عَلِيٍّ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَوْمًا يُحَدِّثُ وَعِنْدَهُ رَجُلٌ مِنْ أَهْلِ الْبَادِيَةِ ‏ \"‏ أَنَّ رَجُلاً مِنْ أَهْلِ الْجَنَّةِ اسْتَأْذَنَ رَبَّهُ فِي الزَّرْعِ فَقَالَ لَهُ أَلَسْتَ فِيمَا شِئْتَ قَالَ بَلَى وَلَكِنِّي أُحِبُّ أَنْ أَزْرَعَ‏.‏ قَالَ فَبَذَرَ فَبَادَرَ الطَّرْفَ نَبَاتُهُ وَاسْتِوَاؤُهُ وَاسْتِحْصَادُهُ، فَكَانَ أَمْثَالَ الْجِبَالِ فَيَقُولُ اللَّهُ دُونَكَ يَا ابْنَ آدَمَ، فَإِنَّهُ لاَ يُشْبِعُكَ شَىْءٌ ‏\"‏‏.‏ فَقَالَ الأَعْرَابِيُّ وَاللَّهِ لاَ تَجِدُهُ إِلاَّ قُرَشِيًّا أَوْ أَنْصَارِيًّا، فَإِنَّهُمْ أَصْحَابُ زَرْعٍ، وَأَمَّا نَحْنُ فَلَسْنَا بِأَصْحَابِ زَرْعٍ‏.‏ فَضَحِكَ النَّبِيُّ صلى الله عليه وسلم‏.‏",
-      "hinglishText": "<p>Once Nabi (ﷺ) was narrating (a story), while a bedouin was sitting with him.  \"One of the inhabitants of Jannat will ask Allah to allow him to cultivate the land.  Allah will ask him, 'Are you not living in the pleasures you like?' He will say, 'Yes, but I like to cultivate the land.' \" Nabi (ﷺ) added, \"When the man (will be permitted he) will sow the seeds and the plants will grow up and get ripe, ready for reaping and so on till it will be as huge as mountains within a wink.</p>\n<p>Allah will then say to him, 'O son of Adam (عليه السلام)!  Take here you are, gather (the yield); nothing satisfies you.' \" On that, the bedouin said, \"The man must be either from Quraish (i.e.  an emigrant) or an Ansari, for they are farmers, whereas we are not farmers.\" Nabi (ﷺ) smiled (at this)</p>",
-      "englishText": "<p>Once the Prophet (ﷺ) was narrating (a story), while a bedouin was sitting with him.  \"One of the inhabitants of Paradise will ask Allah to allow him to cultivate the land.  Allah will ask him, 'Are you not living in the pleasures you like?' He will say, 'Yes, but I like to cultivate the land.' \" The Prophet (ﷺ) added, \"When the man (will be permitted he) will sow the seeds and the plants will grow up and get ripe, ready for reaping and so on till it will be as huge as mountains within a wink.</p>\n<p>Allah will then say to him, 'O son of Adam!  Take here you are, gather (the yield); nothing satisfies you.' \" On that, the bedouin said, \"The man must be either from Quraish (i.e.  an emigrant) or an Ansari, for they are farmers, whereas we are not farmers.\" The Prophet (ﷺ) smiled (at this)</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ek martaba bayaan farma rahe the aur ek dehati (badwi) paas baitha tha:</p>\n<ul>\n  <li><strong>Jannat me kheti ka shauq:</strong> \"Aap (ﷺ) ne farmaya: 'Jannatiyon me se ek shakhs apne Rab se arz karega ke use kheti-baari karne ki ijazat de di jaye. Allah Ta'ala farmayega: Kya tum apni man-pasand nematon me nahi ho? Wo kahega: Haan ya Rab, magar mujhe kheti karne ka shauq hai! Chunanche wo beej daalega to palk jhapkte hi fasal ugegi, pak kar tayyar hogi aur pahadon ke barabar uske galle ke dher lag jayenge! Allah Ta'ala farmayega: Aye Ibn Adam! Yeh le, samet le! Tujhe to koi cheez sair nahi kar sakti!'\"</li>\n  <li><strong>Dehati ka dilchasp tabsira:</strong> \"Yeh sun kar dehati ne arz kiya: 'Khuda ki qasam! Wo shakhs zaroor ya to Quraishi hoga ya Ansari; kyunki wahi log kheti-baari karte hain, hum (badwi) to kisan nahi hain!' Is par Rasoolullah (ﷺ) muskura diye.\"</li>\n</ul>",
+      "englishText": "<p>Abu Hurairah (رضي الله عنه) narrated that while the Prophet (ﷺ) was speaking, a bedouin was sitting in his presence:</p>\n<ul>\n  <li><strong>Agriculture in Paradise:</strong> \"The Prophet (ﷺ) said: 'One of the dwellers of Paradise will petition his Lord to permit him to farm. Allah will ask: Are you not already immersed in whatever delight you desire? He will answer: Yes, my Lord, but I love cultivating the soil! So he will sow seeds, and in the twinkling of an eye the crop will germinate, mature, and yield harvest mounds huge as mountains! Allah will proclaim: Take this, O son of Adam, for nothing satisfies your longing!'\"</li>\n  <li><strong>The bedouin's witty remark:</strong> \"Hearing this, the bedouin exclaimed: 'By Allah, that man must be either a Quraishi or an Ansari, for they are avid farmers, whereas we bedouins are not farmers!' Whereupon the Prophet (ﷺ) smiled.\"</li>\n</ul>",
+      "summaryMessage": "Jannat aisi azeem jagah hai jahan momin ki har jaiz khwahish foran poori ki jayegi.",
+      "summaryMessageEnglish": "Paradise is the sublime realm where every righteous longing and wholesome passion is instantaneously fulfilled by Allah.",
       "reference": "Sahih al-Bukhari 2348",
       "inBookRef": "Book 41, Hadith 26",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 26"
@@ -581,13 +608,13 @@
       "id": 27,
       "globalNum": 2349,
       "chapterNum": 21,
-      "narrator": "Riwayat hai: Sahl bin Sa`d (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Sahl bin Sa'd (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Sahl bin Sa`d (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا يَعْقُوبُ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ ـ رضى الله عنه ـ أَنَّهُ قَالَ إِنَّا كُنَّا نَفْرَحُ بِيَوْمِ الْجُمُعَةِ، كَانَتْ لَنَا عَجُوزٌ تَأْخُذُ مِنْ أُصُولِ سِلْقٍ لَنَا كُنَّا نَغْرِسُهُ فِي أَرْبِعَائِنَا فَتَجْعَلُهُ فِي قِدْرٍ لَهَا فَتَجْعَلُ فِيهِ حَبَّاتٍ مِنْ شَعِيرٍ لاَ أَعْلَمُ إِلاَّ أَنَّهُ قَالَ لَيْسَ فِيهِ شَحْمٌ وَلاَ وَدَكٌ، فَإِذَا صَلَّيْنَا الْجُمُعَةَ زُرْنَاهَا فَقَرَّبَتْهُ، إِلَيْنَا فَكُنَّا نَفْرَحُ بِيَوْمِ الْجُمُعَةِ مِنْ أَجْلِ ذَلِكَ وَمَا كُنَّا نَتَغَدَّى وَلاَ نَقِيلُ إِلاَّ بَعْدَ الْجُمُعَةَ‏.‏",
-      "hinglishText": "<p>We used to be very happy on Friday as an old lady used to cut some roots of the Silq, which we used to plant on the banks of our small water streams, and cook them in a pot of her's, adding to them, some grains of barley.  (Ya'qub, the sub-narrator said, \"I think the narrator mentioned that the food did not contain fat or melted fat (taken from meat).\") When we offered the Friday namaz we would go to her and she would serve us with the dish.  So, we used to be happy on Fridays because of that.</p>\n<p>We used not to take our meals or the midday nap except after the Jumua namaz (i.e.  Friday namaz)</p>",
-      "englishText": "<p>We used to be very happy on Friday as an old lady used to cut some roots of the Silq, which we used to plant on the banks of our small water streams, and cook them in a pot of her's, adding to them, some grains of barley.  (Ya'qub, the sub-narrator said, \"I think the narrator mentioned that the food did not contain fat or melted fat (taken from meat).\") When we offered the Friday prayer we would go to her and she would serve us with the dish.  So, we used to be happy on Fridays because of that.</p>\n<p>We used not to take our meals or the midday nap except after the Jumua prayer (i.e.  Friday prayer)</p>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Sahaba-e-Karam ka Juma ke din ka mamool aur khushi ka bayaan:</p>\n<ul>\n  <li><strong>Juma ka mubarak khana:</strong> \"Hum log Juma ke din bohot khush hote the; kyunki ek zaeefa (boodhi aurat) theen jo nehron ke kinaray ugi hui 'Silq' (paalak ya chukandar ki jadh) kaat kar laati theen aur unhe handya me jau ke daano ke sath pakati theen. Usme koi charbi ya gosht nahi hota tha. Jab hum Juma ki namaz ada kar lete to unki khidmat me hazir hote aur wo hamein yeh khana pesh karteen. Hum Juma ke din namaz ke baad hi khana khate aur qayloolah (dopahar ka aaram) karte the.\"</li>\n</ul>",
+      "englishText": "<p>Sahl bin Sa'd (رضي الله عنه) reported regarding the Friday customs of the companions:</p>\n<ul>\n  <li><strong>The cherished Friday meal:</strong> \"We rejoiced exceedingly on Fridays because an elderly woman used to harvest Silq (beet greens/chard) growing alongside our irrigation streams and boil them in a pot with grains of barley, without fat or meat. After completing the Friday congregational prayer, we would visit her and she would serve us this dish. We never took our midday meal or nap except after the Friday prayer.\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Karam ki saada zindagi, aapas ki mohabbat aur Juma ke din ki barkaat me azeem sabaq hai.",
+      "summaryMessageEnglish": "The humble lifestyle of the Prophet's companions and their communal joy on Fridays reflect pure spiritual contentment.",
       "reference": "Sahih al-Bukhari 2349",
       "inBookRef": "Book 41, Hadith 27",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 27"
@@ -596,13 +623,13 @@
       "id": 28,
       "globalNum": 2350,
       "chapterNum": 21,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ يَقُولُونَ إِنَّ أَبَا هُرَيْرَةَ يُكْثِرُ الْحَدِيثَ‏.‏ وَاللَّهُ الْمَوْعِدُ، وَيَقُولُونَ مَا لِلْمُهَاجِرِينَ وَالأَنْصَارِ لاَ يُحَدِّثُونَ مِثْلَ أَحَادِيثِهِ وَإِنَّ إِخْوَتِي مِنَ الْمُهَاجِرِينَ كَانَ يَشْغَلُهُمُ الصَّفْقُ بِالأَسْوَاقِ، وَإِنَّ إِخْوَتِي مِنَ الأَنْصَارِ كَانَ يَشْغَلُهُمْ عَمَلُ أَمْوَالِهِمْ، وَكُنْتُ امْرَأً مِسْكِينًا أَلْزَمُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَلَى مِلْءِ بَطْنِي، فَأَحْضُرُ حِينَ يَغِيبُونَ وَأَعِي حِينَ يَنْسَوْنَ، وَقَالَ النَّبِيُّ صلى الله عليه وسلم يَوْمًا ‏\"‏ لَنْ يَبْسُطَ أَحَدٌ مِنْكُمْ ثَوْبَهُ حَتَّى أَقْضِيَ مَقَالَتِي هَذِهِ، ثُمَّ يَجْمَعَهُ إِلَى صَدْرِهِ، فَيَنْسَى مِنْ مَقَالَتِي شَيْئًا أَبَدًا ‏\"‏‏.‏ فَبَسَطْتُ نَمِرَةً لَيْسَ عَلَىَّ ثَوْبٌ غَيْرَهَا، حَتَّى قَضَى النَّبِيُّ صلى الله عليه وسلم مَقَالَتَهُ، ثُمَّ جَمَعْتُهَا إِلَى صَدْرِي، فَوَالَّذِي بَعَثَهُ بِالْحَقِّ مَا نَسِيتُ مِنْ مَقَالَتِهِ تِلْكَ إِلَى يَوْمِي هَذَا، وَاللَّهِ لَوْلاَ آيَتَانِ فِي كِتَابِ اللَّهِ مَا حَدَّثْتُكُمْ شَيْئًا أَبَدًا ‏{‏إِنَّ الَّذِينَ يَكْتُمُونَ مَا أَنْزَلْنَا مِنَ الْبَيِّنَاتِ‏}‏ إِلَى قَوْلِهِ ‏{‏الرَّحِيمُ‏}‏",
-      "hinglishText": "<p>The people say that Abu Huraira narrates too many narrations. In fact Allah knows whether I say the sach / haq or not. They also ask, \"Why do the emigrants and the Ansar not narrate as he does?\" In fact, my emigrant brethren were busy trading in the markets, and my Ansar brethren were busy with their properties. I was a poor man keeping the company of Allah ke Rasool (ﷺ) and was satisfied with what filled my stomach. So, I used to be present while they (i.e. the emigrants and the Ansar) were absent, and I used to remember while they forgot (the Hadith). One day</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Whoever spreads his sheet till I finish this statement of mine and then gathers it on his chest, will never forget anything of my statement.\"</li>\n</ul>",
-      "englishText": "<p>The people say that Abu Huraira narrates too many narrations. In fact Allah knows whether I say the truth or not. They also ask, \"Why do the emigrants and the Ansar not narrate as he does?\" In fact, my emigrant brethren were busy trading in the markets, and my Ansar brethren were busy with their properties. I was a poor man keeping the company of Allah's Messenger (ﷺ) and was satisfied with what filled my stomach. So, I used to be present while they (i.e. the emigrants and the Ansar) were absent, and I used to remember while they forgot (the Hadith). One day</p>\n<ul>\n  <li><strong>the Prophet (ﷺ) said:</strong> \"Whoever spreads his sheet till I finish this statement of mine and then gathers it on his chest, will never forget anything of my statement.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Kheti Baari Ke Masail ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Agriculture.",
+      "hinglishText": "<p>Hazrat Abu Hurairah (رضي الله عنه) ne kaseer ahadees riwayat karne ki wajah bayan farmai:</p>\n<ul>\n  <li><strong>Hifz-e-Hadees ka raaz:</strong> \"Log kehte hain ke Abu Hurairah bohot ahadees bayan karta hai. Mere Muhajir bhai bazaaron me tijarat me masroof rehte the aur mere Ansar bhai apni zameeno aur kheti-baari me mashghool the; jabki main ek ghareeb shakhs tha jo pet bharne par qana'at kar ke har waqt Rasoolullah (ﷺ) ke sath rehta tha. Main us waqt hazir rehta tha jab wo ghaib hote the, aur mujhe wo baatein yaad rehti theen jo wo bhool jaate the.\"</li>\n  <li><strong>Nabi (ﷺ) ki dua aur chadar ka mojaza:</strong> \"Ek din Nabi Kareem (ﷺ) ne farmaya: 'Jo shakhs apni chadar bichha de jab tak main apni guftagu poori karoon, phir use apne seene se laga le, wo meri koi baat kabhi nahi bhoolega!' Maine apni chadar bichha di aur jab Aap (ﷺ) ne guftagu khatam ki to maine use apne seene se laga liya; us zaat ki qasam jiske haath me meri jaan hai, uske baad main Nabi (ﷺ) ki koi baat kabhi nahi bhoola!\"</li>\n</ul>",
+      "englishText": "<p>Abu Hurairah (رضي الله عنه) explained why he transmitted more hadiths than other companions:</p>\n<ul>\n  <li><strong>The devotion of Abu Hurairah:</strong> \"People wonder why Abu Hurairah narrates so abundantly. My Emigrant brothers were occupied with trading in the bazaars, and my Ansari brothers were tending to their farms and groves; whereas I was a poor man of the Suffah, content with mere sustenance, constantly accompanying Allah's Messenger (ﷺ). I was present when they were absent, and I memorized what they forgot.\"</li>\n  <li><strong>The miracle of the Prophet's mantle:</strong> \"One day the Prophet (ﷺ) said: 'Whoever spreads his mantle until I conclude my discourse and then gathers it to his chest will never forget anything I say.' I spread my mantle, and when he finished, I folded it to my chest. By Him in Whose Hand is my soul, I never forgot a single word thereafter!\"</li>\n</ul>",
+      "summaryMessage": "Deen ke ilm ke liye waqt nikalna aur Rasoolullah (ﷺ) ki suhbat ikhtiyar karna azeem daulat aur barkat ka sabab hai.",
+      "summaryMessageEnglish": "Total dedication to sacred prophetic learning transcends material wealth; the Prophet's miraculous blessing granted Abu Hurairah unparalleled retention.",
       "reference": "Sahih al-Bukhari 2350",
       "inBookRef": "Book 41, Hadith 28",
       "uscMsaRef": "Vol. 1, Book 41, Hadith 28"

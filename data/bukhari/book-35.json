@@ -11,7 +11,8 @@
       "hadithNums": [
         2239,
         2239.2
-      ]
+      ],
+      "titleHinglish": "Tay shuda maloom paimane (kayl-e-ma'loom) ke sath peshgi sauda (Salam)"
     },
     {
       "num": 2,
@@ -22,7 +23,8 @@
         2240.2,
         2241,
         2243
-      ]
+      ],
+      "titleHinglish": "Tay shuda maloom wazan (wazn-e-ma'loom) ke sath Salam"
     },
     {
       "num": 3,
@@ -32,7 +34,8 @@
         2244,
         2245,
         2246
-      ]
+      ],
+      "titleHinglish": "Aise shakhs se Salam karna jiske paas saude ke waqt fasal moujood na ho"
     },
     {
       "num": 4,
@@ -41,7 +44,8 @@
       "hadithNums": [
         2248,
         2250
-      ]
+      ],
+      "titleHinglish": "Khajoor ke phal me peshgi sauda (Salam)"
     },
     {
       "num": 5,
@@ -49,7 +53,8 @@
       "arabicTitle": "باب الْكَفِيلِ فِي السَّلَمِ",
       "hadithNums": [
         2251
-      ]
+      ],
+      "titleHinglish": "Bai' Salam me zamin ya kafil ka hona"
     },
     {
       "num": 6,
@@ -57,7 +62,8 @@
       "arabicTitle": "باب الرَّهْنِ فِي السَّلَمِ",
       "hadithNums": [
         2252
-      ]
+      ],
+      "titleHinglish": "Bai' Salam me rehan (girwi) rakhna"
     },
     {
       "num": 7,
@@ -67,7 +73,9 @@
       "hadithNums": [
         2253,
         2255
-      ]
+      ],
+      "titleHinglish": "Tay shuda muqarrar muddat (ajal-e-ma'loom) ke sath Salam",
+      "introHinglish": "Ibn Abbas, Abu Sa'id, Al-Aswad aur Hasan Basri ne iski ijazat di. Ibn Umar (رضي الله عنهما) ne farmaya: 'Tay shuda muddat aur tay shuda qeemat ke sath ghalla khareedne me koi haraj nahi, bashartey ke wo aisi khadi fasal na ho jo abhi paki na ho aur beemari se mehfooz na hui ho.'"
     },
     {
       "num": 8,
@@ -75,7 +83,8 @@
       "arabicTitle": "باب السَّلَمِ إِلَى أَنْ تُنْتَجَ النَّاقَةُ",
       "hadithNums": [
         2256
-      ]
+      ],
+      "titleHinglish": "Oontni ke bachhe ke bachhe ka sauda (Habal-al-Habalah) mamnoo hona"
     }
   ],
   "hadiths": [
@@ -83,13 +92,13 @@
       "id": 1,
       "globalNum": 2239,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin 'Abbas (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَمْرُو بْنُ زُرَارَةَ، أَخْبَرَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، أَخْبَرَنَا ابْنُ أَبِي نَجِيحٍ، عَنْ عَبْدِ اللَّهِ بْنِ كَثِيرٍ، عَنْ أَبِي الْمِنْهَالِ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ قَدِمَ رَسُولُ اللَّهِ صلى الله عليه وسلم الْمَدِينَةَ، وَالنَّاسُ يُسْلِفُونَ فِي الثَّمَرِ الْعَامَ وَالْعَامَيْنِ ـ أَوْ قَالَ عَامَيْنِ أَوْ ثَلاَثَةً‏.‏ شَكَّ إِسْمَاعِيلُ ـ فَقَالَ ‏ \"‏ مَنْ سَلَّفَ فِي تَمْرٍ فَلْيُسْلِفْ فِي كَيْلٍ مَعْلُومٍ، وَوَزْنٍ مَعْلُومٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) came to Medina and the people used to pay in advance the price of fruits to be delivered within one or two years. (The sub-narrator is in doubt whether it was one to two years or two to three years.)</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Whoever pays money in advance for dates (to be delivered later) should pay it for known specified weight and measure (of the dates)\"</li>\n</ul>",
-      "englishText": "<p>Allah's Messenger (ﷺ) came to Medina and the people used to pay in advance the price of fruits to be delivered within one or two years. (The sub-narrator is in doubt whether it was one to two years or two to three years.)</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Whoever pays money in advance for dates (to be delivered later) should pay it for known specified weight and measure (of the dates)\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) Madinah tashreef laye to log phalon me ek saal aur do saal ke liye peshgi qeemat dekar (Bai' Salam) sauda karte the.</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne bunyadi usool farmaya:</strong> \"Jo shakhs peshgi qeemat par (Salam ka) sauda kare, use chahiye ke wo maal ke maloom paimane (kayl), maloom wazan aur ek tay shuda muddat (waqt) ke sath hi sauda kare.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Abbas (رضي الله عنهما) narrated that when Allah's Messenger (ﷺ) arrived in Madinah, people used to pay in advance for fruits to be delivered within one or two years.</p>\n<ul>\n  <li><strong>The foundational prophetic rule:</strong> \"The Prophet (ﷺ) instructed: 'Whoever pays in advance (As-Salam), let him pay for a known specified measure, a known specified weight, and for a known specified time period.'\"</li>\n</ul>",
+      "summaryMessage": "Bai' Salam me maal ka paimana, wazan aur wasooli ki tareekh pehle se mukammal tay hona zaroori hai taake dhoka aur jhagda na ho.",
+      "summaryMessageEnglish": "In advance forward sales (As-Salam), explicit specification of measure, weight, and delivery deadline is mandatory to eliminate uncertainty.",
       "reference": "Sahih al-Bukhari 2239",
       "inBookRef": "Book 35, Hadith 1",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 1"
@@ -98,13 +107,13 @@
       "id": 2,
       "globalNum": 2239.2,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Ibn Abi Najih (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Ibn Abi Najih (رحمه الله) se ke Abdullah bin 'Abbas (رضي الله عنهما) ne farmaya:",
       "narratorEnglish": "Narrated Ibn Abi Najih (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، أَخْبَرَنَا إِسْمَاعِيلُ، عَنِ ابْنِ أَبِي نَجِيحٍ، بِهَذَا ‏ \"‏ فِي كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>as above, mentioning only specific measure</p>",
-      "englishText": "<p>as above, mentioning only specific measure</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) ne peshgi khareedari (Salam) ke mutalliq farmaya:</p>\n<ul>\n  <li><strong>Paimane ki shart:</strong> \"Jo shakhs peshgi sauda kare wo tay shuda maloom paimane (kayl-e-ma'loom) ke sath sauda kare.\"</li>\n</ul>",
+      "englishText": "<p>Ibn Abi Najih reported that Abdullah bin 'Abbas (رضي الله عنهما) narrated that the Prophet (ﷺ) said regarding advance sales:</p>\n<ul>\n  <li><strong>Condition of measure:</strong> \"Whoever pays in advance for future delivery, let it be for a specified, known measure.\"</li>\n</ul>",
+      "summaryMessage": "Naap aur paimana tay kiye baghair peshgi khareedari baatil hoti hai.",
+      "summaryMessageEnglish": "Advance forward sales without precise volumetric determination are legally invalid.",
       "reference": "Sahih al-Bukhari 2239.2",
       "inBookRef": "Book 35, Hadith 2",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 2"
@@ -113,13 +122,13 @@
       "id": 3,
       "globalNum": 2240,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin 'Abbas (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا صَدَقَةُ، أَخْبَرَنَا ابْنُ عُيَيْنَةَ، أَخْبَرَنَا ابْنُ أَبِي نَجِيحٍ، عَنْ عَبْدِ اللَّهِ بْنِ كَثِيرٍ، عَنْ أَبِي الْمِنْهَالِ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ قَدِمَ النَّبِيُّ صلى الله عليه وسلم الْمَدِينَةَ، وَهُمْ يُسْلِفُونَ بِالتَّمْرِ السَّنَتَيْنِ وَالثَّلاَثَ، فَقَالَ ‏ \"‏ مَنْ أَسْلَفَ فِي شَىْءٍ فَفِي كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ، إِلَى أَجَلٍ مَعْلُومٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) came to Medina and the people used to pay in advance the price of dates to be delivered within two or three years. Unhone farmaya (to them), \"Whoever pays in advance the price of a thing to be delivered later should pay it for a specified measure at specified weight for a specified period</p>",
-      "englishText": "<p>The Prophet (ﷺ) came to Medina and the people used to pay in advance the price of dates to be delivered within two or three years. He said (to them), \"Whoever pays in advance the price of a thing to be delivered later should pay it for a specified measure at specified weight for a specified period</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) Madinah tashreef laye to log do saal aur teen saal ke liye khajooron me peshgi sauda (Salam) karte the.</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Jo shakhs kisi cheez me peshgi sauda kare to wo maloom paimane aur muqarrar muddat ke sath hi sauda kare.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Abbas (رضي الله عنهما) reported that when the Prophet (ﷺ) arrived in Madinah, people transacted forward sales in dates for terms of two or three years.</p>\n<ul>\n  <li><strong>He (ﷺ) commanded:</strong> \"Whoever pays in advance for a commodity to be delivered later, let him transact upon a known measure and an agreed specified term.\"</li>\n</ul>",
+      "summaryMessage": "Muddat ki wazahat peshgi saude ki sihhath ke liye shart hai.",
+      "summaryMessageEnglish": "Explicitly defining the delivery timeline is indispensable for the validity of forward contracts.",
       "reference": "Sahih al-Bukhari 2240",
       "inBookRef": "Book 35, Hadith 3",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 3"
@@ -128,13 +137,13 @@
       "id": 4,
       "globalNum": 2240.2,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Ibn Abi Najih (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Ibn Abi Najih (رحمه الله) se ke Abdullah bin 'Abbas (رضي الله عنهما) ne farmaya:",
       "narratorEnglish": "Narrated Ibn Abi Najih (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَلِيٌّ، حَدَّثَنَا سُفْيَانُ، قَالَ حَدَّثَنِي ابْنُ أَبِي نَجِيحٍ، وَقَالَ، ‏ \"‏ فَلْيُسْلِفْ فِي كَيْلٍ مَعْلُومٍ إِلَى أَجَلٍ مَعْلُومٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>as above, saying, \"He should pay the price in advance for a specified measure and for a specified period</p>",
-      "englishText": "<p>as above, saying, \"He should pay the price in advance for a specified measure and for a specified period</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Paimana aur muddat dono:</strong> \"Jo shakhs peshgi qeemat ada kare wo maloom paimane aur tay shuda muddat (ila ajalin ma'loom) ke sath hi sauda kare.\"</li>\n</ul>",
+      "englishText": "<p>Ibn Abi Najih reported that Abdullah bin 'Abbas (رضي الله عنهما) narrated that Allah's Messenger (ﷺ) said:</p>\n<ul>\n  <li><strong>Both measure and term:</strong> \"Whoever pays in advance, let him pay for a known specified measure and an appointed specified time period.\"</li>\n</ul>",
+      "summaryMessage": "Peshgi saude me miqdaar aur waqt dono ka wazeh hona fariqain ke darmiyan adl qayam rakhta hai.",
+      "summaryMessageEnglish": "Clarity of both quantity and delivery date ensures equitable rights in commercial forward agreements.",
       "reference": "Sahih al-Bukhari 2240.2",
       "inBookRef": "Book 35, Hadith 4",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 4"
@@ -143,13 +152,13 @@
       "id": 5,
       "globalNum": 2241,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin 'Abbas (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ أَبِي نَجِيحٍ، عَنْ عَبْدِ اللَّهِ بْنِ كَثِيرٍ، عَنْ أَبِي الْمِنْهَالِ، قَالَ سَمِعْتُ ابْنَ عَبَّاسٍ ـ رضى الله عنهما ـ يَقُولُ قَدِمَ النَّبِيُّ صلى الله عليه وسلم وَقَالَ ‏ \"‏ فِي كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ إِلَى أَجَلٍ مَعْلُومٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) came (to Medina) and he told the people (regarding the payment of money in advance that they should pay it) for a known specified measure and a known specified weight and a known specified period</p>",
-      "englishText": "<p>The Prophet (ﷺ) came (to Medina) and he told the people (regarding the payment of money in advance that they should pay it) for a known specified measure and a known specified weight and a known specified period</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) Madinah tashreef laye aur logon ko peshgi khareedari (Salam) ke ahkaam bataye:</p>\n<ul>\n  <li><strong>Teen shartein:</strong> \"Jo shakhs peshgi sauda kare to wo maloom paimane (kayl-e-ma'loom), maloom wazan (wazn-e-ma'loom), aur tay shuda muddat (ajal-e-ma'loom) ke sath hi sauda kare.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Abbas (رضي الله عنهما) reported that the Prophet (ﷺ) arrived in Madinah and instructed regarding advance payment:</p>\n<ul>\n  <li><strong>The three core conditions:</strong> \"Whoever enters into an advance forward purchase, let him do so for a known measure, a known weight, and for a known specified period.\"</li>\n</ul>",
+      "summaryMessage": "Kayl (naap), Wazn (tol) aur Ajal (waqt)—ye teenon shartein poori hona Bai' Salam ki rooh hai.",
+      "summaryMessageEnglish": "Known volume, weight, and delivery deadline constitute the foundational pillars of lawful forward commerce.",
       "reference": "Sahih al-Bukhari 2241",
       "inBookRef": "Book 35, Hadith 5",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 5"
@@ -158,13 +167,13 @@
       "id": 6,
       "globalNum": 2243,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Shu`ba (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Abi Awfa (رضي الله عنه) se [via Muhammad bin Abi Al-Mujalid]:",
       "narratorEnglish": "Narrated Shu`ba (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، حَدَّثَنَا شُعْبَةُ، عَنِ ابْنِ أَبِي الْمُجَالِدِ،‏.‏ وَحَدَّثَنَا يَحْيَى، حَدَّثَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ مُحَمَّدِ بْنِ أَبِي الْمُجَالِدِ، حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، حَدَّثَنَا شُعْبَةُ، قَالَ أَخْبَرَنِي مُحَمَّدٌ،، أَوْ عَبْدُ اللَّهِ بْنُ أَبِي الْمُجَالِدِ قَالَ اخْتَلَفَ عَبْدُ اللَّهِ بْنُ شَدَّادِ بْنِ الْهَادِ وَأَبُو بُرْدَةَ فِي السَّلَفِ، فَبَعَثُونِي إِلَى ابْنِ أَبِي أَوْفَى ـ رضى الله عنه ـ فَسَأَلْتُهُ فَقَالَ إِنَّا كُنَّا نُسْلِفُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم وَأَبِي بَكْرٍ وَعُمَرَ، فِي الْحِنْطَةِ، وَالشَّعِيرِ وَالزَّبِيبِ، وَالتَّمْرِ‏.‏ وَسَأَلْتُ ابْنَ أَبْزَى فَقَالَ مِثْلَ ذَلِكَ‏.‏",
-      "hinglishText": "<p>Muhammad or `Abdullah bin Abu Al-Mujalid said, \"Abdullah bin Shaddad and Abu Burda differed regarding As-Salam, so they sent me to Ibn Abi `Aufa and Maine pucha him about it.  Aap (ﷺ) ne jawaab diya, 'In the lifetime of Allah ke Rasool (ﷺ), Abu Bakr and `Umar, we used to pay in advance the prices of wheat, barley, dried grapes and dates to be delivered later.</p>\n<p>I also asked Ibn Abza and he, too, replied as above</p>",
-      "englishText": "<p>Muhammad or `Abdullah bin Abu Al-Mujalid said, \"Abdullah bin Shaddad and Abu Burda differed regarding As-Salam, so they sent me to Ibn Abi `Aufa and I asked him about it.  He replied, 'In the lifetime of Allah's Messenger (ﷺ), Abu Bakr and `Umar, we used to pay in advance the prices of wheat, barley, dried grapes and dates to be delivered later.</p>\n<p>I also asked Ibn Abza and he, too, replied as above</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Abdullah bin Shaddad aur Abu Burdah ke darmiyan Salam ke masle par ikhtilaf hua to unhone mujhe Abdullah bin Abi Awfa (رضي الله عنه) ke paas bheja.</p>\n<ul>\n  <li><strong>Sahaba ka amli tareeqa:</strong> Abdullah bin Abi Awfa ne farmaya: \"Hum Rasoolullah (ﷺ), Abu Bakr aur Umar (رضي الله عنهما) ke zamaane me Shaam ke kisanon ke sath gandum, jau aur zaitoon ke tail me peshgi sauda (Salam) karte the jabki unki fasal abhi tayyar nahi hoti thi.\"</li>\n  <li><strong>Sawal pucha gaya:</strong> \"Kya un kisanon ke paas zameen ya fasal pehle se moujood hoti thi?\" Unhone farmaya: \"Hum unse iske mutalliq puchte hi nahi the (kyunki zimmedari unpar maal pohnchane ki thi).\"</li>\n</ul>",
+      "englishText": "<p>Muhammad bin Abi Al-Mujalid reported that 'Abdullah bin Shaddad and Abu Burdah sent him to ask 'Abdullah bin Abi Awfa (رضي الله عنه) about forward sales (As-Salam).</p>\n<ul>\n  <li><strong>Companions' established practice:</strong> 'Abdullah bin Abi Awfa answered: \"During the era of Allah's Messenger (ﷺ), Abu Bakr, and 'Umar, we engaged in forward sales with the farmers of Sham for wheat, barley, and olive oil for an appointed term.\"</li>\n  <li><strong>Clarification on ownership:</strong> He was asked: \"Did those farmers possess the standing crops at that moment?\" He replied: \"We never questioned them concerning that (the legal obligation was on them to deliver the specified commodity at the deadline).\"</li>\n</ul>",
+      "summaryMessage": "Bai' Salam me bechne wale ke paas us waqt maal ka moujood hona shart nahi, balki tay shuda waqt par tay shuda Ausaf ka maal pohnchana uske zimme hota hai.",
+      "summaryMessageEnglish": "In forward sales, the seller need not possess the goods at contracting; the legal duty is to deliver the specified goods upon maturity.",
       "reference": "Sahih al-Bukhari 2243",
       "inBookRef": "Book 35, Hadith 6",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 6"
@@ -173,13 +182,13 @@
       "id": 7,
       "globalNum": 2244,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Muhammad bin Al-Mujalid (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Abi Awfa (رضي الله عنه) se [via Muhammad bin Al-Mujalid]:",
       "narratorEnglish": "Narrated Muhammad bin Al-Mujalid (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا عَبْدُ الْوَاحِدِ، حَدَّثَنَا الشَّيْبَانِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي الْمُجَالِدِ، قَالَ بَعَثَنِي عَبْدُ اللَّهِ بْنُ شَدَّادٍ وَأَبُو بُرْدَةَ إِلَى عَبْدِ اللَّهِ بْنِ أَبِي أَوْفَى ـ رضى الله عنهما ـ فَقَالاَ سَلْهُ هَلْ كَانَ أَصْحَابُ النَّبِيِّ صلى الله عليه وسلم فِي عَهْدِ النَّبِيِّ صلى الله عليه وسلم يُسْلِفُونَ فِي الْحِنْطَةِ قَالَ عَبْدُ اللَّهِ كُنَّا نُسْلِفُ نَبِيطَ أَهْلِ الشَّأْمِ فِي الْحِنْطَةِ، وَالشَّعِيرِ، وَالزَّيْتِ، فِي كَيْلٍ مَعْلُومٍ، إِلَى أَجَلٍ مَعْلُومٍ‏.‏ قُلْتُ إِلَى مَنْ كَانَ أَصْلُهُ عِنْدَهُ قَالَ مَا كُنَّا نَسْأَلُهُمْ عَنْ ذَلِكَ‏.‏ ثُمَّ بَعَثَانِي إِلَى عَبْدِ الرَّحْمَنِ بْنِ أَبْزَى فَسَأَلْتُهُ فَقَالَ كَانَ أَصْحَابُ النَّبِيِّ صلى الله عليه وسلم يُسْلِفُونَ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم وَلَمْ نَسْأَلْهُمْ أَلَهُمْ حَرْثٌ أَمْ لاَ",
-      "hinglishText": "<p>`Abdullah bin Shaddad and Abu Burda sent me to `Abdullah bin Abi `Aufa and told me to ask `Abdullah whether the people in the lifetime of Nabi (ﷺ) used to pay in advance for wheat (to be delivered later). `Abdullah replied, \"We used to pay in advance to the peasants of Sham for wheat, barley and olive oil of a known specified measure to be delivered in a specified period.\" Maine pucha (him), \"Was the price paid (in advance) to those who had the things to be delivered later?\" `Abdullah bin `Aufa replied, \"We did not use to ask them about that.\" Then they sent me to `Abdur Rahman bin Abza and Maine pucha him.</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"The sahaba of Nabi (ﷺ) used to practice Salam in the lifetime of Nabi (ﷺ); and we did not use to ask them whether they had standing crops or not\"</li>\n</ul>",
-      "englishText": "<p>`Abdullah bin Shaddad and Abu Burda sent me to `Abdullah bin Abi `Aufa and told me to ask `Abdullah whether the people in the lifetime of the Prophet (ﷺ) used to pay in advance for wheat (to be delivered later). `Abdullah replied, \"We used to pay in advance to the peasants of Sham for wheat, barley and olive oil of a known specified measure to be delivered in a specified period.\" I asked (him), \"Was the price paid (in advance) to those who had the things to be delivered later?\" `Abdullah bin `Aufa replied, \"We did not use to ask them about that.\" Then they sent me to `Abdur Rahman bin Abza and I asked him.</p>\n<ul>\n  <li><strong>He replied:</strong> \"The companions of the Prophet (ﷺ) used to practice Salam in the lifetime of the Prophet; and we did not use to ask them whether they had standing crops or not\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Abdullah bin Shaddad aur Abu Burdah ne mujhe Abdullah bin Abi Awfa (رضي الله عنه) ke paas bheja aur pucha ke kya Nabi Kareem (ﷺ) ke zamaane me log gandum me peshgi sauda karte the?</p>\n<ul>\n  <li><strong>Ibn Abi Awfa ka jawab:</strong> \"Hum Shaam ke kisanon se gandum aur jau me tay shuda paimane aur muqarrar muddat ke sath peshgi sauda karte the.\"</li>\n  <li><strong>Sawal:</strong> \"Kya unke paas fasal hoti thi?\" Unhone kaha: \"Hum unse ye daryaft nahi karte the.\"</li>\n</ul>",
+      "englishText": "<p>Muhammad bin Al-Mujalid reported that 'Abdullah bin Shaddad and Abu Burdah dispatched him to ask 'Abdullah bin Abi Awfa whether people in the Prophet's era practiced forward sales for wheat.</p>\n<ul>\n  <li><strong>His response:</strong> \"We transacted forward purchases with the farmers of Sham for wheat and barley according to specified measures and specified deadlines.\"</li>\n  <li><strong>Inquiry:</strong> \"Did they possess the actual crop?\" He answered: \"We never inquired of them about that.\"</li>\n</ul>",
+      "summaryMessage": "Salam ka maqsad kisanon ko sarmaya muhayya karna aur tijarat ko aasan banana hai.",
+      "summaryMessageEnglish": "Forward sales provide liquidity to cultivators while ensuring stable supply for merchants.",
       "reference": "Sahih al-Bukhari 2244",
       "inBookRef": "Book 35, Hadith 7",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 7"
@@ -188,13 +197,13 @@
       "id": 8,
       "globalNum": 2245,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Muhammad bin Abi Al-Mujalid (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Abi Awfa (رضي الله عنه) se [via Muhammad bin Abi Al-Mujalid]:",
       "narratorEnglish": "Narrated Muhammad bin Abi Al-Mujalid (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْحَاقُ، حَدَّثَنَا خَالِدُ بْنُ عَبْدِ اللَّهِ، عَنِ الشَّيْبَانِيِّ، عَنْ مُحَمَّدِ بْنِ أَبِي مُجَالِدٍ، بِهَذَا وَقَالَ فَنُسْلِفُهُمْ فِي الْحِنْطَةِ وَالشَّعِيرِ‏.‏ وَقَالَ عَبْدُ اللَّهِ بْنُ الْوَلِيدِ عَنْ سُفْيَانَ حَدَّثَنَا الشَّيْبَانِيُّ وَقَالَ وَالزَّيْتِ‏.‏ حَدَّثَنَا قُتَيْبَةُ حَدَّثَنَا جَرِيرٌ عَنِ الشَّيْبَانِيِّ وَقَالَ فِي الْحِنْطَةِ وَالشَّعِيرِ وَالزَّبِيبِ‏.‏",
-      "hinglishText": "<p>as above (446) and said, \"We used to pay them in advance for wheat and barley (to be delivered later). Narrated Ash-Shaibani--\"And also for oil.\" Narrated Ash-Shaibani: who said \"We used to pay in advance for wheat barley and dried grapes</p>",
-      "englishText": "<p>as above (446) and said, \"We used to pay them in advance for wheat and barley (to be delivered later). Narrated Ash-Shaibani--\"And also for oil.\" Narrated Ash-Shaibani: who said \"We used to pay in advance for wheat barley and dried grapes</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Abdullah bin Abi Awfa (رضي الله عنه) ne bayan kiya:</p>\n<ul>\n  <li><strong>Mukhtalif ashiya me Salam:</strong> \"Hum Rasoolullah (ﷺ) ke zamaane me gandum, jau, kishmish aur zaitoon ke tail me tay shuda muddat ke sath peshgi sauda (Salam) karte the.\"</li>\n</ul>",
+      "englishText": "<p>Muhammad bin Abi Al-Mujalid reported that 'Abdullah bin Abi Awfa stated: \"We used to pay in advance for wheat, barley, raisins, and olive oil to be delivered at an appointed time.\"</p>",
+      "summaryMessage": "Har aisi cheez jiska paimana aur ausaf mutayyan kiye ja sakein usme Bai' Salam jaiz hai.",
+      "summaryMessageEnglish": "Forward purchase is permissible in all fungible goods whose qualities and measures can be precisely defined.",
       "reference": "Sahih al-Bukhari 2245",
       "inBookRef": "Book 35, Hadith 8",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 8"
@@ -203,13 +212,13 @@
       "id": 9,
       "globalNum": 2246,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Abu Bakhtari at-Tai (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Al-Bakhtari (رحمه الله) se:",
       "narratorEnglish": "Narrated Abu Bakhtari at-Tai (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا آدَمُ، حَدَّثَنَا شُعْبَةُ، أَخْبَرَنَا عَمْرٌو، قَالَ سَمِعْتُ أَبَا الْبَخْتَرِيِّ الطَّائِيَّ، قَالَ سَأَلْتُ ابْنَ عَبَّاسٍ ـ رضى الله عنهما ـ عَنِ السَّلَمِ، فِي النَّخْلِ‏.‏ قَالَ نَهَى النَّبِيُّ صلى الله عليه وسلم عَنْ بَيْعِ النَّخْلِ، حَتَّى يُؤْكَلَ مِنْهُ وَحَتَّى يُوزَنَ‏.‏ فَقَالَ الرَّجُلُ وَأَىُّ شَىْءٍ يُوزَنُ قَالَ رَجُلٌ إِلَى جَانِبِهِ حَتَّى يُحْرَزَ‏.‏ وَقَالَ مُعَاذٌ حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرٍو، قَالَ أَبُو الْبَخْتَرِيِّ سَمِعْتُ ابْنَ عَبَّاسٍ ـ رضى الله عنهما ـ نَهَى النَّبِيُّ صلى الله عليه وسلم مِثْلَهُ‏.‏",
-      "hinglishText": "<p>Maine pucha Ibn `Abbas about Salam for (the fruits of) date-palms.</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"Nabi (ﷺ) forbade the sale of dates on the trees till they became fit for eating and could be weighed.\"</li>\n</ul>",
-      "englishText": "<p>I asked Ibn `Abbas about Salam for (the fruits of) date-palms.</p>\n<ul>\n  <li><strong>He replied:</strong> \"The Prophet (ﷺ) forbade the sale of dates on the trees till they became fit for eating and could be weighed.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Maine Abdullah bin 'Abbas (رضي الله عنهما) se khajoor ke darakhton ke phalon me peshgi saude ke mutalliq daryaft kiya.</p>\n<ul>\n  <li><strong>Ibn Abbas ka jawab:</strong> \"Nabi Kareem (ﷺ) ne khajoor ko us waqt tak bechne se mana farmaya hai jab tak ke wo khane ke qabil na ho jaye aur use wazan na kiya ja sake.\"</li>\n</ul>",
+      "englishText": "<p>Abu Al-Bakhtari reported: \"I asked Abdullah bin 'Abbas (رضي الله عنهما) concerning forward sales for unpicked dates on palm trees.\"</p>\n<ul>\n  <li><strong>Ibn 'Abbas answered:</strong> \"The Prophet (ﷺ) forbade the selling of dates on trees until they become wholesome to eat and can be measured or weighed.\"</li>\n</ul>",
+      "summaryMessage": "Kachhi khajoor ko darakht par lagay lagaye bechna mana hai; Salam me aam taur par wasooli ke ausaf tay hote hain na ke kisi makhsoos baagh ki khajoor.",
+      "summaryMessageEnglish": "Selling unharvested fruit prematurely is prohibited; forward contracts specify general standards rather than a single specific orchard.",
       "reference": "Sahih al-Bukhari 2246",
       "inBookRef": "Book 35, Hadith 9",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 9"
@@ -218,13 +227,13 @@
       "id": 10,
       "globalNum": 2248,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: Abu Al-Bakhtari (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Al-Bakhtari (رحمه الله) se:",
       "narratorEnglish": "Narrated Abu Al-Bakhtari (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرٍو، عَنْ أَبِي الْبَخْتَرِيِّ، قَالَ سَأَلْتُ ابْنَ عُمَرَ ـ رضى الله عنهما ـ عَنِ السَّلَمِ، فِي النَّخْلِ فَقَالَ نُهِيَ عَنْ بَيْعِ النَّخْلِ، حَتَّى يَصْلُحَ، وَعَنْ بَيْعِ الْوَرِقِ، نَسَاءً بِنَاجِزٍ‏.‏ وَسَأَلْتُ ابْنَ عَبَّاسٍ عَنِ السَّلَمِ، فِي النَّخْلِ، فَقَالَ نَهَى النَّبِيُّ صلى الله عليه وسلم عَنْ بَيْعِ النَّخْلِ حَتَّى يُؤْكَلَ مِنْهُ، أَوْ يَأْكُلَ مِنْهُ، وَحَتَّى يُوزَنَ‏.‏",
-      "hinglishText": "<p>Maine pucha Ibn `Umar about Salam (the fruits of) date-palms.</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"Nabi (ﷺ) forbade the sale of dates till their benefit becomes evident and fit for eating and also the sale of silver (for gold) on credit.\"</li>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"Nabi (ﷺ) forbade the sale of dates till they were fit for eating and could be estimated\"</li>\n</ul>",
-      "englishText": "<p>I asked Ibn `Umar about Salam (the fruits of) date-palms.</p>\n<ul>\n  <li><strong>He replied:</strong> \"The Prophet (ﷺ) forbade the sale of dates till their benefit becomes evident and fit for eating and also the sale of silver (for gold) on credit.\"</li>\n  <li><strong>he replied:</strong> \"The Prophet (ﷺ) forbade the sale of dates till they were fit for eating and could be estimated\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Maine Abdullah bin 'Umar (رضي الله عنهما) se khajoor me peshgi saude ke mutalliq daryaft kiya.</p>\n<ul>\n  <li><strong>Ibn Umar ka jawab:</strong> \"Nabi Kareem (ﷺ) ne khajoor ko pakne aur faida zahir hone se pehle bechne se mana farmaya hai, aur chandi ko sone ke badle udhaar bechne se bhi mana farmaya hai.\"</li>\n</ul>",
+      "englishText": "<p>Abu Al-Bakhtari reported: \"I asked Abdullah bin 'Umar (رضي الله عنهما) concerning forward purchases for dates.\"</p>\n<ul>\n  <li><strong>Ibn 'Umar replied:</strong> \"The Prophet (ﷺ) forbade the selling of dates until their benefit is manifest and they become edible, and he also prohibited selling silver for gold on credit.\"</li>\n</ul>",
+      "summaryMessage": "Phal ke pakne se pehle uski farokht aur currency ka udhaar tabadla dono shar'an na-jaiz hain.",
+      "summaryMessageEnglish": "Selling fruit prior to ripening and deferring settlement in currency exchanges are both unlawful.",
       "reference": "Sahih al-Bukhari 2248",
       "inBookRef": "Book 35, Hadith 10",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 10"
@@ -233,13 +242,13 @@
       "id": 11,
       "globalNum": 2250,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: Abu Al-Bakhtari (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Al-Bakhtari (رحمه الله) se:",
       "narratorEnglish": "Narrated Abu Al-Bakhtari (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا غُنْدَرٌ، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرٍو، عَنْ أَبِي الْبَخْتَرِيِّ، سَأَلْتُ ابْنَ عُمَرَ ـ رضى الله عنهما ـ عَنِ السَّلَمِ، فِي النَّخْلِ فَقَالَ نَهَى النَّبِيُّ صلى الله عليه وسلم عَنْ بَيْعِ الثَّمَرِ حَتَّى يَصْلُحَ، وَنَهَى عَنِ الْوَرِقِ بِالذَّهَبِ نَسَاءً بِنَاجِزٍ‏.‏ وَسَأَلْتُ ابْنَ عَبَّاسٍ فَقَالَ نَهَى النَّبِيُّ صلى الله عليه وسلم عَنْ بَيْعِ النَّخْلِ حَتَّى يَأْكُلَ أَوْ يُؤْكَلَ، وَحَتَّى يُوزَنَ‏.‏ قُلْتُ وَمَا يُوزَنُ قَالَ رَجُلٌ عِنْدَهُ حَتَّى يُحْرَزَ‏.‏",
-      "hinglishText": "<p>Maine pucha Ibn `Umar about Salam for dates.  Ibn `Umar replied, \"Nabi (ﷺ) forbade the sale (of the fruits) of date-palms until they were fit for eating and also forbade the sale of silver for gold on credit.\" I also asked Ibn `Abbas about it.</p>\n<p>Ibn `Abbas replied, \"Nabi (ﷺ) forbade the sale of dates till they were fit for eating, and could be weighed.\" Maine pucha him, \"What is to be weighed (as the dates are on the trees)?\" A man sitting by Ibn `Abbas said, \"It means till they are cut and stored</p>",
-      "englishText": "<p>I asked Ibn `Umar about Salam for dates.  Ibn `Umar replied, \"The Prophet (ﷺ) forbade the sale (of the fruits) of date-palms until they were fit for eating and also forbade the sale of silver for gold on credit.\" I also asked Ibn `Abbas about it.</p>\n<p>Ibn `Abbas replied, \"The Prophet (ﷺ) forbade the sale of dates till they were fit for eating, and could be weighed.\" I asked him, \"What is to be weighed (as the dates are on the trees)?\" A man sitting by Ibn `Abbas said, \"It means till they are cut and stored</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Maine Abdullah bin 'Umar (رضي الله عنهما) se khajoor ke mutalliq pucha to unhone farmaya: \"Nabi Kareem (ﷺ) ne khajoor ko pakne se pehle bechne se aur chandi ko sone ke badle udhaar bechne se mana farmaya.\"</p>\n<ul>\n  <li><strong>Ibn Abbas se daryaft:</strong> Maine Ibn Abbas (رضي الله عنهما) se bhi pucha to unhone bhi farmaya: \"Aap (ﷺ) ne khajoor ko pakne aur naapne tolne ke qabil hone se pehle bechne se mana farmaya.\"</li>\n</ul>",
+      "englishText": "<p>Abu Al-Bakhtari asked Ibn 'Umar who said: \"The Prophet (ﷺ) forbade the sale of date-palms until wholesome to eat, and forbade trading silver for gold on credit.\"</p>\n<ul>\n  <li><strong>Consulting Ibn 'Abbas:</strong> \"I also consulted Ibn 'Abbas, who affirmed: 'He forbade selling dates until they are fit for eating and can be accurately measured.'\"</li>\n</ul>",
+      "summaryMessage": "Kabeer sahaba ka ispar ittefaq tha ke zira'ati paidawar me ghalat-fehmi aur nuqsan se bachne ke liye pakne ki shart lazmi hai.",
+      "summaryMessageEnglish": "Prominent companions concurred that agricultural yields must reach observable maturity before sale to protect against total loss.",
       "reference": "Sahih al-Bukhari 2250",
       "inBookRef": "Book 35, Hadith 11",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 11"
@@ -248,13 +257,13 @@
       "id": 12,
       "globalNum": 2251,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: `Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated `Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، حَدَّثَنَا يَعْلَى، حَدَّثَنَا الأَعْمَشُ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتِ اشْتَرَى رَسُولُ اللَّهِ صلى الله عليه وسلم طَعَامًا مِنْ يَهُودِيٍّ بِنَسِيئَةٍ، وَرَهَنَهُ دِرْعًا لَهُ مِنْ حَدِيدٍ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) bought some foodstuff (barley) from a Jew on credit and mortgaged his iron armor to him (the armor stands for a guarantor)</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) bought some foodstuff (barley) from a Jew on credit and mortgaged his iron armor to him (the armor stands for a guarantor)</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Aisha (رضي الله عنها) bayan karti hain:</p>\n<ul>\n  <li><strong>Girwi zirah ka saboot:</strong> \"Rasoolullah (ﷺ) ne ek Yahoodi se udhaar jau khareede aur uske paas apni lohe ki zirah girwi rakh di (ye zirah ek qism ka zamin/guarantor thi).\"</li>\n</ul>",
+      "englishText": "<p>Ummul Momineen 'Aisha (رضي الله عنها) narrated: \"Allah's Messenger (ﷺ) purchased barley from a Jewish merchant on credit and deposited his iron armor with him as security.\"</p>",
+      "summaryMessage": "Mu'amlaat me rehan (girwi) rakhna zamin aur kafil ke taur par kaam karta hai taake qarz ki adayegi mutmayin rahe.",
+      "summaryMessageEnglish": "Pledging collateral acts as security ensuring fulfillment of contractual debt obligations.",
       "reference": "Sahih al-Bukhari 2251",
       "inBookRef": "Book 35, Hadith 12",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 12"
@@ -263,13 +272,13 @@
       "id": 13,
       "globalNum": 2252,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Al-A`mash (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Al-A'mash (رحمه الله) se ke Ibrahim An-Nakha'i ne bayan kiya:",
       "narratorEnglish": "Narrated Al-A`mash (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنِي مُحَمَّدُ بْنُ مَحْبُوبٍ، حَدَّثَنَا عَبْدُ الْوَاحِدِ، حَدَّثَنَا الأَعْمَشُ، قَالَ تَذَاكَرْنَا عِنْدَ إِبْرَاهِيمَ الرَّهْنَ فِي السَّلَفِ فَقَالَ حَدَّثَنِي الأَسْوَدُ عَنْ عَائِشَةَ ـ رضى الله عنها ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم اشْتَرَى مِنْ يَهُودِيٍّ طَعَامًا إِلَى أَجَلٍ مَعْلُومٍ، وَارْتَهَنَ مِنْهُ دِرْعًا مِنْ حَدِيدٍ‏.‏",
-      "hinglishText": "<p>We argued at Ibrahim's dwelling place about mortgaging in Salam.</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Aisha said, 'Nabi (ﷺ) bought some foodstuff from a Jew on credit and the payment was to be made by a definite period, and he mortgaged his iron armor to him\"</li>\n</ul>",
-      "englishText": "<p>We argued at Ibrahim's dwelling place about mortgaging in Salam.</p>\n<ul>\n  <li><strong>He said:</strong> \"Aisha said, 'The Prophet (ﷺ) bought some foodstuff from a Jew on credit and the payment was to be made by a definite period, and he mortgaged his iron armor to him\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Humne Ibrahim ke paas Salam (peshgi saude) me rehan (girwi) rakhne par guftagu ki.</p>\n<ul>\n  <li><strong>Ibrahim ne daleel pesh ki:</strong> Unhone farmaya: \"Aisha (رضي الله عنها) ne bayan farmaya ke Nabi Kareem (ﷺ) ne ek Yahoodi se muqarrar muddat tak ke liye udhaar anaj khareeda aur uske paas apni lohe ki zirah girwi rakhi.\"</li>\n</ul>",
+      "englishText": "<p>Al-A'mash reported that they discussed pledging security in forward contracts with Ibrahim An-Nakha'i.</p>\n<ul>\n  <li><strong>Ibrahim's evidence:</strong> \"He cited: ''Aisha reported that the Prophet (ﷺ) bought grain from a Jew on credit for an appointed term and mortgaged his iron armor to him.'\"</li>\n</ul>",
+      "summaryMessage": "Bai' Salam aur udhaar khareedari me rehan (collateral) rakhna bilkul jaiz hai taake fariqain ka itminaan rahe.",
+      "summaryMessageEnglish": "Pledging collateral to guarantee performance in forward and deferred transactions is completely lawful.",
       "reference": "Sahih al-Bukhari 2252",
       "inBookRef": "Book 35, Hadith 13",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 13"
@@ -278,13 +287,13 @@
       "id": 14,
       "globalNum": 2253,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin 'Abbas (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ أَبِي نَجِيحٍ، عَنْ عَبْدِ اللَّهِ بْنِ كَثِيرٍ، عَنْ أَبِي الْمِنْهَالِ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ قَدِمَ النَّبِيُّ صلى الله عليه وسلم الْمَدِينَةَ وَهُمْ يُسْلِفُونَ فِي الثِّمَارِ السَّنَتَيْنِ وَالثَّلاَثَ، فَقَالَ ‏\"‏ أَسْلِفُوا فِي الثِّمَارِ فِي كَيْلٍ مَعْلُومٍ إِلَى أَجَلٍ مَعْلُومٍ ‏\"‏‏.‏ وَقَالَ عَبْدُ اللَّهِ بْنُ الْوَلِيدِ حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا ابْنُ أَبِي نَجِيحٍ، وَقَالَ، ‏\"‏ فِي كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) came to Medina and the people used to pay in advance the prices of fruits to be delivered within two to three years.  Nabi (ﷺ) ne farmaya (to them), \"Buy fruits by paying their prices in advance on condition that the fruits are to be delivered to you according to a fixed specified measure within a fixed specified period.\" Ibn Najih said, \" ...</p>\n<p>by specified measure and specified weight</p>",
-      "englishText": "<p>The Prophet (ﷺ) came to Medina and the people used to pay in advance the prices of fruits to be delivered within two to three years.  The Prophet (ﷺ) said (to them), \"Buy fruits by paying their prices in advance on condition that the fruits are to be delivered to you according to a fixed specified measure within a fixed specified period.\" Ibn Najih said, \" ...</p>\n<p>by specified measure and specified weight</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) Madinah tashreef laye to log do aur teen saal ke liye phalon me peshgi qeemat par sauda karte the.</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Phalon me peshgi sauda is shart par karo ke paimana maloom ho, wazan maloom ho aur muddat tay shuda ho.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Abbas (رضي الله عنهما) reported that the Prophet (ﷺ) arrived in Madinah while people paid in advance for fruits across two or three years. He (ﷺ) said: \"Transact forward purchases in fruits on condition that the measure is known, the weight is known, and the time is fixed.\"</p>",
+      "summaryMessage": "Zira'ati pedawar me do ya teen saal aage ka peshgi sauda bhi jaiz hai bashartey ke ausaf wazeh hon.",
+      "summaryMessageEnglish": "Multi-year agricultural forward contracts are permissible provided quality, measure, and delivery dates are precisely fixed.",
       "reference": "Sahih al-Bukhari 2253",
       "inBookRef": "Book 35, Hadith 14",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 14"
@@ -293,13 +302,13 @@
       "id": 15,
       "globalNum": 2255,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Muhammad bin Abi Al-Mujalid (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Muhammad bin Abi Al-Mujalid (رحمه الله) se:",
       "narratorEnglish": "Narrated Muhammad bin Abi Al-Mujalid (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا سُفْيَانُ، عَنْ سُلَيْمَانَ الشَّيْبَانِيِّ، عَنْ مُحَمَّدِ بْنِ أَبِي مُجَالِدٍ، قَالَ أَرْسَلَنِي أَبُو بُرْدَةَ وَعَبْدُ اللَّهِ بْنُ شَدَّادٍ إِلَى عَبْدِ الرَّحْمَنِ بْنِ أَبْزَى وَعَبْدِ اللَّهِ بْنِ أَبِي أَوْفَى فَسَأَلْتُهُمَا عَنِ السَّلَفِ،‏.‏ فَقَالاَ كُنَّا نُصِيبُ الْمَغَانِمَ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَكَانَ يَأْتِينَا أَنْبَاطٌ مِنْ أَنْبَاطِ الشَّأْمِ فَنُسْلِفُهُمْ فِي الْحِنْطَةِ وَالشَّعِيرِ وَالزَّبِيبِ إِلَى أَجَلٍ مُسَمًّى‏.‏ قَالَ قُلْتُ أَكَانَ لَهُمْ زَرْعٌ، أَوْ لَمْ يَكُنْ لَهُمْ زَرْعٌ قَالاَ مَا كُنَّا نَسْأَلُهُمْ عَنْ ذَلِكَ‏.‏",
-      "hinglishText": "<p>Abu Burda and `Abdullah bin Shaddad sent me to `Abdur Rahman bin Abza and `Abdullah bin Abi `Aufa to ask them about the Salaf (Salam). Unhone arz kiya, \"We used to get war booty while we were with Allah ke Rasool (ﷺ) and when the peasants of Sham came to us we used to pay them in advance for wheat, barley, and oil to be delivered within a fixed period.\" Maine pucha them, \"Did the peasants own standing crops or not?\" They replied, \"We never asked them about it</p>",
-      "englishText": "<p>Abu Burda and `Abdullah bin Shaddad sent me to `Abdur Rahman bin Abza and `Abdullah bin Abi `Aufa to ask them about the Salaf (Salam). They said, \"We used to get war booty while we were with Allah's Messenger (ﷺ) and when the peasants of Sham came to us we used to pay them in advance for wheat, barley, and oil to be delivered within a fixed period.\" I asked them, \"Did the peasants own standing crops or not?\" They replied, \"We never asked them about it</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Abu Burdah aur Abdullah bin Shaddad ne mujhe Abdur Rahman bin Abza aur Abdullah bin Abi Awfa (رضي الله عنهما) ke paas Salaf (Salam) ke mutalliq daryaft karne bheja.</p>\n<ul>\n  <li><strong>Dono Sahaba ka bayan:</strong> Unhone farmaya: \"Hum Rasoolullah (ﷺ) ke saath ghazwaat me shareek hote the, jab Shaam ke kisan aate to hum unse gandum, jau aur tail me ek tay shuda muddat tak peshgi sauda karte the.\" Pucha gaya: \"Kya unke paas fasal moujood hoti thi?\" Unhone kaha: \"Hum unse ye nahi puchte the.\"</li>\n</ul>",
+      "englishText": "<p>Muhammad bin Abi Al-Mujalid reported that Abu Burdah and 'Abdullah bin Shaddad dispatched him to ask 'Abdur Rahman bin Abza and 'Abdullah bin Abi Awfa about forward sales (Salaf/Salam).</p>\n<ul>\n  <li><strong>Testimony of both companions:</strong> \"They stated: 'We campaigned with Allah's Messenger (ﷺ), and when the cultivators of Sham arrived, we transacted forward sales with them in wheat, barley, and oil for an appointed term.' Asked whether they possessed the crop, they replied: 'We did not inquire of them regarding that.'\"</li>\n</ul>",
+      "summaryMessage": "Bazaaron me aam milne wali faslon me Salam jaiz hai chahe bechne wale ke paas khet na ho, bashartey ke wo bazaar se laane ka ahal ho.",
+      "summaryMessageEnglish": "Forward transactions are valid in accessible market commodities without requiring personal farm ownership by the seller.",
       "reference": "Sahih al-Bukhari 2255",
       "inBookRef": "Book 35, Hadith 15",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 15"
@@ -308,13 +317,13 @@
       "id": 16,
       "globalNum": 2256,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: `Abdullah (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin 'Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated `Abdullah (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، أَخْبَرَنَا جُوَيْرِيَةُ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ ـ رضى الله عنه ـ قَالَ كَانُوا يَتَبَايَعُونَ الْجَزُورَ إِلَى حَبَلِ الْحَبَلَةِ، فَنَهَى النَّبِيُّ صلى الله عليه وسلم عَنْهُ‏.‏ فَسَّرَهُ نَافِعٌ أَنْ تُنْتَجَ النَّاقَةُ مَا فِي بَطْنِهَا‏.‏",
-      "hinglishText": "<p>The people used to sell camels on the basis of Habal-al-Habala.  Nabi (ﷺ) forbade such sale.</p>\n<p>Nafi` explained Habal-al-Habala by saying.  \"The camel is to be delivered to the buyer after the she-camel gives birth</p>",
-      "englishText": "<p>The people used to sell camels on the basis of Habal-al-Habala.  The Prophet (ﷺ) forbade such sale.</p>\n<p>Nafi` explained Habal-al-Habala by saying.  \"The camel is to be delivered to the buyer after the she-camel gives birth</p>",
-      "summaryMessage": "Is hadith se humein Peshgi Kharid ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Advance Payment.",
+      "hinglishText": "<p>Log zamaana-e-jahiliyyat me 'Habal-al-Habalah' ke zariye oont bechte the. Nabi Kareem (ﷺ) ne is saude se sakhti se mana farmaya.</p>\n<ul>\n  <li><strong>Habal-al-Habalah ki wazahat:</strong> Nafi' ne wazahat farmayi ke iska matlab tha ke oontni ka bachha bada hoga aur wo jab bachha dega to wo khareedne wale ko milega (jo saraasar andha aur juye jaisa sauda tha).</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Umar (رضي الله عنهما) reported that people in pre-Islamic times traded camels upon the basis of 'Habal-al-Habalah'. The Prophet (ﷺ) prohibited such transactions.</p>\n<ul>\n  <li><strong>Nafi's explanation:</strong> \"Nafi' explained that it signified a purchase where delivery was conditioned on a pregnant she-camel giving birth, and that offspring subsequently maturing and giving birth—a deal fraught with sheer uncertainty.\"</li>\n</ul>",
+      "summaryMessage": "Ghair-yakeeni mustaqbil ki aisi cheez ka sauda jisme juye ka shubha ho Islam me qatee haram hai.",
+      "summaryMessageEnglish": "Transactions reliant on speculative, uncertain future events are unequivocally prohibited in Islamic law.",
       "reference": "Sahih al-Bukhari 2256",
       "inBookRef": "Book 35, Hadith 16",
       "uscMsaRef": "Vol. 1, Book 35, Hadith 16"

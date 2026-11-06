@@ -2,11 +2,11 @@
   "bookNum": 13,
   "title": "The Two Festivals (Eids)",
   "arabicTitle": "كتاب العيدين",
-  "hinglishTitle": "Eid Ki Namaz",
+  "hinglishTitle": "Eidain (Dono Eidein: Eid-ul-Fitr aur Eid-ul-Adha)",
   "chapters": [
     {
       "num": 1,
-      "title": "The two Eid and sprucing oneself up on them",
+      "title": "The two Eid festivals and sprucing oneself up on them",
       "arabicTitle": "باب فِي الْعِيدَيْنِ وَالتَّجَمُّلِ فِيهِ",
       "hadithNums": [
         948
@@ -14,7 +14,7 @@
     },
     {
       "num": 2,
-      "title": "A display of spears and shields on 'Eid Festival day",
+      "title": "A display of spears and shields on 'Eid festival day",
       "arabicTitle": "باب الْحِرَابِ وَالدَّرَقِ يَوْمَ الْعِيدِ",
       "hadithNums": [
         950
@@ -22,7 +22,7 @@
     },
     {
       "num": 3,
-      "title": "The legal way of the celebrations on the two 'Eid festivals",
+      "title": "The legal way of celebration on the two 'Eid festivals for Muslims",
       "arabicTitle": "باب سُنَّةِ الْعِيدَيْنِ لأَهْلِ الإِسْلاَمِ",
       "hadithNums": [
         951,
@@ -31,7 +31,7 @@
     },
     {
       "num": 4,
-      "title": "Eating on the day of Fitr before ethe 'Eid-al-Fitr",
+      "title": "Eating dates on the day of Eid-ul-Fitr before proceeding to prayer",
       "arabicTitle": "باب الأَكْلِ يَوْمَ الْفِطْرِ قَبْلَ الْخُرُوجِ",
       "hadithNums": [
         953
@@ -39,7 +39,7 @@
     },
     {
       "num": 5,
-      "title": "Eating on the day of Nahr (10th of Dhul-Hijjah)",
+      "title": "Eating on the day of Nahr (10th of Dhul-Hijjah) after the prayer",
       "arabicTitle": "باب الأَكْلِ يَوْمَ النَّحْرِ",
       "hadithNums": [
         954,
@@ -48,7 +48,7 @@
     },
     {
       "num": 6,
-      "title": "To proceed to a masjid without a pulpit",
+      "title": "To proceed to the open prayer place (Musalla) without a pulpit",
       "arabicTitle": "باب الْخُرُوجِ إِلَى الْمُصَلَّى بِغَيْرِ مِنْبَرٍ",
       "hadithNums": [
         956
@@ -56,7 +56,7 @@
     },
     {
       "num": 7,
-      "title": "Eid prayer before the Khutba and no Adhan or Iqama for it",
+      "title": "Proceeding to Eid prayer without Adhan and without Iqama",
       "arabicTitle": "باب الْمَشْىِ وَالرُّكُوبِ إِلَى الْعِيدِ بِغَيْرِ أَذَانٍ وَلاَ إِقَامَةٍ",
       "hadithNums": [
         957,
@@ -65,7 +65,7 @@
     },
     {
       "num": 8,
-      "title": "The Khutba after the Eid prayer",
+      "title": "The Khutbah (sermon) after the Eid prayer",
       "arabicTitle": "باب الْخُطْبَةِ بَعْدَ الْعِيدِ",
       "hadithNums": [
         962,
@@ -76,45 +76,53 @@
     },
     {
       "num": 9,
-      "title": "It is disliked to carry arms on 'Eid and in the Haram",
+      "title": "It is disliked and prohibited to carry arms on 'Eid and within the Haram",
       "arabicTitle": "باب مَا يُكْرَهُ مِنْ حَمْلِ السِّلاَحِ فِي الْعِيدِ وَالْحَرَمِ",
-      "introEnglish": "And Al-Hasan said: (In the lifetime of the Prophet ﷺ) It was forbidden to carry arms on the day of 'Eid except if there was fear from the enemy. ​​",
+      "introEnglish": "And Ibn 'Umar said about the person who was wounded with a spear in the Sanctuary: \"He carried arms in a place where carrying arms is completely prohibited.\"",
       "hadithNums": [
         966,
         967
-      ]
+      ],
+      "introArabic": "وَقَالَ ابْنُ عُمَرَ فِي مَنْ طُعِنَ بِحَرْبَةٍ فِي الْحَرَمِ: حَمَلَ السِّلاَحَ فِي مَكَانٍ لاَ يَحِلُّ حَمْلُهُ.",
+      "introHinglish": "Hazrat Abdullah bin Umar (رضي الله عنهما) ne us shakhs ke baare mein jise Haram-e-Makkah mein naiza maara gaya tha farmaya: \"Unhone aisi jagah hathiyar uthaya jahan hathiyar uthana shariat mein hargiz halal nahi tha.\""
     },
     {
       "num": 10,
-      "title": "To offer the Eid prayer early",
+      "title": "To offer the Eid prayer early in the morning",
       "arabicTitle": "باب التَّبْكِيرِ إِلَى الْعِيدِ",
-      "introEnglish": "'Abdullah bin Busr said: We used to finish the 'Eid prayer (in the lifetime of the Prophet ﷺ) at the time of Tasbih (Duha or Ishraq prayer) i.e. after sunrise. ​​",
+      "introEnglish": "Az-Zuhri said: \"We used to set out early in the morning for the Eid prayer.\"",
       "hadithNums": [
         968
-      ]
+      ],
+      "introArabic": "وَقَالَ الزُّهْرِيُّ: كُنَّا نُبَكِّرُ إِلَى الْعِيدِ.",
+      "introHinglish": "Imam Az-Zuhri ne farmaya: \"Hum Eid ki namaz ke liye subah sawere (early morning) Eidgah nikla karte the.\""
     },
     {
       "num": 11,
-      "title": "Superiority of deeds on the days of Tashriq",
+      "title": "Superiority of righteous deeds on the first ten days of Dhul-Hijjah and days of Tashriq",
       "arabicTitle": "باب فَضْلِ الْعَمَلِ فِي أَيَّامِ التَّشْرِيقِ",
-      "introEnglish": "Ibn 'Abbas said, \"Remember Allah during the well-known days; i.e., the first ten days of Dhul-Hijjah, and also the fixed number of appointed days; i.e. the days of Tashriq.\" Ibn 'Umar and Abu Hurairah used to go out to the market saying Takbir during the first ten days of Dhul-Hijjah and the people would say Takbir after their Takbirs. Muhammad bin 'Ali used to say Takbir after Nawafil. ​​",
+      "introEnglish": "And the Statement of Allah تعالى: \"And remember Allah during [specific] numbered days.\" (2:203) And Ibn 'Umar and Abu Hurairah used to go out to the marketplace during the ten days of Dhul-Hijjah reciting Takbir, and the people would recite Takbir along with their Takbir.",
       "hadithNums": [
         969
-      ]
+      ],
+      "introArabic": "لِقَوْلِ اللَّهِ تَعَالَى: {وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَعْدُودَاتٍ} [البقرة: 203] وَكَانَ ابْنُ عُمَرَ وَأَبُو هُرَيْرَةَ يَخْرُجَانِ إِلَى السُّوقِ فِي أَيَّامِ الْعَشْرِ يُكَبِّرَانِ وَيُكَبِّرُ النَّاسُ بِتَكْبِيرِهِمَا.",
+      "introHinglish": "Aur Allah Ta'ala ka farman: \"Aur ginay hue dino mein Allah ka zikr karo.\" (Surah Al-Baqarah: 203). Aur Hazrat Ibn Umar aur Hazrat Abu Hurairah (رضي الله عنهما) Zil-Hijjah ke pehle das dino mein bazaar nikalte the aur Takbeerat kehte the, aur log unki aawaz par Takbeerat kehte the."
     },
     {
       "num": 12,
       "title": "To say Takbir on the days of Mina and while proceeding to Arafat",
       "arabicTitle": "باب التَّكْبِيرِ أَيَّامَ مِنًى وَإِذَا غَدَا إِلَى عَرَفَةَ",
-      "introEnglish": "'Umar رضي الله عنه during his stay at Mina, used to say Takbir in his tent (with such a loud voice) that the people in the mosque would hear it and they too would start saying Takbir and the people in the market too would do the same and then the whole Mina would quiver with Takbir. During those days, Ibn 'Umar used to say Takbir at Mina and after the (compulsory) Salat (prayers) and also while in bed in his tent, while sitting, and while walking. He used to do so during all those days. Maimuna used to say Takbir on the day of Nahr. The women used to say Takbir behind Aban bin 'Uthman and 'Umar bin 'Abdul Aziz, along with the men in the mosque during the nights of Tashriq. ​​",
+      "introEnglish": "Umar (may Allah be pleased with him) used to recite Takbir in his dome-tent at Mina so that the people of the mosque heard him and proclaimed Takbir, and the people in the marketplaces proclaimed Takbir until all Mina resounded with Takbir. Ibn Umar recited Takbir in Mina on all those days, following prayers, upon his bed, in his tent, sitting and walking. Maymunah said Takbir on the day of Nahr, and women recited Takbir along with men in the mosque on the nights of Tashriq.",
       "hadithNums": [
         970,
         971
-      ]
+      ],
+      "introArabic": "وَكَانَ عُمَرُ رضى الله عنه يُكَبِّرُ فِي قُبَّتِهِ بِمِنًى فَيَسْمَعُهُ أَهْلُ الْمَسْجِدِ فَيُكَبِّرُونَ وَيُكَبِّرُ أَهْلُ الأَسْوَاقِ حَتَّى تَرْتَجَّ مِنًى تَكْبِيرًا. وَكَانَ ابْنُ عُمَرَ يُكَبِّرُ بِمِنًى تِلْكَ الأَيَّامَ وَخَلْفَ الصَّلَوَاتِ، وَعَلَى فِرَاشِهِ، وَفِي فُسْطَاطِهِ، وَمَجْلِسِهِ، وَمَمْشَاهُ تِلْكَ الأَيَّامَ جَمِيعًا. وَكَانَتْ مَيْمُونَةُ تُكَبِّرُ يَوْمَ النَّحْرِ. وَكُنَّ النِّسَاءُ يُكَبِّرْنَ خَلْفَ أَبَانَ بْنِ عُثْمَانَ وَعُمَرَ بْنِ عَبْدِ الْعَزِيزِ لَيَالِيَ التَّشْرِيقِ مَعَ الرِّجَالِ فِي الْمَسْجِدِ.",
+      "introHinglish": "Hazrat Umar (رضي الله عنه) Mina mein apne qaimay ke andar ba-aawaz-e-buland Takbeerat kehte the, masjid wale unki aawaz sun kar Takbeer kehte aur bazaar wale bhi Takbeer kehte yahan tak ke poora Mina Takbeerat se goonj uthta tha. Aur Ibn Umar un tamaam dino mein namazon ke baad, apne bistar par, qaimay mein, uthte-baithte aur chalte-phirte Takbeer kehte the."
     },
     {
       "num": 13,
-      "title": "As-Salat using a small spear as a Sutra",
+      "title": "As-Salat using a small spear (Harba) as a Sutra on Eid day",
       "arabicTitle": "باب الصَّلاَةِ إِلَى الْحَرْبَةِ يَوْمَ الْعِيدِ",
       "hadithNums": [
         972
@@ -122,7 +130,7 @@
     },
     {
       "num": 14,
-      "title": "To put the 'Anaza (spear-headed stick) or Harba in front of the Imam on Eid day",
+      "title": "Carrying the 'Anaza (spear-headed stick) before the Imam on Eid day",
       "arabicTitle": "باب حَمْلِ الْعَنَزَةِ أَوِ الْحَرْبَةِ بَيْنَ يَدَىِ الإِمَامِ يَوْمَ الْعِيدِ",
       "hadithNums": [
         973
@@ -130,7 +138,7 @@
     },
     {
       "num": 15,
-      "title": "The coming out of the ladies and menstruating women to the Masjid",
+      "title": "The coming out of ladies and menstruating women to the Eid gathering",
       "arabicTitle": "باب خُرُوجِ النِّسَاءِ وَالْحُيَّضِ إِلَى الْمُصَلَّى",
       "hadithNums": [
         974
@@ -138,7 +146,7 @@
     },
     {
       "num": 16,
-      "title": "The attendance of boys at Musalla",
+      "title": "The attendance of boys and children at the Musalla",
       "arabicTitle": "باب خُرُوجِ الصِّبْيَانِ إِلَى الْمُصَلَّى",
       "hadithNums": [
         975
@@ -146,16 +154,18 @@
     },
     {
       "num": 17,
-      "title": "The Imam faces the people while delivering the Khutna (religious talk) of Eid",
+      "title": "The Imam faces the people while delivering the Khutbah of Eid",
       "arabicTitle": "باب اسْتِقْبَالِ الإِمَامِ النَّاسَ فِي خُطْبَةِ الْعِيدِ",
-      "introEnglish": "Abu Sa'id said, \"The Prophet ﷺ stood facing the people.\" ​​",
+      "introEnglish": "Abu Sa'id al-Khudri said: \"The Prophet ﷺ stood directly facing the people while they were seated in their rows.\"",
       "hadithNums": [
         976
-      ]
+      ],
+      "introArabic": "وَقَالَ أَبُو سَعِيدٍ: قَامَ النَّبِيُّ صلى الله عليه وسلم مُقَابِلَ النَّاسِ وَهُمْ جُلُوسٌ عَلَى صُفُوفِهِمْ.",
+      "introHinglish": "Hazrat Abu Sa'id al-Khudri (رضي الله عنه) ne farmaya: \"Nabi Kareem ﷺ logon ke aamne-saamne khade hote the jabke log apni safo'n mein baithe rehte the.\""
     },
     {
       "num": 18,
-      "title": "The mark of the Musall",
+      "title": "The landmark or flag at the Musalla",
       "arabicTitle": "باب الْعَلَمِ الَّذِي بِالْمُصَلَّى",
       "hadithNums": [
         977
@@ -163,7 +173,7 @@
     },
     {
       "num": 19,
-      "title": "The preaching to the woman by the Imam on Eid day",
+      "title": "The Imam preaching and giving spiritual reminder to the women on Eid day",
       "arabicTitle": "باب مَوْعِظَةِ الإِمَامِ النِّسَاءَ يَوْمَ الْعِيدِ",
       "hadithNums": [
         978,
@@ -172,7 +182,7 @@
     },
     {
       "num": 20,
-      "title": "If a women has no veil to use for Eid",
+      "title": "If a woman has no outer cloak (Jilbab) for Eid",
       "arabicTitle": "باب إِذَا لَمْ يَكُنْ لَهَا جِلْبَابٌ فِي الْعِيدِ",
       "hadithNums": [
         980
@@ -180,7 +190,7 @@
     },
     {
       "num": 21,
-      "title": "Menstruating women should keep away from the Mussalla",
+      "title": "Menstruating women keeping away from the formal prayer area",
       "arabicTitle": "باب اعْتِزَالِ الْحُيَّضِ الْمُصَلَّى",
       "hadithNums": [
         981
@@ -188,7 +198,7 @@
     },
     {
       "num": 22,
-      "title": "An-Nahr and Adh-Dhabh at the Masjid on the day of Nahr",
+      "title": "Slaughtering and sacrificing animals at the Musalla on the Day of Nahr",
       "arabicTitle": "باب النَّحْرِ وَالذَّبْحِ يَوْمَ النَّحْرِ بِالْمُصَلَّى",
       "hadithNums": [
         982
@@ -196,7 +206,7 @@
     },
     {
       "num": 23,
-      "title": "If the Imam is asked about something while he is delivering the Khutba",
+      "title": "Dialogue during the Eid sermon, and when the Imam is asked something while preaching",
       "arabicTitle": "باب كَلاَمِ الإِمَامِ وَالنَّاسِ فِي خُطْبَةِ الْعِيدِ، وَإِذَا سُئِلَ الإِمَامُ عَنْ شَيْءٍ وَهْوَ يَخْطُبُ",
       "hadithNums": [
         983,
@@ -206,7 +216,7 @@
     },
     {
       "num": 24,
-      "title": "Whoever returned (after offering the Eid prayer) on the day of Eid through a way different from that by which he went",
+      "title": "Returning from the Eid prayer through a different route",
       "arabicTitle": "باب مَنْ خَالَفَ الطَّرِيقَ إِذَا رَجَعَ يَوْمَ الْعِيدِ",
       "hadithNums": [
         986
@@ -214,21 +224,25 @@
     },
     {
       "num": 25,
-      "title": "Whoever missed the Eid prayer should offer two Rak'a prayer",
+      "title": "Whoever missed the Eid prayer should offer two Rak'at",
       "arabicTitle": "باب إِذَا فَاتَهُ الْعِيدُ يُصَلِّي رَكْعَتَيْنِ",
-      "introEnglish": "And similarly the women and those who are at home and in the villages should do so, as is confirmed by the statement of the Prophet ﷺ: \"O Muslims, this is our 'Eid.\" At Az-Zawiya, Anas bin Malik ordered his slave Ibn Abi Ghaniya to collect his (Anas’s) family and offspring. Anas led a Salat (prayer) similar to that offered by the people of any town and recited Takbir similar to theirs. 'Ikrima said, \"The villagers should gather on the day of 'Eid and offer two Rak'a as the Imam does.\" 'Ata' said, \"Whoever misses the Salat-al-'Eid ('Eid prayer) should offer two Rak'a prayer.\" ​​",
+      "introEnglish": "And similarly women and those in homes or remote villages should pray two rak'at if they miss the congregation, based on the Prophet's ﷺ statement: \"This is our festival, O people of Islam.\" And Anas bin Malik ordered his freed slave Ibn Abi 'Utba at his estate in Az-Zawiyah to gather his family and children, and he led them in prayer just like the people of the cities pray with Takbir. Ikrimah said: \"The people of rural areas should assemble on Eid and pray two rak'at as the Imam does.\" And Ata said: \"Whoever misses the Eid prayer should pray two rak'at.\"",
       "hadithNums": [
         988
-      ]
+      ],
+      "introArabic": "وَكَذَلِكَ النِّسَاءُ وَمَنْ كَانَ فِي الْبُيُوتِ وَالْقُرَى لِقَوْلِ النَّبِيِّ صلى الله عليه وسلم: «هَذَا عِيدُنَا أَهْلَ الإِسْلاَمِ». وَأَمَرَ أَنَسُ بْنُ مَالِكٍ مَوْلاَهُمُ ابْنَ أَبِي عُتْبَةَ بِالزَّاوِيَةِ فَجَمَعَ أَهْلَهُ وَبَنِيهِ، وَصَلَّى كَصَلاَةِ أَهْلِ الْمِصْرِ وَتَكْبِيرِهِمْ. وَقَالَ عِكْرِمَةُ: أَهْلُ السَّوَادِ يَجْتَمِعُونَ فِي الْعِيدِ يُصَلُّونَ رَكْعَتَيْنِ كَمَا يَصْنَعُ الإِمَامُ. وَقَالَ عَطَاءٌ: إِذَا فَاتَهُ الْعِيدُ صَلَّى رَكْعَتَيْنِ.",
+      "introHinglish": "Aur isi tarah auratein aur wo log jo gharon ya dehaton mein hon agar unki Eid ki jamat chhoot jaye to wo do rakat namaz ada karein. Hazrat Anas bin Malik ne Zawiyah mein apne ahl-o-ayaal aur beton ko jama karke shehar ke logon ki tarah do rakat namaz Takbeerat ke saath padhayi; aur Ata ne farmaya: \"Jis shakhs ki Eid ki jamat chhoot jaye wo do rakat padh le.\""
     },
     {
       "num": 26,
-      "title": "Salat before or after the Eid prayer",
+      "title": "Prayer before and after the Eid prayer",
       "arabicTitle": "باب الصَّلاَةِ قَبْلَ الْعِيدِ وَبَعْدَهَا",
-      "introEnglish": "Ibn 'Abbas disliked to offer Salat (prayer) before 'Eid prayer. ​​",
+      "introEnglish": "And Ibn Abbas disliked offering voluntary prayers before the Eid prayer.",
       "hadithNums": [
         989
-      ]
+      ],
+      "introArabic": "وَكَرِهَ ابْنُ عَبَّاسٍ الصَّلاَةَ قَبْلَهَا.",
+      "introHinglish": "Aur Hazrat Abdullah bin Abbas (رضي الله عنهما) ne Eidgah mein Eid ki namaz se pehle nafl namaz padhne ko napasand farmaya."
     }
   ],
   "hadiths": [
@@ -236,61 +250,61 @@
       "id": 1,
       "globalNum": 948,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: `Abdullah bin `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي سَالِمُ بْنُ عَبْدِ اللَّهِ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ أَخَذَ عُمَرُ جُبَّةً مِنْ إِسْتَبْرَقٍ تُبَاعُ فِي السُّوقِ، فَأَخَذَهَا فَأَتَى رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ ابْتَعْ هَذِهِ تَجَمَّلْ بِهَا لِلْعِيدِ وَالْوُفُودِ‏.‏ فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِنَّمَا هَذِهِ لِبَاسُ مَنْ لاَ خَلاَقَ لَهُ ‏\"‏‏.‏ فَلَبِثَ عُمَرُ مَا شَاءَ اللَّهُ أَنْ يَلْبَثَ، ثُمَّ أَرْسَلَ إِلَيْهِ رَسُولُ اللَّهِ صلى الله عليه وسلم بِجُبَّةِ دِيبَاجٍ، فَأَقْبَلَ بِهَا عُمَرُ، فَأَتَى بِهَا رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ إِنَّكَ قُلْتَ ‏\"‏ إِنَّمَا هَذِهِ لِبَاسُ مَنْ لاَ خَلاَقَ لَهُ ‏\"‏‏.‏ وَأَرْسَلْتَ إِلَىَّ بِهَذِهِ الْجُبَّةِ فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ تَبِيعُهَا أَوْ تُصِيبُ بِهَا حَاجَتَكَ ‏\"‏‏.‏",
-      "hinglishText": "<p>`Umar bought a silk cloak from the market, took it to Allah ke Rasool (ﷺ) and said, \"O Allah ke Rasool (ﷺ)!  Take it and adorn yourself with it during the `Id and when the delegations visit you.\" Allah ke Rasool (ﷺ) replied, \"This dress is for those who have no share (in the Hereafter).\" After a long period Allah ke Rasool (ﷺ) sent to `Umar a cloak of silk brocade.</p>\n<p>`Umar came to Allah ke Rasool (ﷺ) with the cloak and said, \"O Allah ke Rasool (ﷺ)!  You said that this dress was for those who had no share (in the Hereafter); yet you have sent me this cloak.\" Allah ke Rasool (ﷺ) said to him, \"Sell it and fulfill your needs by it</p>",
-      "englishText": "<p>`Umar bought a silk cloak from the market, took it to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger (ﷺ)!  Take it and adorn yourself with it during the `Id and when the delegations visit you.\" Allah's Messenger (ﷺ) replied, \"This dress is for those who have no share (in the Hereafter).\" After a long period Allah's Messenger (ﷺ) sent to `Umar a cloak of silk brocade.</p>\n<p>`Umar came to Allah's Messenger (ﷺ) with the cloak and said, \"O Allah's Messenger (ﷺ)!  You said that this dress was for those who had no share (in the Hereafter); yet you have sent me this cloak.\" Allah's Messenger (ﷺ) said to him, \"Sell it and fulfill your needs by it</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Umar bin Khattab (رضي الله عنه) ne bazaar mein istabraq (mota resham / thick silk brocade) ka ek jubbha (cloak / chogha) bikte dekha. Wo use lekar Rasoolullah ﷺ ki khidmat mein hazir hue aur arz kiya:</p>\n<ul>\n  <li><strong>Umar (رضي الله عنه) ne arz kiya:</strong> \"Ya Rasoolullah! Aap ye jubbha khareed lein taake aap Eid ke din aur aane wale wafidon (diplomatic delegations) ke samne ise pehan kar zeenat o tajammul (adornment & dignity) ikhtiyar farmayen.\"</li>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Ye to sirf us shakhs ka libas hai jiska Aakhirat mein koi hissa nahi (kyunki mardon ke liye resham pehanna haram hai).\"</li>\n</ul>\n<p>Kuch muddat baad Rasoolullah ﷺ ke paas resham ke kuch jubbhe aaye, to aap ﷺ ne un mein se ek jubbha Hazrat Umar (رضي الله عنه) ki taraf bhijwa diya.</p>\n<ul>\n  <li><strong>Umar (رضي الله عنه) ne hazir hokar arz kiya:</strong> \"Ya Rasoolullah! Aapne mere paas ye jubbha bheja hai, halanke is se pehle aapne iske muta'alliq farmaya tha jo farmaya tha?\"</li>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Maine ye tumhe isliye nahi bheja ke tum ise khud pehno, balki isliye bheja hai taake tum ise bech do ya is se apni koi aur zaroorat poori kar lo.\"</li>\n</ul>",
+      "englishText": "<p>Umar bin Al-Khattab (may Allah be pleased with him) saw a silk cloak (thick brocade) being sold in the marketplace. He took it to Allah's Messenger ﷺ and said:</p>\n<ul>\n  <li><strong>Umar (may Allah be pleased with him) said:</strong> \"O Messenger of Allah! Purchase this cloak and adorn yourself with it on the day of Eid and when welcoming visiting delegations.\"</li>\n  <li><strong>Allah's Messenger ﷺ replied:</strong> \"This is only the attire of someone who has no portion in the Hereafter (as pure silk is forbidden for men).\"</li>\n</ul>\n<p>Some time later, several silk cloaks were brought to Allah's Messenger ﷺ, and he sent one of them to Umar (may Allah be pleased with him).</p>\n<ul>\n  <li><strong>Umar (may Allah be pleased with him) came and said:</strong> \"O Messenger of Allah! You have sent this cloak to me, whereas earlier you said what you said concerning it?\"</li>\n  <li><strong>Allah's Messenger ﷺ replied:</strong> \"I did not send it to you for you to wear it yourself, but rather so that you might sell it or utilize its proceeds to fulfill a need.\"</li>\n</ul>",
+      "summaryMessage": "Eid aur ahem ijtima'at ke mauqe par saaf-suthra, umdah aur ba-waqar libas pehanna sunnat-e-sahaba aur mustahab amal hai. Sath hi ye hadith mardon ke liye resham ki mumani'at aur shariat ki hudood ke andar rehte hue zeenat ikhtiyar karne ka dars deti hai.",
+      "summaryMessageEnglish": "Dressing neatly, gracefully, and honorably on Eid and during formal gatherings is a praised Sunnah. The hadith also emphasizes adhering to divine boundaries by avoiding prohibited luxuries like pure silk for men while permitting economic utilization of permitted assets.",
       "reference": "Sahih al-Bukhari 948",
       "inBookRef": "Book 13, Hadith 1",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 1"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 1"
     },
     {
       "id": 2,
       "globalNum": 950,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا أَحْمَدُ، قَالَ حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ أَخْبَرَنَا عَمْرٌو، أَنَّ مُحَمَّدَ بْنَ عَبْدِ الرَّحْمَنِ الأَسَدِيَّ، حَدَّثَهُ عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ دَخَلَ عَلَىَّ رَسُولُ اللَّهِ صلى الله عليه وسلم وَعِنْدِي جَارِيَتَانِ تُغَنِّيَانِ بِغِنَاءِ بُعَاثَ، فَاضْطَجَعَ عَلَى الْفِرَاشِ وَحَوَّلَ وَجْهَهُ، وَدَخَلَ أَبُو بَكْرٍ فَانْتَهَرَنِي وَقَالَ مِزْمَارَةُ الشَّيْطَانِ عِنْدَ النَّبِيِّ صلى الله عليه وسلم فَأَقْبَلَ عَلَيْهِ رَسُولُ اللَّهِ ـ عَلَيْهِ السَّلاَمُ ـ فَقَالَ ‏\"‏ دَعْهُمَا ‏\"‏ فَلَمَّا غَفَلَ غَمَزْتُهُمَا فَخَرَجَتَا‏.‏ وَكَانَ يَوْمَ عِيدٍ يَلْعَبُ السُّودَانُ بِالدَّرَقِ وَالْحِرَابِ، فَإِمَّا سَأَلْتُ النَّبِيَّ صلى الله عليه وسلم وَإِمَّا قَالَ ‏\"‏ تَشْتَهِينَ تَنْظُرِينَ ‏\"‏‏.‏ فَقُلْتُ نَعَمْ‏.‏ فَأَقَامَنِي وَرَاءَهُ خَدِّي عَلَى خَدِّهِ، وَهُوَ يَقُولُ ‏\"‏ دُونَكُمْ يَا بَنِي أَرْفِدَةَ ‏\"‏‏.‏ حَتَّى إِذَا مَلِلْتُ قَالَ ‏\"‏ حَسْبُكِ ‏\"‏‏.‏ قُلْتُ نَعَمْ‏.‏ قَالَ ‏\"‏ فَاذْهَبِي ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) came to my house while two girls were singing beside me the songs of Buath (a story about the war between the two tribes of the Ansar, the Khazraj and the Aus, before Islam).  Nabi (ﷺ) lay down and turned his face to the other side.  Then Abu Bakr came and spoke to me harshly saying, \"Musical instruments of Satan near Nabi (ﷺ) ?\" Allah ke Rasool (ﷺ) turned his face towards him and said, \"Leave them.\" When Abu Bakr became inattentive, I signaled to those girls to go out and they left.  It was the day of `Id, and the Black people were playing with shields and spears; so either I requested Nabi (ﷺ) or Unhone pucha me whether I would like to see the display.</p>\n<p>I replied in the affirmative.  Then Nabi (ﷺ) made me stand behind him and my cheek was touching his cheek and he was saying, \"Carry on!  O Bani Arfida,\" till I got tired.  Nabi (ﷺ) asked me, \"Are you satisfied (Is that sufficient for you)?\" I replied in the affirmative and he told me to leave</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) came to my house while two girls were singing beside me the songs of Buath (a story about the war between the two tribes of the Ansar, the Khazraj and the Aus, before Islam).  The Prophet (ﷺ) lay down and turned his face to the other side.  Then Abu Bakr came and spoke to me harshly saying, \"Musical instruments of Satan near the Prophet (ﷺ) ?\" Allah's Messenger (ﷺ) turned his face towards him and said, \"Leave them.\" When Abu Bakr became inattentive, I signaled to those girls to go out and they left.  It was the day of `Id, and the Black people were playing with shields and spears; so either I requested the Prophet (ﷺ) or he asked me whether I would like to see the display.</p>\n<p>I replied in the affirmative.  Then the Prophet (ﷺ) made me stand behind him and my cheek was touching his cheek and he was saying, \"Carry on!  O Bani Arfida,\" till I got tired.  The Prophet (ﷺ) asked me, \"Are you satisfied (Is that sufficient for you)?\" I replied in the affirmative and he told me to leave</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Rasoolullah ﷺ mere ghar tashreef laye, us waqt mere paas do choti ladkiyan 'Jung-e-Bu'ath' (zamana-e-jahiliyat mein Aus aur Khazraj ke darmiyan hone wali jang) ke taraane ga rahi theen. Rasoolullah ﷺ bistar par lait gaye aur apna chehra mubarak doosri taraf phair liya.</p>\n<p>Iske baad Hazrat Abu Bakr Siddiq (رضي الله عنه) dakhil hue aur unhone mujhe daantte hue farmaya:</p>\n<ul>\n  <li><strong>Abu Bakr (رضي الله عنه) ne naraz hokar farmaya:</strong> \"Rasoolullah ﷺ ke ghar mein Shaitani baaje (mizmaar) ka shor?!\"</li>\n  <li><strong>Rasoolullah ﷺ ne unki taraf mutawajjih hokar farmaya:</strong> \"Inhein chhod do, Aye Abu Bakr! Har qaum ki ek Eid (khushi ka din) hoti hai, aur aaj hamari Eid ka din hai.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger ﷺ entered my home while two young girls were beside me singing verses commemorating the Battle of Bu'ath (an ancient pre-Islamic conflict between the Aws and Khazraj). Allah's Messenger ﷺ lay down on the bed and turned his face away.</p>\n<p>Then Abu Bakr (may Allah be pleased with him) entered and scolded me sternly:</p>\n<ul>\n  <li><strong>Abu Bakr (may Allah be pleased with him) rebuked:</strong> \"Musical wind instruments of Satan in the household of Allah's Messenger ﷺ?!\"</li>\n  <li><strong>Allah's Messenger ﷺ turned toward him and said:</strong> \"Leave them be, O Abu Bakr! Indeed, every people has a festival, and today is our Eid.\"</li>\n</ul>",
+      "summaryMessage": "Islam fithri khushiyon aur Eid ke tehwar par jaiz tafreeh (permissible cultural celebration) ki gunjaish deta hai. Bachon ko Eid par munasib khushi manane dena shariat ki wus'at aur Rasoolullah ﷺ ke lateef husn-e-akhlaq ka hissa hai.",
+      "summaryMessageEnglish": "Islam embraces natural human joy and allows dignified, permissible festivity on Eid. Permitting youth to express innocent joy highlights the moderation, psychological wisdom, and broad compassion of the prophetic Sunnah.",
       "reference": "Sahih al-Bukhari 950",
       "inBookRef": "Book 13, Hadith 2",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 2"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 2"
     },
     {
       "id": 3,
       "globalNum": 951,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Al-Bara' (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Bara' (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Al-Bara' bin Azib (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Al-Bara' bin Azib (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا حَجَّاجٌ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ أَخْبَرَنِي زُبَيْدٌ، قَالَ سَمِعْتُ الشَّعْبِيَّ، عَنِ الْبَرَاءِ، قَالَ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَخْطُبُ فَقَالَ ‏ \"‏ إِنَّ أَوَّلَ مَا نَبْدَأُ مِنْ يَوْمِنَا هَذَا أَنْ نُصَلِّيَ، ثُمَّ نَرْجِعَ فَنَنْحَرَ، فَمَنْ فَعَلَ فَقَدْ أَصَابَ سُنَّتَنَا ‏\"‏‏.‏",
-      "hinglishText": "<p>I heard Nabi (ﷺ) delivering a Khutba saying, \"The first thing to be done on this day (first day of `Id ul Adha) is to pray; and after returning from the namaz we slaughter our sacrifices (in the name of Allah) and whoever does so, he acted according to our Sunna (traditions)</p>",
-      "englishText": "<p>I heard the Prophet (ﷺ) delivering a Khutba saying, \"The first thing to be done on this day (first day of `Id ul Adha) is to pray; and after returning from the prayer we slaughter our sacrifices (in the name of Allah) and whoever does so, he acted according to our Sunna (traditions)</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Maine Nabi Kareem ﷺ ko Eid-ul-Adha ke din khutbah dete hue suna, aap ﷺ ne farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Hamare is din ka sabse pehla kaam ye hai ke hum namaz ada karein, phir wapas jakar qurbani karein. Jisne is tartib par amal kiya usne hamari sunnat ko paa liya; aur jisne namaz se pehle zibah kar diya to wo sirf ek gosht hai jo usne apne ghar walon ke aage pesh kiya, qurbani (ibadat) se uska koi taalluq nahi.\"</li>\n</ul>\n<p>Hazrat Abu Burda bin Niyar (رضي الله عنه) ne arz kiya: \"Maine namaz se pehle hi zibah kar diya tha taake padosiyon ko khana khila sakoon, lekin mere paas bakri ka ek aisa bachha (jadha'ah) hai jo ek saal ki bakri se behtar hai, kya main use zibah karoon?\"</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Haan, tum ise zibah kar lo, lekin tumhare baad kisi aur ke liye ye kafi nahi hoga.\"</li>\n</ul>",
+      "englishText": "<p>I heard the Prophet ﷺ delivering the Khutbah on the day of Eid al-Adha, saying:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ declared:</strong> \"The first deed we commence with on this day of ours is to offer the Eid prayer, and then return to slaughter our sacrifices. Whoever acts accordingly has adhered to our Sunnah; and whoever slaughters before the prayer, it is merely ordinary meat presented to his household, having no status as a sacrificial rite.\"</li>\n</ul>\n<p>Abu Burda bin Niyar (may Allah be pleased with him) said that he had slaughtered before prayer to feed his neighbors, adding: \"I possess a young female goat (Jadha'ah) that is dearer to me than a full-grown sheep. May I sacrifice it?\"</p>\n<ul>\n  <li><strong>The Prophet ﷺ replied:</strong> \"Slaughter it in its place, but such an exemption shall never suffice for anyone after you.\"</li>\n</ul>",
+      "summaryMessage": "Qurbani ka darust waqt Eid ki namaz ke baad shuru hota hai; namaz se pehle zibah kiya gaya janwar aam gosht shumar hota hai, shar'i qurbani nahi banta. Ibadat mein shar'i tartib aur auqat ki pabandi laazmi shart hai.",
+      "summaryMessageEnglish": "The valid time for offering ritual sacrifice begins exclusively after the Eid prayer; any slaughter performed prior to prayer is mere table meat, not an acceptable ritual sacrifice. Strict adherence to prescribed religious sequence is essential for worship.",
       "reference": "Sahih al-Bukhari 951",
       "inBookRef": "Book 13, Hadith 3",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 3"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 3"
     },
     {
       "id": 4,
       "globalNum": 952,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا عُبَيْدُ بْنُ إِسْمَاعِيلَ، قَالَ حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ دَخَلَ أَبُو بَكْرٍ وَعِنْدِي جَارِيَتَانِ مِنْ جَوَارِي الأَنْصَارِ تُغَنِّيَانِ بِمَا تَقَاوَلَتِ الأَنْصَارُ يَوْمَ بُعَاثَ ـ قَالَتْ وَلَيْسَتَا بِمُغَنِّيَتَيْنِ ـ فَقَالَ أَبُو بَكْرٍ أَمَزَامِيرُ الشَّيْطَانِ فِي بَيْتِ رَسُولِ اللَّهِ صلى الله عليه وسلم وَذَلِكَ فِي يَوْمِ عِيدٍ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ يَا أَبَا بَكْرٍ إِنَّ لِكُلِّ قَوْمٍ عِيدًا، وَهَذَا عِيدُنَا ‏\"‏‏.‏",
-      "hinglishText": "<p>Abu Bakr came to my house while two small Ansari girls were singing beside me the stories of the Ansar concerning the Day of Buath.  And they were not singers.</p>\n<p>Abu Bakr said protestingly, \"Musical instruments of Satan in the house of Allah ke Rasool (ﷺ) !\" It happened on the `Id day and Allah ke Rasool (ﷺ) said, \"O Abu Bakr!  There is an `Id for every nation and this is our `Id</p>",
-      "englishText": "<p>Abu Bakr came to my house while two small Ansari girls were singing beside me the stories of the Ansar concerning the Day of Buath. And they were not singers. Abu Bakr said protestingly, \"Musical instruments of Satan in the house of Allah's Messenger (ﷺ) !\" It happened on the `Id day and</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"O Abu Bakr! There is an `Id for every nation and this is our `Id\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Abu Bakr (رضي الله عنه) mere ghar tashreef laye, us waqt Ansar ki do choti ladkiyan mere paas baithi 'Yaum-e-Bu'ath' ki jung ke haalaat gunguna rahi theen — aur wo peshawar gaaney-waliyan (professional singers) nahi theen.</p>\n<ul>\n  <li><strong>Abu Bakr (رضي الله عنه) ne inkar karte hue farmaya:</strong> \"Kya Rasoolullah ﷺ ke samne Shaitani aawaz nikali ja rahi hai?!\"</li>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Aye Abu Bakr! Har qaum ke liye ek Eid hoti hai, aur aaj hamari Eid hai.\"</li>\n</ul>",
+      "englishText": "<p>Abu Bakr (may Allah be pleased with him) visited my residence while two young Ansari girls were singing beside me poetry regarding the historical Day of Bu'ath — and they were by no means professional singers.</p>\n<ul>\n  <li><strong>Abu Bakr (may Allah be pleased with him) objected strongly:</strong> \"Musical pipes of Satan in the presence of Allah's Messenger ﷺ?!\"</li>\n  <li><strong>Allah's Messenger ﷺ said:</strong> \"O Abu Bakr! Every nation possesses a celebration, and this day is our Eid.\"</li>\n</ul>",
+      "summaryMessage": "Shar'i hudood mein rehte hue Eid ke din munasib khushi aur taraane sunne ki ijazat hai. Nabi Kareem ﷺ ka afw-o-darguzar aur deen ki aasani ummat ke liye rahamat hai.",
+      "summaryMessageEnglish": "Innocent cultural expressions and customary songs honoring valor are permitted on festive occasions within religious limits. The Prophet's ﷺ leniency exemplifies the balanced ease inherent in Islamic teachings.",
       "reference": "Sahih al-Bukhari 952",
       "inBookRef": "Book 13, Hadith 4",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 4"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 4"
     },
     {
       "id": 5,
@@ -299,418 +313,418 @@
       "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحِيمِ، حَدَّثَنَا سَعِيدُ بْنُ سُلَيْمَانَ، قَالَ حَدَّثَنَا هُشَيْمٌ، قَالَ أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ أَبِي بَكْرِ بْنِ أَنَسٍ، عَنْ أَنَسٍ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم لاَ يَغْدُو يَوْمَ الْفِطْرِ حَتَّى يَأْكُلَ تَمَرَاتٍ‏.‏ وَقَالَ مُرَجَّى بْنُ رَجَاءٍ حَدَّثَنِي عُبَيْدُ اللَّهِ قَالَ حَدَّثَنِي أَنَسٌ عَنِ النَّبِيِّ صلى الله عليه وسلم وَيَأْكُلُهُنَّ وِتْرًا‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) never proceeded (for the namaz) on the Day of `Id-ul-Fitr unless he had eaten some dates. Anas also narrated: Nabi (ﷺ) used to eat odd number of dates</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) never proceeded (for the prayer) on the Day of `Id-ul-Fitr unless he had eaten some dates. Anas also narrated: The Prophet (ﷺ) used to eat odd number of dates</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Rasoolullah ﷺ Eid-ul-Fitr ke din us waqt tak Eidgah ke liye rawana nahi hote the jab tak ke chand khajoorein na tanawul farma lete.</p>\n<ul>\n  <li><strong>Anas (رضي الله عنه) ne mazeed farmaya:</strong> \"Aap ﷺ khajoorein hamesha taaq taadad (odd numbers: 3, 5 ya 7) mein khaya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Allah's Messenger ﷺ would never set out for the prayer ground on the morning of Eid al-Fitr without first eating some fresh dates.</p>\n<ul>\n  <li><strong>Anas (may Allah be pleased with him) added:</strong> \"He ﷺ always consumed them in odd numbers (such as three, five, or seven).\"</li>\n</ul>",
+      "summaryMessage": "Eid-ul-Fitr ki namaz ke liye nikalne se pehle kuch meethi cheez (jaise khajoor) taaq taadad mein khana masnoon hai. Ye is baat ka ailaan hota hai ke Ramazan ka roza mukammal ho chuka aur aaj iftar ka din hai.",
+      "summaryMessageEnglish": "Eating dates in an odd count before proceeding to Eid al-Fitr prayer is an established Sunnah. It visibly manifests that the fasts of Ramadan have ended and eating has resumed by divine sanction.",
       "reference": "Sahih al-Bukhari 953",
       "inBookRef": "Book 13, Hadith 5",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 5"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 5"
     },
     {
       "id": 6,
       "globalNum": 954,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا إِسْمَاعِيلُ، عَنْ أَيُّوبَ، عَنْ مُحَمَّدٍ، عَنْ أَنَسٍ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ مَنْ ذَبَحَ قَبْلَ الصَّلاَةِ فَلْيُعِدْ ‏\"‏‏.‏ فَقَامَ رَجُلٌ فَقَالَ هَذَا يَوْمٌ يُشْتَهَى فِيهِ اللَّحْمُ‏.‏ وَذَكَرَ مِنْ جِيرَانِهِ فَكَأَنَّ النَّبِيَّ صلى الله عليه وسلم صَدَّقَهُ، قَالَ وَعِنْدِي جَذَعَةٌ أَحَبُّ إِلَىَّ مِنْ شَاتَىْ لَحْمٍ، فَرَخَّصَ لَهُ النَّبِيُّ صلى الله عليه وسلم فَلاَ أَدْرِي أَبَلَغَتِ الرُّخْصَةُ مَنْ سِوَاهُ أَمْ لاَ‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Whoever slaughtered (his sacrifice) before the `Id namaz, should slaughter again.\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Whoever slaughtered (his sacrifice) before the `Id prayer, should slaughter again.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne Eid-ul-Adha ke din hukm farmate hue irshad farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Jis shakhs ne Eid ki namaz se pehle apna janwar zibah kar liya ho, use chahiye ke wo uski jagah doosra janwar dobara zibah kare.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ issued an explicit decree on the Day of Eid al-Adha:</p>\n<ul>\n  <li><strong>The Prophet ﷺ said:</strong> \"Whoever slaughters his sacrificial animal before the Eid prayer must slaughter another animal in its place.\"</li>\n</ul>",
+      "summaryMessage": "Qurbani sirf usi waqt durust hoti hai jab wo Eid ki namaz mukammal hone ke baad ki jaye. Namaz se pehle zibah karne par qurbani ada nahi hoti aur naya janwar zibah karna wajib hota hai.",
+      "summaryMessageEnglish": "The validity of Eid sacrifice depends strictly on taking place after the congregation completes the Eid prayer. Pre-prayer slaughtering does not count toward the obligation and necessitates another sacrifice.",
       "reference": "Sahih al-Bukhari 954",
       "inBookRef": "Book 13, Hadith 6",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 6"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 6"
     },
     {
       "id": 7,
       "globalNum": 955,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Al-Bara' bin `Azib (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Bara' bin `Azib (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Al-Bara' bin Azib (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Al-Bara' bin Azib (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا عُثْمَانُ، قَالَ حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنِ الشَّعْبِيِّ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ ـ رضى الله عنهما ـ قَالَ خَطَبَنَا النَّبِيُّ صلى الله عليه وسلم يَوْمَ الأَضْحَى بَعْدَ الصَّلاَةِ فَقَالَ ‏\"‏ مَنْ صَلَّى صَلاَتَنَا وَنَسَكَ نُسُكَنَا فَقَدْ أَصَابَ النُّسُكَ، وَمَنْ نَسَكَ قَبْلَ الصَّلاَةِ فَإِنَّهُ قَبْلَ الصَّلاَةِ، وَلاَ نُسُكَ لَهُ ‏\"‏‏.‏ فَقَالَ أَبُو بُرْدَةَ بْنُ نِيَارٍ خَالُ الْبَرَاءِ يَا رَسُولَ اللَّهِ، فَإِنِّي نَسَكْتُ شَاتِي قَبْلَ الصَّلاَةِ، وَعَرَفْتُ أَنَّ الْيَوْمَ يَوْمُ أَكْلٍ وَشُرْبٍ، وَأَحْبَبْتُ أَنْ تَكُونَ شَاتِي أَوَّلَ مَا يُذْبَحُ فِي بَيْتِي، فَذَبَحْتُ شَاتِي وَتَغَدَّيْتُ قَبْلَ أَنْ آتِيَ الصَّلاَةَ‏.‏ قَالَ ‏\"‏ شَاتُكَ شَاةُ لَحْمٍ ‏\"‏‏.‏ قَالَ يَا رَسُولَ اللَّهِ، فَإِنَّ عِنْدَنَا عَنَاقًا لَنَا جَذَعَةً هِيَ أَحَبُّ إِلَىَّ مِنْ شَاتَيْنِ، أَفَتَجْزِي عَنِّي قَالَ ‏\"‏ نَعَمْ، وَلَنْ تَجْزِيَ عَنْ أَحَدٍ بَعْدَكَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) delivered the Khutba after offering the namaz on the Day of Nahr and said, \"Whoever offers the namaz like us and slaughters like us then his Nusuk (sacrifice) will be accepted by Allah. And whoever slaughters his sacrifice before the `Id namaz then he has not done the sacrifice.\" Abi Burda bin Niyar, the uncle of Al-Bara' said, \"O Allah ke Rasool (ﷺ)! I have slaughtered my sheep before the `Id namaz and I thought today as a day of eating and drinking (not alcoholic drinks), and I liked that my sheep should be the first to be slaughtered in my house. So I slaughtered my sheep and took my food before coming for the namaz.\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"The sheep which you have slaughtered is just mutton (not a Nusuk).\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Yes, it will be sufficient for you but it will not be sufficient (as a Nusuk) for anyone else after you\"</li>\n</ul>",
-      "englishText": "<p>The Prophet (ﷺ) delivered the Khutba after offering the prayer on the Day of Nahr and said, \"Whoever offers the prayer like us and slaughters like us then his Nusuk (sacrifice) will be accepted by Allah. And whoever slaughters his sacrifice before the `Id prayer then he has not done the sacrifice.\" Abi Burda bin Niyar, the uncle of Al-Bara' said, \"O Allah's Messenger (ﷺ)! I have slaughtered my sheep before the `Id prayer and I thought today as a day of eating and drinking (not alcoholic drinks), and I liked that my sheep should be the first to be slaughtered in my house. So I slaughtered my sheep and took my food before coming for the prayer.\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"The sheep which you have slaughtered is just mutton (not a Nusuk).\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Yes, it will be sufficient for you but it will not be sufficient (as a Nusuk) for anyone else after you\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne Yaum-un-Nahr (10 Zil-Hijjah) ke din namaz ke baad khutbah irshad farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Jisne hamari tarah namaz ada ki aur hamare tareeqe ke mutabiq zibah kiya, uski qurbani maqbool hui. Aur jisne namaz se pehle zibah kar diya, uski koi qurbani shumar nahi hogi.\"</li>\n</ul>\n<p>Is par Hazrat Abu Burda bin Niyar (رضي الله عنه) ne arz kiya: \"Ya Rasoolullah! Maine to namaz se pehle hi zibah kar liya tha, aur mere paas bakri ka ek 6 maheene ka bachha (jadha'ah) hai jo poori bakri se behtar hai, kya main use zibah kar sakta hoon?\"</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Ise zibah kar do, lekin tumhare baad kisi aur ke liye ye kafi nahi hoga.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ delivered the sermon on the Day of Nahr (Eid al-Adha) after completing the prayer:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ stated:</strong> \"Whoever offers prayer as we pray and sacrifices as we sacrifice, his ritual sacrifice (Nusuk) is duly accepted. But whoever sacrifices prior to the prayer, his sacrifice is invalid.\"</li>\n</ul>\n<p>Thereupon Abu Burda bin Niyar (may Allah be pleased with him) said: \"O Messenger of Allah! I had already slaughtered before prayer, and I possess a prime six-month-old kid (Jadha'ah) that is superior to a mature sheep; may I sacrifice it?\"</p>\n<ul>\n  <li><strong>The Prophet ﷺ replied:</strong> \"Sacrifice it, but it shall never suffice for anyone else after you.\"</li>\n</ul>",
+      "summaryMessage": "Ibadat ke qawaneen mein sunnat-e-nabawi ki mukammal pairwi laazmi hai. Apni raye ya jaldbazi se qurbani pehle kar lena ibadat ko batil kar deta hai.",
+      "summaryMessageEnglish": "Full adherence to the prophetic Sunnah governs the validity of devotional rituals. Personal timing preferences or haste invalidates ritual sacrifice, reinforcing submission to divine order.",
       "reference": "Sahih al-Bukhari 955",
       "inBookRef": "Book 13, Hadith 7",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 7"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 7"
     },
     {
       "id": 8,
       "globalNum": 956,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Abu Sa`id Al-Khudri (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Sa`id Al-Khudri (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abu Sa'id Al-Khudri (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Abu Sa'id Al-Khudri (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ أَخْبَرَنِي زَيْدٌ، عَنْ عِيَاضِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي سَرْحٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَخْرُجُ يَوْمَ الْفِطْرِ وَالأَضْحَى إِلَى الْمُصَلَّى، فَأَوَّلُ شَىْءٍ يَبْدَأُ بِهِ الصَّلاَةُ ثُمَّ يَنْصَرِفُ، فَيَقُومُ مُقَابِلَ النَّاسِ، وَالنَّاسُ جُلُوسٌ عَلَى صُفُوفِهِمْ، فَيَعِظُهُمْ وَيُوصِيهِمْ وَيَأْمُرُهُمْ، فَإِنْ كَانَ يُرِيدُ أَنْ يَقْطَعَ بَعْثًا قَطَعَهُ، أَوْ يَأْمُرَ بِشَىْءٍ أَمَرَ بِهِ، ثُمَّ يَنْصَرِفُ‏.‏ قَالَ أَبُو سَعِيدٍ فَلَمْ يَزَلِ النَّاسُ عَلَى ذَلِكَ حَتَّى خَرَجْتُ مَعَ مَرْوَانَ وَهْوَ أَمِيرُ الْمَدِينَةِ فِي أَضْحًى أَوْ فِطْرٍ، فَلَمَّا أَتَيْنَا الْمُصَلَّى إِذَا مِنْبَرٌ بَنَاهُ كَثِيرُ بْنُ الصَّلْتِ، فَإِذَا مَرْوَانُ يُرِيدُ أَنْ يَرْتَقِيَهُ قَبْلَ أَنْ يُصَلِّيَ، فَجَبَذْتُ بِثَوْبِهِ فَجَبَذَنِي فَارْتَفَعَ، فَخَطَبَ قَبْلَ الصَّلاَةِ، فَقُلْتُ لَهُ غَيَّرْتُمْ وَاللَّهِ‏.‏ فَقَالَ أَبَا سَعِيدٍ، قَدْ ذَهَبَ مَا تَعْلَمُ‏.‏ فَقُلْتُ مَا أَعْلَمُ وَاللَّهِ خَيْرٌ مِمَّا لاَ أَعْلَمُ‏.‏ فَقَالَ إِنَّ النَّاسَ لَمْ يَكُونُوا يَجْلِسُونَ لَنَا بَعْدَ الصَّلاَةِ فَجَعَلْتُهَا قَبْلَ الصَّلاَةِ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) used to proceed to the Musalla on the days of Id-ul-Fitr and Id-ul-Adha; the first thing to begin with was the namaz and after that he would stand in front of the people and the people would keep sitting in their rows. Then he would preach to them, advise them and give them orders, (i.e. Khutba). And after that if he wished to send an army for an expedition, he would do so; or if he wanted to give an order, he would do so, and then depart. The people followed this tradition till I went out with Marwan, the Governor of Medina, for the namaz of Id-ul-Adha or Id-ul-Fitr. When we reached the Musalla, there was a pulpit made by Kathir bin As-Salt. Marwan wanted to get up on that pulpit before the namaz. I got hold of his clothes but he pulled them and ascended the pulpit and delivered the Khutba before the namaz. Maine arz kiya to him, \"By Allah, you have changed (Nabi (ﷺ)'s tradition).\"</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"O Abu Sa`id! Gone is that which you know.\"</li>\n</ul>",
-      "englishText": "<p>The Prophet (ﷺ) used to proceed to the Musalla on the days of Id-ul-Fitr and Id-ul-Adha; the first thing to begin with was the prayer and after that he would stand in front of the people and the people would keep sitting in their rows. Then he would preach to them, advise them and give them orders, (i.e. Khutba). And after that if he wished to send an army for an expedition, he would do so; or if he wanted to give an order, he would do so, and then depart. The people followed this tradition till I went out with Marwan, the Governor of Medina, for the prayer of Id-ul-Adha or Id-ul-Fitr. When we reached the Musalla, there was a pulpit made by Kathir bin As-Salt. Marwan wanted to get up on that pulpit before the prayer. I got hold of his clothes but he pulled them and ascended the pulpit and delivered the Khutba before the prayer. I said to him, \"By Allah, you have changed (the Prophet's tradition).\"</p>\n<ul>\n  <li><strong>He replied:</strong> \"O Abu Sa`id! Gone is that which you know.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Rasoolullah ﷺ Eid-ul-Fitr aur Eid-ul-Adha ke din maidan (Musalla / Eidgah) ki taraf tashreef le jaya karte the:</p>\n<ul>\n  <li><strong>Namaz se aaghaz:</strong> \"Sabse pehla kaam jo aap ﷺ farmate wo namaz ka qayam tha.\"</li>\n  <li><strong>Namaz ke baad khutbah:</strong> \"Namaz mukammal karke aap ﷺ logon ke samne khade ho jate jabke log apni safo'n mein baithe rehte; aap ﷺ unhein naseehat farmate, wasiyat karte aur ehkamaat dete.\"</li>\n  <li><strong>Hukoomati aur fauji faislay:</strong> \"Agar aap ﷺ ko kisi taraf fauji lashkar bhejna hota to uska faisla farmate, ya kisi cheez ka hukm dena hota to hukm dete, phir wapas tashreef le aate.\"</li>\n</ul>\n<p>Log isi sunnat par barqarar rahe yahan tak ke Madina ke governor Marwan bin al-Hakam ne minbar banwaya aur namaz se pehle khutbah dena chaha, jis par Sahaba ne foran tok kar sunnat-e-nabawi ki hifazat ki.</p>",
+      "englishText": "<p>Allah's Messenger ﷺ used to proceed to the open prayer grounds (Musalla) on the mornings of Eid al-Fitr and Eid al-Adha:</p>\n<ul>\n  <li><strong>Commencing with prayer:</strong> \"The very first act he performed was the communal Eid prayer.\"</li>\n  <li><strong>Sermon following prayer:</strong> \"Upon concluding the prayer, he stood facing the congregation while they remained seated in their rows, giving them reminders, admonitions, and instructions.\"</li>\n  <li><strong>Administrative and military directives:</strong> \"If he intended to dispatch a military detachment, he commissioned it, or issued relevant commands, and then departed.\"</li>\n</ul>\n<p>The believers continued steadfastly upon this Sunnah until Governor Marwan attempted to introduce a wooden pulpit and deliver the sermon before the prayer, whereupon the companions openly objected to uphold prophetic practice.</p>",
+      "summaryMessage": "Eid ki namaz khule maidan (Eidgah) mein ada karna sunnat hai. Pehle namaz padhna aur uske baad khutbah sunna mustahab hai, aur badalti hui siyasat ya riwaj ke muqabile mein sunnat-e-nabawi par dat jana sahaba ka shiaar tha.",
+      "summaryMessageEnglish": "Offering the Eid prayer in an open ground (Musalla) is an authentic Sunnah. The sequence mandates prayer first followed by the sermon, showing the Companions' uncompromising resolve in preserving prophetic practices against unauthorized political alterations.",
       "reference": "Sahih al-Bukhari 956",
       "inBookRef": "Book 13, Hadith 8",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 8"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 8"
     },
     {
       "id": 9,
       "globalNum": 957,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: `Abdullah bin `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ، قَالَ حَدَّثَنَا أَنَسٌ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ،‏.‏ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يُصَلِّي فِي الأَضْحَى وَالْفِطْرِ، ثُمَّ يَخْطُبُ بَعْدَ الصَّلاَةِ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) used to offer the namaz of `Id-ul-Adha and `Id-ul-Fitr and then deliver the Khutba after the namaz</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) used to offer the prayer of `Id-ul-Adha and `Id-ul-Fitr and then deliver the Khutba after the prayer</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Abdullah bin Umar (رضي الله عنهما) ne Rasoolullah ﷺ ki Eidain ki sunnat bayaan farmayi:</p>\n<ul>\n  <li><strong>Namaz aur khutbah ki tartib:</strong> \"Rasoolullah ﷺ Eid-ul-Adha aur Eid-ul-Fitr dono ki namazein hamesha khutbah shuru karne se pehle ada farmaya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Umar (may Allah be pleased with both of them) described the prophetic order of Eid worship:</p>\n<ul>\n  <li><strong>Sequence of prayer and sermon:</strong> \"Allah's Messenger ﷺ consistently offered both the Eid al-Adha and Eid al-Fitr prayers prior to delivering the sermon.\"</li>\n</ul>",
+      "summaryMessage": "Jumu'ah ke bar-aks, Eidain mein namaz hamesha khutbah se pehle hoti hai. Ye deeni usool mutawatir sunnat se saabit hai.",
+      "summaryMessageEnglish": "Unlike the Friday prayer where the sermon precedes the prayer, in both Eid prayers the prayer is performed first before the sermon, established through continuous authentic Sunnah.",
       "reference": "Sahih al-Bukhari 957",
       "inBookRef": "Book 13, Hadith 9",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 9"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 9"
     },
     {
       "id": 10,
       "globalNum": 961,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Ibn Juraij (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn Juraij (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Jabir bin Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin Abdullah (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُوسَى، قَالَ أَخْبَرَنَا هِشَامٌ، أَنَّ ابْنَ جُرَيْجٍ، أَخْبَرَهُمْ قَالَ أَخْبَرَنِي عَطَاءٌ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ سَمِعْتُهُ يَقُولُ إِنَّ النَّبِيَّ صلى الله عليه وسلم خَرَجَ يَوْمَ الْفِطْرِ، فَبَدَأَ بِالصَّلاَةِ قَبْلَ الْخُطْبَةِ‏.‏ قَالَ وَأَخْبَرَنِي عَطَاءٌ، أَنَّ ابْنَ عَبَّاسٍ، أَرْسَلَ إِلَى ابْنِ الزُّبَيْرِ فِي أَوَّلِ مَا بُويِعَ لَهُ إِنَّهُ لَمْ يَكُنْ يُؤَذَّنُ بِالصَّلاَةِ يَوْمَ الْفِطْرِ، إِنَّمَا الْخُطْبَةُ بَعْدَ الصَّلاَةِ‏.‏ وَأَخْبَرَنِي عَطَاءٌ، عَنِ ابْنِ عَبَّاسٍ، وَعَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالاَ لَمْ يَكُنْ يُؤَذَّنُ يَوْمَ الْفِطْرِ وَلاَ يَوْمَ الأَضْحَى‏.‏ وَعَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ سَمِعْتُهُ يَقُولُ إِنَّ النَّبِيَّ صلى الله عليه وسلم قَامَ فَبَدَأَ بِالصَّلاَةِ، ثُمَّ خَطَبَ النَّاسَ بَعْدُ، فَلَّمَا فَرَغَ نَبِيُّ اللَّهِ صلى الله عليه وسلم نَزَلَ فَأَتَى النِّسَاءَ، فَذَكَّرَهُنَّ وَهْوَ يَتَوَكَّأُ عَلَى يَدِ بِلاَلٍ، وَبِلاَلٌ بَاسِطٌ ثَوْبَهُ، يُلْقِي فِيهِ النِّسَاءُ صَدَقَةً‏.‏ قُلْتُ لِعَطَاءٍ أَتَرَى حَقًّا عَلَى الإِمَامِ الآنَ أَنْ يَأْتِيَ النِّسَاءَ فَيُذَكِّرَهُنَّ حِينَ يَفْرُغُ قَالَ إِنَّ ذَلِكَ لَحَقٌّ عَلَيْهِمْ، وَمَا لَهُمْ أَنْ لاَ يَفْعَلُوا",
-      "hinglishText": "<p>`Ata' said, \"Jabir bin `Abdullah said, 'Nabi (ﷺ) went out on the Day of `Id-ul-Fitr and offered the namaz before delivering the Khutba, Ata told me that during the early days of Ibn Az-Zubair, Ibn `Abbas had sent a message to him telling him that the Adhan for the `Id namaz was never pronounced (in the life time of Allah ke Rasool (ﷺ)) and the Khutba used to be delivered after the namaz.  Ata told me that Ibn `Abbas and Jabir bin `Abdullah, had said, \"There was no Adhan for the namaz of `Id-ul-Fitr and `Id-ul-Aqha.\" `Ata' said, \"I heard Jabir bin `Abdullah saying, 'Nabi (ﷺ) stood up and started with the namaz, and after it he delivered the Khutba.</p>\n<p>When Nabi (ﷺ) of Allah (ﷺ) finished (the Khutba), he went to the women and preached to them, while he was leaning on Bilal's hand.  Bilal was spreading his garment and the ladies were putting alms in it.' \" Maine arz kiya to Ata, \"Do you think it incumbent upon an Imam to go to the women and preach to them after finishing the namaz and Khutba?\" `Ata' said, \"No doubt it is incumbent on Imams to do so, and why should they not do so?</p>",
-      "englishText": "<p>`Ata' said, \"Jabir bin `Abdullah said, 'The Prophet (ﷺ) went out on the Day of `Id-ul-Fitr and offered the prayer before delivering the Khutba, Ata told me that during the early days of Ibn Az-Zubair, Ibn `Abbas had sent a message to him telling him that the Adhan for the `Id Prayer was never pronounced (in the life time of Allah's Messenger (ﷺ)) and the Khutba used to be delivered after the prayer.  Ata told me that Ibn `Abbas and Jabir bin `Abdullah, had said, \"There was no Adhan for the prayer of `Id-ul-Fitr and `Id-ul-Aqha.\" `Ata' said, \"I heard Jabir bin `Abdullah saying, 'The Prophet (ﷺ) stood up and started with the prayer, and after it he delivered the Khutba.</p>\n<p>When the Prophet of Allah (ﷺ) finished (the Khutba), he went to the women and preached to them, while he was leaning on Bilal's hand.  Bilal was spreading his garment and the ladies were putting alms in it.' \" I said to Ata, \"Do you think it incumbent upon an Imam to go to the women and preach to them after finishing the prayer and Khutba?\" `Ata' said, \"No doubt it is incumbent on Imams to do so, and why should they not do so?</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Imam Ata ne bataya ke Hazrat Jabir bin Abdullah (رضي الله عنهما) ne farmaya:</p>\n<ul>\n  <li><strong>Jabir (رضي الله عنهما) ne farmaya:</strong> \"Nabi Kareem ﷺ Eid-ul-Fitr ke din tashreef laye aur khutbah dene se pehle namaz shuru farmayi.\"</li>\n</ul>\n<p>Ata ne mazeed bataya ke Hazrat Ibn Abbas (رضي الله عنهما) ne Abdullah bin Zubair (رضي الله عنهما) ke daur-e-khilafat mein unhein paigham bheja tha ke Eid-ul-Fitr aur Eid-ul-Adha ke din na to kabbhi azaan di gayi aur na iqamat kahi gayi; Eid ki namaz baghair azaan o iqamat ke sunnat ke mutabiq ada ki jati hai.</p>",
+      "englishText": "<p>Ata reported that Jabir bin Abdullah (may Allah be pleased with both of them) stated:</p>\n<ul>\n  <li><strong>Jabir (may Allah be pleased with both of them) said:</strong> \"The Prophet ﷺ set out on the day of Eid al-Fitr and commenced with the prayer before delivering the sermon.\"</li>\n</ul>\n<p>Ata further narrated that Ibn Abbas (may Allah be pleased with both of them) sent word to Abdullah bin Az-Zubair during his leadership that no Adhan or Iqama was ever pronounced for Eid al-Fitr or Eid al-Adha, confirming that Eid prayer is performed strictly without any Adhan or Iqama.</p>",
+      "summaryMessage": "Eid ki namaz ke liye na to azaan hoti hai aur na hi iqamat. Jamat ka waqt aane par seedha safbandi karke namaz shuru ki jati hai.",
+      "summaryMessageEnglish": "The Eid prayer is completely free from Adhan and Iqama. When the congregation gathers, the prayer begins directly without call or secondary proclamation.",
       "reference": "Sahih al-Bukhari 961",
       "inBookRef": "Book 13, Hadith 10",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 10"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 10"
     },
     {
       "id": 11,
       "globalNum": 962,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Abbas (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا أَبُو عَاصِمٍ، قَالَ أَخْبَرَنَا ابْنُ جُرَيْجٍ، قَالَ أَخْبَرَنِي الْحَسَنُ بْنُ مُسْلِمٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ شَهِدْتُ الْعِيدَ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم وَأَبِي بَكْرٍ وَعُمَرَ وَعُثْمَانَ ـ رضى الله عنهم ـ فَكُلُّهُمْ كَانُوا يُصَلُّونَ قَبْلَ الْخُطْبَةِ‏.‏",
-      "hinglishText": "<p>I offered the `Id namaz with Allah ke Rasool (ﷺ), Abu Bakr, `Umar and `Uthman and all of them offered the namaz before delivering the Khutba</p>",
-      "englishText": "<p>I offered the `Id prayer with Allah's Messenger (ﷺ), Abu Bakr, `Umar and `Uthman and all of them offered the prayer before delivering the Khutba</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Abdullah bin Abbas (رضي الله عنهما) ne Khulafa-e-Rashideen ki sunnat bayaan farmayi:</p>\n<ul>\n  <li><strong>Khulafa ka muttafiqa amal:</strong> \"Maine Rasoolullah ﷺ, Hazrat Abu Bakr, Hazrat Umar aur Hazrat Usman (رضي الله عنهم) ke peeche Eid ki namazein ada keen; ye sabhi buzurg khutbah dene se pehle namaz padhaya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Abbas (may Allah be pleased with both of them) narrated concerning the Rightly-Guided Caliphs:</p>\n<ul>\n  <li><strong>Unbroken Caliphal practice:</strong> \"I participated in the Eid prayer behind Allah's Messenger ﷺ, Abu Bakr, Umar, and Uthman (may Allah be pleased with them all), and every one of them led the prayer before delivering the sermon.\"</li>\n</ul>",
+      "summaryMessage": "Khulafa-e-Rashideen (رضي الله عنهم) ne bil-ittefaq Rasoolullah ﷺ ke tareeqe par amal karte hue Eid ki namaz ko khutbah se pehle qayam rakha.",
+      "summaryMessageEnglish": "The Rightly-Guided Caliphs unanimously preserved the prophetic model, demonstrating that the Eid prayer consistently precedes the sermon without deviation.",
       "reference": "Sahih al-Bukhari 962",
       "inBookRef": "Book 13, Hadith 11",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 11"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 11"
     },
     {
       "id": 12,
       "globalNum": 963,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا أَبُو أُسَامَةَ، قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَأَبُو بَكْرٍ وَعُمَرُ ـ رضى الله عنهما ـ يُصَلُّونَ الْعِيدَيْنِ قَبْلَ الْخُطْبَةِ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ), Abu Bakr and `Umar! used to offer the two `Id namazein before delivering the Khutba</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ), Abu Bakr and `Umar! used to offer the two `Id prayers before delivering the Khutba</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Abdullah bin Umar (رضي الله عنهما) ne riwayat farmayi:</p>\n<ul>\n  <li><strong>Pehle namaz phir khutbah:</strong> \"Rasoolullah ﷺ, Hazrat Abu Bakr Siddiq aur Hazrat Umar Farooq (رضي الله عنهما) dono Eidon (Eid-ul-Fitr aur Eid-ul-Adha) ki namaz hamesha khutbah se pehle padha karte the.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Umar (may Allah be pleased with both of them) related:</p>\n<ul>\n  <li><strong>Prayer preceding the sermon:</strong> \"Allah's Messenger ﷺ, Abu Bakr, and Umar (may Allah be pleased with them) invariably offered the two Eid prayers before delivering the sermon.\"</li>\n</ul>",
+      "summaryMessage": "Sahaba ka ijma aur amal is baat ki daleel hai ke Eid ke din pehle namaz aur baad mein khutbah sunna mustahab hai.",
+      "summaryMessageEnglish": "The unbroken consensus and practice of the leading companions confirm that the prayer must always take precedence over the sermon on both Eid festivals.",
       "reference": "Sahih al-Bukhari 963",
       "inBookRef": "Book 13, Hadith 12",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 12"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 12"
     },
     {
       "id": 13,
       "globalNum": 964,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Abbas (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم صَلَّى يَوْمَ الْفِطْرِ رَكْعَتَيْنِ، لَمْ يُصَلِّ قَبْلَهَا وَلاَ بَعْدَهَا، ثُمَّ أَتَى النِّسَاءَ وَمَعَهُ بِلاَلٌ، فَأَمَرَهُنَّ بِالصَّدَقَةِ، فَجَعَلْنَ يُلْقِينَ، تُلْقِي الْمَرْأَةُ خُرْصَهَا وَسِخَابَهَا‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) offered a two rak`at namaz on the Day of Id ul Fitr and he did not pray before or after it. Then he went towards women along with Bilal and ordered them to pay alms and so they started giving their earrings and necklaces (in sadqa)</p>",
-      "englishText": "<p>The Prophet (ﷺ) offered a two rak`at prayer on the Day of Id ul Fitr and he did not pray before or after it. Then he went towards women along with Bilal and ordered them to pay alms and so they started giving their earrings and necklaces (in charity)</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne Eid-ul-Fitr ke din do rakat namaz ada farmayi, aur aap ﷺ ne na to namaz se pehle koi nafl padhi aur na hi namaz ke baad.</p>\n<p>Phir aap ﷺ Hazrat Bilal (رضي الله عنه) ke hamrah khawateen ki taraf tashreef le gaye aur unhein sadqah o khairat karne ka hukm farmaya:</p>\n<ul>\n  <li><strong>Khawateen ka josh-e-infaaq:</strong> \"Auratone apne kaan ki baaliyan aur gale ke haar utaar utaar kar Hazrat Bilal (رضي الله عنه) ke kapde mein daalna shuru kar diye.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ offered a two-rak'at prayer on the Day of Eid al-Fitr, without offering any voluntary prayers before or after it.</p>\n<p>Then he proceeded towards the women accompanied by Bilal and enjoined upon them the duty of charity (Sadaqah):</p>\n<ul>\n  <li><strong>The women's fervent giving:</strong> \"The women began eagerly untying their earrings and necklaces and dropping them into Bilal's spread garment as charity.\"</li>\n</ul>",
+      "summaryMessage": "Eidgah mein nafl namaz nahi padhi jati. Sath hi auraton ko deeni naseehat karna aur unhein azeem neki aur sadqa-e-khairat ki taraf raghib karna sunnat-e-nabawi hai.",
+      "summaryMessageEnglish": "No supererogatory prayers are prescribed in the open Eid prayer area before or after the congregation. Directing dedicated religious exhortation to women and encouraging charitable giving remains a core prophetic practice.",
       "reference": "Sahih al-Bukhari 964",
       "inBookRef": "Book 13, Hadith 13",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 13"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 13"
     },
     {
       "id": 14,
       "globalNum": 965,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Al-Bara' bin `Azib (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Bara' bin `Azib (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Al-Bara' bin Azib (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Al-Bara' bin Azib (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ حَدَّثَنَا زُبَيْدٌ، قَالَ سَمِعْتُ الشَّعْبِيَّ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ إِنَّ أَوَّلَ مَا نَبْدَأُ فِي يَوْمِنَا هَذَا أَنْ نُصَلِّيَ، ثُمَّ نَرْجِعَ فَنَنْحَرَ، فَمَنْ فَعَلَ ذَلِكَ فَقَدْ أَصَابَ سُنَّتَنَا، وَمَنْ نَحَرَ قَبْلَ الصَّلاَةِ فَإِنَّمَا هُوَ لَحْمٌ قَدَّمَهُ لأَهْلِهِ، لَيْسَ مِنَ النُّسْكِ فِي شَىْءٍ ‏\"‏‏.‏ فَقَالَ رَجُلٌ مِنَ الأَنْصَارِ يُقَالُ لَهُ أَبُو بُرْدَةَ بْنُ نِيَارٍ يَا رَسُولَ اللَّهِ، ذَبَحْتُ وَعِنْدِي جَذَعَةٌ خَيْرٌ مِنْ مُسِنَّةٍ‏.‏ فَقَالَ ‏\"‏ اجْعَلْهُ مَكَانَهُ، وَلَنْ تُوفِيَ أَوْ تَجْزِيَ عَنْ أَحَدٍ بَعْدَكَ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"The first thing that we should do on this day of ours is to pray and then return to slaughter the sacrifice. So anyone who does so, he acted according to our Sunna (tradition), and whoever slaughtered the sacrifice before the namaz, it was just meat which he presented to his family and would not be considered as Nusuk.\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Sacrifice it in lieu of the first, but it will not be sufficient (as a sacrifice) for anybody else after you\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"The first thing that we should do on this day of ours is to pray and then return to slaughter the sacrifice. So anyone who does so, he acted according to our Sunna (tradition), and whoever slaughtered the sacrifice before the prayer, it was just meat which he presented to his family and would not be considered as Nusuk.\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Sacrifice it in lieu of the first, but it will not be sufficient (as a sacrifice) for anybody else after you\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Hamare is din ka sabse pehla kaam namaz ada karna hai, phir wapas jakar qurbani karna hai. Pas jisne aisa kiya usne hamari sunnat ko paa liya; aur jisne namaz se pehle zibah kiya to wo aam gosht hai jo usne apne ghar walon ko khilaya, qurbani mein uska koi hissa nahi.\"</li>\n</ul>\n<p>Hazrat Abu Burda (رضي الله عنه) ne arz kiya: \"Maine to namaz se pehle hi zibah kar diya tha, albatta mere paas ek aisa bakri ka bachha (jadha'ah) hai jo poori bakri se behtar hai.\"</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Ise zibah kar lo, lekin tumhare baad kisi aur ke liye ye kafi nahi hoga.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ declared:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ said:</strong> \"The first deed we begin with on this day of ours is to pray, and then return and sacrifice. Whoever does this has fulfilled our Sunnah; and whoever sacrificed before the prayer, it is merely meat provided for his family, carrying no sacrificial merit.\"</li>\n</ul>\n<p>Abu Burda (may Allah be pleased with him) said: \"I already slaughtered before prayer, but I possess a young female kid (Jadha'ah) that is better than a full-grown goat.\"</p>\n<ul>\n  <li><strong>The Prophet ﷺ replied:</strong> \"Slaughter it in its stead, but this concession shall never suffice for anyone after you.\"</li>\n</ul>",
+      "summaryMessage": "Ibadat ke maqaam aur auqaat mein sunnat-e-rasool ki ita'at lazim hai; qurbani namaz ke baad hi sahulat aur ajr ka sabab banti hai.",
+      "summaryMessageEnglish": "Adhering meticulously to the timing determined by the Prophet ﷺ is a prerequisite for ritual acceptance; animal sacrifice becomes meritorious exclusively after the prayer is completed.",
       "reference": "Sahih al-Bukhari 965",
       "inBookRef": "Book 13, Hadith 14",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 14"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 14"
     },
     {
       "id": 15,
       "globalNum": 966,
       "chapterNum": 9,
-      "narrator": "Riwayat hai: Sa`id bin Jubair (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Sa`id bin Jubair (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Sa'id bin Jubair (رحمه الله) se:",
+      "narratorEnglish": "Narrated Sa'id bin Jubair (may Allah have mercy on him):",
       "arabicText": "حَدَّثَنَا زَكَرِيَّاءُ بْنُ يَحْيَى أَبُو السُّكَيْنِ، قَالَ حَدَّثَنَا الْمُحَارِبِيُّ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ سُوقَةَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، قَالَ كُنْتُ مَعَ ابْنِ عُمَرَ حِينَ أَصَابَهُ سِنَانُ الرُّمْحِ فِي أَخْمَصِ قَدَمِهِ، فَلَزِقَتْ قَدَمُهُ بِالرِّكَابِ، فَنَزَلْتُ فَنَزَعْتُهَا وَذَلِكَ بِمِنًى، فَبَلَغَ الْحَجَّاجَ فَجَعَلَ يَعُودُهُ فَقَالَ الْحَجَّاجُ لَوْ نَعْلَمُ مَنْ أَصَابَكَ‏.‏ فَقَالَ ابْنُ عُمَرَ أَنْتَ أَصَبْتَنِي‏.‏ قَالَ وَكَيْفَ قَالَ حَمَلْتَ السِّلاَحَ فِي يَوْمٍ لَمْ يَكُنْ يُحْمَلُ فِيهِ، وَأَدْخَلْتَ السِّلاَحَ الْحَرَمَ وَلَمْ يَكُنِ السِّلاَحُ يُدْخَلُ الْحَرَمَ‏.‏",
-      "hinglishText": "<p>I was with Ibn `Umar when a spear head pierced the sole of his foot and his foot stuck to the paddle of the saddle and I got down and pulled his foot out, and that happened in Mina.  Al-Hajjaj got the news and came to inquire about his health and said, \"Alas!</p>\n<p>If we could only know the man who wounded you!\" Ibn `Umar said, \"You are the one who wounded me.\" Al-Hajjaj said, \"How is that?\" Ibn `Umar said, \"You have allowed the arms to be carried on a day on which nobody used to carry them and you allowed arms to be carried in the Haram even though it was not allowed before</p>",
-      "englishText": "<p>I was with Ibn `Umar when a spear head pierced the sole of his foot and his foot stuck to the paddle of the saddle and I got down and pulled his foot out, and that happened in Mina.  Al-Hajjaj got the news and came to inquire about his health and said, \"Alas!</p>\n<p>If we could only know the man who wounded you!\" Ibn `Umar said, \"You are the one who wounded me.\" Al-Hajjaj said, \"How is that?\" Ibn `Umar said, \"You have allowed the arms to be carried on a day on which nobody used to carry them and you allowed arms to be carried in the Haram even though it was not allowed before</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Main Hazrat Abdullah bin Umar (رضي الله عنهما) ke saath tha jab Mina mein ek naizey ki nok unke talwe (paon) mein lag gayi aur unka paon rakaab (stirrup) ke saath phas gaya. Maine sawari se utar kar unka paon nikala.</p>\n<p>Jab zalim governor Al-Hajjaj ko iski khabar mili to wo ayadat (health inquiry) ke liye aaya aur kehne laga:</p>\n<ul>\n  <li><strong>Hajjaj ne kaha:</strong> \"Kash humein pata chal jaye ke kis shakhs ne aapko zakhmi kiya hai!\"</li>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne be-baak jawaab diya:</strong> \"Tumne hi mujhe zakhmi kiya hai!\"</li>\n  <li><strong>Hajjaj ne hairan hokar pucha:</strong> \"Wo kaise?\"</li>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne farmaya:</strong> \"Tumne us din aur us jagah (Haram-e-Makkah o Mina) mein hathiyar le jane ki ijazat di jahan hathiyar le jana hargiz halal nahi tha!\"</li>\n</ul>",
+      "englishText": "<p>I was accompanying Abdullah bin Umar (may Allah be pleased with both of them) in Mina when the blade of an iron spear pierced the sole of his foot, pinning it to the saddle's stirrup. I dismounted and freed his foot.</p>\n<p>When the governor Al-Hajjaj heard of the incident, he came to visit him and said:</p>\n<ul>\n  <li><strong>Al-Hajjaj said:</strong> \"If only we could discover the perpetrator who injured you!\"</li>\n  <li><strong>Ibn Umar (may Allah be pleased with both of them) boldly retorted:</strong> \"You are the one who injured me!\"</li>\n  <li><strong>Al-Hajjaj asked in surprise:</strong> \"How so?\"</li>\n  <li><strong>Ibn Umar (may Allah be pleased with both of them) answered:</strong> \"Because you permitted arms to be carried on a sacred day and in a sanctuary where bearing arms is completely unlawful!\"</li>\n</ul>",
+      "summaryMessage": "Haram-e-Makkah aur Mina ke muqaddas ayaam mein hathiyar le jana ya numayish karna shariat mein mamnoo aur sakht napasandida hai. Haq goyi aur ameer ke ghalat faislon par Sahaba ka tokna jur'at-e-imani ki aala misaal hai.",
+      "summaryMessageEnglish": "Bearing weapons openly within the sacred boundaries of Mecca and during festive pilgrimage days in Mina is prohibited to ensure peace and safety. Ibn Umar's bold rebuke of an unjust ruler embodies heroic truthfulness.",
       "reference": "Sahih al-Bukhari 966",
       "inBookRef": "Book 13, Hadith 15",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 15"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 15"
     },
     {
       "id": 16,
       "globalNum": 967,
       "chapterNum": 9,
-      "narrator": "Riwayat hai: Sa`id bin `Amr bin Sa`id bin Al-`Aas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Sa`id bin `Amr bin Sa`id bin Al-`Aas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Sa'id bin Amr bin Sa'id bin Al-Aas (رحمه الله) se:",
+      "narratorEnglish": "Narrated Sa'id bin Amr bin Sa'id bin Al-Aas (may Allah have mercy on him):",
       "arabicText": "حَدَّثَنَا أَحْمَدُ بْنُ يَعْقُوبَ، قَالَ حَدَّثَنِي إِسْحَاقُ بْنُ سَعِيدِ بْنِ عَمْرِو بْنِ سَعِيدِ بْنِ الْعَاصِ، عَنْ أَبِيهِ، قَالَ دَخَلَ الْحَجَّاجُ عَلَى ابْنِ عُمَرَ وَأَنَا عِنْدَهُ، فَقَالَ كَيْفَ هُوَ فَقَالَ صَالِحٌ‏.‏ فَقَالَ مَنْ أَصَابَكَ قَالَ أَصَابَنِي مَنْ أَمَرَ بِحَمْلِ السِّلاَحِ فِي يَوْمٍ لاَ يَحِلُّ فِيهِ حَمْلُهُ، يَعْنِي الْحَجَّاجَ‏.‏",
-      "hinglishText": "<p>Al-Hajjaj went to Ibn `Umar while I was present there. Al-Hajjaj asked Ibn `Umar, \"How are you?\" Ibn `Umar replied, \"I am all right,\" Al-Hajjaj asked, \"Who wounded you?\" Ibn `Umar replied, \"The person who allowed arms to be carried on the day on which it was forbidden to carry them (he meant Al-Hajjaj)</p>",
-      "englishText": "<p>Al-Hajjaj went to Ibn `Umar while I was present there. Al-Hajjaj asked Ibn `Umar, \"How are you?\" Ibn `Umar replied, \"I am all right,\" Al-Hajjaj asked, \"Who wounded you?\" Ibn `Umar replied, \"The person who allowed arms to be carried on the day on which it was forbidden to carry them (he meant Al-Hajjaj)</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Al-Hajjaj Hazrat Abdullah bin Umar (رضي الله عنهما) ki ayadat ke liye dakhil hua aur main wahan maujood tha:</p>\n<ul>\n  <li><strong>Al-Hajjaj ne pucha:</strong> \"Aapki tabiyat kaisi hai?\"</li>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne farmaya:</strong> \"Main theek hoon.\"</li>\n  <li><strong>Al-Hajjaj ne pucha:</strong> \"Aapko kisne zakhmi kiya?\"</li>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne farmaya:</strong> \"Usi shakhs ne jisne us din hathiyar uthane ki ijazat di jis din hathiyar uthana shariat mein haram kiya gaya tha (unka ishara khud Al-Hajjaj ki taraf tha).\"</li>\n</ul>",
+      "englishText": "<p>Al-Hajjaj visited Abdullah bin Umar (may Allah be pleased with both of them) while I was present in the room:</p>\n<ul>\n  <li><strong>Al-Hajjaj asked:</strong> \"How are you feeling?\"</li>\n  <li><strong>Ibn Umar (may Allah be pleased with both of them) answered:</strong> \"I am well.\"</li>\n  <li><strong>Al-Hajjaj asked:</strong> \"Who was it that wounded you?\"</li>\n  <li><strong>Ibn Umar (may Allah be pleased with both of them) replied:</strong> \"The one who sanctioned the carrying of weapons on the very day it was forbidden to carry them (referring directly to Al-Hajjaj).\"</li>\n</ul>",
+      "summaryMessage": "Aman-o-salamati ke muqaddas maqamat par musalmano ki jaan aur salaamati ka tahaffuz lazim hai, aur hukmaranon ko awam ki hifazat ke shar'i qawaneen ki pabandi karni chahiye.",
+      "summaryMessageEnglish": "Preserving human life and safety within sacred precincts is paramount. Leaders are religiously accountable for enacting security guidelines and avoiding negligent policies that endanger believers.",
       "reference": "Sahih al-Bukhari 967",
       "inBookRef": "Book 13, Hadith 16",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 16"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 16"
     },
     {
       "id": 17,
       "globalNum": 968,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: Al-Bara' (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Bara' (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Al-Bara' bin Azib (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Al-Bara' bin Azib (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ زُبَيْدٍ، عَنِ الشَّعْبِيِّ، عَنِ الْبَرَاءِ، قَالَ خَطَبَنَا النَّبِيُّ صلى الله عليه وسلم يَوْمَ النَّحْرِ قَالَ ‏\"‏ إِنَّ أَوَّلَ مَا نَبْدَأُ بِهِ فِي يَوْمِنَا هَذَا أَنْ نُصَلِّيَ ثُمَّ نَرْجِعَ فَنَنْحَرَ، فَمَنْ فَعَلَ ذَلِكَ فَقَدْ أَصَابَ سُنَّتَنَا، وَمَنْ ذَبَحَ قَبْلَ أَنْ يُصَلِّيَ فَإِنَّمَا هُوَ لَحْمٌ عَجَّلَهُ لأَهْلِهِ، لَيْسَ مِنَ النُّسُكِ فِي شَىْءٍ ‏\"‏‏.‏ فَقَامَ خَالِي أَبُو بُرْدَةَ بْنُ نِيَارٍ فَقَالَ يَا رَسُولَ اللَّهِ، أَنَا ذَبَحْتُ قَبْلَ أَنْ أُصَلِّيَ وَعِنْدِي جَذَعَةٌ خَيْرٌ مِنْ مُسِنَّةٍ‏.‏ قَالَ ‏\"‏ اجْعَلْهَا مَكَانَهَا ـ أَوْ قَالَ اذْبَحْهَا ـ وَلَنْ تَجْزِيَ جَذَعَةٌ عَنْ أَحَدٍ بَعْدَكَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) delivered the Khutba on the day of Nahr (`Id-ul-Adha) and said, \"The first thing we should do on this day of ours is to pray and then return and slaughter (our sacrifices). So anyone who does so he acted according to our Sunna; and whoever slaughtered before the namaz then it was just meat that he offered to his family and would not be considered as a sacrifice in any way. My uncle Abu Burda bin Niyar got up and said, \"O Allah ke Rasool (ﷺ)! I slaughtered the sacrifice before the namaz but I have a young she-goat which is better than an older sheep.\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Slaughter it in lieu of the first and such a goat will not be considered as a sacrifice for anybody else after you\"</li>\n</ul>",
-      "englishText": "<p>The Prophet (ﷺ) delivered the Khutba on the day of Nahr (`Id-ul-Adha) and said, \"The first thing we should do on this day of ours is to pray and then return and slaughter (our sacrifices). So anyone who does so he acted according to our Sunna; and whoever slaughtered before the prayer then it was just meat that he offered to his family and would not be considered as a sacrifice in any way. My uncle Abu Burda bin Niyar got up and said, \"O Allah's Messenger (ﷺ)! I slaughtered the sacrifice before the prayer but I have a young she-goat which is better than an older sheep.\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Slaughter it in lieu of the first and such a goat will not be considered as a sacrifice for anybody else after you\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne Eid-ul-Adha ke din subah namaz ke baad khutbah irshad farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Hamare is din ka sabse pehla kaam namaz ada karna hai, phir wapas jakar qurbani karna hai. Jisne is tartib par amal kiya usne hamari sunnat ko paa liya; aur jisne namaz se pehle zibah kiya to wo sirf gosht hai jo usne apne ghar walon ko pesh kiya, qurbani mein uska koi hissa nahi.\"</li>\n</ul>\n<p>Hazrat Abu Burda bin Niyar (رضي الله عنه) ne arz kiya: \"Maine to namaz se pehle hi zibah kar diya tha taake padosiyon ko khana khila sakoon, lekin mere paas bakri ka ek 6 maheene ka bachha (jadha'ah) hai jo poori bakri se behtar hai, kya main use zibah karoon?\"</p>\n<ul>\n  <li><strong>Nabi Kareem ﷺ ne farmaya:</strong> \"Haan, tum ise zibah kar lo, lekin tumhare baad kisi aur ke liye ye kafi nahi hoga.\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ delivered the sermon on the morning of Eid al-Adha after completing the prayer:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ said:</strong> \"The first deed we begin with on this day of ours is to pray, and then return and sacrifice. Whoever adheres to this order has attained our Sunnah; and whoever sacrificed prior to the prayer, it is merely meat presented to his household, having no status as a sacrifice.\"</li>\n</ul>\n<p>Abu Burda bin Niyar (may Allah be pleased with him) said: \"I already slaughtered before prayer, but I possess a young female kid (Jadha'ah) that is dearer to me than a full-grown sheep; may I sacrifice it?\"</p>\n<ul>\n  <li><strong>The Prophet ﷺ replied:</strong> \"Yes, sacrifice it, but it shall never suffice for anyone after you.\"</li>\n</ul>",
+      "summaryMessage": "Eid-ul-Adha ke din namaz se pehle qurbani karna batil hai. Har ibadat ka ek muqarrara waqt hota hai aur Rasoolullah ﷺ ki sunnat ke mutabiq chalna hi qubooliyat ki sanad hai.",
+      "summaryMessageEnglish": "Performing the ritual sacrifice before the Eid prayer is completely invalid. Worship is bounded by divine schedule, and strict adherence to the prophetic Sunnah remains the only hallmark of acceptance.",
       "reference": "Sahih al-Bukhari 968",
       "inBookRef": "Book 13, Hadith 17",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 17"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 17"
     },
     {
       "id": 18,
       "globalNum": 969,
       "chapterNum": 11,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Abbas (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ عَرْعَرَةَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ سُلَيْمَانَ، عَنْ مُسْلِمٍ الْبَطِينِ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ قَالَ ‏\"‏ مَا الْعَمَلُ فِي أَيَّامِ الْعَشْرِ أَفْضَلَ مِنَ الْعَمَلِ فِي هَذِهِ ‏\"‏‏.‏ قَالُوا وَلاَ الْجِهَادُ قَالَ ‏\"‏ وَلاَ الْجِهَادُ، إِلاَّ رَجُلٌ خَرَجَ يُخَاطِرُ بِنَفْسِهِ وَمَالِهِ فَلَمْ يَرْجِعْ بِشَىْءٍ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"No nek aamaal done on other days are superior to those done on these (first ten days of Dhul Hijja).\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Not even Jihad?\"</li>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"Not even Jihad, except that of a man who does it by putting himself and his property in danger (for Allah's sake) and does not return with any of those things\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"No good deeds done on other days are superior to those done on these (first ten days of Dhul Hijja).\"</li>\n  <li><strong>the Prophet (ﷺ) said:</strong> \"Not even Jihad?\"</li>\n  <li><strong>He replied:</strong> \"Not even Jihad, except that of a man who does it by putting himself and his property in danger (for Allah's sake) and does not return with any of those things\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne Zil-Hijjah ke ibtedai das dino (Ashra-e-Zil-Hijjah) ki fazilat bayaan karte hue irshad farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Kisi bhi din kiya gaya nek amal (good deed) Allah Ta'ala ke nazdeek in das dino (1 ta 10 Zil-Hijjah) ke aamaal se zyada mehboob aur azeem nahi!\"</li>\n  <li><strong>Sahaba-e-Kiram ne daryaft kiya:</strong> \"Ya Rasoolullah! Kya Allah ki raah mein Jihad bhi nahi?\"</li>\n  <li><strong>Aap ﷺ ne farmaya:</strong> \"Jihad bhi nahi! Siwaye us shakhs ke jo apni jaan aur maal lekar (maidan-e-jihad mein) nikla, phir un mein se koi cheez wapas lekar na lauta (yani shahadat paa gaya).\"</li>\n</ul>",
+      "englishText": "<p>The Prophet ﷺ proclaimed the unparalleled virtue of the first ten days of Dhul-Hijjah:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ said:</strong> \"There are no days in which righteous deeds are more beloved to Allah than during these ten days (the first ten days of Dhul-Hijjah)!\"</li>\n  <li><strong>The companions asked:</strong> \"O Messenger of Allah! Not even Jihad in the cause of Allah?\"</li>\n  <li><strong>He ﷺ replied:</strong> \"Not even Jihad! Except for a person who ventures forth risking his life and his wealth, and returns with neither (achieving martyrdom).\"</li>\n</ul>",
+      "summaryMessage": "Zil-Hijjah ke pehle das din saal bhar ke tamam dino se zyada ba-barkat aur afzal hain. In dino mein namaz, roza, sadqah, Takbeerat aur zikr-e-ilahi ka sawab aam dino ke muqabile mein be-inteha badh jata hai.",
+      "summaryMessageEnglish": "The first ten days of Dhul-Hijjah are the most blessed days of the year. Righteous deeds—including prayers, fasting, charity, and continuous remembrance of Allah—attain an extraordinary spiritual reward surpassing normal seasons.",
       "reference": "Sahih al-Bukhari 969",
       "inBookRef": "Book 13, Hadith 18",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 18"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 18"
     },
     {
       "id": 19,
       "globalNum": 970,
       "chapterNum": 12,
-      "narrator": "Riwayat hai: Muhammad bin Abi Bakr Al-Thaqafi (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Muhammad bin Abi Bakr Al-Thaqafi (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Muhammad bin Abi Bakr Al-Thaqafi (رحمه الله) se:",
+      "narratorEnglish": "Narrated Muhammad bin Abi Bakr Al-Thaqafi (may Allah have mercy on him):",
       "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، قَالَ حَدَّثَنِي مُحَمَّدُ بْنُ أَبِي بَكْرٍ الثَّقَفِيُّ، قَالَ سَأَلْتُ أَنَسًا وَنَحْنُ غَادِيَانِ مِنْ مِنًى إِلَى عَرَفَاتٍ عَنِ التَّلْبِيَةِ كَيْفَ كُنْتُمْ تَصْنَعُونَ مَعَ النَّبِيِّ صلى الله عليه وسلم قَالَ كَانَ يُلَبِّي الْمُلَبِّي لاَ يُنْكَرُ عَلَيْهِ، وَيُكَبِّرُ الْمُكَبِّرُ فَلاَ يُنْكَرُ عَلَيْهِ‏.‏",
-      "hinglishText": "<p>While we were going from Mina to `Arafat, Maine pucha Anas bin Malik, about Talbiya, \"How did you use to say Talbiya in the company of Nabi (ﷺ)?\" Anas said: \"People used to say Talbiya and their saying was not objected to and they used to say Takbir and that was not objected to either</p>",
-      "englishText": "<p>While we were going from Mina to `Arafat, I asked Anas bin Malik, about Talbiya, \"How did you use to say Talbiya in the company of the Prophet?\" Anas said: \"People used to say Talbiya and their saying was not objected to and they used to say Takbir and that was not objected to either</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Jab hum Mina se Arafat ki taraf ja rahe the, to maine Hazrat Anas bin Malik (رضي الله عنه) se Talbiya ke baare mein daryaft kiya: \"Aap log Rasoolullah ﷺ ki ma'iyyat mein kaise Talbiya padhte the?\"</p>\n<ul>\n  <li><strong>Anas (رضي الله عنه) ne farmaya:</strong> \"Log Talbiya (Labbaik Allahumma Labbaik) pukaarte the aur koi un par aitraz nahi karta tha, aur log Takbeer (Allahu Akbar) kehte the aur us par bhi koi aitraz nahi kiya jata tha (dono ba-aawaz-e-buland jaiz the).\"</li>\n</ul>",
+      "englishText": "<p>While proceeding from Mina to Arafat, I inquired from Anas bin Malik (may Allah be pleased with him) regarding the recitation of Talbiya: \"How did you recite Talbiya in the company of Allah's Messenger ﷺ?\"</p>\n<ul>\n  <li><strong>Anas (may Allah be pleased with him) replied:</strong> \"Some pilgrims recited Talbiya and no one objected to them, while others pronounced the Takbir and no one objected to them either (both were readily accepted and encouraged).\"</li>\n</ul>",
+      "summaryMessage": "Ayaam-e-Hajj aur Eid ke safar mein Talbiya aur Takbeerat dono ki buland aawaz se tilawat sunnat hai; deen mein wus'at hai aur jaiz ibadaton par bila-wajah pabandi nahi lagani chahiye.",
+      "summaryMessageEnglish": "Proclaiming both the Talbiya and Takbir aloud during pilgrimage movements and festive journeys is confirmed Sunnah; Islamic worship provides generous breadth without unnecessary rigid constraints.",
       "reference": "Sahih al-Bukhari 970",
       "inBookRef": "Book 13, Hadith 19",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 19"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 19"
     },
     {
       "id": 20,
       "globalNum": 971,
       "chapterNum": 12,
-      "narrator": "Riwayat hai: Um `Atiya (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Um `Atiya (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Umm Atiyyah (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Umm Atiyyah (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، حَدَّثَنَا عُمَرُ بْنُ حَفْصٍ، قَالَ حَدَّثَنَا أَبِي، عَنْ عَاصِمٍ، عَنْ حَفْصَةَ، عَنْ أُمِّ عَطِيَّةَ، قَالَتْ كُنَّا نُؤْمَرُ أَنْ نَخْرُجَ يَوْمَ الْعِيدِ، حَتَّى نُخْرِجَ الْبِكْرَ مِنْ خِدْرِهَا، حَتَّى نُخْرِجَ الْحُيَّضَ فَيَكُنَّ خَلْفَ النَّاسِ، فَيُكَبِّرْنَ بِتَكْبِيرِهِمْ، وَيَدْعُونَ بِدُعَائِهِمْ يَرْجُونَ بَرَكَةَ ذَلِكَ الْيَوْمِ وَطُهْرَتَهُ‏.‏",
-      "hinglishText": "<p>We used to be ordered to come out on the Day of `Id and even bring out the virgin girls from their houses and menstruating women so that they might stand behind the men and say Takbir along with them and invoke Allah along with them and hope for the blessings of that day and for purification from gunaahon</p>",
-      "englishText": "<p>We used to be ordered to come out on the Day of `Id and even bring out the virgin girls from their houses and menstruating women so that they might stand behind the men and say Takbir along with them and invoke Allah along with them and hope for the blessings of that day and for purification from sins</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Ummul Mo'mineen aur Sahabiyaat ko Rasoolullah ﷺ ki taraf se ye hukm diya jata tha ke hum Eid ke din sabhi ko lekar Eidgah ki taraf niklein:</p>\n<ul>\n  <li><strong>Sabhi auraton ki shirkat:</strong> \"Yahan tak ke hum parda-nasheen kunwari ladkiyon aur haiz (menstruation) wali khawateen ko bhi nikalne ka hukm diya karte the.\"</li>\n  <li><strong>Takbeer aur du'a mein shirkat:</strong> \"Wo mardon ke peeche khadi hokar unke saath Takbeerat kehti theen, aur musalmano ke saath milkar Allah se du'a karti theen, taake us azeem din ki barkaton aur gunaahon ki maghfirat se hissa paa sakein.\"</li>\n</ul>",
+      "englishText": "<p>We were explicitly instructed by Allah's Messenger ﷺ to take everyone out to the prayer area on the Day of Eid:</p>\n<ul>\n  <li><strong>Inclusion of all women:</strong> \"We were even commanded to bring forth young unmarried women in seclusion and menstruating women.\"</li>\n  <li><strong>Sharing in Takbir and supplication:</strong> \"They would stand behind the men, reciting Takbir along with their Takbir, and joining the general supplications of the believers, seeking the profound blessings and spiritual cleansing of that sacred day.\"</li>\n</ul>",
+      "summaryMessage": "Eid ke din khawateen aur bachiyon ka ijtima mein shareek hona aur Takbeerat o du'aon ka hissa banna mustahab aur sunnat hai, taake poora muashra deeni shiaar aur roohani barkaton mein shareek ho sake.",
+      "summaryMessageEnglish": "Encouraging women, young maidens, and the entire community to attend the Eid gathering to join in glorifying Allah and collective du'a is strongly recommended, manifesting communal unity and pervasive divine grace.",
       "reference": "Sahih al-Bukhari 971",
       "inBookRef": "Book 13, Hadith 20",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 20"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 20"
     },
     {
       "id": 21,
       "globalNum": 972,
       "chapterNum": 13,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا عَبْدُ الْوَهَّابِ، قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ تُرْكَزُ الْحَرْبَةُ قُدَّامَهُ يَوْمَ الْفِطْرِ وَالنَّحْرِ ثُمَّ يُصَلِّي‏.‏",
-      "hinglishText": "<p>On the day of `Id-ul-Fitr and `Id-ul-Adha a spear used to be planted in front of Nabi (ﷺ) and then he would pray</p>",
-      "englishText": "<p>On the day of `Id-ul-Fitr and `Id-ul-Adha a spear used to be planted in front of the Prophet (as a Sutra for the prayer) and then he would pray</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Abdullah bin Umar (رضي الله عنهما) ne Eidgah mein Sutra ka tareeqa bayaan farmaya:</p>\n<ul>\n  <li><strong>Harba (naiza) gaad kar namaz:</strong> \"Eid-ul-Fitr aur Eid-ul-Adha ke din Rasoolullah ﷺ ke aage ek harba (chhota naiza / short spear) zameen mein gaad diya jata tha, aur aap ﷺ use Sutra banakar uske samne namaz ada farmaya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Umar (may Allah be pleased with both of them) described the placement of a Sutra at the prayer ground:</p>\n<ul>\n  <li><strong>Planting the spear:</strong> \"On the mornings of Eid al-Fitr and Eid al-Adha, a short spear (Harba) was planted firmly in the ground before Allah's Messenger ﷺ, and he would pray facing it as his Sutra (prayer partition).\"</li>\n</ul>",
+      "summaryMessage": "Khule maidan (Eidgah) mein namaz padhte waqt Imam ke aage Sutra (jaise naiza ya lakdi) qayam karna sunnat hai, taake aage se guzarne walon ke liye rukawat rahe aur namaz ki hifazat ho.",
+      "summaryMessageEnglish": "Placing a Sutra (such as a spear or staff) before the Imam when praying in open spaces is an authentic Sunnah, safeguarding the sanctity of prayer and preventing pedestrians from walking directly across.",
       "reference": "Sahih al-Bukhari 972",
       "inBookRef": "Book 13, Hadith 21",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 21"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 21"
     },
     {
       "id": 22,
       "globalNum": 973,
       "chapterNum": 14,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ، قَالَ حَدَّثَنَا الْوَلِيدُ، قَالَ حَدَّثَنَا أَبُو عَمْرٍو، قَالَ أَخْبَرَنِي نَافِعٌ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَغْدُو إِلَى الْمُصَلَّى، وَالْعَنَزَةُ بَيْنَ يَدَيْهِ، تُحْمَلُ وَتُنْصَبُ بِالْمُصَلَّى بَيْنَ يَدَيْهِ فَيُصَلِّي إِلَيْهَا‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) used to proceed to the Musalla and an 'Anaza used to be carried before him and planted in the Musalla in front of him and he would pray facing it (as a Sutra)</p>",
-      "englishText": "<p>The Prophet (ﷺ) used to proceed to the Musalla and an 'Anaza used to be carried before him and planted in the Musalla in front of him and he would pray facing it (as a Sutra)</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Abdullah bin Umar (رضي الله عنهما) ne riwayat farmayi:</p>\n<ul>\n  <li><strong>'Anaza aage le jana:</strong> \"Rasoolullah ﷺ jab Eidgah ki taraf tashreef le jate, to aapke aage ek 'Anaza (nok-daar aasa / spear-headed staff) utha kar le jayi jati thi, phir Eidgah mein use aapke aage gaad diya jata aur aap ﷺ uski taraf rukh karke namaz ada farmate the.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Umar (may Allah be pleased with both of them) related:</p>\n<ul>\n  <li><strong>Carrying the spear-staff:</strong> \"Whenever Allah's Messenger ﷺ proceeded to the open prayer ground (Musalla), an 'Anaza (spear-tipped walking staff) was carried before him, planted firmly in front of him upon arrival, and he would pray directly facing it as a Sutra.\"</li>\n</ul>",
+      "summaryMessage": "Sutra ka ahtimam karna Rasoolullah ﷺ ka mustaqil tareeqa tha. Khuli jagah par namaz padhte hue Imam ka Sutra poori jama'at ke liye kafi hota hai.",
+      "summaryMessageEnglish": "Employing a Sutra was a constant prophetic practice. In open congregations, the Imam's Sutra serves as a sufficient barrier for the entire congregation behind him.",
       "reference": "Sahih al-Bukhari 973",
       "inBookRef": "Book 13, Hadith 22",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 22"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 22"
     },
     {
       "id": 23,
       "globalNum": 974,
       "chapterNum": 15,
-      "narrator": "Riwayat hai: Muhammad (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Muhammad (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Umm Atiyyah (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Umm Atiyyah (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الْوَهَّابِ، قَالَ حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ مُحَمَّدٍ، عَنْ أُمِّ عَطِيَّةَ، قَالَتْ أُمِرْنَا أَنْ نُخْرِجَ، الْعَوَاتِقَ وَذَوَاتِ الْخُدُورِ‏.‏ وَعَنْ أَيُّوبَ عَنْ حَفْصَةَ بِنَحْوِهِ‏.‏ وَزَادَ فِي حَدِيثِ حَفْصَةَ قَالَ أَوْ قَالَتِ الْعَوَاتِقَ وَذَوَاتِ الْخُدُورِ، وَيَعْتَزِلْنَ الْحُيَّضُ الْمُصَلَّى‏.‏",
-      "hinglishText": "<p>Um 'Atiyya said: \"Our Prophet ordered us to come out (on `Id day) with the mature girls and the virgins staying in seclusion.\" Hafsa narrated the above mentioned Hadith and added, \"The mature girls or virgins staying in seclusion but the menstruating women had to keep away from the Musalla</p>",
-      "englishText": "<p>Um 'Atiyya said: \"Our Prophet ordered us to come out (on `Id day) with the mature girls and the virgins staying in seclusion.\" Hafsa narrated the above mentioned Hadith and added, \"The mature girls or virgins staying in seclusion but the menstruating women had to keep away from the Musalla</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Umm Atiyyah (رضي الله عنها) ne farmaya: \"Hamare Nabi ﷺ ne humein hukm farmaya ke hum Eid ke din jawan aur parda-nasheen ladkiyon ko Eidgah ki taraf lekar niklein.\"</p>\n<p>Hazrat Hafsa bint Sirin ne is hadith ko riwayat karte hue mazeed farmaya:</p>\n<ul>\n  <li><strong>Haiz wali khawateen ke liye hukm:</strong> \"Khatoon chaho jawan ho ya parda-nasheen, sabhi Eid ke ijtima mein shirkat karein, albatta haiz (menstruating) wali khawateen namaz ki aam safon (Musalla) se alag rahein lekin du'a aur Takbeerat mein shamil hon.\"</li>\n</ul>",
+      "englishText": "<p>Umm Atiyyah (may Allah be pleased with her) stated: \"Our Prophet ﷺ commanded us to bring forth young mature maidens and women in seclusion on the Day of Eid.\"</p>\n<p>Hafsa bint Sirin added in her narration:</p>\n<ul>\n  <li><strong>Guideline for menstruating women:</strong> \"All women should participate in the festive gathering; however, menstruating women were instructed to keep slightly away from the prayer area itself while participating fully in the collective supplication and glorification.\"</li>\n</ul>",
+      "summaryMessage": "Islam khawateen ko muashrati aur deeni ijtima'at ka zinda hissa banata hai. Haiz ki halat mein namaz ada na karne ke bawajood du'a aur barkat ke mauqe par unki shirkat pasandeeda hai.",
+      "summaryMessageEnglish": "Islam elevates women as active participants in communal religious celebrations. Even while exempt from ritual prayer during menstruation, attending the gathering to partake in collective prayer and joy is praiseworthy.",
       "reference": "Sahih al-Bukhari 974",
       "inBookRef": "Book 13, Hadith 23",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 23"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 23"
     },
     {
       "id": 24,
       "globalNum": 975,
       "chapterNum": 16,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Abbas (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا عَمْرُو بْنُ عَبَّاسٍ، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الرَّحْمَنِ، قَالَ سَمِعْتُ ابْنَ عَبَّاسٍ، قَالَ خَرَجْتُ مَعَ النَّبِيِّ صلى الله عليه وسلم يَوْمَ فِطْرٍ أَوْ أَضْحَى، فَصَلَّى ثُمَّ خَطَبَ، ثُمَّ أَتَى النِّسَاءَ فَوَعَظَهُنَّ وَذَكَّرَهُنَّ، وَأَمَرَهُنَّ بِالصَّدَقَةِ‏.‏",
-      "hinglishText": "<p>I (in my boyhood) went out with Nabi (ﷺ) on the day of `Id ul Fitr or Id-ul-Adha. Nabi (ﷺ) prayed and then delivered the Khutba and then went towards the women, preached and advised them and ordered them to give alms</p>",
-      "englishText": "<p>I (in my boyhood) went out with the Prophet (ﷺ) on the day of `Id ul Fitr or Id-ul-Adha. The Prophet (ﷺ) prayed and then delivered the Khutba and then went towards the women, preached and advised them and ordered them to give alms</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Main bachpan ki umr mein Eid-ul-Fitr ke din Nabi Kareem ﷺ ke hamrah Eidgah nikla:</p>\n<ul>\n  <li><strong>Namaz aur khutbah:</strong> \"Aap ﷺ ne pehle namaz padhayi, phir khutbah irshad farmaya.\"</li>\n  <li><strong>Khawateen ke paas aana:</strong> \"Khutbah ke baad aap ﷺ khawateen ki taraf tashreef laye jabke Hazrat Bilal (رضي الله عنه) aapke saath the; aap ﷺ ne unhein naseehat farmayi aur sadqah karne ka hukm diya.\"</li>\n  <li><strong>Infaaq ka manzar:</strong> \"Chunanche khawateen apne haathon se zevarat utaar utaar kar Hazrat Bilal (رضي الله عنه) ke kapde mein daalne lageen.\"</li>\n</ul>",
+      "englishText": "<p>During my childhood, I went out alongside the Prophet ﷺ on the day of Eid al-Fitr:</p>\n<ul>\n  <li><strong>Prayer followed by sermon:</strong> \"The Prophet ﷺ led the prayer first, followed by the sermon.\"</li>\n  <li><strong>Approaching the women's assembly:</strong> \"Thereafter, he came over to the women accompanied by Bilal, delivered a heartfelt reminder to them, and encouraged them to give in charity.\"</li>\n  <li><strong>The scene of giving:</strong> \"The women eagerly began reaching for their jewelry and tossing it into Bilal's spread garment.\"</li>\n</ul>",
+      "summaryMessage": "Bacchon ko deeni ijtima'at mein lana tarbiyat ka hissa hai. Sath hi khawateen mein deeni bedari aur khairat ka jazba paida karna sunnat-e-nabawi ka roshan pehlu hai.",
+      "summaryMessageEnglish": "Bringing children to religious gatherings cultivates wholesome upbringing. Inspiring women with direct spiritual guidance and motivating charitable generosity reflects foundational prophetic care.",
       "reference": "Sahih al-Bukhari 975",
       "inBookRef": "Book 13, Hadith 24",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 24"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 24"
     },
     {
       "id": 25,
       "globalNum": 976,
       "chapterNum": 17,
-      "narrator": "Riwayat hai: Al-Bara' (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Bara' (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Al-Bara' bin Azib (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Al-Bara' bin Azib (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ طَلْحَةَ، عَنْ زُبَيْدٍ، عَنِ الشَّعْبِيِّ، عَنِ الْبَرَاءِ، قَالَ خَرَجَ النَّبِيُّ صلى الله عليه وسلم يَوْمَ أَضْحًى إِلَى الْبَقِيعِ فَصَلَّى رَكْعَتَيْنِ، ثُمَّ أَقْبَلَ عَلَيْنَا بِوَجْهِهِ وَقَالَ ‏\"‏ إِنَّ أَوَّلَ نُسُكِنَا فِي يَوْمِنَا هَذَا أَنْ نَبْدَأَ بِالصَّلاَةِ، ثُمَّ نَرْجِعَ فَنَنْحَرَ، فَمَنْ فَعَلَ ذَلِكَ فَقَدْ وَافَقَ سُنَّتَنَا، وَمَنْ ذَبَحَ قَبْلَ ذَلِكَ فَإِنَّمَا هُوَ شَىْءٌ عَجَّلَهُ لأَهْلِهِ، لَيْسَ مِنَ النُّسُكِ فِي شَىْءٍ ‏\"‏‏.‏ فَقَامَ رَجُلٌ فَقَالَ يَا رَسُولَ اللَّهِ، إِنِّي ذَبَحْتُ وَعِنْدِي جَذَعَةٌ خَيْرٌ مِنْ مُسِنَّةٍ‏.‏ قَالَ ‏\"‏ اذْبَحْهَا، وَلاَ تَفِي عَنْ أَحَدٍ بَعْدَكَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) went towards Al-Baqi (the graveyard at Medina) on the day of Id-ul-Adha and offered a two-rak`at namaz (of `Id-ul-Adha) and then faced us and said, \"On this day of ours, our first act of worship is the offering of namaz and then we will return and slaughter the sacrifice, and whoever does this concords with our Sunna; and whoever slaughtered his sacrifice before that (i.e.  before the namaz) then that was a thing which he prepared earlier for his family and it would not be considered as a Nusuk (sacrifice.)\" A man stood up and said, \"O, Allah ke Rasool (ﷺ)!</p>\n<p>I slaughtered (the animal before the namaz) but I have a young she-goat which is better than an older sheep.\" Nabi (ﷺ) ne farmaya to him, \"Slaughter it.  But a similar sacrifice will not be sufficient for anybody else after you</p>",
-      "englishText": "<p>The Prophet (ﷺ) went towards Al-Baqi (the graveyard at Medina) on the day of Id-ul-Adha and offered a two-rak`at prayer (of `Id-ul-Adha) and then faced us and said, \"On this day of ours, our first act of worship is the offering of prayer and then we will return and slaughter the sacrifice, and whoever does this concords with our Sunna; and whoever slaughtered his sacrifice before that (i.e.  before the prayer) then that was a thing which he prepared earlier for his family and it would not be considered as a Nusuk (sacrifice.)\" A man stood up and said, \"O, Allah's Messenger (ﷺ)!</p>\n<p>I slaughtered (the animal before the prayer) but I have a young she-goat which is better than an older sheep.\" The Prophet (ﷺ) said to him, \"Slaughter it.  But a similar sacrifice will not be sufficient for anybody else after you</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Nabi Kareem ﷺ Eid-ul-Adha ke din Jannat-ul-Baqi ki taraf tashreef le gaye aur do rakat namaz ada farmayi, phir hamari taraf rukh karke khutbah farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Hamare is din ka aaghaz namaz se hota hai, phir wapas jakar qurbani ki jati hai. Jisne aisa kiya usne hamari sunnat par amal kiya; aur jisne namaz se pehle zibah kiya to wo bas ek gosht hai jo usne apne ghar walon ko pesh kiya.\"</li>\n</ul>\n<p>Hazrat Abu Burda (رضي الله عنه) ne arz kiya: \"Ya Rasoolullah! Maine to namaz se pehle zibah kar diya, albatta mere paas bakri ka ek aisa bachha (jadha'ah) hai jo poori bakri se behtar hai.\" Aap ﷺ ne farmaya: \"Ise zibah kar lo, magar tumhare baad kisi aur ke liye ye kafi nahi hoga.\"</p>",
+      "englishText": "<p>The Prophet ﷺ proceeded towards Al-Baqi on the Day of Nahr and offered a two-rak'at prayer, then turned to face the congregation and delivered the Khutbah:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ proclaimed:</strong> \"The commencement of our day is with the prayer, followed by our return to slaughter sacrifices. Whoever does so adheres to our Sunnah; and whoever slaughters before prayer has merely presented ordinary meat to his household.\"</li>\n</ul>\n<p>Abu Burda (may Allah be pleased with him) said: \"O Messenger of Allah! I had already slaughtered before the prayer, but I possess a young kid (Jadha'ah) that is superior to a mature goat.\" The Prophet ﷺ said: \"Slaughter it, but it shall not suffice for anyone after you.\"</p>",
+      "summaryMessage": "Qurbani ke ehkam mein sunnat ki pairwi shart-e-awwal hai; Sahaba ki ghalatfehmi par Nabi ﷺ ne intehayi shafqat ke saath islaah farmayi.",
+      "summaryMessageEnglish": "Adherence to prophetic guidelines is the foremost condition of ritual sacrifice; the Prophet's ﷺ gracious clarification corrected his companion's misunderstanding with immense benevolence.",
       "reference": "Sahih al-Bukhari 976",
       "inBookRef": "Book 13, Hadith 25",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 25"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 25"
     },
     {
       "id": 26,
       "globalNum": 977,
       "chapterNum": 18,
-      "narrator": "Riwayat hai: `Abdur Rahman bin `Abis (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdur Rahman bin `Abis (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdur Rahman bin Abis (رحمه الله) se:",
+      "narratorEnglish": "Narrated Abdur Rahman bin Abis (may Allah have mercy on him):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، قَالَ حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ عَابِسٍ، قَالَ سَمِعْتُ ابْنَ عَبَّاسٍ، قِيلَ لَهُ أَشَهِدْتَ الْعِيدَ مَعَ النَّبِيِّ صلى الله عليه وسلم قَالَ نَعَمْ، وَلَوْلاَ مَكَانِي مِنَ الصِّغَرِ مَا شَهِدْتُهُ، حَتَّى أَتَى الْعَلَمَ الَّذِي عِنْدَ دَارِ كَثِيرِ بْنِ الصَّلْتِ فَصَلَّى ثُمَّ خَطَبَ ثُمَّ أَتَى النِّسَاءَ، وَمَعَهُ بِلاَلٌ، فَوَعَظَهُنَّ وَذَكَّرَهُنَّ، وَأَمَرَهُنَّ بِالصَّدَقَةِ، فَرَأَيْتُهُنَّ يُهْوِينَ بِأَيْدِيهِنَّ يَقْذِفْنَهُ فِي ثَوْبِ بِلاَلٍ، ثُمَّ انْطَلَقَ هُوَ وَبِلاَلٌ إِلَى بَيْتِهِ‏.‏",
-      "hinglishText": "<p>Ibn `Abbas was asked whether he had joined Nabi (ﷺ) in the `Id namaz.</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Yes. And I could not have joined him had I not been young. (Nabi (ﷺ) came out) till he reached the mark which was near the house of Kathir bin As-Salt, offered the namaz, delivered the Khutba and then went towards the women. Bilal was accompanying him. He preached to them and advised them and ordered them to give alms. I saw the women putting their ornaments with their outstretched hands into Bilal's garment. Then Nabi (ﷺ) along with Bilal returned home\"</li>\n</ul>",
-      "englishText": "<p>Ibn `Abbas was asked whether he had joined the Prophet (ﷺ) in the `Id prayer.</p>\n<ul>\n  <li><strong>He said:</strong> \"Yes. And I could not have joined him had I not been young. (The Prophet (ﷺ) came out) till he reached the mark which was near the house of Kathir bin As-Salt, offered the prayer, delivered the Khutba and then went towards the women. Bilal was accompanying him. He preached to them and advised them and ordered them to give alms. I saw the women putting their ornaments with their outstretched hands into Bilal's garment. Then the Prophet (ﷺ) along with Bilal returned home\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Abdullah bin Abbas (رضي الله عنهما) se daryaft kiya gaya: \"Kya aapne Nabi Kareem ﷺ ke hamrah Eid ki namaz ada ki thi?\"</p>\n<ul>\n  <li><strong>Ibn Abbas (رضي الله عنهما) ne farmaya:</strong> \"Haan! Aur agar mera Rasoolullah ﷺ ke qareeb bachpan ka rishta aur choti umr na hoti to main unke itne qareeb shareek na ho sakta.\"</li>\n  <li><strong>Namaz aur khutbah:</strong> \"Nabi Kareem ﷺ us nishaan ke paas tashreef laye jo Kathir bin Salt ke makaan ke qareeb tha, wahan namaz padhayi aur khutbah diya.\"</li>\n  <li><strong>Khawateen ko dars:</strong> \"Phir aap ﷺ khawateen ke paas aaye, unhein naseehat farma kar sadqa karne ki targheeb di, aur khawateen ne apne zevarat nikaal kar Hazrat Bilal (رضي الله عنه) ke kapde mein daalna shuru kar diye.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Abbas (may Allah be pleased with both of them) was asked: \"Did you attend the Eid prayer in the company of the Prophet ﷺ?\"</p>\n<ul>\n  <li><strong>Ibn Abbas (may Allah be pleased with both of them) replied:</strong> \"Yes! Were it not for my tender youth and close relationship with him, I would not have been in such proximity.\"</li>\n  <li><strong>Prayer and sermon:</strong> \"The Prophet ﷺ came to the landmark located near the residence of Kathir bin As-Salt, offered the prayer, and delivered the sermon.\"</li>\n  <li><strong>Admonition to the women:</strong> \"Then he approached the women, offered them guidance, and exhorted them to give Sadaqah, whereupon they enthusiastically dropped their jewelry into Bilal's outstretched cloth.\"</li>\n</ul>",
+      "summaryMessage": "Bacchon ko Nabi ﷺ ke qareeb deeni tarbiyat milna sahaba ke liye azeem fakhr tha. Khawateen ki shamil-e-haal tarbiyat aur unka sakhawat se sadqah dena Islami muashre ka ahem sutoon hai.",
+      "summaryMessageEnglish": "Early immersion of youth in sacred gatherings produces steadfast scholars. Dedicated spiritual cultivation of women and their boundless charitable spirit remains an enduring pillar of Islamic community life.",
       "reference": "Sahih al-Bukhari 977",
       "inBookRef": "Book 13, Hadith 26",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 26"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 26"
     },
     {
       "id": 27,
       "globalNum": 978,
       "chapterNum": 19,
-      "narrator": "Riwayat hai: Ibn Juraij (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn Juraij (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Jabir bin Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin Abdullah (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنِي إِسْحَاقُ بْنُ إِبْرَاهِيمَ بْنِ نَصْرٍ، قَالَ حَدَّثَنَا عَبْدُ الرَّزَّاقِ، قَالَ حَدَّثَنَا ابْنُ جُرَيْجٍ، قَالَ أَخْبَرَنِي عَطَاءٌ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ سَمِعْتُهُ يَقُولُ قَامَ النَّبِيُّ صلى الله عليه وسلم يَوْمَ الْفِطْرِ، فَصَلَّى فَبَدَأَ بِالصَّلاَةِ ثُمَّ خَطَبَ، فَلَمَّا فَرَغَ نَزَلَ فَأَتَى النِّسَاءَ، فَذَكَّرَهُنَّ وَهْوَ يَتَوَكَّأُ عَلَى يَدِ بِلاَلٍ وَبِلاَلٌ بَاسِطٌ ثَوْبَهُ، يُلْقِي فِيهِ النِّسَاءُ الصَّدَقَةَ‏.‏ قُلْتُ لِعَطَاءٍ زَكَاةَ يَوْمِ الْفِطْرِ قَالَ لاَ وَلَكِنْ صَدَقَةً يَتَصَدَّقْنَ حِينَئِذٍ، تُلْقِي فَتَخَهَا وَيُلْقِينَ‏.‏ قُلْتُ أَتُرَى حَقًّا عَلَى الإِمَامِ ذَلِكَ وَيُذَكِّرُهُنَّ قَالَ إِنَّهُ لَحَقٌّ عَلَيْهِمْ، وَمَا لَهُمْ لاَ يَفْعَلُونَهُ",
-      "hinglishText": "<p>`Ata' told me that he had heard Jabir bin `Abdullah saying, \"Nabi (ﷺ) stood up to offer the namaz of the `Id ul Fitr. He first offered the namaz and then delivered the Khutba. After finishing it he got down (from the pulpit) and went towards the women and advised them while he was leaning on Bilal's hand. Bilal was spreading out his garment where the women were putting their alms.\" Maine pucha `Ata' whether it was the Zakat of `Id ul Fitr.</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"No, it was just alms given at that time. Some lady put her finger ring and the others would do the same.\"</li>\n  <li><strong>Unhone farmaya:</strong> \"No doubt, it is incumbent upon the Imams to do so and why should they not do so?\"</li>\n</ul>",
-      "englishText": "<p>`Ata' told me that he had heard Jabir bin `Abdullah saying, \"The Prophet (ﷺ) stood up to offer the prayer of the `Id ul Fitr. He first offered the prayer and then delivered the Khutba. After finishing it he got down (from the pulpit) and went towards the women and advised them while he was leaning on Bilal's hand. Bilal was spreading out his garment where the women were putting their alms.\" I asked `Ata' whether it was the Zakat of `Id ul Fitr.</p>\n<ul>\n  <li><strong>He said:</strong> \"No, it was just alms given at that time. Some lady put her finger ring and the others would do the same.\"</li>\n  <li><strong>He said:</strong> \"No doubt, it is incumbent upon the Imams to do so and why should they not do so?\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Jabir bin Abdullah (رضي الله عنهما) ne farmaya:</p>\n<ul>\n  <li><strong>Namaz ka qayam:</strong> \"Nabi Kareem ﷺ Eid ke din khade hue, pehle namaz ada farmayi aur uske baad khutbah irshad farmaya.\"</li>\n  <li><strong>Khawateen ke paas aana:</strong> \"Khutbah ke baad aap ﷺ paidal chal kar khawateen ke majme ke paas tashreef le gaye jabke Hazrat Bilal (رضي الله عنه) aapke saath the.\"</li>\n  <li><strong>Naseehat aur sadqah:</strong> \"Aap ﷺ ne unhein Allah se darne ki wasiyat farmayi aur farmaya ke sadqah o khairat kiya karein, chunanche khawateen ne apne kaan aur gale ke zevarat nikaal kar Hazrat Bilal (رضي الله عنه) ke phele hue kapde mein daal diye.\"</li>\n</ul>",
+      "englishText": "<p>Jabir bin Abdullah (may Allah be pleased with both of them) related:</p>\n<ul>\n  <li><strong>Establishment of prayer:</strong> \"The Prophet ﷺ stood up on the day of Eid, offered the prayer first, and then delivered the sermon.\"</li>\n  <li><strong>Proceeding to the women:</strong> \"After the sermon, he walked over to the women's gathering while accompanied by Bilal.\"</li>\n  <li><strong>Exhortation and charity:</strong> \"He exhorted them to fear Allah and urged them toward sincere charity; thereupon the women began untying their rings and necklaces, tossing them into Bilal's spread garment.\"</li>\n</ul>",
+      "summaryMessage": "Eidgah mein khawateen tak deen ki aawaz pahunchana aur unhein aakhirat ki tayyari aur sadqah ki targheeb dena sunnat-e-nabawi ka roshan tareeqa hai.",
+      "summaryMessageEnglish": "Ensuring that the prophetic message reaches women at festive gatherings and inspiring them toward charity and piety is an exemplary Sunnah.",
       "reference": "Sahih al-Bukhari 978",
       "inBookRef": "Book 13, Hadith 27",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 27"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 27"
     },
     {
       "id": 28,
       "globalNum": 979,
       "chapterNum": 19,
-      "narrator": "Riwayat hai:",
-      "narratorEnglish": "Narrated:",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Abbas (may Allah be pleased with both of them):",
       "arabicText": "قَالَ ابْنُ جُرَيْجٍ وَأَخْبَرَنِي الْحَسَنُ بْنُ مُسْلِمٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ شَهِدْتُ الْفِطْرَ مَعَ النَّبِيِّ صلى الله عليه وسلم وَأَبِي بَكْرٍ وَعُمَرَ وَعُثْمَانَ ـ رضى الله عنهم ـ يُصَلُّونَهَا قَبْلَ الْخُطْبَةِ، ثُمَّ يُخْطَبُ بَعْدُ، خَرَجَ النَّبِيُّ صلى الله عليه وسلم كَأَنِّي أَنْظُرُ إِلَيْهِ حِينَ يُجْلِسُ بِيَدِهِ، ثُمَّ أَقْبَلَ يَشُقُّهُمْ حَتَّى جَاءَ النِّسَاءَ مَعَهُ بِلاَلٌ فَقَالَ ‏{‏يَا أَيُّهَا النَّبِيُّ إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ‏}‏ الآيَةَ ثُمَّ قَالَ حِينَ فَرَغَ مِنْهَا ‏\"‏ آنْتُنَّ عَلَى ذَلِكَ ‏\"‏‏.‏ قَالَتِ امْرَأَةٌ وَاحِدَةٌ مِنْهُنَّ لَمْ يُجِبْهُ غَيْرُهَا نَعَمْ‏.‏ لاَ يَدْرِي حَسَنٌ مَنْ هِيَ‏.‏ قَالَ ‏\"‏ فَتَصَدَّقْنَ ‏\"‏ فَبَسَطَ بِلاَلٌ ثَوْبَهُ ثُمَّ قَالَ هَلُمَّ لَكُنَّ فِدَاءٌ أَبِي وَأُمِّي، فَيُلْقِينَ الْفَتَخَ وَالْخَوَاتِيمَ فِي ثَوْبِ بِلاَلٍ‏.‏ قَالَ عَبْدُ الرَّزَّاقِ الْفَتَخُ الْخَوَاتِيمُ الْعِظَامُ كَانَتْ فِي الْجَاهِلِيَّةِ‏.‏",
-      "hinglishText": "<p>Al-Hasan bin Muslim told me that Ibn `Abbas had said, \"I joined Nabi (ﷺ), Abu Bakr, `Umar and `Uthman in the `Id ul Fitr namazein. They used to offer the namaz before the Khutba and then they used to deliver the Khutba afterwards. Once Nabi (ﷺ) I came out (for the `Id namaz) as if I were just observing him waving to the people to sit down. He, then accompanied by Bilal, came crossing the rows till he reached the women. He recited the following verse:'O Prophet! When the believing women come to you to take the oath of fealty to you . . . (to the end of the verse) (60.12).' After finishing the recitation</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"O ladies! Are you fulfilling your covenant?\"</li>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Then give alms.\"</li>\n</ul>",
-      "englishText": "<p>Al-Hasan bin Muslim told me that Ibn `Abbas had said, \"I joined the Prophet, Abu Bakr, `Umar and `Uthman in the `Id ul Fitr prayers. They used to offer the prayer before the Khutba and then they used to deliver the Khutba afterwards. Once the Prophet (ﷺ) I came out (for the `Id prayer) as if I were just observing him waving to the people to sit down. He, then accompanied by Bilal, came crossing the rows till he reached the women. He recited the following verse:'O Prophet! When the believing women come to you to take the oath of fealty to you . . . (to the end of the verse) (60.12).' After finishing the recitation</p>\n<ul>\n  <li><strong>he said:</strong> \"O ladies! Are you fulfilling your covenant?\"</li>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Then give alms.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Hasan bin Muslim ne bataya ke Hazrat Abdullah bin Abbas (رضي الله عنهما) ne farmaya:</p>\n<ul>\n  <li><strong>Khulafa ke saath namaz:</strong> \"Maine Rasoolullah ﷺ, Hazrat Abu Bakr, Hazrat Umar aur Hazrat Usman (رضي الله عنهم) ke peeche Eid ki namaz ada ki; ye sabhi pehle namaz padhate the aur baad mein khutbah farmate the.\"</li>\n  <li><strong>Khawateen ko dars:</strong> \"Phir Nabi Kareem ﷺ khawateen ki taraf tashreef laye aur unhein sadqah karne ka hukm diya, chunanche auratein apne haath ke kangan aur kaan ki baaliyan utaar kar Bilal (رضي الله عنه) ke kapde mein daalne lageen.\"</li>\n</ul>",
+      "englishText": "<p>Al-Hasan bin Muslim reported that Abdullah bin Abbas (may Allah be pleased with both of them) said:</p>\n<ul>\n  <li><strong>Praying behind the Prophet and Caliphs:</strong> \"I offered the Eid prayer behind Allah's Messenger ﷺ, Abu Bakr, Umar, and Uthman (may Allah be pleased with them all); all of them led the prayer before delivering the sermon.\"</li>\n  <li><strong>Directing charity from women:</strong> \"Then the Prophet ﷺ came over to the women, admonished them, and urged them to give charity; the women immediately began casting their bracelets and earrings into Bilal's cloth.\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Kiram aur Khulafa-e-Rashideen ka mustaqil amal Eid ki namaz ko khutbah se pehle qayam rakhna tha. Sadqah aur infaaq gunahon ka kaffara aur aakhirat ka tosha hai.",
+      "summaryMessageEnglish": "The unanimous practice of the Prophet ﷺ and the Caliphs affirmed prayer before the sermon. Charity serves as expiation for sins and the most virtuous provision for the Hereafter.",
       "reference": "Sahih al-Bukhari 979",
       "inBookRef": "Book 13, Hadith 28",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 28"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 28"
     },
     {
       "id": 29,
       "globalNum": 980,
       "chapterNum": 20,
-      "narrator": "Riwayat hai: Aiyub (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Aiyub (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Umm Atiyyah (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Umm Atiyyah (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا أَبُو مَعْمَرٍ، قَالَ حَدَّثَنَا عَبْدُ الْوَارِثِ، قَالَ حَدَّثَنَا أَيُّوبُ، عَنْ حَفْصَةَ بِنْتِ سِيرِينَ، قَالَتْ كُنَّا نَمْنَعُ جَوَارِيَنَا أَنْ يَخْرُجْنَ يَوْمَ الْعِيدِ، فَجَاءَتِ امْرَأَةٌ فَنَزَلَتْ قَصْرَ بَنِي خَلَفٍ فَأَتَيْتُهَا فَحَدَّثَتْ أَنَّ زَوْجَ أُخْتِهَا غَزَا مَعَ النَّبِيِّ صلى الله عليه وسلم ثِنْتَىْ عَشْرَةَ غَزْوَةً فَكَانَتْ أُخْتُهَا مَعَهُ فِي سِتِّ غَزَوَاتٍ‏.‏ فَقَالَتْ فَكُنَّا نَقُومُ عَلَى الْمَرْضَى وَنُدَاوِي الْكَلْمَى، فَقَالَتْ يَا رَسُولَ اللَّهِ، عَلَى إِحْدَانَا بَأْسٌ إِذَا لَمْ يَكُنْ لَهَا جِلْبَابٌ أَنْ لاَ تَخْرُجَ فَقَالَ ‏\"‏ لِتُلْبِسْهَا صَاحِبَتُهَا مِنْ جِلْبَابِهَا فَلْيَشْهَدْنَ الْخَيْرَ وَدَعْوَةَ الْمُؤْمِنِينَ ‏\"‏‏.‏ قَالَتْ حَفْصَةُ فَلَمَّا قَدِمَتْ أُمُّ عَطِيَّةَ أَتَيْتُهَا، فَسَأَلْتُهَا أَسَمِعْتِ فِي كَذَا وَكَذَا قَالَتْ نَعَمْ، بِأَبِي ـ وَقَلَّمَا ذَكَرَتِ النَّبِيَّ صلى الله عليه وسلم إِلاَّ قَالَتْ بِأَبِي ـ قَالَ ‏\"‏ لِيَخْرُجِ الْعَوَاتِقُ ذَوَاتُ الْخُدُورِ ـ أَوْ قَالَ الْعَوَاتِقُ وَذَوَاتُ الْخُدُورِ شَكَّ أَيُّوبُ ـ وَالْحُيَّضُ، وَيَعْتَزِلُ الْحُيَّضُ الْمُصَلَّى، وَلْيَشْهَدْنَ الْخَيْرَ وَدَعْوَةَ الْمُؤْمِنِينَ ‏\"‏‏.‏ قَالَتْ فَقُلْتُ لَهَا آلْحُيَّضُ قَالَتْ نَعَمْ، أَلَيْسَ الْحَائِضُ تَشْهَدُ عَرَفَاتٍ وَتَشْهَدُ كَذَا وَتَشْهَدُ كَذَا",
-      "hinglishText": "<p>Hafsa bint Seereen said, \"On Id we used to forbid our girls to go out for `Id namaz.  A lady came and stayed at the palace of Bani Khalaf and I went to her.  Unhone farmaya, 'The husband of my sister took part in twelve holy battles along with Nabi (ﷺ) and my sister was with her husband in six of them.  My sister said that they used to nurse the sick and treat the wounded.  Once she asked, 'O Allah ke Rasool (ﷺ)!  If a woman has no veil, is there any harm if she does not come out (on `Id day)?' Nabi (ﷺ) ne farmaya, 'Her sahabi should let her share her veil with her, and the women should participate in the nek aamaal and in the religious gatherings of the momino.' \" Hafsa added, \"When Um-`Atiya came, I went to her and asked her, 'Did you hear anything about so-and-so?' Um-`Atiya said, 'Yes, let my father be sacrificed for Nabi (ﷺ).</p>\n<p>(And whenever she mentioned the name of Nabi (ﷺ) she always used to say, 'Let my father be sacrificed for him').  Unhone farmaya, 'Virgin mature girls staying often screened (or said, 'Mature girls and virgins staying often screened--Aiyub is not sure as which was right) and menstruating women should come out (on the `Id day).  But the menstruating women should keep away from the Musalla.  And all the women should participate in the nek aamaal and in the religious gatherings of the momino'.\" Hafsa said, \"On that Maine arz kiya to Um-`Atiya, 'Also those who are menstruating?' \" Um-`Atiya replied, \"Yes.  Do they not present themselves at `Arafat and elsewhere?</p>",
-      "englishText": "<p>Hafsa bint Seereen said, \"On Id we used to forbid our girls to go out for `Id prayer.  A lady came and stayed at the palace of Bani Khalaf and I went to her.  She said, 'The husband of my sister took part in twelve holy battles along with the Prophet (ﷺ) and my sister was with her husband in six of them.  My sister said that they used to nurse the sick and treat the wounded.  Once she asked, 'O Allah's Messenger (ﷺ)!  If a woman has no veil, is there any harm if she does not come out (on `Id day)?' The Prophet (ﷺ) said, 'Her companion should let her share her veil with her, and the women should participate in the good deeds and in the religious gatherings of the believers.' \" Hafsa added, \"When Um-`Atiya came, I went to her and asked her, 'Did you hear anything about so-and-so?' Um-`Atiya said, 'Yes, let my father be sacrificed for the Prophet (ﷺ).</p>\n<p>(And whenever she mentioned the name of the Prophet (ﷺ) she always used to say, 'Let my father be sacrificed for him').  He said, 'Virgin mature girls staying often screened (or said, 'Mature girls and virgins staying often screened--Aiyub is not sure as which was right) and menstruating women should come out (on the `Id day).  But the menstruating women should keep away from the Musalla.  And all the women should participate in the good deeds and in the religious gatherings of the believers'.\" Hafsa said, \"On that I said to Um-`Atiya, 'Also those who are menstruating?' \" Um-`Atiya replied, \"Yes.  Do they not present themselves at `Arafat and elsewhere?</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hafsa bint Sirin ne farmaya ke hum apni no-umar ladkiyon ko Eid ke din bahar nikalne se rokte theen. Phir ek sahabi khatoon ne aakar bayan kiya:</p>\n<ul>\n  <li><strong>Aurat ka daryaft karna:</strong> \"Ek khatoon ne Rasoolullah ﷺ se pucha: 'Ya Rasoolullah! Agar hum mein se kisi ke paas bahar nikalne ke liye Jilbab (chadar / burqa) na ho, to kya wo na nikle?'\"</li>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Uski saheli ya behen ko chahiye ke wo use apni jilbab (chadar) mein se pehna de (ya aapas mein share karein), taake wo bhi khair ki majlis aur musalmano ki du'aon mein shareek ho sake.\"</li>\n</ul>",
+      "englishText": "<p>Hafsa bint Sirin related that they used to prevent their young girls from going out on Eid until a woman arrived and narrated:</p>\n<ul>\n  <li><strong>A woman's inquiry:</strong> \"A woman asked Allah's Messenger ﷺ: 'O Messenger of Allah! What if one of us does not possess a Jilbab (outer garment / cloak) to wear outside?'\"</li>\n  <li><strong>Allah's Messenger ﷺ replied:</strong> \"Let her sister or companion lend her one of her spare cloaks, so that she may witness the gathering of good and the supplications of the believers.\"</li>\n</ul>",
+      "summaryMessage": "Musalman behno ka aapas mein ta'awun (mutual assistance) aur parde ka intezam karke deeni o muashrati ijtima'at mein shareek hona ba'is-e-barkat hai.",
+      "summaryMessageEnglish": "Mutual assistance and sisterly solidarity in sharing clothing enable modest attendance at communal worship, emphasizing inclusivity in divine blessings.",
       "reference": "Sahih al-Bukhari 980",
       "inBookRef": "Book 13, Hadith 29",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 29"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 29"
     },
     {
       "id": 30,
       "globalNum": 981,
       "chapterNum": 21,
-      "narrator": "Riwayat hai: Um-`Atiya (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Um-`Atiya (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Umm Atiyyah (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Umm Atiyyah (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنِ ابْنِ عَوْنٍ، عَنْ مُحَمَّدٍ، قَالَ قَالَتْ أُمُّ عَطِيَّةَ أُمِرْنَا أَنْ نَخْرُجَ فَنُخْرِجَ الْحُيَّضَ وَالْعَوَاتِقَ وَذَوَاتِ الْخُدُورِ‏.‏ قَالَ ابْنُ عَوْنٍ أَوِ الْعَوَاتِقَ ذَوَاتِ الْخُدُورِ، فَأَمَّا الْحُيَّضُ فَيَشْهَدْنَ جَمَاعَةَ الْمُسْلِمِينَ وَدَعْوَتَهُمْ، وَيَعْتَزِلْنَ مُصَلاَّهُمْ‏.‏",
-      "hinglishText": "<p>We were ordered to go out (for `Id) and also to take along with us the menstruating women, mature girls and virgins staying in seclusion. (Ibn `Aun said, \"Or mature virgins staying in seclusion).\" The menstruating women could present themselves at the religious gathering and invocation of Muslims but should keep away from their Musalla</p>",
-      "englishText": "<p>We were ordered to go out (for `Id) and also to take along with us the menstruating women, mature girls and virgins staying in seclusion. (Ibn `Aun said, \"Or mature virgins staying in seclusion).\" The menstruating women could present themselves at the religious gathering and invocation of Muslims but should keep away from their Musalla</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Humein Rasoolullah ﷺ ki taraf se hukm diya jata tha ke hum Eid ke din haiz wali auraton aur parda-nasheen kunwariyon ko bhi lekar niklein:</p>\n<ul>\n  <li><strong>Barkat aur du'a mein hissa:</strong> \"Haiz wali khawateen musalmano ki khair ki majlis aur unki ijtemai du'aon mein shareek hoti theen, albatta namaz ki jagah (Musalla) se thoda alag rehti theen.\"</li>\n</ul>",
+      "englishText": "<p>We were instructed by Allah's Messenger ﷺ to bring out menstruating women and secluded young maidens on the Day of Eid:</p>\n<ul>\n  <li><strong>Sharing the spiritual blessings:</strong> \"Menstruating women were present to witness the goodness of the gathering and the collective supplications of Muslims, while remaining respectfully adjacent to the formal prayer ground.\"</li>\n</ul>",
+      "summaryMessage": "Haiz ki halat mein ibadat-e-namaz se rukhsat hoti hai, lekin zikr, du'a aur musalmano ke ijtemai khair ke manazir se faiz-yab hone par koi pabandi nahi hai.",
+      "summaryMessageEnglish": "While menstruation excuses women from the physical acts of prayer, it never bars them from the spiritual atmosphere, supplications, and communal blessings of Eid.",
       "reference": "Sahih al-Bukhari 981",
       "inBookRef": "Book 13, Hadith 30",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 30"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 30"
     },
     {
       "id": 31,
       "globalNum": 982,
       "chapterNum": 22,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Umar (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا اللَّيْثُ، قَالَ حَدَّثَنِي كَثِيرُ بْنُ فَرْقَدٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَنْحَرُ أَوْ يَذْبَحُ بِالْمُصَلَّى‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) used to Nahr or slaughter sacrifices at the Musalla (on `Id-ul-Adha)</p>",
-      "englishText": "<p>The Prophet (ﷺ) used to Nahr or slaughter sacrifices at the Musalla (on `Id-ul-Adha)</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Abdullah bin Umar (رضي الله عنهما) ne qurbani ki jagah ke muta'alliq riwayat farmayi:</p>\n<ul>\n  <li><strong>Musalla par zibah:</strong> \"Nabi Kareem ﷺ Eid-ul-Adha ke din apni qurbani ka janwar Eidgah (Musalla) ke maidan hi mein zibah farmaya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Umar (may Allah be pleased with both of them) reported regarding the location of slaughter:</p>\n<ul>\n  <li><strong>Sacrifice at the prayer ground:</strong> \"The Prophet ﷺ used to slaughter or sacrifice his sacrificial animals directly at the open prayer ground (Musalla) on the Day of Eid al-Adha.\"</li>\n</ul>",
+      "summaryMessage": "Eidgah mein qurbani karna is baat ka ailaan hota tha ke qurbani shuru karne ka waqt ho chuka hai, taake log sunnat dekh kar be-khauf apni qurbani ada karein.",
+      "summaryMessageEnglish": "Slaughtering at the Musalla served as a public demonstration that the sacrificial time had officially begun, guiding the community through transparent prophetic action.",
       "reference": "Sahih al-Bukhari 982",
       "inBookRef": "Book 13, Hadith 31",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 31"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 31"
     },
     {
       "id": 32,
       "globalNum": 983,
       "chapterNum": 23,
-      "narrator": "Riwayat hai: Al-Bara' bin `Azib (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Bara' bin `Azib (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Al-Bara' bin Azib (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Al-Bara' bin Azib (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا أَبُو الأَحْوَصِ، قَالَ حَدَّثَنَا مَنْصُورُ بْنُ الْمُعْتَمِرِ، عَنِ الشَّعْبِيِّ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ خَطَبَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم يَوْمَ النَّحْرِ بَعْدَ الصَّلاَةِ فَقَالَ ‏\"‏ مَنْ صَلَّى صَلاَتَنَا وَنَسَكَ نُسْكَنَا فَقَدْ أَصَابَ النُّسُكَ، وَمَنْ نَسَكَ قَبْلَ الصَّلاَةِ فَتِلْكَ شَاةُ لَحْمٍ ‏\"‏‏.‏ فَقَامَ أَبُو بُرْدَةَ بْنُ نِيَارٍ فَقَالَ يَا رَسُولَ اللَّهِ وَاللَّهِ لَقَدْ نَسَكْتُ قَبْلَ أَنْ أَخْرُجَ إِلَى الصَّلاَةِ، وَعَرَفْتُ أَنَّ الْيَوْمَ يَوْمُ أَكْلٍ وَشُرْبٍ فَتَعَجَّلْتُ وَأَكَلْتُ وَأَطْعَمْتُ أَهْلِي وَجِيرَانِي‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ تِلْكَ شَاةُ لَحْمٍ ‏\"‏‏.‏ قَالَ فَإِنَّ عِنْدِي عَنَاقَ جَذَعَةٍ، هِيَ خَيْرٌ مِنْ شَاتَىْ لَحْمٍ، فَهَلْ تَجْزِي عَنِّي قَالَ ‏\"‏ نَعَمْ، وَلَنْ تَجْزِيَ عَنْ أَحَدٍ بَعْدَكَ ‏\"‏‏.‏",
-      "hinglishText": "<p>On the day of Nahr Allah ke Rasool (ﷺ) delivered the Khutba after the `Id namaz and said, \"Anyone who prayed like us and slaughtered the sacrifice like we did then he acted according to our (Nusuk) tradition of sacrificing, and whoever slaughtered the sacrifice before the namaz, then that was just mutton (i.e. not sacrifice).\" Abu Burda bin Niyar stood up and said, \"O Allah ke Rasool (ﷺ)! By Allah, I slaughtered my sacrifice before I offered the (Id) namaz and thought that today was the day of eating and drinking (non-alcoholic drinks) and so I made haste (in slaughtering) and ate and also fed my family and neighbors.\" Allah ke Rasool (ﷺ) said, \"That was just mutton (not a sacrifice).\" Then Abu Burda said, \"I have a young she-goat and no doubt, it is better than two sheep. Will that be sufficient as a sacrifice for me?\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Yes. But it will not be sufficient for anyone else (as a sacrifice), after you\"</li>\n</ul>",
-      "englishText": "<p>On the day of Nahr Allah's Messenger (ﷺ) delivered the Khutba after the `Id prayer and said, \"Anyone who prayed like us and slaughtered the sacrifice like we did then he acted according to our (Nusuk) tradition of sacrificing, and whoever slaughtered the sacrifice before the prayer, then that was just mutton (i.e. not sacrifice).\" Abu Burda bin Niyar stood up and said, \"O Allah's Messenger (ﷺ)! By Allah, I slaughtered my sacrifice before I offered the (Id) prayer and thought that today was the day of eating and drinking (non-alcoholic drinks) and so I made haste (in slaughtering) and ate and also fed my family and neighbors.\"</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"That was just mutton (not a sacrifice).\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Eid-ul-Adha ke din Rasoolullah ﷺ ne namaz ke baad khutbah irshad farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Jisne hamari tarah namaz ada ki aur hamare tareeqe par qurbani ki, uski qurbani maqbool hui; aur jisne namaz se pehle zibah kiya to wo aam gosht hai.\"</li>\n</ul>\n<p>Hazrat Abu Burda (رضي الله عنه) ne khutbah ke dauran arz kiya: \"Ya Rasoolullah! Maine namaz se pehle zibah kar liya tha taake mere ghar wale aur padosi khana kha sakein.\" Aap ﷺ ne farmaya: \"Wo bakri sirf gosht shumar hogi.\" Phir unhone Jadha'ah ka pucha to aap ﷺ ne sirf unhein rukhsat ata farmayi.</p>",
+      "englishText": "<p>On the Day of Nahr, Allah's Messenger ﷺ delivered the sermon following the Eid prayer, stating:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ said:</strong> \"Whoever prays as we pray and sacrifices as we sacrifice has fulfilled the ritual; but whoever slaughters prior to prayer has merely provided meat.\"</li>\n</ul>\n<p>Abu Burda (may Allah be pleased with him) raised his concern during the sermon explaining his pre-prayer slaughter to feed neighbors. The Prophet ﷺ clarified that it was meat, not sacrifice, and granted a singular personal dispensation for his Jadha'ah.</p>",
+      "summaryMessage": "Khutbah ke dauran deeni masla daryaft karna aur Imam ka narm mijazi ke saath masle ka hal batana sunnat-e-nabawi hai.",
+      "summaryMessageEnglish": "Inquiring about legal clarification during the sermon and the leader answering with wisdom and gentleness exemplifies constructive prophetic education.",
       "reference": "Sahih al-Bukhari 983",
       "inBookRef": "Book 13, Hadith 32",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 32"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 32"
     },
     {
       "id": 33,
@@ -719,73 +733,73 @@
       "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا حَامِدُ بْنُ عُمَرَ، عَنْ حَمَّادِ بْنِ زَيْدٍ، عَنْ أَيُّوبَ، عَنْ مُحَمَّدٍ، أَنَّ أَنَسَ بْنَ مَالِكٍ، قَالَ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم صَلَّى يَوْمَ النَّحْرِ، ثُمَّ خَطَبَ فَأَمَرَ مَنْ ذَبَحَ قَبْلَ الصَّلاَةِ أَنْ يُعِيدَ ذَبْحَهُ فَقَامَ رَجُلٌ مِنَ الأَنْصَارِ فَقَالَ يَا رَسُولَ اللَّهِ، جِيرَانٌ لِي ـ إِمَّا قَالَ بِهِمْ خَصَاصَةٌ، وَإِمَّا قَالَ بِهِمْ فَقْرٌ ـ وَإِنِّي ذَبَحْتُ قَبْلَ الصَّلاَةِ وَعِنْدِي عَنَاقٌ لِي أَحَبُّ إِلَىَّ مِنْ شَاتَىْ لَحْمٍ‏.‏ فَرَخَّصَ لَهُ فِيهَا‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) offered the namaz on the day of Nahr and then delivered the Khutba and ordered that whoever had slaughtered his sacrifice before the namaz should repeat it, that is, should slaughter another sacrifice.  Then a person from the Ansar stood up and said, \"O Allah ke Rasool (ﷺ)!</p>\n<p>because of my neighbors (he described them as being very needy or poor) I slaughtered before the namaz.  I have a young she-goat which, in my opinion, is better than two sheep.\" Nabi (ﷺ) gave him the permission for slaughtering it as a sacrifice</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) offered the prayer on the day of Nahr and then delivered the Khutba and ordered that whoever had slaughtered his sacrifice before the prayer should repeat it, that is, should slaughter another sacrifice.  Then a person from the Ansar stood up and said, \"O Allah's Messenger (ﷺ)!</p>\n<p>because of my neighbors (he described them as being very needy or poor) I slaughtered before the prayer.  I have a young she-goat which, in my opinion, is better than two sheep.\" The Prophet (ﷺ) gave him the permission for slaughtering it as a sacrifice</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Rasoolullah ﷺ ne Eid-ul-Adha ke din namaz padhayi, phir khutbah diya aur hukm farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Jis shakhs ne namaz se pehle zibah kar diya ho, use chahiye ke wo doosra janwar zibah karke qurbani ko dobara ada kare.\"</li>\n</ul>\n<p>Is par ek Ansari sahabi khade hue aur arz kiya: \"Ya Rasoolullah! Aaj ka din aisa hai jismein gosht ki raghbat hoti hai, aur mere padosi ghareeb hain, isliye maine jaldi zibah kar diya tha. Mere paas ek chhota bakra (jadha'ah) hai jo poori bakri se behtar hai.\" Aap ﷺ ne unhein use zibah karne ki rukhsat marhamat farmayi.</p>",
+      "englishText": "<p>Allah's Messenger ﷺ led the prayer on the Day of Nahr, delivered the sermon, and commanded:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ commanded:</strong> \"Whoever slaughtered his sacrifice before the prayer must repeat it with another animal.\"</li>\n</ul>\n<p>An Ansari companion stood and explained that knowing how eagerly meat is desired on Eid, he hastened to slaughter to feed needy neighbors, offering his prized Jadha'ah instead. The Prophet ﷺ granted him an exclusive concession to sacrifice it.</p>",
+      "summaryMessage": "Qurbani ke waqt ki pabandi laazmi shart hai. Neki ki achi niyat ke bawajood shar'i qawaneen ki khilaf-warzi ibadat ko na-kafi bana deti hai jab tak use sunnat ke mutabiq na kiya jaye.",
+      "summaryMessageEnglish": "Punctual adherence to divine timing takes precedence over personal intentions. Good intentions cannot substitute for adherence to the established prophetic Sunnah.",
       "reference": "Sahih al-Bukhari 984",
       "inBookRef": "Book 13, Hadith 33",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 33"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 33"
     },
     {
       "id": 34,
       "globalNum": 985,
       "chapterNum": 23,
-      "narrator": "Riwayat hai: Jundab (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Jundab (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Jundab bin Sufyan al-Bajali (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated Jundab bin Sufyan al-Bajali (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُسْلِمٌ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنِ الأَسْوَدِ، عَنْ جُنْدَبٍ، قَالَ صَلَّى النَّبِيُّ صلى الله عليه وسلم يَوْمَ النَّحْرِ ثُمَّ خَطَبَ، ثُمَّ ذَبَحَ فَقَالَ ‏ \"‏ مَنْ ذَبَحَ قَبْلَ أَنْ يُصَلِّيَ فَلْيَذْبَحْ أُخْرَى مَكَانَهَا، وَمَنْ لَمْ يَذْبَحْ فَلْيَذْبَحْ بِاسْمِ اللَّهِ ‏\"‏‏.‏",
-      "hinglishText": "<p>On the day of Nahr Nabi (ﷺ) offered the namaz and delivered the Khutba and then slaughtered the sacrifice and said, \"Anybody who slaughtered (his sacrifice) before the namaz should slaughter another animal in lieu of it, and the one who has not yet slaughtered should slaughter the sacrifice mentioning Allah's name on it</p>",
-      "englishText": "<p>On the day of Nahr the Prophet (ﷺ) offered the prayer and delivered the Khutba and then slaughtered the sacrifice and said, \"Anybody who slaughtered (his sacrifice) before the prayer should slaughter another animal in lieu of it, and the one who has not yet slaughtered should slaughter the sacrifice mentioning Allah's name on it</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Nabi Kareem ﷺ ne Eid-ul-Adha ke din pehle namaz padhayi, phir khutbah farmaya, aur uske baad apni qurbani zibah karke irshad farmaya:</p>\n<ul>\n  <li><strong>Rasoolullah ﷺ ne farmaya:</strong> \"Jisne namaz se pehle zibah kiya ho use chahiye ke wo uske badle doosra janwar zibah kare; aur jisne abhi tak zibah na kiya ho wo Allah ka naam lekar (Bismillah padh kar) zibah kare.\"</li>\n</ul>",
+      "englishText": "<p>On the Day of Nahr, the Prophet ﷺ led the prayer, delivered the Khutbah, slaughtered his sacrifice, and proclaimed:</p>\n<ul>\n  <li><strong>Allah's Messenger ﷺ declared:</strong> \"Whoever slaughtered before the prayer must slaughter another animal in its stead; and whoever has not yet slaughtered should slaughter with the name of Allah (saying Bismillah).\"</li>\n</ul>",
+      "summaryMessage": "Zibah karte waqt Allah ka naam (Bismillah Allahu Akbar) lena wajib hai, aur namaz ke baad hi qurbani ka shar'i waqt shuru hota hai.",
+      "summaryMessageEnglish": "Invoking Allah's name at the time of slaughter is obligatory, and the valid window for sacrificial ritual commences exclusively post-prayer.",
       "reference": "Sahih al-Bukhari 985",
       "inBookRef": "Book 13, Hadith 34",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 34"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 34"
     },
     {
       "id": 35,
       "globalNum": 986,
       "chapterNum": 24,
-      "narrator": "Riwayat hai: Jabir bin `Abdullah (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Jabir bin `Abdullah (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Jabir bin Abdullah (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Jabir bin Abdullah (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، قَالَ أَخْبَرَنَا أَبُو تُمَيْلَةَ، يَحْيَى بْنُ وَاضِحٍ عَنْ فُلَيْحِ بْنِ سُلَيْمَانَ، عَنْ سَعِيدِ بْنِ الْحَارِثِ، عَنْ جَابِرٍ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا كَانَ يَوْمُ عِيدٍ خَالَفَ الطَّرِيقَ‏.‏ تَابَعَهُ يُونُسُ بْنُ مُحَمَّدٍ عَنْ فُلَيْحٍ‏.‏ وَحَدِيثُ جَابِرٍ أَصَحُّ‏.‏",
-      "hinglishText": "<p>On the Day of `Id Nabi (ﷺ) used to return (after offering the `Id namaz) through a way different from that by which he went</p>",
-      "englishText": "<p>On the Day of `Id the Prophet (ﷺ) used to return (after offering the `Id prayer) through a way different from that by which he went</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Jabir bin Abdullah (رضي الله عنهما) ne Eidgah ki rawangi aur wapsi ka tareeqa bayaan kiya:</p>\n<ul>\n  <li><strong>Raasta badalna (alternating paths):</strong> \"Nabi Kareem ﷺ jab Eid ke din Eidgah se namaz padh kar wapas tashreef laate, to aane wale raaste ke bajaye doosra raasta (different route) ikhtiyar farmaya karte the.\"</li>\n</ul>",
+      "englishText": "<p>Jabir bin Abdullah (may Allah be pleased with both of them) described the journey to and from Eid:</p>\n<ul>\n  <li><strong>Alternating routes:</strong> \"On the Day of Eid, the Prophet ﷺ used to return from the prayer ground by a route different from the one he had taken when going.\"</li>\n</ul>",
+      "summaryMessage": "Eid ke din rasta badal kar aana-jana masnoon hai. Is se dono raaston ke logon se mulaqat o salam hota hai, zikr-e-ilahi ke gawah badhte hain aur shiaar-e-Islam ka ailaan hota hai.",
+      "summaryMessageEnglish": "Alternating paths when going to and returning from the Eid prayer is an authentic Sunnah, multiplying opportunities to greet diverse neighbors, bear witness to righteous deeds on multiple roads, and spread festive tranquility.",
       "reference": "Sahih al-Bukhari 986",
       "inBookRef": "Book 13, Hadith 35",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 35"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 35"
     },
     {
       "id": 36,
       "globalNum": 988,
       "chapterNum": 25,
-      "narrator": "Riwayat hai: `Urwa on the authority of `Aisha (رضي الله عنها) se:",
-      "narratorEnglish": "Narrated `Urwa on the authority of `Aisha (may Allah be pleased with her):",
+      "narrator": "Riwayat hai: Ummul Mo'mineen Aisha (رضي الله عنها) se:",
+      "narratorEnglish": "Narrated Ummul Mo'mineen Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ أَبَا بَكْرٍ ـ رضى الله عنه ـ دَخَلَ عَلَيْهَا وَعِنْدَهَا جَارِيَتَانِ فِي أَيَّامِ مِنًى تُدَفِّفَانِ وَتَضْرِبَانِ، وَالنَّبِيُّ صلى الله عليه وسلم مُتَغَشٍّ بِثَوْبِهِ، فَانْتَهَرَهُمَا أَبُو بَكْرٍ فَكَشَفَ النَّبِيُّ صلى الله عليه وسلم عَنْ وَجْهِهِ فَقَالَ ‏\"‏ دَعْهُمَا يَا أَبَا بَكْرٍ فَإِنَّهَا أَيَّامُ عِيدٍ ‏\"‏‏.‏ وَتِلْكَ الأَيَّامُ أَيَّامُ مِنًى‏.‏ وَقَالَتْ عَائِشَةُ رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يَسْتُرُنِي، وَأَنَا أَنْظُرُ إِلَى الْحَبَشَةِ وَهُمْ يَلْعَبُونَ فِي الْمَسْجِدِ، فَزَجَرَهُمْ عُمَرُ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ دَعْهُمْ، أَمْنًا بَنِي أَرْفِدَةَ ‏\"‏‏.‏ يَعْنِي مِنَ الأَمْنِ‏.‏",
-      "hinglishText": "<p>On the days of Mina, (11th, 12th, and 13th of Dhul-Hijjah) Abu Bakr came to her while two young girls were beating the tambourine and Nabi (ﷺ) was lying covered with his clothes.  Abu Bakr scolded them and Nabi (ﷺ) uncovered his face and said to Abu Bakr, \"Leave them, for these days are the days of `Id and the days of Mina.\" `Aisha further said, \"Once Nabi (ﷺ) was screening me and I was watching the display of black slaves in the Masjid and (`Umar) scolded them.  Nabi (ﷺ) ne farmaya, 'Leave them.</p>\n<p>O Bani Arfida!  (carry on), you are safe (protected)</p>",
-      "englishText": "<p>On the days of Mina, (11th, 12th, and 13th of Dhul-Hijjah) Abu Bakr came to her while two young girls were beating the tambourine and the Prophet (ﷺ) was lying covered with his clothes.  Abu Bakr scolded them and the Prophet (ﷺ) uncovered his face and said to Abu Bakr, \"Leave them, for these days are the days of `Id and the days of Mina.\" `Aisha further said, \"Once the Prophet (ﷺ) was screening me and I was watching the display of black slaves in the Mosque and (`Umar) scolded them.  The Prophet (ﷺ) said, 'Leave them.</p>\n<p>O Bani Arfida!  (carry on), you are safe (protected)</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Ayaam-e-Mina (Tashreeq ke dino) ke dauran Hazrat Abu Bakr (رضي الله عنه) Sayyida Aisha (رضي الله عنها) ke paas aaye, us waqt do choti ladkiyan daf (tambourine) baja kar jang-e-Bu'ath ke ashaar gunguna rahi theen jabke Rasoolullah ﷺ apna kapda odh kar aaram farma rahe the.</p>\n<ul>\n  <li><strong>Abu Bakr (رضي الله عنه) ne daanta:</strong> \"Abu Bakr ne un ladkiyon ko daanta aur mana farmaya.\"</li>\n  <li><strong>Rasoolullah ﷺ ne apna chehra khol kar farmaya:</strong> \"Inhein chhod do, Aye Abu Bakr! Ye Eid aur khushi ke din hain.\"</li>\n</ul>",
+      "englishText": "<p>During the days of Mina (Tashriq), Abu Bakr (may Allah be pleased with him) visited Aisha (may Allah be pleased with her) while two young girls were beating tambourines and singing traditional verses, while Allah's Messenger ﷺ was resting covered with his garment.</p>\n<ul>\n  <li><strong>Abu Bakr's reprimand:</strong> \"Abu Bakr reprimanded the young girls to stop.\"</li>\n  <li><strong>The Prophet's ﷺ gracious response:</strong> \"Allah's Messenger ﷺ uncovered his face and said: 'Leave them alone, O Abu Bakr, for these are days of Eid and celebration.'\"</li>\n</ul>",
+      "summaryMessage": "Eid aur Tashreeq ke ayaam musalmano ke liye khane-peene, khushi manane aur Allah ka zikr karne ke din hain; deen-e-Islam fithrat ke taqazon ko izzat deta hai.",
+      "summaryMessageEnglish": "The days of Eid and Tashriq are designated for eating, joy, and divine remembrance; Islam harmoniously accommodates natural human celebration without compromising sanctity.",
       "reference": "Sahih al-Bukhari 988",
       "inBookRef": "Book 13, Hadith 36",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 36"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 36"
     },
     {
       "id": 37,
       "globalNum": 989,
       "chapterNum": 26,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated Abdullah bin Abbas (may Allah be pleased with both of them):",
       "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ حَدَّثَنِي عَدِيُّ بْنُ ثَابِتٍ، قَالَ سَمِعْتُ سَعِيدَ بْنَ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم خَرَجَ يَوْمَ الْفِطْرِ، فَصَلَّى رَكْعَتَيْنِ لَمْ يُصَلِّ قَبْلَهَا وَلاَ بَعْدَهَا وَمَعَهُ بِلاَلٌ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) went out and offered a two rak`at namaz on the Day of `Id ul Fitr and did not offer any other namaz before or after it and at that time Bilal was accompanying him</p>",
-      "englishText": "<p>The Prophet (ﷺ) went out and offered a two rak`at prayer on the Day of `Id ul Fitr and did not offer any other prayer before or after it and at that time Bilal was accompanying him</p>",
-      "summaryMessage": "Is hadith se humein Eid Ki Namaz ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning The Two Festivals (Eids).",
+      "hinglishText": "<p>Hazrat Abdullah bin Abbas (رضي الله عنهما) ne Eidgah ki namaz ki tafseel bayaan farmayi:</p>\n<ul>\n  <li><strong>Do rakat bila-nafl:</strong> \"Nabi Kareem ﷺ Eid-ul-Fitr ke din tashreef le gaye aur aap ﷺ ne do rakat Eid ki namaz ada farmayi, aur aap ﷺ ne na us se pehle koi namaz padhi aur na uske baad koi namaz ada ki; aur Hazrat Bilal (رضي الله عنه) aapke hamrah the.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Abbas (may Allah be pleased with both of them) narrated concerning the Eid prayer:</p>\n<ul>\n  <li><strong>Two rak'at without nafl:</strong> \"The Prophet ﷺ went out on the Day of Eid al-Fitr and offered a two-rak'at Eid prayer, and he did not offer any prayer before it nor after it; and Bilal was accompanying him.\"</li>\n</ul>",
+      "summaryMessage": "Eidgah ke khule maidan mein Eid ki farz do rakat ke ilawa koi nafl namaz sunnat nahi hai. Sirf do rakat jamat ke saath ada karna hi mukammal sunnat hai.",
+      "summaryMessageEnglish": "In the open Eid prayer area, offering no supererogatory prayer before or after the two-rak'at communal prayer is the established prophetic standard.",
       "reference": "Sahih al-Bukhari 989",
       "inBookRef": "Book 13, Hadith 37",
-      "uscMsaRef": "Vol. 1, Book 13, Hadith 37"
+      "uscMsaRef": "Vol. 2, Book 13, Hadith 37"
     }
   ]
 }

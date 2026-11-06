@@ -13,14 +13,17 @@
         2411,
         2412,
         2413
-      ]
+      ],
+      "titleHinglish": "Logon ke darmiyan jhaghdon aur ikhtilafaat se bachaav ka bayan"
     },
     {
       "num": 2,
       "title": "The deals done by a weak-minded or an extravagant person",
       "arabicTitle": "بَابُ مَنْ رَدَّ أَمْرَ السَّفِيهِ وَالضَّعِيفِ الْعَقْلِ، وَإِنْ لَمْ يَكُنْ حَجَرَ عَلَيْهِ الإِمَامُ",
       "introEnglish": "Jabir narrated that the Prophet rejected the gift of charity (given by a poor man) before he prohibited him (from giving in charity).  \r\n\r\nMalik said, \"If a person is in debt and he has nothing except a slave, it is not permissible for him to manumit the slave.\"",
-      "hadithNums": []
+      "hadithNums": [],
+      "titleHinglish": "Kam-faham ya fuzool-kharch shakhs ke maali saude aur qanooni pabandi",
+      "introHinglish": "Hazrat Jabir ne riwayat kiya ke Nabi (ﷺ) ne ek ghareeb shakhs ka sadqah wapas radd farma diya tha jab usne bina soche samjhe sab de diya tha. Imam Malik ne farmaya: 'Agar koi maqrooz ho aur uske paas siwaye ek ghulam ke kuch na ho, to use ghulam azaad karne ki ijazat nahi.'"
     },
     {
       "num": 3,
@@ -29,7 +32,8 @@
       "hadithNums": [
         2414,
         2415
-      ]
+      ],
+      "titleHinglish": "Kam-aqal shakhs ka asasa bech kar qarz chukana aur tijarat me dhoke se bachne ki shart"
     },
     {
       "num": 4,
@@ -39,7 +43,8 @@
         2416,
         2418,
         2419
-      ]
+      ],
+      "titleHinglish": "Muqadme me do fareeqon ka aapas me behas karna aur Ambiya ke darmiyan fasaad wali tafzeel ki mumanat"
     },
     {
       "num": 5,
@@ -48,7 +53,9 @@
       "introEnglish": "'Umar turned Abu Bakr's sister (out of the house) for her wailing (over a dead person).",
       "hadithNums": [
         2420
-      ]
+      ],
+      "titleHinglish": "Gunehgaron aur fasaadi logon ko gharon ya basti se nikaalna",
+      "introHinglish": "Hazrat Umar (رضي الله عنه) ne Hazrat Abu Bakr ki behan ko mayyat par nohah (wailing) karne ki bina par ghar se nikaal diya tha."
     },
     {
       "num": 6,
@@ -56,7 +63,8 @@
       "arabicTitle": "باب دَعْوَى الْوَصِيِّ لِلْمَيِّتِ",
       "hadithNums": [
         2421
-      ]
+      ],
+      "titleHinglish": "Mayyat ki wasiyat aur nasab (Al-Waladu lil-Firash) ke faisle ke liye adaalat me muqaddama lana"
     },
     {
       "num": 7,
@@ -65,7 +73,9 @@
       "introEnglish": "Ibn 'Abbas chained 'Ikrima to teach him the Qur'an, the Prophet's Sunna (legal ways), and the knowledge of Fara'id (laws of inheritance).",
       "hadithNums": [
         2422
-      ]
+      ],
+      "titleHinglish": "Fasaad karne wale ko masjid ke sutoon ya rassi se baandhna",
+      "introHinglish": "Hazrat Ibn Abbas (رضي الله عنهما) ne Ikrimah ko Quran, Sunnat aur Fara'iz (wirasat) ka ilm sikhane ke liye pa-ba-zanjeer kiya tha."
     },
     {
       "num": 8,
@@ -74,7 +84,9 @@
       "introEnglish": "Nafi' bin Al-Harith bought a house from Safwan bin Umayya for using it as a prison on the condition that the deal would be confirmed if 'Umar agreed to it, and if 'Umar did not agree to it, Safwan would take four hundred (Dinar). Ibn Az-Zubair imprisoned (the culprits) in Makkah.",
       "hadithNums": [
         2423
-      ]
+      ],
+      "titleHinglish": "Haram (Makkah) me mujrimon ko qaid karna",
+      "introHinglish": "Nafi' bin Al-Harith ne Safwan bin Umayyah se ek makaan qaid-khane ke liye is shart par khareeda tha ke agar Hazrat Umar razi hon to sauda mukammal ho, warna Safwan 400 dinaar lein. Hazrat Ibn Az-Zubair ne Makkah me mujrimon ko qaid kiya tha."
     },
     {
       "num": 9,
@@ -82,7 +94,8 @@
       "arabicTitle": "باب الْمُلاَزَمَةِ",
       "hadithNums": [
         2424
-      ]
+      ],
+      "titleHinglish": "Qarz-khwah ka apne maqrooz ke peeche ja kar mutalba karna"
     },
     {
       "num": 10,
@@ -90,7 +103,8 @@
       "arabicTitle": "باب التَّقَاضِي",
       "hadithNums": [
         2425
-      ]
+      ],
+      "titleHinglish": "Masjid me qarz ka mutalba karna aur aapas me sulha ki targheeb"
     }
   ],
   "hadiths": [
@@ -98,13 +112,13 @@
       "id": 1,
       "globalNum": 2410,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: `Abdullah (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Mas'ud (رضي الله عنه) se:",
       "narratorEnglish": "Narrated `Abdullah (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، حَدَّثَنَا شُعْبَةُ، قَالَ عَبْدُ الْمَلِكِ بْنُ مَيْسَرَةَ أَخْبَرَنِي قَالَ سَمِعْتُ النَّزَّالَ، سَمِعْتُ عَبْدَ اللَّهِ، يَقُولُ سَمِعْتُ رَجُلاً، قَرَأَ آيَةً سَمِعْتُ مِنَ النَّبِيِّ، صلى الله عليه وسلم خِلاَفَهَا، فَأَخَذْتُ بِيَدِهِ، فَأَتَيْتُ بِهِ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ ‏\"‏ كِلاَكُمَا مُحْسِنٌ ‏\"‏‏.‏ قَالَ شُعْبَةُ أَظُنُّهُ قَالَ ‏\"‏ لاَ تَخْتَلِفُوا فَإِنَّ مَنْ كَانَ قَبْلَكُمُ اخْتَلَفُوا فَهَلَكُوا ‏\"‏‏.‏",
-      "hinglishText": "<p>I heard a man reciting a verse (of the Holy Qur'an) but I had heard Nabi (ﷺ) reciting it differently. So, I caught hold of the man by the hand and took him to Allah ke Rasool (ﷺ) who said, \"Both of you are right.\" Shu`ba, the sub-narrator said, \"I think Unhone farmaya to them, \"Don't differ, for the nations before you differed and perished (because of their differences)</p>",
-      "englishText": "<p>I heard a man reciting a verse (of the Holy Qur'an) but I had heard the Prophet (ﷺ) reciting it differently. So, I caught hold of the man by the hand and took him to Allah's Messenger (ﷺ) who said, \"Both of you are right.\" Shu`ba, the sub-narrator said, \"I think he said to them, \"Don't differ, for the nations before you differed and perished (because of their differences)</p>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Maine ek shakhs ko Quran Majeed ki ek aayat padhte suna, halanki maine Nabi Kareem (ﷺ) ko use mukhtalif tareeqe se padhte hue suna tha. Main uska haath pakad kar Rasoolullah (ﷺ) ki khidmat me le gaya:</p>\n<ul>\n  <li><strong>Ikhtilaf se bachaav:</strong> \"Nabi Kareem (ﷺ) ne dono ki tilawat sun kar farmaya: 'Tum dono theek padh rahe ho (kyunki Quran muta'addid qiraaton par nazil hua hai).' Phir Aap (ﷺ) ne farmaya: 'Aapas me jhagda aur ikhtilaf na karo; kyunki tumse pehli qaumein aapas me ikhtilaf kar ke hi tabah-o-barbad ho gayeen!'\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Mas'ud (رضي الله عنه) reported: \"I heard a man reciting a Quranic verse in a way different from what I had heard from the Prophet (ﷺ). I took him by the hand to Allah's Messenger (ﷺ):\"</p>\n<ul>\n  <li><strong>Warning against sectarian division:</strong> \"The Prophet (ﷺ) listened and stated: 'Both of you are reciting correctly (as the Quran was revealed with valid dialectical variations).' He then exhorted: 'Do not fall into dispute; for nations before you disputed and consequently perished!'\"</li>\n</ul>",
+      "summaryMessage": "Deen ke furu'i ikhtilafaat me jhagadne se bachna chahiye; tafarruqa-bazi aur be-ja behas qaumon ki tabahi ka sabab banti hai.",
+      "summaryMessageEnglish": "Avoiding acrimonious disputes over legitimate dialectical variations prevents sectarian ruin and preserves communal unity.",
       "reference": "Sahih al-Bukhari 2410",
       "inBookRef": "Book 44, Hadith 1",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 1"
@@ -113,13 +127,13 @@
       "id": 2,
       "globalNum": 2411,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ قَزَعَةَ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ، وَعَبْدِ الرَّحْمَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ اسْتَبَّ رَجُلاَنِ رَجُلٌ مِنَ الْمُسْلِمِينَ وَرَجُلٌ مِنَ الْيَهُودِ، قَالَ الْمُسْلِمُ وَالَّذِي اصْطَفَى مُحَمَّدًا عَلَى الْعَالَمِينَ، فَقَالَ الْيَهُودِيُّ وَالَّذِي اصْطَفَى مُوسَى عَلَى الْعَالَمِينَ‏.‏ فَرَفَعَ الْمُسْلِمُ يَدَهُ عِنْدَ ذَلِكَ فَلَطَمَ وَجْهَ الْيَهُودِيِّ، فَذَهَبَ الْيَهُودِيُّ إِلَى النَّبِيِّ صلى الله عليه وسلم فَأَخْبَرَهُ بِمَا كَانَ مِنْ أَمْرِهِ وَأَمْرِ الْمُسْلِمِ، فَدَعَا النَّبِيُّ صلى الله عليه وسلم الْمُسْلِمَ فَسَأَلَهُ عَنْ ذَلِكَ، فَأَخْبَرَهُ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ لاَ تُخَيِّرُونِي عَلَى مُوسَى، فَإِنَّ النَّاسَ يَصْعَقُونَ يَوْمَ الْقِيَامَةِ، فَأَصْعَقُ مَعَهُمْ، فَأَكُونُ أَوَّلَ مَنْ يُفِيقُ، فَإِذَا مُوسَى بَاطِشٌ جَانِبَ الْعَرْشِ، فَلاَ أَدْرِي أَكَانَ فِيمَنْ صَعِقَ فَأَفَاقَ قَبْلِي، أَوْ كَانَ مِمَّنِ اسْتَثْنَى اللَّهُ ‏\"‏‏.‏",
-      "hinglishText": "<p>Two persons, a Muslim and a Jew, quarreled. The Muslim said, \"By Him Who gave Muhammad superiority over all the people! The Jew said, \"By Him Who gave Moosa (عليه السلام) superiority over all the people!\" At that the Muslim raised his hand and slapped the Jew on the face. The Jew went to Nabi (ﷺ) and informed him of what had happened between him and the Muslim. Nabi (ﷺ) sent for the Muslim and asked him about it. The Muslim informed him of the event.</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Do not give me superiority over Moosa (عليه السلام), for on the Qayamat ka Din all the people will fall unconscious and I will be one of them, but I will. be the first to gain consciousness, and will see Moosa (عليه السلام) standing and holding the side of the Throne (of Allah). I will not know whether (Moosa (عليه السلام)) has also fallen unconscious and got up before me, or Allah has exempted him from that stroke\"</li>\n</ul>",
-      "englishText": "<p>Two persons, a Muslim and a Jew, quarreled. The Muslim said, \"By Him Who gave Muhammad superiority over all the people! The Jew said, \"By Him Who gave Moses superiority over all the people!\" At that the Muslim raised his hand and slapped the Jew on the face. The Jew went to the Prophet and informed him of what had happened between him and the Muslim. The Prophet (ﷺ) sent for the Muslim and asked him about it. The Muslim informed him of the event.</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Do not give me superiority over Moses, for on the Day of Resurrection all the people will fall unconscious and I will be one of them, but I will. be the first to gain consciousness, and will see Moses standing and holding the side of the Throne (of Allah). I will not know whether (Moses) has also fallen unconscious and got up before me, or Allah has exempted him from that stroke\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Ek musalman aur ek Yahoodi ke darmiyan jhagda hua. Musalman ne kaha: 'Us Zaat ki qasam jisne Muhammad (ﷺ) ko tamam jahanon par fazilat di!' Yahoodi ne kaha: 'Us Zaat ki qasam jisne Musa ko tamam jahanon par fazilat di!' Is par musalman ne gusse me aakar Yahoodi ke munh par thappad mar diya. Yahoodi ne Nabi Kareem (ﷺ) se faryad ki:</p>\n<ul>\n  <li><strong>Tafzeel-e-Ambiya ki maselehat:</strong> \"Nabi Kareem (ﷺ) ne farmaya: 'Mujhe Musa par aisi fazilat na do jo takabbur ya doosre ki tanqees ka baais bane! Kyunki qayamat ke din jab sab log behosh ho jayenge to main sabse pehle hosh me aaunga, aur dekhunga ke Musa (عليه السلام) Arsh-e-Ilaahi ka paaya thame khade hain; mujhe nahi maloom ke wo behosh hone ke baad mujhse pehle hosh me aaye ya Tur ke waqiye ki wajah se unhe is behoshi se mustasna rakha gaya!'\"</li>\n</ul>",
+      "englishText": "<p>Abu Hurairah (رضي الله عنه) narrated that a dispute erupted between a Muslim and a Jewish citizen in the bazaar. The Muslim swore: 'By Him Who favored Muhammad over all creation!' The Jew swore: 'By Him Who favored Moses over all creation!' Outraged, the Muslim slapped the Jew's face. The Jew appealed to the Prophet (ﷺ) for redress:</p>\n<ul>\n  <li><strong>Prophetic humility and interfaith decorum:</strong> \"The Prophet (ﷺ) summoned the Muslim and rebuked partisan boasting: 'Do not claim superiority for me over Moses in a contentious manner! For on Judgment Day all humanity will swoon, and I will be the first to regain consciousness, only to find Moses already standing, holding a pillar of the Throne. I do not know whether he regained consciousness prior to me or was excused due to his prior swoon upon Mount Sinai!'\"</li>\n</ul>",
+      "summaryMessage": "Bila-wajah ta'assub aur fasaad paida karne wali behas me Ambiya-e-Karam ke darmiyan moazna karna sakht mana hai; sabhi Ambiya ka ahtaram lazim hai.",
+      "summaryMessageEnglish": "Sectarian arguments comparing the ranks of prophets that incite discord and insults are strictly prohibited; all prophets command revered honor.",
       "reference": "Sahih al-Bukhari 2411",
       "inBookRef": "Book 44, Hadith 2",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 2"
@@ -128,13 +142,13 @@
       "id": 3,
       "globalNum": 2412,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Abu Sa`id Al-Khudri (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Sa'eed Al-Khudri (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Sa`id Al-Khudri (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا عَمْرُو بْنُ يَحْيَى، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ ـ رضى الله عنه ـ قَالَ بَيْنَمَا رَسُولُ اللَّهِ صلى الله عليه وسلم جَالِسٌ جَاءَ يَهُودِيٌّ، فَقَالَ يَا أَبَا الْقَاسِمِ ضَرَبَ وَجْهِي رَجُلٌ مِنْ أَصْحَابِكَ‏.‏ فَقَالَ ‏\"‏ مَنْ ‏\"‏‏.‏ قَالَ رَجُلٌ مِنَ الأَنْصَارِ‏.‏ قَالَ ‏\"‏ ادْعُوهُ ‏\"‏‏.‏ فَقَالَ ‏\"‏ أَضَرَبْتَهُ ‏\"‏‏.‏ قَالَ سَمِعْتُهُ بِالسُّوقِ يَحْلِفُ وَالَّذِي اصْطَفَى مُوسَى عَلَى الْبَشَرِ‏.‏ قُلْتُ أَىْ خَبِيثُ، عَلَى مُحَمَّدٍ صلى الله عليه وسلم فَأَخَذَتْنِي غَضْبَةٌ ضَرَبْتُ وَجْهَهُ‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ لاَ تُخَيِّرُوا بَيْنَ الأَنْبِيَاءِ، فَإِنَّ النَّاسَ يَصْعَقُونَ يَوْمَ الْقِيَامَةِ، فَأَكُونُ أَوَّلَ مَنْ تَنْشَقُّ عَنْهُ الأَرْضُ، فَإِذَا أَنَا بِمُوسَى آخِذٌ بِقَائِمَةٍ مِنْ قَوَائِمِ الْعَرْشِ، فَلاَ أَدْرِي أَكَانَ فِيمَنْ صَعِقَ، أَمْ حُوسِبَ بِصَعْقَةِ الأُولَى ‏\"‏‏.‏",
-      "hinglishText": "<p>While Allah ke Rasool (ﷺ) was sitting, a Jew came and said, \"O Abul Qasim! One of your sahaba has slapped me on my face.\" Nabi (ﷺ) asked who that was. Aap (ﷺ) ne jawaab diya that he was one of the Ansar. Nabi (ﷺ) sent for him, and on his arrival, Unhone pucha him whether he had beaten the Jew. He (replied in the affirmative and) said, \"I heard him taking an oath in the market saying, 'By Him Who gave Moosa (عليه السلام) superiority over all the human beings.' Maine arz kiya, 'O wicked man! (Has Allah given Moosa (عليه السلام) superiority) even over Muhammad I became furious and slapped him over his face.\"</p>\n<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Do not give a prophet superiority over another, for on the Qayamat ka Din all the people will fall unconscious and I will be the first to emerge from the earth, and will see Moosa (عليه السلام) standing and holding one of the legs of the Throne. I will not know whether Moosa (عليه السلام) has fallen unconscious or the first unconsciousness was sufficient for him\"</li>\n</ul>",
-      "englishText": "<p>While Allah's Messenger (ﷺ) was sitting, a Jew came and said, \"O Abul Qasim! One of your companions has slapped me on my face.\" The Prophet (ﷺ) asked who that was. He replied that he was one of the Ansar. The Prophet (ﷺ) sent for him, and on his arrival, he asked him whether he had beaten the Jew. He (replied in the affirmative and) said, \"I heard him taking an oath in the market saying, 'By Him Who gave Moses superiority over all the human beings.' I said, 'O wicked man! (Has Allah given Moses superiority) even over Muhammad I became furious and slapped him over his face.\"</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Do not give a prophet superiority over another, for on the Day of Resurrection all the people will fall unconscious and I will be the first to emerge from the earth, and will see Moses standing and holding one of the legs of the Throne. I will not know whether Moses has fallen unconscious or the first unconsciousness was sufficient for him\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Nabi Kareem (ﷺ) tashreef farma the ke ek Yahoodi ne aakar faryad ki ke aapke ek Ansari saathi ne mere munh par thappad mara hai. Nabi Kareem (ﷺ) ne us Ansari ko bulwaya to usne bataya ke isne bazaar me Hazrat Musa ki fazilat par qasam khayi thi to mujhe gussa aa gaya:</p>\n<ul>\n  <li><strong>Hukm-e-Nabawi:</strong> \"Rasoolullah (ﷺ) ne farmaya: 'Ek nabi ko doosre nabi par (fasaad aur jhagde ke andaz me) fazilat na do; beshak qayamat ke din sab log behosh honge aur main zameen se sabse pehle uthunga, to Hazrat Musa ko Arsh ke payon me se ek paaya pakde khada paunga.'\"</li>\n</ul>",
+      "englishText": "<p>Abu Sa'id Al-Khudri (رضي الله عنه) reported: While Allah's Messenger (ﷺ) was seated, a Jewish man arrived reporting that an Ansari had struck his face. When summoned, the Ansari explained that the Jew swore an oath prioritizing Moses:</p>\n<ul>\n  <li><strong>The decree against partisan ranking:</strong> \"Allah's Messenger (ﷺ) cautioned: 'Do not assert superiority among the prophets to spark factional strife; on the Day of Resurrection all beings will swoon and I will be the first resurrected from the earth, yet I will witness Moses clinging to the Throne!'\"</li>\n</ul>",
+      "summaryMessage": "Ghair-muslim rehaishiyon ke sath zulm ya unpar haath uthana mana hai; adaalat har mazhab ke fard ko insaaf deti hai.",
+      "summaryMessageEnglish": "Assaulting non-Muslim citizens is unlawful; Islamic courts enforce equal civil protection and justice for all citizens.",
       "reference": "Sahih al-Bukhari 2412",
       "inBookRef": "Book 44, Hadith 3",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 3"
@@ -143,13 +157,13 @@
       "id": 4,
       "globalNum": 2413,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Anas (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Anas bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Anas (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُوسَى، حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ ـ رضى الله عنه ـ أَنَّ يَهُودِيًّا، رَضَّ رَأْسَ جَارِيَةٍ بَيْنَ حَجَرَيْنِ، قِيلَ مَنْ فَعَلَ هَذَا بِكِ أَفُلاَنٌ، أَفُلاَنٌ حَتَّى سُمِّيَ الْيَهُودِيُّ فَأَوْمَتْ بِرَأْسِهَا، فَأُخِذَ الْيَهُودِيُّ فَاعْتَرَفَ، فَأَمَرَ بِهِ النَّبِيُّ صلى الله عليه وسلم فَرُضَّ رَأْسُهُ بَيْنَ حَجَرَيْنِ‏.‏",
-      "hinglishText": "<p>A Jew crushed the head of a girl between two stones.  The girl was asked who had crushed her head, and some names were mentioned before her, and when the name of the Jew was mentioned, she nodded agreeing.</p>\n<p>The Jew was captured and when he confessed, Nabi (ﷺ) ordered that his head be crushed between two stones</p>",
-      "englishText": "<p>A Jew crushed the head of a girl between two stones.  The girl was asked who had crushed her head, and some names were mentioned before her, and when the name of the Jew was mentioned, she nodded agreeing.</p>\n<p>The Jew was captured and when he confessed, the Prophet (ﷺ) ordered that his head be crushed between two stones</p>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Ek Yahoodi ne zewar ke lalach me ek choti ladki ka sar do patharon ke darmiyan kuchal diya tha. Ladki aakhri saansein le rahi thi to usse pucha gaya ke tujhe kisne mara, aur mukhtalif naam liye gaye:</p>\n<ul>\n  <li><strong>Insaaf aur Qisas:</strong> \"Jab us Yahoodi ka naam liya gaya to ladki ne sar ke isharay se tasdeeq ki. Us Yahoodi ko pakda gaya aur usne jurm ka aitraaf kar liya. Chunanche Rasoolullah (ﷺ) ne barabari ke adal (Qisas) ke tehat hukm farmaya ke us qatil ka sar bhi do patharon ke darmiyan kuchal diya jaye!\"</li>\n</ul>",
+      "englishText": "<p>Anas bin Malik (رضي الله عنه) reported: A Jewish criminal crushed the head of a young girl between two stones for her silver jewelry. As she lay dying, suspect names were recited before her:</p>\n<ul>\n  <li><strong>Equal retribution (Qisas):</strong> \"When the Jew's name was spoken, she nodded affirmation. The culprit was apprehended and fully confessed. Thereupon Allah's Messenger (ﷺ) decreed reciprocal Qisas, ordering that his head be crushed between two stones as he had inflicted upon the innocent girl.\"</li>\n</ul>",
+      "summaryMessage": "Qisas me shariat ka adal be-laag hai; qatil chahe kitna hi zaalim ho use usi ke jurm ke mutabiq be-khauf insaaf diya jata hai.",
+      "summaryMessageEnglish": "The law of Qisas ensures strict, equitable retribution; murder is adjudicated impartially regardless of the perpetrator's background.",
       "reference": "Sahih al-Bukhari 2413",
       "inBookRef": "Book 44, Hadith 4",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 4"
@@ -158,13 +172,13 @@
       "id": 5,
       "globalNum": 2414,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Ibn `Umar (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Ibn `Umar (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُسْلِمٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دِينَارٍ، قَالَ سَمِعْتُ ابْنَ عُمَرَ ـ رضى الله عنهما ـ قَالَ كَانَ رَجُلٌ يُخْدَعُ فِي الْبَيْعِ فَقَالَ لَهُ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ إِذَا بَايَعْتَ فَقُلْ لاَ خِلاَبَةَ ‏\"‏‏.‏ فَكَانَ يَقُولُهُ‏.‏",
-      "hinglishText": "<p>A man was often cheated in buying. Nabi (ﷺ) ne farmaya to him, \"When you buy something, say (to the seller), No cheating.\" The man used to say so thenceforward</p>",
-      "englishText": "<p>A man was often cheated in buying. The Prophet (ﷺ) said to him, \"When you buy something, say (to the seller), No cheating.\" The man used to say so thenceforward</p>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Ek shakhs ko bazaar me sauda karte waqt log dhoka de dete the:</p>\n<ul>\n  <li><strong>Dhoke ke khilaf adaalati shart:</strong> \"Nabi Kareem (ﷺ) ne use hidayat farmai: 'Jab tum koi sauda karo to saaf keh diya karo: La Khilabata (Deen me koi dhoka-dahi nahi hai).' Uske baad wo hamesha sauda karte waqt yeh kehta tha taake use sauda radd karne ka haq hasil rahe.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin 'Umar (رضي الله عنهما) narrated that a companion who was simple-minded in commerce complained of being repeatedly defrauded:</p>\n<ul>\n  <li><strong>Legal condition against fraud:</strong> \"The Prophet (ﷺ) counseled him: 'Whenever you contract a sale, state plainly: La Khilabah (No deception is permitted).' This established his perpetual contractual option (Khiyar) to revoke fraudulent transactions.\"</li>\n</ul>",
+      "summaryMessage": "Tijarat me kamzor zehan wale fard ki hifazat ke liye shariat ne 'Khiyar' aur dhoka-dahi se bachaav ka rasta banaya hai.",
+      "summaryMessageEnglish": "Islamic jurisprudence protects vulnerable commercial participants by securing consumer options to rescind deceptive sales.",
       "reference": "Sahih al-Bukhari 2414",
       "inBookRef": "Book 44, Hadith 5",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 5"
@@ -173,13 +187,13 @@
       "id": 6,
       "globalNum": 2415,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Jabir (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Jabir bin 'Abdullah (رضي الله عنهما) se:",
       "narratorEnglish": "Narrated Jabir (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَاصِمُ بْنُ عَلِيٍّ، حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرٍ ـ رضى الله عنه ـ أَنَّ رَجُلاً، أَعْتَقَ عَبْدًا لَهُ، لَيْسَ لَهُ مَالٌ غَيْرُهُ، فَرَدَّهُ النَّبِيُّ صلى الله عليه وسلم، فَابْتَاعَهُ مِنْهُ نُعَيْمُ بْنُ النَّحَّامِ‏.‏",
-      "hinglishText": "<p>A man manumitted a slave and he had no other property than that, so Nabi (ﷺ) canceled the manumission (and sold the slave for him). Nu'aim bin Al-Nahham bought the slave from him</p>",
-      "englishText": "<p>A man manumitted a slave and he had no other property than that, so the Prophet (ﷺ) canceled the manumission (and sold the slave for him). Nu'aim bin Al-Nahham bought the slave from him</p>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Ek shakhs ne apne ghulam ko mudabbar banaya (apni mout ke baad azaad karne ka ahed kiya), halanki uske paas koi doosra maal na tha aur uspar qarz tha:</p>\n<ul>\n  <li><strong>Qarz ki adaigi ka faisla:</strong> \"Nabi Kareem (ﷺ) ne uski azaadi ko mansookh farmaya aur us ghulam ko baich kar qeemat maalik ko di taake wo apna qarz ada kare; Nu'aim bin Al-Nahham ne use khareed liya.\"</li>\n</ul>",
+      "englishText": "<p>Jabir bin 'Abdullah (رضي الله عنهما) reported:</p>\n<ul>\n  <li><strong>Nullifying gratuitous acts during debt:</strong> \"A man pledged to emancipate his only slave posthumously while carrying liabilities and possessing zero other wealth. The Prophet (ﷺ) voided the emancipation and sold the slave for eight hundred dirhams to Nu'aim bin Al-Nahham, ordering the debtor to clear his creditors' rights first.\"</li>\n</ul>",
+      "summaryMessage": "Qarzon aur wajibaat ki adaigi nafli nekiyon aur azaadi par muqaddam hoti hai.",
+      "summaryMessageEnglish": "Settling legal debts takes judicial precedence over voluntary bequests and non-obligatory charities.",
       "reference": "Sahih al-Bukhari 2415",
       "inBookRef": "Book 44, Hadith 6",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 6"
@@ -188,13 +202,13 @@
       "id": 7,
       "globalNum": 2416,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: `Abdullah bin Mas`ud (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Mas'ud (رضي الله عنه) se:",
       "narratorEnglish": "Narrated `Abdullah bin Mas`ud (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، أَخْبَرَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ عَبْدِ اللَّهِ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مَنْ حَلَفَ عَلَى يَمِينٍ وَهْوَ فِيهَا فَاجِرٌ لِيَقْتَطِعَ بِهَا مَالَ امْرِئٍ مُسْلِمٍ لَقِيَ اللَّهَ وَهْوَ عَلَيْهِ غَضْبَانُ ‏\"‏‏.‏ قَالَ فَقَالَ الأَشْعَثُ فِيَّ وَاللَّهِ كَانَ ذَلِكَ، كَانَ بَيْنِي وَبَيْنَ رَجُلٍ مِنَ الْيَهُودِ أَرْضٌ فَجَحَدَنِي، فَقَدَّمْتُهُ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ لِي رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ أَلَكَ بَيِّنَةٌ ‏\"‏‏.‏ قُلْتُ لاَ‏.‏ قَالَ فَقَالَ لِلْيَهُودِيِّ ‏\"‏ احْلِفْ ‏\"‏‏.‏ قَالَ قُلْتُ يَا رَسُولَ اللَّهِ إِذًا يَحْلِفَ، وَيَذْهَبَ بِمَالِي، فَأَنْزَلَ اللَّهُ تَعَالَى ‏{‏إِنَّ الَّذِينَ يَشْتَرُونَ بِعَهْدِ اللَّهِ وَأَيْمَانِهِمْ ثَمَنًا قَلِيلاً‏}‏ إِلَى آخِرِ الآيَةِ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"Whoever takes a false oath so as to take the property of a Muslim (illegally) will meet Allah while He will be angry with him.\" Al-Ash'ath said: By Allah, that saying concerned me.  I had common land with a Jew, and the Jew later on denied my ownership, so I took him to Nabi (ﷺ) who asked me whether I had a proof of my ownership.  When I replied in the negative, Nabi (ﷺ) asked the Jew to take an oath.</p>\n<p>Maine arz kiya, \"O Allah ke Rasool (ﷺ)!  He will take an oath and deprive me of my property.\" So, Allah revealed the following verse: \"Verily!  Those who purchase a little gain at the cost of Allah's covenant and their oaths</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Whoever takes a false oath so as to take the property of a Muslim (illegally) will meet Allah while He will be angry with him.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Adaalati jhagdon me jhooti qasmon ke nuqsaan par Rasoolullah (ﷺ) ne farmaya:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Jo shakhs kisi musalman ka maal chheen-ne ke liye jhooti qasam khayega, to wo Allah Ta'ala se is haal me milega ke Allah uspar sakht ghadhab-naak hoga!\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Mas'ud (رضي الله عنه) reported that Allah's Messenger (ﷺ) stated:</p>\n<ul>\n  <li><strong>Perjury in litigation:</strong> \"Whoever takes a deliberate false oath in litigation to unlawfully seize the property of a Muslim will encounter Allah on Judgment Day while He is severely angry with him!\"</li>\n</ul>",
+      "summaryMessage": "Muqaddama jeetne ke liye jhooti qasam khana dunya me zillat aur aakhirat me jahannam ka sabab banta hai.",
+      "summaryMessageEnglish": "Perjuring oneself in legal disputes to misappropriate another's property incurs divine wrath and eternal ruin.",
       "reference": "Sahih al-Bukhari 2416",
       "inBookRef": "Book 44, Hadith 7",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 7"
@@ -203,13 +217,13 @@
       "id": 8,
       "globalNum": 2418,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: `Abdullah bin Ka`b bin Malik (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Ka'b apne walid Ka'b bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated `Abdullah bin Ka`b bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، حَدَّثَنَا عُثْمَانُ بْنُ عُمَرَ، أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ كَعْبِ بْنِ مَالِكٍ، عَنْ كَعْبٍ ـ رضى الله عنه ـ أَنَّهُ تَقَاضَى ابْنَ أَبِي حَدْرَدٍ دَيْنًا كَانَ لَهُ عَلَيْهِ فِي الْمَسْجِدِ، فَارْتَفَعَتْ أَصْوَاتُهُمَا حَتَّى سَمِعَهَا رَسُولُ اللَّهِ صلى الله عليه وسلم وَهْوَ فِي بَيْتِهِ، فَخَرَجَ إِلَيْهِمَا، حَتَّى كَشَفَ سِجْفَ حُجْرَتِهِ فَنَادَى ‏\"‏ يَا كَعْبُ ‏\"‏‏.‏ قَالَ لَبَّيْكَ يَا رَسُولَ اللَّهِ‏.‏ قَالَ ‏\"‏ ضَعْ مِنْ دَيْنِكَ هَذَا ‏\"‏‏.‏ فَأَوْمَأَ إِلَيْهِ، أَىِ الشَّطْرَ‏.‏ قَالَ لَقَدْ فَعَلْتُ يَا رَسُولَ اللَّهِ‏.‏ قَالَ ‏\"‏ قُمْ فَاقْضِهِ ‏\"‏‏.‏",
-      "hinglishText": "<p>Ka`b demanded his debt back from Ibn Abi Hadrad in the Masjid and their voices grew louder till Allah ke Rasool (ﷺ) heard them while he was in his house.  He came out to them raising the curtain of his room and addressed Ka`b, \"O Ka`b!\" Ka`b replied, \"Labaik, O Allah ke Rasool (ﷺ).\" (Unhone farmaya to him), \"Reduce your debt to one half,\" gesturing with his hand.</p>\n<p>Ka`b said, \"I have done so, O Allah ke Rasool (ﷺ)!\" On that Nabi (ﷺ) ne farmaya to Ibn Abi Hadrad, \"Get up and repay the debt, to him</p>",
-      "englishText": "<p>Ka`b demanded his debt back from Ibn Abi Hadrad in the Mosque and their voices grew louder till Allah's Messenger (ﷺ) heard them while he was in his house.  He came out to them raising the curtain of his room and addressed Ka`b, \"O Ka`b!\" Ka`b replied, \"Labaik, O Allah's Messenger (ﷺ).\" (He said to him), \"Reduce your debt to one half,\" gesturing with his hand.</p>\n<p>Ka`b said, \"I have done so, O Allah's Apostle!\" On that the Prophet (ﷺ) said to Ibn Abi Hadrad, \"Get up and repay the debt, to him</p>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Hazrat Ka'b bin Malik (رضي الله عنه) ne Masjid-e-Nabawi me Ibn Abi Hadrad se apne qarz ka mutalba kiya aur dono ki aawazein buland ho gayeen:</p>\n<ul>\n  <li><strong>Sulha ka tareeqah:</strong> \"Rasoolullah (ﷺ) ne apne hujre ka parda uthaya aur pukara: 'Aye Ka'b!' Ka'b ne arz kiya: 'Labbaik ya Rasoolullah!' Aap (ﷺ) ne haath ke isharay se farmaya: 'Apne qarz me se aadha chhod do.' Ka'b ne arz kiya: 'Maine chhod diya.' Phir Aap (ﷺ) ne maqrooz se farmaya: 'Utho aur iska baaqi qarz ada karo!'\"</li>\n</ul>",
+      "englishText": "<p>'Abdullah bin Ka'b related from his father Ka'b bin Malik (رضي الله عنه): \"Ka'b demanded debt repayment from Ibn Abi Hadrad inside the Prophet's Mosque until their heated dispute drew loud voices:\"</p>\n<ul>\n  <li><strong>Prophetic mediation:</strong> \"Allah's Messenger (ﷺ) raised his curtain and called: 'O Ka'b!' Ka'b answered: 'Here at your service, O Messenger of Allah!' The Prophet gestured with his hand: 'Waive half of your claim.' Ka'b said: 'I have done so, O Messenger of Allah!' Thereupon the Prophet told the debtor: 'Arise and pay him the remainder immediately!'\"</li>\n</ul>",
+      "summaryMessage": "Jhagdon ko khatam karne ke liye nisf hissa maaf kar dena aur nisf fauran ada karwa dena behtareen sulha aur maslehat hai.",
+      "summaryMessageEnglish": "Mediation involving a voluntary 50% discount coupled with immediate settlement resolves disputes and restores peace.",
       "reference": "Sahih al-Bukhari 2418",
       "inBookRef": "Book 44, Hadith 8",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 8"
@@ -218,13 +232,13 @@
       "id": 9,
       "globalNum": 2419,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: `Umar bin Al-Khattab (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Hazrat Umar bin Al-Khattab (رضي الله عنه) se:",
       "narratorEnglish": "Narrated `Umar bin Al-Khattab (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَبْدٍ الْقَارِيِّ، أَنَّهُ قَالَ سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ـ رضى الله عنه ـ يَقُولُ سَمِعْتُ هِشَامَ بْنَ حَكِيمِ بْنِ حِزَامٍ، يَقْرَأُ سُورَةَ الْفُرْقَانِ عَلَى غَيْرِ مَا أَقْرَؤُهَا، وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَقْرَأَنِيهَا، وَكِدْتُ أَنْ أَعْجَلَ عَلَيْهِ، ثُمَّ أَمْهَلْتُهُ حَتَّى انْصَرَفَ، ثُمَّ لَبَّبْتُهُ بِرِدَائِهِ فَجِئْتُ بِهِ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقُلْتُ إِنِّي سَمِعْتُ هَذَا يَقْرَأُ عَلَى غَيْرِ مَا أَقْرَأْتَنِيهَا، فَقَالَ لِي ‏\"‏ أَرْسِلْهُ ‏\"‏‏.‏ ثُمَّ قَالَ لَهُ ‏\"‏ اقْرَأْ ‏\"‏‏.‏ فَقَرَأَ‏.‏ قَالَ ‏\"‏ هَكَذَا أُنْزِلَتْ ‏\"‏‏.‏ ثُمَّ قَالَ لِي ‏\"‏ اقْرَأْ ‏\"‏‏.‏ فَقَرَأْتُ فَقَالَ ‏\"‏ هَكَذَا أُنْزِلَتْ‏.‏ إِنَّ الْقُرْآنَ أُنْزِلَ عَلَى سَبْعَةِ أَحْرُفٍ فَاقْرَءُوا مِنْهُ مَا تَيَسَّرَ ‏\"‏‏.‏",
-      "hinglishText": "<p>I heard Hisham bin Hakim bin Hizam reciting Surat-al-Furqan in a way different to that of mine. Allah ke Rasool (ﷺ) had taught it to me (in a different way). So, I was about to quarrel with him (during the namaz) but I waited till he finished, then I tied his garment round his neck and seized him by it and brought him to Allah ke Rasool (ﷺ) and said, \"I have heard him reciting Surat-al-Furqan in a way different to the way you taught it to me.\" Nabi (ﷺ) ordered me to release him and asked Hisham to recite it. When he recited it, Allah ke Rasool (ﷺ) said, \"It was revealed in this way.\" He then asked me to recite it. When I recited it,</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"It was revealed in this way. The Qur'an has been revealed in seven different ways, so recite it in the way that is easier for you\"</li>\n</ul>",
-      "englishText": "<p>I heard Hisham bin Hakim bin Hizam reciting Surat-al-Furqan in a way different to that of mine. Allah's Messenger (ﷺ) had taught it to me (in a different way). So, I was about to quarrel with him (during the prayer) but I waited till he finished, then I tied his garment round his neck and seized him by it and brought him to Allah's Messenger (ﷺ) and said, \"I have heard him reciting Surat-al-Furqan in a way different to the way you taught it to me.\" The Prophet (ﷺ) ordered me to release him and asked Hisham to recite it. When he recited it, Allah's Apostle said, \"It was revealed in this way.\" He then asked me to recite it. When I recited it,</p>\n<ul>\n  <li><strong>he said:</strong> \"It was revealed in this way. The Qur'an has been revealed in seven different ways, so recite it in the way that is easier for you\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Hazrat Umar (رضي الله عنه) ne farmaya ke maine Hisham bin Hakeem ko Surah Al-Furqan aise lafzon me padhte suna jo mere tareeqe se mukhtalif the. Namaz ke baad maine unki chadar gale me daal kar unhe pakad liya aur Nabi (ﷺ) ke paas le gaya:</p>\n<ul>\n  <li><strong>Saat qiraaton par nuzool:</strong> \"Rasoolullah (ﷺ) ne farmaya: 'Aye Umar! Inhe chhod do. Aye Hisham! Tum padho.' Jab unhone padha to farmaya: 'Yeh isi tarah nazil hui hai.' Phir mujhse farmaya: 'Umar! Tum padho.' Maine padha to farmaya: 'Yeh isi tarah nazil hui hai. Beshak yeh Quran saat qiraaton (lahjon) par nazil hua hai, pas jisme aasaani ho usi tarah padh liya karo!'\"</li>\n</ul>",
+      "englishText": "<p>'Umar bin Al-Khattab (رضي الله عنه) reported: \"I overheard Hisham bin Hakim reciting Surat-al-Furqan with recitations differing from how the Prophet had taught me. I seized him by his cloak after prayer and escorted him before Allah's Messenger (ﷺ):\"</p>\n<ul>\n  <li><strong>The seven recitations (Ahruf):</strong> \"The Prophet instructed me to release him, then bade Hisham recite. Upon hearing him, the Prophet affirmed: 'Thus was it revealed.' He then instructed me to recite, affirming: 'Thus was it revealed. Verily, this Quran has been revealed upon seven dialectical variations; therefore recite whichever is easiest for you!'\"</li>\n</ul>",
+      "summaryMessage": "Shar'i ikhtilafaat me jald-bazi aur gusse ke bajaye ahl-e-ilm aur shar'i rehnumai se tasdeeq karni chahiye.",
+      "summaryMessageEnglish": "Patience and judicial verification must govern disputes over legitimate legal and scriptural nuances.",
       "reference": "Sahih al-Bukhari 2419",
       "inBookRef": "Book 44, Hadith 9",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 9"
@@ -233,13 +247,13 @@
       "id": 10,
       "globalNum": 2420,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي عَدِيٍّ، عَنْ شُعْبَةَ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ لَقَدْ هَمَمْتُ أَنْ آمُرَ بِالصَّلاَةِ فَتُقَامَ ثُمَّ أُخَالِفَ إِلَى مَنَازِلِ قَوْمٍ لاَ يَشْهَدُونَ الصَّلاَةَ فَأُحَرِّقَ عَلَيْهِمْ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"No doubt, I intended to order somebody to pronounce the Iqama of the (compulsory congregational) namaz and then I would go to the houses of those who do not attend the namaz and burn their houses over them\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"No doubt, I intended to order somebody to pronounce the Iqama of the (compulsory congregational) prayer and then I would go to the houses of those who do not attend the prayer and burn their houses over them\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Ba-jamat namaz se pehlu-tihi karne walon ke mutalliq Nabi Kareem (ﷺ) ne sakht irshad farmaya:</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne farmaya:</strong> \"Mera irada hua ke main namaz ki iqamat ka hukm doon aur kisi ko namaz padhane par muqarrar karoon, phir un logon ke paas ja kar jinhone jamat chhod rakhi hai unke gharon ko unpar aag laga kar jala doon!\"</li>\n</ul>",
+      "englishText": "<p>Abu Hurairah (رضI الله عنه) reported that the Prophet (ﷺ) sternly stated regarding those who neglect the congregational prayer:</p>\n<ul>\n  <li><strong>The severity of deserting congregation:</strong> \"Indeed, I intended to order the Iqamah to be called and appoint someone to lead the prayer, and then proceed to the homes of those who desert the congregation without excuse and burn their homes over them!\"</li>\n</ul>",
+      "summaryMessage": "Bila-uzr jamat chhodna azeem jurm aur nifaq ki alamat hai; musalman ko jamat ki pabandi lazim karni chahiye.",
+      "summaryMessageEnglish": "Willful desertion of communal prayers without valid excuse is a grave offense threatening the spiritual fabric of the community.",
       "reference": "Sahih al-Bukhari 2420",
       "inBookRef": "Book 44, Hadith 10",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 10"
@@ -248,13 +262,13 @@
       "id": 11,
       "globalNum": 2421,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Aisha (رضي الله عنها) se:",
+      "narrator": "Riwayat hai: Ummul Momineen Aisha (رضي الله عنها) se:",
       "narratorEnglish": "Narrated Aisha (may Allah be pleased with her):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ أَنَّ عَبْدَ بْنَ زَمْعَةَ، وَسَعْدَ بْنَ أَبِي وَقَّاصٍ، اخْتَصَمَا إِلَى النَّبِيِّ صلى الله عليه وسلم فِي ابْنِ أَمَةِ زَمْعَةَ فَقَالَ سَعْدٌ يَا رَسُولَ اللَّهِ أَوْصَانِي أَخِي إِذَا قَدِمْتُ أَنْ أَنْظُرَ ابْنَ أَمَةِ زَمْعَةَ فَأَقْبِضَهُ، فَإِنَّهُ ابْنِي‏.‏ وَقَالَ عَبْدُ بْنُ زَمْعَةَ أَخِي وَابْنُ أَمَةِ أَبِي، وُلِدَ عَلَى فِرَاشِ أَبِي‏.‏ فَرَأَى النَّبِيُّ صلى الله عليه وسلم شَبَهًا بَيِّنًا فَقَالَ ‏ \"‏ هُوَ لَكَ يَا عَبْدُ بْنَ زَمْعَةَ، الْوَلَدُ لِلْفِرَاشِ، وَاحْتَجِبِي مِنْهُ يَا سَوْدَةُ ‏\"‏‏.‏",
-      "hinglishText": "<p>Abu bin Zam`a and Sa`d bin Abi Waqqas carried the case of their claim of the (ownership) of the son of a slave-girl of Zam`a before Nabi (ﷺ). Sa`d said, \"O Allah ke Rasool (ﷺ)! My brother, before his death, told me that when I would return (to Mecca), I should search for the son of the slave-girl of Zam`a and take him into my custody as he was his son.\" 'Abu bin Zam`a said, 'He is my brother and the son of the slave-girl of my father, and was born on my father's bed.\" Nabi (ﷺ) noticed a resemblance between `Utba and the boy but</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"O 'Abu bin Zam`a! You will get this boy, as the son goes to the owner of the bed. You, Sauda, screen yourself from the boy\"</li>\n</ul>",
-      "englishText": "<p>Abu bin Zam`a and Sa`d bin Abi Waqqas carried the case of their claim of the (ownership) of the son of a slave-girl of Zam`a before the Prophet. Sa`d said, \"O Allah's Messenger (ﷺ)! My brother, before his death, told me that when I would return (to Mecca), I should search for the son of the slave-girl of Zam`a and take him into my custody as he was his son.\" 'Abu bin Zam`a said, 'He is my brother and the son of the slave-girl of my father, and was born on my father's bed.\" The Prophet (ﷺ) noticed a resemblance between `Utba and the boy but</p>\n<ul>\n  <li><strong>he said:</strong> \"O 'Abu bin Zam`a! You will get this boy, as the son goes to the owner of the bed. You, Sauda, screen yourself from the boy\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Nasab (wala) ke mutalliq ek ahem adaalati faisla:</p>\n<ul>\n  <li><strong>Al-Waladu lil-Firash:</strong> \"Sa'd bin Abi Waqqas aur Abd bin Zam'ah ne Zam'ah ki laundi ke bete ke nasab ka jhagda Rasoolullah (ﷺ) ke samne pesh kiya. Nabi Kareem (ﷺ) ne dekha ke bachhe ki shabahat Sa'd ke bhai Utbah se milti thi, magar shar'i qanoon ke mutabiq faisla farmaya: 'Aye Abd bin Zam'ah! Yeh bacha tumhara bhai hai; kyunki bacha usi ka hota hai jiske bistar par paida ho (Al-Waladu lil-Firash), aur badkaar ke hisse me pathar hain! Aur aye Sauda (Ummul Momineen)! Tum is ladke se parda kiya karo.'\"</li>\n</ul>",
+      "englishText": "<p>Ummul Momineen 'Aisha (رضي الله عنها) reported a landmark judicial ruling on paternity and lineage:</p>\n<ul>\n  <li><strong>Paternity belongs to lawful bed (Al-Waladu lil-Firash):</strong> \"Sa'd bin Abi Waqqas and 'Abd bin Zam'ah contested paternity over a boy born to Zam'ah's maidservant before the Prophet (ﷺ). Despite physical resemblance to 'Utbah, the Prophet upheld fundamental legal principle: 'The child belongs to the lawful bed (Al-Waladu lil-Firash), and for the adulterer is the stone! Yet screen yourself from him, O Sauda!'\"</li>\n</ul>",
+      "summaryMessage": "Shariat me nasab ka faisla zaati shabahat ke bajaye 'bistar ki shar'i milkiyat' (nikah ya shar'i milkiyat) par hota hai.",
+      "summaryMessageEnglish": "Paternity is established through legitimate contractual union rather than mere physical resemblance.",
       "reference": "Sahih al-Bukhari 2421",
       "inBookRef": "Book 44, Hadith 11",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 11"
@@ -263,13 +277,13 @@
       "id": 12,
       "globalNum": 2422,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ ـ رضى الله عنهما ـ يَقُولُ بَعَثَ رَسُولُ اللَّهِ صلى الله عليه وسلم خَيْلاً قِبَلَ نَجْدٍ، فَجَاءَتْ بِرَجُلٍ مِنْ بَنِي حَنِيفَةَ يُقَالُ لَهُ ثُمَامَةُ بْنُ أُثَالٍ سَيِّدُ أَهْلِ الْيَمَامَةِ، فَرَبَطُوهُ بِسَارِيَةٍ مِنْ سَوَارِي الْمَسْجِدِ، فَخَرَجَ إِلَيْهِ رَسُولُ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ مَا عِنْدَكَ يَا ثُمَامَةُ ‏\"‏‏.‏ قَالَ عِنْدِي يَا مُحَمَّدُ خَيْرٌ‏.‏ فَذَكَرَ الْحَدِيثَ قَالَ ‏\"‏ أَطْلِقُوا ثُمَامَةَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) sent horsemen to Najd and they arrested and brought a man called Thumama bin Uthal, the chief of Yamama, and they fastened him to one of the pillars of the Masjid. When Allah ke Rasool (ﷺ) came up to him; Unhone pucha, \"What have you to say, O Thumama?\"</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"I have good news, O Muhammad!\"</li>\n</ul>",
-      "englishText": "<p>Allah's Messenger (ﷺ) sent horsemen to Najd and they arrested and brought a man called Thumama bin Uthal, the chief of Yamama, and they fastened him to one of the pillars of the Mosque. When Allah's Apostle came up to him; he asked, \"What have you to say, O Thumama?\"</p>\n<ul>\n  <li><strong>He replied:</strong> \"I have good news, O Muhammad!\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Yamamah ke sardaar Sumamah bin Usaal ko qaid karne ke silsile me:</p>\n<ul>\n  <li><strong>Masjid ke sutoon se baandhna:</strong> \"Rasoolullah (ﷺ) ke ghudsawar daston ne Najd se Yamamah ke sardaar Sumamah bin Usaal ko pakad kar laya aur Masjid-e-Nabawi ke ek sutoon se baandh diya. Jab Rasoolullah (ﷺ) unke paas tashreef laye to pucha: 'Aye Sumamah! Tumhara kya khayal hai?' Unhone kaha: 'Aye Muhammad! Mere paas khair ki umeed hai!'\"</li>\n</ul>",
+      "englishText": "<p>Abu Hurairah (رضي الله عنه) reported regarding the captivity of Thumamah bin Uthal, chief of Al-Yamamah:</p>\n<ul>\n  <li><strong>Confinement inside the Mosque:</strong> \"The Prophet's cavalry captured Thumamah bin Uthal and fastened him to a pillar inside the Prophet's Mosque. The Prophet (ﷺ) approached him inquiring: 'What have you to say, O Thumamah?' He answered: 'I have good expectation, O Muhammad!'\"</li>\n</ul>",
+      "summaryMessage": "Mufsid ya dushman ko naseehat aur hidayat ke liye masjid me qaid karna jaiz hai taake wo musalmanon ki ibadat aur ikhlaq dekhe.",
+      "summaryMessageEnglish": "Securing hostile captives inside communal spaces to expose them to Islamic worship and ethics is legally authenticated.",
       "reference": "Sahih al-Bukhari 2422",
       "inBookRef": "Book 44, Hadith 12",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 12"
@@ -278,13 +292,13 @@
       "id": 13,
       "globalNum": 2423,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abu Hurairah (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، حَدَّثَنَا اللَّيْثُ، قَالَ حَدَّثَنِي سَعِيدُ بْنُ أَبِي سَعِيدٍ، سَمِعَ أَبَا هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ بَعَثَ النَّبِيُّ صلى الله عليه وسلم خَيْلاً قِبَلَ نَجْدٍ، فَجَاءَتْ بِرَجُلٍ مِنْ بَنِي حَنِيفَةَ يُقَالُ لَهُ ثُمَامَةُ بْنُ أُثَالٍ فَرَبَطُوهُ بِسَارِيَةٍ مِنْ سَوَارِي الْمَسْجِدِ‏.‏",
-      "hinglishText": "<p>Nabi (ﷺ) sent some horsemen to Najd and they arrested and brought a man called Thumama bin Uthal from the tribe of Bani Hanifa, and they fastened him to one of the pillars of the Masjid</p>",
-      "englishText": "<p>The Prophet (ﷺ) sent some horsemen to Najd and they arrested and brought a man called Thumama bin Uthal from the tribe of Bani Hanifa, and they fastened him to one of the pillars of the Mosque</p>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Bani Haneefah ke sardaar Sumamah bin Usaal ki qaid:</p>\n<ul>\n  <li><strong>Ameer ka aizaaz aur hifazat:</strong> \"Nabi Kareem (ﷺ) ne ghudsawaron ko Najd bheja to unhone Bani Haneefah ke sardaar Sumamah bin Usaal ko giraftar kiya aur Masjid ke ek sutoon se baandh diya (jahan unhone Islam ki barkaat dekh kar baad me khud ba-khushi Islam qabool kar liya).\"</li>\n</ul>",
+      "englishText": "<p>Abu Hurairah (رضI الله عنه) reiterated:</p>\n<ul>\n  <li><strong>The confinement of Thumamah:</strong> \"Prophetic cavalry captured Thumamah bin Uthal of the Banu Hanifah and bound him to a pillar of the Mosque, where observing Islamic piety moved his heart to embrace Islam freely.\"</li>\n</ul>",
+      "summaryMessage": "Husun-e-sulook aur aala ikhlaq dushmanon ke dilon ko jeet kar unhe musalman bana deta hai.",
+      "summaryMessageEnglish": "Magnanimous moral conduct transforms former adversaries into devoted advocates of truth.",
       "reference": "Sahih al-Bukhari 2423",
       "inBookRef": "Book 44, Hadith 13",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 13"
@@ -293,13 +307,13 @@
       "id": 14,
       "globalNum": 2424,
       "chapterNum": 9,
-      "narrator": "Riwayat hai: `Abdullah bin Ka`b bin Malik Al-Ansari from Ka`b bin Malik (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Abdullah bin Ka'b apne walid Ka'b bin Malik (رضي الله عنه) se:",
       "narratorEnglish": "Narrated `Abdullah bin Ka`b bin Malik Al-Ansari from Ka`b bin Malik (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، حَدَّثَنَا جَعْفَرُ بْنُ رَبِيعَةَ،‏.‏ وَقَالَ غَيْرُهُ حَدَّثَنِي اللَّيْثُ، قَالَ حَدَّثَنِي جَعْفَرُ بْنُ رَبِيعَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ هُرْمُزَ، عَنْ عَبْدِ اللَّهِ بْنِ كَعْبِ بْنِ مَالِكٍ الأَنْصَارِيِّ، عَنْ كَعْبِ بْنِ مَالِكٍ ـ رضى الله عنه ـ أَنَّهُ كَانَ لَهُ عَلَى عَبْدِ اللَّهِ بْنِ أَبِي حَدْرَدٍ الأَسْلَمِيِّ دَيْنٌ، فَلَقِيَهُ فَلَزِمَهُ، فَتَكَلَّمَا حَتَّى ارْتَفَعَتْ أَصْوَاتُهُمَا، فَمَرَّ بِهِمَا النَّبِيُّ صلى الله عليه وسلم فَقَالَ ‏ \"‏ يَا كَعْبُ ‏\"‏‏.‏ وَأَشَارَ بِيَدِهِ كَأَنَّهُ يَقُولُ النِّصْفَ، فَأَخَذَ نِصْفَ مَا عَلَيْهِ وَتَرَكَ نِصْفًا‏.‏",
-      "hinglishText": "<p>That `Abdullah bin Abi Hadrad Al-Aslami owed him some debt.  Ka`b met him and caught hold of him and they started talking and their voices grew loudest.</p>\n<p>Nabi (ﷺ) passed by them and addressed Ka`b, pointing out to him to reduce the debt to one half.  So, Ka`b got one half of the debt and exempted the debtor from the other half</p>",
-      "englishText": "<p>That `Abdullah bin Abi Hadrad Al-Aslami owed him some debt.  Ka`b met him and caught hold of him and they started talking and their voices grew loudest.</p>\n<p>The Prophet (ﷺ) passed by them and addressed Ka`b, pointing out to him to reduce the debt to one half.  So, Ka`b got one half of the debt and exempted the debtor from the other half</p>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Hazrat Ka'b bin Malik ka Abdullah bin Abi Hadrad ke sath qarz ka jhagda:</p>\n<ul>\n  <li><strong>Aadha maaf karne ki targheeb:</strong> \"Ka'b ne unhe pakda aur dono me behas tez ho gayi. Rasoolullah (ﷺ) paas se guzre aur Ka'b ko isharah farmaya ke aadha qarz maaf kar do. Ka'b ne aadha maaf kar diya aur aadha wasool kar liya.\"</li>\n</ul>",
+      "englishText": "<p>'Abdullah bin Ka'b related from Ka'b bin Malik (رضي الله عنه):</p>\n<ul>\n  <li><strong>The gesture of compromise:</strong> \"Ka'b confronted his debtor vigorously until their voices rose. The Prophet passed by and motioned to Ka'b to forgo half the claim. Ka'b accepted, collecting half and pardoning the remainder.\"</li>\n</ul>",
+      "summaryMessage": "Bahas-mubahise ko khatam karne ke liye thoda nuqsan bardasht kar ke sulha kar lena aala hikmat hai.",
+      "summaryMessageEnglish": "Graciously compromising on financial claims extinguishes prolonged friction and yields peace.",
       "reference": "Sahih al-Bukhari 2424",
       "inBookRef": "Book 44, Hadith 14",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 14"
@@ -308,13 +322,13 @@
       "id": 15,
       "globalNum": 2425,
       "chapterNum": 10,
-      "narrator": "Riwayat hai: Khabbab (رضي الله عنه) se:",
+      "narrator": "Riwayat hai: Khabbab bin Al-Aratt (رضي الله عنه) se:",
       "narratorEnglish": "Narrated Khabbab (may Allah be pleased with him):",
       "arabicText": "حَدَّثَنَا إِسْحَاقُ، حَدَّثَنَا وَهْبُ بْنُ جَرِيرِ بْنِ حَازِمٍ، أَخْبَرَنَا شُعْبَةُ، عَنِ الأَعْمَشِ، عَنْ أَبِي الضُّحَى، عَنْ مَسْرُوقٍ، عَنْ خَبَّابٍ، قَالَ كُنْتُ قَيْنًا فِي الْجَاهِلِيَّةِ وَكَانَ لِي عَلَى الْعَاصِ بْنِ وَائِلٍ دَرَاهِمُ، فَأَتَيْتُهُ أَتَقَاضَاهُ فَقَالَ لاَ أَقْضِيكَ حَتَّى تَكْفُرَ بِمُحَمَّدٍ، فَقُلْتُ لاَ وَاللَّهِ لاَ أَكْفُرُ بِمُحَمَّدٍ صلى الله عليه وسلم حَتَّى يُمِيتَكَ اللَّهُ ثُمَّ يَبْعَثَكَ‏.‏ قَالَ فَدَعْنِي حَتَّى أَمُوتَ ثُمَّ أُبْعَثَ فَأُوتَى مَالاً وَوَلَدًا، ثُمَّ أَقْضِيَكَ‏.‏ فَنَزَلَتْ ‏{‏أَفَرَأَيْتَ الَّذِي كَفَرَ بِآيَاتِنَا وَقَالَ لأُوتَيَنَّ مَالاً وَوَلَدًا‏}‏ الآيَةَ‏.‏",
-      "hinglishText": "<p>I was a blacksmith In the Pre-Islamic period of ignorance, and 'Asi bin Wail owed me some money. I went to him to demand it, but Unhone farmaya to me, \"I will not pay you unless you reject Imaan in Muhammad.\" I replied, \"By Allah, I will never disbelieve Muhammad till Allah lets you die and then resurrects you.\"</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"Then wait till I die and come to life again, for then I will be given property and offspring and will pay your right.\"</li>\n</ul>",
-      "englishText": "<p>I was a blacksmith In the Pre-Islamic period of ignorance, and 'Asi bin Wail owed me some money. I went to him to demand it, but he said to me, \"I will not pay you unless you reject faith in Muhammad.\" I replied, \"By Allah, I will never disbelieve Muhammad till Allah lets you die and then resurrects you.\"</p>\n<ul>\n  <li><strong>He said:</strong> \"Then wait till I die and come to life again, for then I will be given property and offspring and will pay your right.\"</li>\n</ul>",
-      "summaryMessage": "Is hadith se humein Jhagde Ka Hal ke ahem usoolon aur Nabi Kareem (ﷺ) ki sunnat par saabit-qadam rehne ki hidayat milti hai.",
-      "summaryMessageEnglish": "This hadith provides foundational guidance on ethical conduct and adherence to the prophetic Sunnah concerning Litigation.",
+      "hinglishText": "<p>Jahiliyat ke daur me main lohar tha aur Aas bin Wail par mera qarz tha. Jab maine mutalba kiya to usne kaha ke jab tak Muhammad (ﷺ) ka inkar na karoge main qarz nahi dunga:</p>\n<ul>\n  <li><strong>Imaan par istiqamat:</strong> \"Maine kaha: 'Khuda ki qasam! Main Muhammad (ﷺ) ka inkar hargiz nahi karunga yahan tak ke tu mar jaye aur phir uthaya jaye!' Usne tanz kiya: 'To phir wahan jab mujhe maal aur aulaad milegi tab main tera qarz chukaunga!' Is par Allah Ta'ala ne aayat nazil farmai: 'Kya tumne use dekha jisne Hamari aayaton ka inkar kiya aur kaha ke mujhe maal aur aulaad zaroor milenge...'\"</li>\n</ul>",
+      "englishText": "<p>Khabbab bin Al-Aratt (رضي الله عنه) narrated: \"I worked as a blacksmith, and Al-'As bin Wa'il owed me money. When I demanded payment, he conditioned it upon renouncing Muhammad:\"</p>\n<ul>\n  <li><strong>Steadfast fidelity:</strong> \"I declared: 'By Allah, I will never deny Muhammad until you die and are resurrected!' He scoffed: 'Wait until I die and am resurrected, for I will be granted wealth and children and pay you then!' Thereupon Allah revealed: 'Have you seen him who disbelieved in Our signs and said: I shall certainly be given wealth and children?'\"</li>\n</ul>",
+      "summaryMessage": "Dunyawe qarz ya daulat ke liye aqeede ka sauda nahi kiya ja sakta; zalimon ka aakhirat me sakht hisaab hoga.",
+      "summaryMessageEnglish": "Faith must never be compromised for worldly dues; arrogant mockers will face terrifying retribution on the Day of Resurrection.",
       "reference": "Sahih al-Bukhari 2425",
       "inBookRef": "Book 44, Hadith 15",
       "uscMsaRef": "Vol. 1, Book 44, Hadith 15"

@@ -13,7 +13,8 @@
         1807,
         1808,
         1809
-      ]
+      ],
+      "titleHinglish": "If one is prevented from 'Umrah"
     },
     {
       "num": 2,
@@ -21,7 +22,8 @@
       "arabicTitle": "باب الإِحْصَارِ فِي الْحَجِّ",
       "hadithNums": [
         1810
-      ]
+      ],
+      "titleHinglish": "One who is prevented from performing the Hajj"
     },
     {
       "num": 3,
@@ -30,7 +32,8 @@
       "hadithNums": [
         1811,
         1812
-      ]
+      ],
+      "titleHinglish": "The slaughtering before shaving the head (in case) one is prevented"
     },
     {
       "num": 4,
@@ -39,7 +42,9 @@
       "introEnglish": "Ibn Abbas رضي الله عنهما said, \"The performing of Hajj is only obligatory in lieu of that Hajj which is abandoned because of personal pleasure (having sexual intercourse with his wife), and not for that which is abandoned because some genuine excuse or a similar thing (e.g., disease or lack of money), then he should finish his Ihram and there is no need for him to make up for it. And if he has a Hady with him and is prevented from performing Hajj, and he is unable to send it to its place of slaughtering, then he should slaughter it. But if he can send it, then he should not finish his Ihram till the Hady has reached its place (i.e., has been slaughtered).\" Malik and others said, \"He should slaughter his Hady and have his head shaved wherever he is and does not have to make up for it, because the Prophet ﷺ and his companions slaughtered the sacrifice and had their heads shaved in Al-Hudaibiya and finished their Ihram before performing the Tawaf and before the Hady reached the Ka'bah. It is not mentioned that the Prophet ﷺ ordered anybody to make up for any of the missed ceremonies or to repeat anything. And Al-Hudaibiya is outside the boundaries of the sanctuary of Makkah.\"",
       "hadithNums": [
         1813
-      ]
+      ],
+      "introHinglish": "Ibn Abbas (رضي الله عنهما) ne farmaya: Qaza Hajj sirf us shakhs par wajib hota hai jisne jima' (biwi se milap) karke apna Hajj faasid kar diya ho; lekin jo shakhs kisi shar'i uzr (maslan beemari ya dushman ki rukaawat) ki wajah se rukk jaye woh wahin qurbani karke halaal ho jaye. Imam Malik aur digar fuqaha ne farmaya: Nabi Kareem (ﷺ) aur Sahaba ne Hudaibiya mein jo ke hudood-e-haram se bahar hai qurbani zibah ki, sar mundwaye aur halaal ho gaye, aur Nabi (ﷺ) ne kisi ko qaza ka hukm nahi diya tha.",
+      "titleHinglish": "Whoever said that the Muhsar is not supposed to perform 'Umrah or Hajj in lieu of the prevented one"
     },
     {
       "num": 5,
@@ -48,7 +53,9 @@
       "introEnglish": "He has the option. As for fasting, it should be for three days.",
       "hadithNums": [
         1814
-      ]
+      ],
+      "introHinglish": "Allah Ta'ala ka farmaan: \"...Aur jo shakhs tum mein se beemar ho ya uske sar mein koi takleef ho (jiski wajah se usey sar mundwana pade) to woh fidyah de: teen din ke roze, ya sadqa (chheh miskeenon ko khana), ya qurbani (ek bakri)...\" (Surah Al-Baqarah: 196). Usey in teeno mein se kisi ek ko ikhtiyar karne ka haqq hai.",
+      "titleHinglish": "The Statement of Allah تعالى: \"...And whosoever of you is ill or has an ailment in his scalp, (necessitating shaving), he must pay a Fidya (ransom), of either observing Saum (fasts) (three days), or giving Sadaqa (charity - feeding six poor persons), or offer sacrifice (one sheep)...\" (V.2:196)"
     },
     {
       "num": 6,
@@ -57,7 +64,9 @@
       "introEnglish": "Here Saqada is in the form of feeding six poor persons.",
       "hadithNums": [
         1815
-      ]
+      ],
+      "introHinglish": "Allah Ta'ala ke farmaan \"...Ya Sadqa de...\" se muraad chheh (6) miskeenon ko aadha aadha saa' (taqreeban 1.5 kg) ghiza khilana hai.",
+      "titleHinglish": "The saying of Allah Ta'ala \"... Or giving Sadaqa ...\" (V.2:196)"
     },
     {
       "num": 7,
@@ -65,7 +74,8 @@
       "arabicTitle": "باب الإِطْعَامُ فِي الْفِدْيَةِ نِصْفُ صَاعٍ",
       "hadithNums": [
         1816
-      ]
+      ],
+      "titleHinglish": "The Fidya (compensation for a missed or wrongly practised religious ceremony) in the form of feeding (six persons) each with one-half a Sa (of food)"
     },
     {
       "num": 8,
@@ -74,7 +84,8 @@
       "hadithNums": [
         1817,
         1818
-      ]
+      ],
+      "titleHinglish": "The Nusuk (offering) is one sheep"
     },
     {
       "num": 9,
@@ -82,7 +93,8 @@
       "arabicTitle": "باب قَوْلِ اللَّهِ تَعَالَى ‏{‏فَلاَ رَفَثَ‏}‏",
       "hadithNums": [
         1819
-      ]
+      ],
+      "titleHinglish": "The Statement of Allah تعالى: \"...Then he should not have sexual relations (with his wife) ...\" (V.2:197)"
     },
     {
       "num": 10,
@@ -90,7 +102,8 @@
       "arabicTitle": "بَابُ قَوْلِ اللَّهِ عَزَّ وَجَلَّ: {وَلاَ فُسُوقَ وَلاَ جِدَالَ فِي الْحَجِّ}",
       "hadithNums": [
         1820
-      ]
+      ],
+      "titleHinglish": "The Statement of Allah عز وجل \"...nor commit sin nor dispute unjustly during Hajj...\" (V.2:197)"
     }
   ],
   "hadiths": [
@@ -98,13 +111,13 @@
       "id": 1,
       "globalNum": 1806,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Nafi` (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Nafi` (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se (Nafi' ke zariye):",
+      "narratorEnglish": "Narrated: Abdullah bin Umar (رضي الله عنهما) (via Nafi'):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ ـ رضى الله عنهما ـ حِينَ خَرَجَ إِلَى مَكَّةَ مُعْتَمِرًا فِي الْفِتْنَةِ قَالَ إِنْ صُدِدْتُ عَنِ الْبَيْتِ صَنَعْتُ كَمَا صَنَعْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏ فَأَهَلَّ بِعُمْرَةٍ، مِنْ أَجْلِ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ أَهَلَّ بِعُمْرَةٍ عَامَ الْحُدَيْبِيَةِ‏.‏",
-      "hinglishText": "<p>When `Abdullah bin `Umar set out for Mecca intending to perform Umra, at the time of afflictions,</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"If I should be prevented from reaching the Ka`ba, then I would do the same as Allah ke Rasool (ﷺ) did, so I assume the Ihram for Umra as Allah ke Rasool (ﷺ) assumed the Ihram for Umra in the year of Hudaibiya\"</li>\n</ul>",
-      "englishText": "<p>When `Abdullah bin `Umar set out for Mecca intending to perform Umra, at the time of afflictions,</p>\n<ul>\n  <li><strong>he said:</strong> \"If I should be prevented from reaching the Ka`ba, then I would do the same as Allah's Messenger (ﷺ) did, so I assume the Ihram for Umra as Allah's Messenger (ﷺ) assumed the Ihram for Umra in the year of Hudaibiya\"</li>\n</ul>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Fitnay ke daur mein jab Abdullah bin Umar (رضI الله عنهما) Umrah ke iraday se Makkah ke liye nikle to unhone farmaya:</p>\n<ul>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne farmaya:</strong> \"Agar mujhe Baitullah tak pahunchne se rokk diya gaya to hum wahi karenge jo humne Rasoolullah (ﷺ) ke sath kiya tha (yani qurbani karke halaal ho jayenge).\" Chunanche unhone Umrah ka Ehram baandha kyunki Rasoolullah (ﷺ) ne Hudaibiya ke saal Umrah hi ka Ehram baandha tha.</li>\n</ul>",
+      "englishText": "<p>During civil strife, Abdullah bin Umar (رضي الله عنهما) set out for Makkah intending Umrah and declared:</p>\n<ul>\n  <li><strong>Ibn Umar stated:</strong> \"If we are prevented from reaching the House, we shall do precisely what we did alongside the Messenger of Allah (ﷺ) (slaughter sacrifice and exit Ihram).\" He thus assumed Ihram for Umrah following the Prophet's precedent at Hudaybiyyah.</li>\n</ul>",
+      "summaryMessage": "Dushman ya kisi rukaawat (Ihsaar) ki soorat mein Haji wahin qurbani dekar halaal ho sakta hai.",
+      "summaryMessageEnglish": "In cases of hostile siege or obstruction (Ihsaar), a pilgrim slaughters the sacrifice on the spot and deconsecrates.",
       "reference": "Sahih al-Bukhari 1806",
       "inBookRef": "Book 27, Hadith 1",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 1"
@@ -113,13 +126,13 @@
       "id": 2,
       "globalNum": 1807,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Nafi` (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Nafi` (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Salim aur Ubaidullah bin Abdullah se (Ibn Umar رضي الله عنهما ke hawale se):",
+      "narratorEnglish": "Narrated: Salim and Ubaidullah bin Abdullah (from Abdullah bin Umar رضي الله عنهما):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ أَسْمَاءَ، حَدَّثَنَا جُوَيْرِيَةُ، عَنْ نَافِعٍ، أَنَّ عُبَيْدَ اللَّهِ بْنَ عَبْدِ اللَّهِ، وَسَالِمَ بْنَ عَبْدِ اللَّهِ، أَخْبَرَاهُ أَنَّهُمَا، كَلَّمَا عَبْدَ اللَّهِ بْنَ عُمَرَ ـ رضى الله عنهما ـ لَيَالِيَ نَزَلَ الْجَيْشُ بِابْنِ الزُّبَيْرِ فَقَالاَ لاَ يَضُرُّكَ أَنْ لاَ تَحُجَّ الْعَامَ، وَإِنَّا نَخَافُ أَنْ يُحَالَ بَيْنَكَ وَبَيْنَ الْبَيْتِ‏.‏ فَقَالَ خَرَجْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَحَالَ كُفَّارُ قُرَيْشٍ دُونَ الْبَيْتِ، فَنَحَرَ النَّبِيُّ صلى الله عليه وسلم هَدْيَهُ، وَحَلَقَ رَأْسَهُ، وَأُشْهِدُكُمْ أَنِّي قَدْ أَوْجَبْتُ الْعُمْرَةَ، إِنْ شَاءَ اللَّهُ أَنْطَلِقُ، فَإِنْ خُلِّيَ بَيْنِي وَبَيْنَ الْبَيْتِ طُفْتُ، وَإِنْ حِيلَ بَيْنِي وَبَيْنَهُ فَعَلْتُ كَمَا فَعَلَ النَّبِيُّ صلى الله عليه وسلم وَأَنَا مَعَهُ‏.‏ فَأَهَلَّ بِالْعُمْرَةِ مِنْ ذِي الْحُلَيْفَةِ، ثُمَّ سَارَ سَاعَةً، ثُمَّ قَالَ ‏ \"‏ إِنَّمَا شَأْنُهُمَا وَاحِدٌ، أُشْهِدُكُمْ أَنِّي قَدْ أَوْجَبْتُ حَجَّةً مَعَ عُمْرَتِي ‏\"‏‏.‏ فَلَمْ يَحِلَّ مِنْهُمَا حَتَّى حَلَّ يَوْمَ النَّحْرِ، وَأَهْدَى، وَكَانَ يَقُولُ لاَ يَحِلُّ حَتَّى يَطُوفَ طَوَافًا وَاحِدًا يَوْمَ يَدْخُلُ مَكَّةَ‏.‏",
-      "hinglishText": "<p>That Ubaidullah bin `Abdullah and Salim bin `Abdullah informed him that they told Ibn `Umar when Ibn Az-Zubair was attacked by the army, saying \"There is no harm for you if you did not perform Hajj this year.  We are afraid that you may be prevented from reaching the Ka`ba.\" Ibn `Umar said \"We set out with Allah ke Rasool (ﷺ) and the non-momino of Quraish prevented us from reaching the Ka`ba, and so Nabi (ﷺ) slaughtered his Hadi and got his head shaved.\" Ibn `Umar added, \"I make you witnesses that I have made `Umra obligatory for me.  And, Allah willing, I will go and then if the way to Ka`ba is clear, I will perform the Tawaf, but if I am prevented from going to the Ka`ba then I will do the same as Nabi (ﷺ) did while I was in his company.\" Ibn `Umar then assumed Ihram for Umra from Dhul-Hulaifa and proceeded for a while and said, \"The conditions of `Umra and Hajj are similar and I make you witnesses that I have made `Umra and Hajj obligatory for myself.\" So, he did not finish the Ihram till the day of Nahr (slaughtering) came, and he slaughtered his Hadi.</p>\n<p>He used to say, \"I will not finish the Ihram till I perform the Tawaf, one Tawaf on the day of entering Mecca (i.e.  of Safa and Marwa for both `Umra and Hajj)</p>",
-      "englishText": "<p>That Ubaidullah bin `Abdullah and Salim bin `Abdullah informed him that they told Ibn `Umar when Ibn Az-Zubair was attacked by the army, saying \"There is no harm for you if you did not perform Hajj this year.  We are afraid that you may be prevented from reaching the Ka`ba.\" Ibn `Umar said \"We set out with Allah's Messenger (ﷺ) and the non-believers of Quraish prevented us from reaching the Ka`ba, and so the Prophet (ﷺ) slaughtered his Hadi and got his head shaved.\" Ibn `Umar added, \"I make you witnesses that I have made `Umra obligatory for me.  And, Allah willing, I will go and then if the way to Ka`ba is clear, I will perform the Tawaf, but if I am prevented from going to the Ka`ba then I will do the same as the Prophet (ﷺ) did while I was in his company.\" Ibn `Umar then assumed Ihram for Umra from Dhul-Hulaifa and proceeded for a while and said, \"The conditions of `Umra and Hajj are similar and I make you witnesses that I have made `Umra and Hajj obligatory for myself.\" So, he did not finish the Ihram till the day of Nahr (slaughtering) came, and he slaughtered his Hadi.</p>\n<p>He used to say, \"I will not finish the Ihram till I perform the Tawaf, one Tawaf on the day of entering Mecca (i.e.  of Safa and Marwa for both `Umra and Hajj)</p>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Jab Hajjaj bin Yusuf ke lashkar ne Abdullah bin Zubair (رضI الله عنه) par chadhai ki to Ibn Umar ke beto ne unse arz kiya:</p>\n<ul>\n  <li><strong>Unhone arz kiya:</strong> \"Is saal Hajj ke liye na jayein, hamein darr hai ke log aapas mein lad padenge aur aapko Ka'bah se rokk diya jayega.\"</li>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne farmaya:</strong> \"Beshak tumhare liye Rasoolullah ki zaat mein behtareen namoona hai; agar mujhe roka gaya to main wahi karunga jo Nabi (ﷺ) ne kiya tha; main tumhein gawah banata hoon ke maine Umrah ka Ehram baandh liya hai!\"</li>\n</ul>",
+      "englishText": "<p>When the armies advanced against Ibn Az-Zubair, the sons of Abdullah bin Umar counseled him:</p>\n<ul>\n  <li><strong>They urged:</strong> \"Do not travel for Hajj this year, for we fear armed conflict will break out and you will be blocked from the House.\"</li>\n  <li><strong>Ibn Umar replied:</strong> \"Verily in the Messenger of Allah you have an excellent role model; if obstructed, I shall do what the Prophet (ﷺ) did; I call you to witness that I have entered Ihram for Umrah!\"</li>\n</ul>",
+      "summaryMessage": "Khatraat ke bawajood Allah ke ghar ka irada karna aur Sunnat-e-Nabawi par aitmaad rakhna momin ka shi'aar hai.",
+      "summaryMessageEnglish": "Persisting in pilgrimage intentions despite potential hazards reflects profound trust in the prophetic Sunnah.",
       "reference": "Sahih al-Bukhari 1807",
       "inBookRef": "Book 27, Hadith 2",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 2"
@@ -128,13 +141,13 @@
       "id": 3,
       "globalNum": 1808,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Nafi` (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Nafi` (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Nafi' se (Abdullah bin Umar رضي الله عنهما ke hawale se):",
+      "narratorEnglish": "Narrated: Nafi' (from Abdullah bin Umar رضي الله عنهما):",
       "arabicText": "حَدَّثَنِي مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا جُوَيْرِيَةُ، عَنْ نَافِعٍ، أَنَّ بَعْضَ بَنِي عَبْدِ اللَّهِ، قَالَ لَهُ لَوْ أَقَمْتَ‏.‏ بِهَذَا‏.‏",
-      "hinglishText": "<p>Some of the sons of `Abdullah told him (i.e. `Abdullah) if he had stayed (and not performed Hajj that year)</p>",
-      "englishText": "<p>Some of the sons of `Abdullah told him (i.e. `Abdullah) if he had stayed (and not performed Hajj that year)</p>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Ibn Umar (رضI الله عنهما) ke ghar walon ne unhein safar se baaz rakhna chaha to unhone farmaya:</p>\n<ul>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne farmaya:</strong> \"Kya tumhein maloom nahi ke Rasoolullah (ﷺ) ko mushrikeen ne rokk diya tha to aapne wahin qurbani zibah farmayi aur halaq karwa kar halaal ho gaye the? Hum bhi wahi karenge agar aisi nobat aayi.\"</li>\n</ul>",
+      "englishText": "<p>Nafi' recounted Ibn Umar answering his kin who sought to dissuade him:</p>\n<ul>\n  <li><strong>Ibn Umar stated:</strong> \"Do you not know that when the polytheists blocked the Messenger of Allah (ﷺ), he slaughtered his sacrifice on the spot, shaved his head, and deconsecrated? We shall follow his exact footprint if obstructed.\"</li>\n</ul>",
+      "summaryMessage": "Hudaibiya ka waqiya ummat ke liye rukaawat ke waqt azeem rehnuma misaal hai.",
+      "summaryMessageEnglish": "The event of Hudaybiyyah provides timeless guidance for navigating obstruction during pilgrimage.",
       "reference": "Sahih al-Bukhari 1808",
       "inBookRef": "Book 27, Hadith 3",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 3"
@@ -143,13 +156,13 @@
       "id": 4,
       "globalNum": 1809,
       "chapterNum": 1,
-      "narrator": "Riwayat hai: Ibn `Abbas (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ibn `Abbas (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Abbas (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated: Abdullah bin Abbas (رضي الله عنهما):",
       "arabicText": "حَدَّثَنَا مُحَمَّدٌ، قَالَ حَدَّثَنَا يَحْيَى بْنُ صَالِحٍ، حَدَّثَنَا مُعَاوِيَةُ بْنُ سَلاَّمٍ، حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ عِكْرِمَةَ، قَالَ قَالَ ابْنُ عَبَّاسٍ ـ رضى الله عنهما ـ قَدْ أُحْصِرَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَحَلَقَ رَأْسَهُ وَجَامَعَ نِسَاءَهُ، وَنَحَرَ هَدْيَهُ، حَتَّى اعْتَمَرَ عَامًا قَابِلاً‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) was prevented from performing (`Umra) Therefore, he shaved his head and had sexual relations with his wives and slaughtered his Hadi and performed Umra in the following year</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) was prevented from performing (`Umra) Therefore, he shaved his head and had sexual relations with his wives and slaughtered his Hadi and performed Umra in the following year</p>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Sulah-e-Hudaibiya ke din Rasoolullah (ﷺ) ke amal ka bayaan:</p>\n<ul>\n  <li><strong>Ibn Abbas (رضي الله عنهما) ne farmaya:</strong> \"Rasoolullah (ﷺ) ko mushrikeen ne Umrah se rokk diya, to aapne Hudaibiya hi ke muqaam par apna sar mundwaya, apni azwaaj ke paas tashreef le gaye aur apni qurbani ke janwar wahin zibah farmaye; phir agle saal Umrah-tul-Qaza ada farmaya.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Abbas (رضي الله عنهما) detailed the actions of the Prophet (ﷺ) at Hudaybiyyah:</p>\n<ul>\n  <li><strong>Ibn Abbas reported:</strong> \"The Prophet (ﷺ) was prevented from performing Umrah; consequently, he shaved his head, approached his wives, and slaughtered his sacrificial animals right at Al-Hudaybiyyah, subsequently performing the Compensatory Umrah the following year.\"</li>\n</ul>",
+      "summaryMessage": "Muhsar (ruk jane wala) shakhs qurbani aur halq ke baad mukammal halaal ho jata hai.",
+      "summaryMessageEnglish": "An obstructed pilgrim achieves complete deconsecration upon slaughtering the sacrifice and shaving or trimming.",
       "reference": "Sahih al-Bukhari 1809",
       "inBookRef": "Book 27, Hadith 4",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 4"
@@ -158,13 +171,13 @@
       "id": 5,
       "globalNum": 1810,
       "chapterNum": 2,
-      "narrator": "Riwayat hai: Salim (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Salim (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Salim bin Abdullah apne walid (رضي الله عنهما) se:",
+      "narratorEnglish": "Narrated: Salim bin Abdullah from his father (رضي الله عنهما):",
       "arabicText": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي سَالِمٌ، قَالَ كَانَ ابْنُ عُمَرَ ـ رضى الله عنهما ـ يَقُولُ أَلَيْسَ حَسْبُكُمْ سُنَّةَ رَسُولِ اللَّهِ صلى الله عليه وسلم، إِنْ حُبِسَ أَحَدُكُمْ عَنِ الْحَجِّ طَافَ بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ، ثُمَّ حَلَّ مِنْ كُلِّ شَىْءٍ، حَتَّى يَحُجَّ عَامًا قَابِلاً، فَيُهْدِي أَوْ يَصُومُ، إِنْ لَمْ يَجِدْ هَدْيًا‏.‏ وَعَنْ عَبْدِ اللَّهِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، قَالَ حَدَّثَنِي سَالِمٌ، عَنِ ابْنِ عُمَرَ، نَحْوَهُ‏.‏",
-      "hinglishText": "<p>(Abdullah) bin `Umar used to say, \"Is not (the following of) the tradition of Allah ke Rasool (ﷺ) sufficient for you? If anyone of you is prevented from performing Hajj, he should perform the Tawaf of the Ka`ba and between As-Safa and Al-Marwa and then finish the Ihram and everything will become legal for him which was illegal for him (during the state of Ihram) and he can perform Hajj in a following year and he should slaughter a Hadi or fast in case he cannot afford the Hadi</p>",
-      "englishText": "<p>(Abdullah) bin `Umar used to say, \"Is not (the following of) the tradition of Allah's Messenger (ﷺ) sufficient for you? If anyone of you is prevented from performing Hajj, he should perform the Tawaf of the Ka`ba and between As-Safa and Al-Marwa and then finish the Ihram and everything will become legal for him which was illegal for him (during the state of Ihram) and he can perform Hajj in a following year and he should slaughter a Hadi or fast in case he cannot afford the Hadi</p>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Ibn Umar (رضI الله عنهما) logon ko samjhate hue farmaya karte the:</p>\n<ul>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne farmaya:</strong> \"Kya tumhare liye Rasoolullah (ﷺ) ki sunnat kaafi nahi hai? Agar tum mein se kisi ko Hajj se rokk diya jaye to woh Ka'bah ka Tawaf aur Safa-Marwa ki Sa'i kare, phir har cheez se halaal ho jaye, aur agle saal Hajj kare aur Hadi (qurbani) pesh kare; agar qurbani na paaye to teen roze Hajj mein aur saat roze wapsi par rakhe.\"</li>\n</ul>",
+      "englishText": "<p>Salim bin Abdullah heard his father Abdullah bin Umar (رضي الله عنهما) advise:</p>\n<ul>\n  <li><strong>Ibn Umar stated:</strong> \"Is not the Sunnah of Allah's Messenger (ﷺ) sufficient for you? If anyone among you is prevented from Hajj, let him complete Tawaf and Sa'i if he reaches Makkah, deconsecrate, perform Hajj the following year and offer sacrifice; if unable to find sacrifice, let him fast three days during pilgrimage and seven upon returning.\"</li>\n</ul>",
+      "summaryMessage": "Sunnat-e-Rasool har musalman ke liye deen ka sabse kamil aur mukammal zariya-e-hidayat hai.",
+      "summaryMessageEnglish": "The Sunnah of the Prophet represents the comprehensive and supreme source of guidance for all believers.",
       "reference": "Sahih al-Bukhari 1810",
       "inBookRef": "Book 27, Hadith 5",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 5"
@@ -173,13 +186,13 @@
       "id": 6,
       "globalNum": 1811,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Al-Miswar (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Al-Miswar (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Miswar bin Makhrama (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Al-Miswar bin Makhrama (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا مَحْمُودٌ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنِ الْمِسْوَرِ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَحَرَ قَبْلَ أَنْ يَحْلِقَ، وَأَمَرَ أَصْحَابَهُ بِذَلِكَ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) slaughtered (the Hadi) before he had his head shaved and then he ordered his sahaba to do the same</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) slaughtered (the Hadi) before he had his head shaved and then he ordered his Companions to do the same</p>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Hudaibiya ke muqaam par qurbani aur halq ki tarteeb ka bayaan:</p>\n<ul>\n  <li><strong>Miswar (رضي الله عنه) ne farmaya:</strong> \"Rasoolullah (ﷺ) ne sar mundwane se pehle apni qurbani ke janwaron ko zibah farmaya, phir apne sar ka halq karwaya, aur phir apne sahaba ko bhi aisa hi karne ka hukm diya.\"</li>\n</ul>",
+      "englishText": "<p>Al-Miswar bin Makhrama (رضي الله عنه) observed the sequence of deconsecration at Hudaybiyyah:</p>\n<ul>\n  <li><strong>Al-Miswar stated:</strong> \"The Messenger of Allah (ﷺ) slaughtered his sacrificial livestock before shaving his head, and then commanded his companions to do likewise.\"</li>\n</ul>",
+      "summaryMessage": "Ihsaar ki soorat mein pehle qurbani zibah karna aur phir sar mundwana sunnat tareeqa hai.",
+      "summaryMessageEnglish": "In the case of obstruction, slaughtering the sacrifice prior to shaving conforms strictly to the prophetic order.",
       "reference": "Sahih al-Bukhari 1811",
       "inBookRef": "Book 27, Hadith 6",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 6"
@@ -188,13 +201,13 @@
       "id": 7,
       "globalNum": 1812,
       "chapterNum": 3,
-      "narrator": "Riwayat hai: Nafi` (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Nafi` (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Nafi' se (Abdullah bin Umar رضي الله عنهما ke hawale se):",
+      "narratorEnglish": "Narrated: Nafi' (from Abdullah bin Umar رضي الله عنهما):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحِيمِ، أَخْبَرَنَا أَبُو بَدْرٍ، شُجَاعُ بْنُ الْوَلِيدِ عَنْ عُمَرَ بْنِ مُحَمَّدٍ الْعُمَرِيِّ، قَالَ وَحَدَّثَ نَافِعٌ، أَنَّ عَبْدَ اللَّهِ، وَسَالِمًا، كَلَّمَا عَبْدَ اللَّهِ بْنَ عُمَرَ ـ رضى الله عنهما ـ فَقَالَ خَرَجْنَا مَعَ النَّبِيِّ صلى الله عليه وسلم مُعْتَمِرِينَ، فَحَالَ كُفَّارُ قُرَيْشٍ دُونَ الْبَيْتِ، فَنَحَرَ رَسُولُ اللَّهِ صلى الله عليه وسلم بُدْنَهُ، وَحَلَقَ رَأْسَهُ‏.‏",
-      "hinglishText": "<p>That `Abdullah and Salim said to `Abdullah bin `Umar, \"(You should not go for Hajj this year).\" `Abdullah bin `Umar replied, \"We set out with Nabi (ﷺ) and the infidels of Quraish prevented us from reaching the Ka`ba. Allah ke Rasool (ﷺ) slaughtered his Budn (camels for sacrifice) and got his head shaved</p>",
-      "englishText": "<p>That `Abdullah and Salim said to `Abdullah bin `Umar, \"(You should not go for Hajj this year).\" `Abdullah bin `Umar replied, \"We set out with the Prophet (to Mecca for performing `Umra) and the infidels of Quraish prevented us from reaching the Ka`ba. Allah's Messenger (ﷺ) slaughtered his Budn (camels for sacrifice) and got his head shaved</p>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Ibn Umar (رضI الله عنهما) ko unke beton ne jung ke khauf se rokkna chaha to unhone farmaya:</p>\n<ul>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne farmaya:</strong> \"Hum Rasoolullah (ﷺ) ke sath nikle the to Quraish ke kuffar ne hamein Baitullah se rokk diya tha; to Nabi (ﷺ) ne apni qurbani wahin zibah farmayi aur sar mundwa liya. Agar ab bhi kisi ne mujhe roka to main bilkul waisa hi karunga!\"</li>\n</ul>",
+      "englishText": "<p>Nafi' recounted Abdullah bin Umar (رضي الله عنهما) responding to his sons' concerns:</p>\n<ul>\n  <li><strong>Ibn Umar declared:</strong> \"We departed with the Prophet (ﷺ) and the Quraysh pagans barred us from the House; the Prophet slaughtered his sacrifice right there and shaved his head. If anyone hinders me now, I shall execute the identical sunnah!\"</li>\n</ul>",
+      "summaryMessage": "Sahaba-e-Kiram har mushkil moong par Nabi Kareem (ﷺ) ke uswah-e-hasana ko hi dhaal banate the.",
+      "summaryMessageEnglish": "The companions consistently anchored themselves upon the noble prophetic example across every adversity.",
       "reference": "Sahih al-Bukhari 1812",
       "inBookRef": "Book 27, Hadith 7",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 7"
@@ -203,13 +216,13 @@
       "id": 8,
       "globalNum": 1813,
       "chapterNum": 4,
-      "narrator": "Riwayat hai: Nafi` (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Nafi` (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Umar (رضي الله عنهما) se (Nafi' ke zariye):",
+      "narratorEnglish": "Narrated: Abdullah bin Umar (رضي الله عنهما) (via Nafi'):",
       "arabicText": "حَدَّثَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ ـ رضى الله عنهما ـ قَالَ حِينَ خَرَجَ إِلَى مَكَّةَ مُعْتَمِرًا فِي الْفِتْنَةِ إِنْ صُدِدْتُ عَنِ الْبَيْتِ صَنَعْنَا كَمَا صَنَعْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَأَهَلَّ بِعُمْرَةٍ، مِنْ أَجْلِ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ أَهَلَّ بِعُمْرَةٍ عَامَ الْحُدَيْبِيَةِ، ثُمَّ إِنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ نَظَرَ فِي أَمْرِهِ فَقَالَ مَا أَمْرُهُمَا إِلاَّ وَاحِدٌ‏.‏ فَالْتَفَتَ إِلَى أَصْحَابِهِ فَقَالَ مَا أَمْرُهُمَا إِلاَّ وَاحِدٌ، أُشْهِدُكُمْ أَنِّي قَدْ أَوْجَبْتُ الْحَجَّ مَعَ الْعُمْرَةِ، ثُمَّ طَافَ لَهُمَا طَوَافًا وَاحِدًا، وَرَأَى أَنَّ ذَلِكَ مُجْزِيًا عَنْهُ، وَأَهْدَى‏.‏",
-      "hinglishText": "<p>When `Abdullah bin `Umar set out for Mecca with the intention of performing `Umra in the period of afflictions,</p>\n<ul>\n  <li><strong>Unhone farmaya:</strong> \"If I should be prevented from reaching the Ka`ba, then I would do the same as we did while in the company of Allah ke Rasool (ﷺ) .\"</li>\n</ul>",
-      "englishText": "<p>When `Abdullah bin `Umar set out for Mecca with the intention of performing `Umra in the period of afflictions,</p>\n<ul>\n  <li><strong>he said:</strong> \"If I should be prevented from reaching the Ka`ba, then I would do the same as we did while in the company of Allah's Messenger (ﷺ) .\"</li>\n</ul>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Ibn Umar (رضI الله عنهما) ne fitnay ke daur mein Umrah ka pukhta irada karte hue farmaya:</p>\n<ul>\n  <li><strong>Ibn Umar (رضي الله عنهما) ne farmaya:</strong> \"Agar mere aur Baitullah ke darmiyan rukaawat daali gayi to main wahi karunga jo humne Rasoolullah (ﷺ) ke sath kiya tha jab kuffar-e-Quraish ne hamein rokk diya tha.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Umar (رضي الله عنهما) reaffirmed his resolve during civil conflict:</p>\n<ul>\n  <li><strong>Ibn Umar declared:</strong> \"If a barrier is placed between me and the House, I shall do what we did alongside the Messenger of Allah (ﷺ) when the Quraysh pagans hindered us.\"</li>\n</ul>",
+      "summaryMessage": "Ibadat mein aazmaish aane par ghabrane ke bajaye sunnat ke halaat par amal karna chahiye.",
+      "summaryMessageEnglish": "Encountering impediments during worship calls for tranquil adherence to prophetic dispensations.",
       "reference": "Sahih al-Bukhari 1813",
       "inBookRef": "Book 27, Hadith 8",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 8"
@@ -218,13 +231,13 @@
       "id": 9,
       "globalNum": 1814,
       "chapterNum": 5,
-      "narrator": "Riwayat hai: `Abdur-Rahman bin Abu Layla (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdur-Rahman bin Abu Layla (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Ka'b bin Ujrah (رضي الله عنه) se (Abdur Rahman bin Abi Layla ke zariye):",
+      "narratorEnglish": "Narrated: Ka'b bin Ujrah (رضي الله عنه) (via Abdur Rahman bin Abi Layla):",
       "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ حُمَيْدِ بْنِ قَيْسٍ، عَنْ مُجَاهِدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ كَعْبِ بْنِ عُجْرَةَ ـ رضى الله عنه ـ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم أَنَّهُ قَالَ ‏\"‏ لَعَلَّكَ آذَاكَ هَوَامُّكَ ‏\"‏‏.‏ قَالَ نَعَمْ يَا رَسُولَ اللَّهِ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ احْلِقْ رَأْسَكَ وَصُمْ ثَلاَثَةَ أَيَّامٍ، أَوْ أَطْعِمْ سِتَّةَ مَسَاكِينَ، أَوِ انْسُكْ بِشَاةٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>Ka`b bin 'Ujra said that Allah ke Rasool (ﷺ) said to him (Ka`b), \"Perhaps your lice have troubled you?\" Ka`b replied, \"Yes! O Allah ke Rasool (ﷺ).\" Allah ke Rasool (ﷺ) said, \"Have your head shaved and then either fast three days or feed six poor persons or slaughter one sheep as a sacrifice</p>",
-      "englishText": "<p>Ka`b bin 'Ujra said that Allah's Messenger (ﷺ) said to him (Ka`b), \"Perhaps your lice have troubled you?\" Ka`b replied, \"Yes! O Allah's Messenger (ﷺ).\"</p>\n<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Have your head shaved and then either fast three days or feed six poor persons or slaughter one sheep as a sacrifice\"</li>\n</ul>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Hazrat Ka'b bin Ujrah (رضI الله عنه) ke sar mein joonon ki shadeed takleef ka waqiya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne unhein dekh kar farmaya:</strong> \"Kya tumhare sar ki joonon ne tumhein shadeed takleef mein mubtala kar rakha hai?\" Ka'b ne arz kiya: \"Jee haan, ya Rasoolullah!\"</li>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Apna sar mundwa lo, aur fidyah ada karo: teen din ke roze rakh lo, ya chheh (6) miskeenon ko khana khila do, ya ek bakri zibah kar do (Surah Al-Baqarah: 196).\"</li>\n</ul>",
+      "englishText": "<p>Ka'b bin Ujrah (رضي الله عنه) reported experiencing acute distress from lice during Ihram:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) noticed him and asked:</strong> \"Have the lice on your head caused you severe torment?\" Ka'b replied: \"Yes, O Messenger of Allah!\"</li>\n  <li><strong>The Prophet (ﷺ) instructed:</strong> \"Shave your head, and pay a ransom (Fidya): either fast three days, feed six poor persons, or slaughter a sheep (Surah Al-Baqarah: 196).\"</li>\n</ul>",
+      "summaryMessage": "Ehram mein agar sar mein shadeed beemari ya joonon ki takleef ho to sar mundwana jaayez hai aur badle mein fidyah dena wajib hai.",
+      "summaryMessageEnglish": "Shaving the head during Ihram due to lice or scalp ailment is permitted, requiring a compensatory ransom (Fidya).",
       "reference": "Sahih al-Bukhari 1814",
       "inBookRef": "Book 27, Hadith 9",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 9"
@@ -233,13 +246,13 @@
       "id": 10,
       "globalNum": 1815,
       "chapterNum": 6,
-      "narrator": "Riwayat hai: Ka`b bin `Umra (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ka`b bin `Umra (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Ka'b bin Ujrah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Ka'b bin Ujrah (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا سَيْفٌ، قَالَ حَدَّثَنِي مُجَاهِدٌ، قَالَ سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ أَبِي لَيْلَى، أَنَّ كَعْبَ بْنَ عُجْرَةَ، حَدَّثَهُ قَالَ وَقَفَ عَلَىَّ رَسُولُ اللَّهِ صلى الله عليه وسلم بِالْحُدَيْبِيَةِ، وَرَأْسِي يَتَهَافَتُ قَمْلاً فَقَالَ ‏\"‏ يُؤْذِيكَ هَوَامُّكَ ‏\"‏‏.‏ قُلْتُ نَعَمْ‏.‏ قَالَ ‏\"‏ فَاحْلِقْ رَأْسَكَ ـ أَوْ قَالَ ـ احْلِقْ ‏\"‏‏.‏ قَالَ فِيَّ نَزَلَتْ هَذِهِ الآيَةُ ‏{‏فَمَنْ كَانَ مِنْكُمْ مَرِيضًا أَوْ بِهِ أَذًى مِنْ رَأْسِهِ‏}‏ إِلَى آخِرِهَا‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ صُمْ ثَلاَثَةَ أَيَّامٍ، أَوْ تَصَدَّقْ بِفَرَقٍ بَيْنَ سِتَّةٍ، أَوِ انْسُكْ بِمَا تَيَسَّرَ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) stood beside me at Al-Hudaibiya and the lice were falling from my head in great number.  Unhone pucha me, \"Have your lice troubled you?\" I replied in the affirmative.  He ordered me to get my head shaved.  Ka`b added, \"This Holy Verse:--'And if any of you is ill, or has ailment in his scalp (2.196), etc.</p>\n<p>was revealed regarding me.  \"Nabi (ﷺ) then ordered me either to fast three days, or to feed six poor persons with one Faraq (three Sas) (of dates), or to slaughter a sheep, etc.  (sacrifice) whatever was available</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) stood beside me at Al-Hudaibiya and the lice were falling from my head in great number.  He asked me, \"Have your lice troubled you?\" I replied in the affirmative.  He ordered me to get my head shaved.  Ka`b added, \"This Holy Verse:--'And if any of you is ill, or has ailment in his scalp (2.196), etc.</p>\n<p>was revealed regarding me.  \"The Prophet (ﷺ) then ordered me either to fast three days, or to feed six poor persons with one Faraq (three Sas) (of dates), or to slaughter a sheep, etc.  (sacrifice) whatever was available</p>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Hazrat Ka'b bin Ujrah (رضI الله عنه) ne Hudaibiya ke muqaam par apne waqiye ki tafseel bayaan farmayi:</p>\n<ul>\n  <li><strong>Ka'b (رضي الله عنه) ne farmaya:</strong> \"Rasoolullah (ﷺ) Hudaibiya mein mere paas khaday hue aur mere sar se joonein mere chehre par tapak rahi theen. Aapne farmaya: 'Maine nahi socha tha ke tumhari takleef is hadd tak pahunch chuki hogi! Kya tumhare paas bakri hai?' Maine kaha: 'Nahi'. Aapne farmaya: 'Teen din ke roze rakh lo ya chheh miskeenon ko khana khila do'.\"</li>\n</ul>",
+      "englishText": "<p>Ka'b bin Ujrah (رضي الله عنه) described the compassion of the Prophet (ﷺ) at Hudaybiyyah:</p>\n<ul>\n  <li><strong>Ka'b related:</strong> \"The Prophet (ﷺ) stood beside me at Hudaybiyyah while lice were falling abundantly onto my face. He remarked: 'I had not imagined your suffering reached such severity! Can you find a sheep?' I said: 'No.' He replied: 'Then fast three days or feed six poor persons'.\"</li>\n</ul>",
+      "summaryMessage": "Nabi Kareem (ﷺ) sahaba ki takleef par be-chain ho jaate the aur foran aasaani ka rasta farmate the.",
+      "summaryMessageEnglish": "The Prophet was deeply moved by the physical hardships of his companions, granting merciful relief.",
       "reference": "Sahih al-Bukhari 1815",
       "inBookRef": "Book 27, Hadith 10",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 10"
@@ -248,13 +261,13 @@
       "id": 11,
       "globalNum": 1816,
       "chapterNum": 7,
-      "narrator": "Riwayat hai: `Abdullah bin Ma'qil (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdullah bin Ma'qil (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdullah bin Ma'qil se (Ka'b bin Ujrah رضي الله عنه ke hawale se):",
+      "narratorEnglish": "Narrated: Abdullah bin Ma'qil (from Ka'b bin Ujrah رضي الله عنه):",
       "arabicText": "حَدَّثَنَا أَبُو الْوَلِيدِ، حَدَّثَنَا شُعْبَةُ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الأَصْبِهَانِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ مَعْقِلٍ، قَالَ جَلَسْتُ إِلَى كَعْبِ بْنِ عُجْرَةَ ـ رضى الله عنه ـ فَسَأَلْتُهُ عَنِ الْفِدْيَةِ، فَقَالَ نَزَلَتْ فِيَّ خَاصَّةً، وَهْىَ لَكُمْ عَامَّةً، حُمِلْتُ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم وَالْقَمْلُ يَتَنَاثَرُ عَلَى وَجْهِي فَقَالَ ‏\"‏ مَا كُنْتُ أُرَى الْوَجَعَ بَلَغَ بِكَ مَا أَرَى أَوْ مَا كُنْتُ أُرَى الْجَهْدَ بَلَغَ بِكَ مَا أَرَى، تَجِدُ شَاةً ‏\"‏‏.‏ فَقُلْتُ لاَ‏.‏ فَقَالَ ‏\"‏ فَصُمْ ثَلاَثَةَ أَيَّامٍ، أَوْ أَطْعِمْ سِتَّةَ مَسَاكِينَ، لِكُلِّ مِسْكِينٍ نِصْفَ صَاعٍ ‏\"‏‏.‏",
-      "hinglishText": "<p>I sat with Ka`b bin 'Ujra and asked him about the Fidya.</p>\n<ul>\n  <li><strong>Aap (ﷺ) ne jawaab diya:</strong> \"This revelation was revealed concerning my case especially, but it is also for you in general. I was carried to Allah ke Rasool (ﷺ) and the lice were falling in great number on my face. Nabi (ﷺ) ne farmaya,\"</li>\n</ul>",
-      "englishText": "<p>I sat with Ka`b bin 'Ujra and asked him about the Fidya.</p>\n<ul>\n  <li><strong>He replied:</strong> \"This revelation was revealed concerning my case especially, but it is also for you in general. I was carried to Allah's Messenger (ﷺ) and the lice were falling in great number on my face. The Prophet (ﷺ) said,\"</li>\n</ul>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Abdullah bin Ma'qil ne Hazrat Ka'b bin Ujrah (رضI الله عنه) ke paas baith kar fidyah ke baare mein poocha:</p>\n<ul>\n  <li><strong>Ka'b (رضي الله عنه) ne farmaya:</strong> \"Yeh aayat khaas taur par mere waqiye mein naazil hui thi, magar iska hukm tum sab ke liye aam hai (qiyamat tak ke liye): agar kisi ko sar mein takleef ho to woh sar mundwa kar fidyah ada kare.\"</li>\n</ul>",
+      "englishText": "<p>Abdullah bin Ma'qil sat with Ka'b bin Ujrah (رضي الله عنه) inquiring about the Fidya:</p>\n<ul>\n  <li><strong>Ka'b affirmed:</strong> \"This Quranic verse was revealed specifically regarding my case, but its legal ruling applies universally to all of you until the End of Time.\"</li>\n</ul>",
+      "summaryMessage": "Quran ki aayaton ka sabab-e-nuzool khaas ho sakta hai magar unka shar'i hukm qiyamat tak aam rehta hai.",
+      "summaryMessageEnglish": "While verses may have specific historical occasions of revelation, their legal rulings endure universally.",
       "reference": "Sahih al-Bukhari 1816",
       "inBookRef": "Book 27, Hadith 11",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 11"
@@ -263,13 +276,13 @@
       "id": 12,
       "globalNum": 1817,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: `Abdur-Rahman bin Abu Layla (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated `Abdur-Rahman bin Abu Layla (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Abdur Rahman bin Abi Layla se (Ka'b bin Ujrah رضي الله عنه ke hawale se):",
+      "narratorEnglish": "Narrated: Abdur Rahman bin Abi Layla (from Ka'b bin Ujrah رضي الله عنه):",
       "arabicText": "حَدَّثَنَا إِسْحَاقُ، حَدَّثَنَا رَوْحٌ، حَدَّثَنَا شِبْلٌ، عَنِ ابْنِ أَبِي نَجِيحٍ، عَنْ مُجَاهِدٍ، قَالَ حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ أَبِي لَيْلَى، عَنْ كَعْبِ بْنِ عُجْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم رَآهُ وَأَنَّهُ يَسْقُطُ عَلَى وَجْهِهِ فَقَالَ ‏ \"‏ أَيُؤْذِيكَ هَوَامُّكَ ‏\"‏‏.‏ قَالَ نَعَمْ‏.‏ فَأَمَرَهُ أَنْ يَحْلِقَ وَهُوَ بِالْحُدَيْبِيَةِ، وَلَمْ يَتَبَيَّنْ لَهُمْ أَنَّهُمْ يَحِلُّونَ بِهَا، وَهُمْ عَلَى طَمَعٍ أَنْ يَدْخُلُوا مَكَّةَ، فَأَنْزَلَ اللَّهُ الْفِدْيَةَ، فَأَمَرَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم أَنْ يُطْعِمَ فَرَقًا بَيْنَ سِتَّةٍ، أَوْ يُهْدِيَ شَاةً، أَوْ يَصُومَ ثَلاَثَةَ أَيَّامٍ‏.‏",
-      "hinglishText": "<p>(Reporting the speech of Ka`b bin Ujra) Allah ke Rasool (ﷺ) saw him (i.e.  Ka`b) while the lice were falling on his face.  Unhone pucha (him), \"Have your lice troubled you?\" Aap (ﷺ) ne jawaab diya in the affirmative.  So, he ordered him to get his head shaved while he was at Al-Hudaibiya.</p>\n<p>At that time they were not permitted to finish their Ihram, and were still hoping to enter Mecca.  So, Allah revealed the verses of Al-Fidya.  Allah ke Rasool (ﷺ) ordered him to feed six poor persons with one Faraq of food or to slaughter one sheep (as a sacrifice) or to fast for three days</p>",
-      "englishText": "<p>(Reporting the speech of Ka`b bin Ujra) Allah's Messenger (ﷺ) saw him (i.e.  Ka`b) while the lice were falling on his face.  He asked (him), \"Have your lice troubled you?\" He replied in the affirmative.  So, he ordered him to get his head shaved while he was at Al-Hudaibiya.</p>\n<p>At that time they were not permitted to finish their Ihram, and were still hoping to enter Mecca.  So, Allah revealed the verses of Al-Fidya.  Allah's Messenger (ﷺ) ordered him to feed six poor persons with one Faraq of food or to slaughter one sheep (as a sacrifice) or to fast for three days</p>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Rasoolullah (ﷺ) ne Ka'b ke chehre par joonein girti dekhein to farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Sar mundwa lo aur chheh miskeenon ko ek Faraq (teen saa' yani taqreeban 9 kg) anaaj khilao, har miskeen ko aadha saa', ya teen din roze rakho ya ek bakri zibah karo.\"</li>\n</ul>",
+      "englishText": "<p>Abdur Rahman bin Abi Layla reported from Ka'b bin Ujrah (رضي الله عنه):</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) instructed:</strong> \"Shave your head and feed six poor persons one Faraq (three Sa's of grain), allocating half a Sa' to each poor person, or fast three days, or slaughter a sheep.\"</li>\n</ul>",
+      "summaryMessage": "Chheh miskeenon ko khana khilane mein har miskeen ko aadha saa’ (taqreeban 1.5 kilo) anaaj diya jata hai.",
+      "summaryMessageEnglish": "Feeding six poor persons entails distributing half a Sa' (approx. 1.5 kg) of staple grain to each recipient.",
       "reference": "Sahih al-Bukhari 1817",
       "inBookRef": "Book 27, Hadith 12",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 12"
@@ -278,13 +291,13 @@
       "id": 13,
       "globalNum": 1818,
       "chapterNum": 8,
-      "narrator": "Riwayat hai: Ka'b bin 'Ujra (ra) (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Ka'b bin 'Ujra (ra) (may Allah be pleased with him):",
+      "narrator": "Riwayat hai: Ka'b bin Ujrah (رضي الله عنه) se:",
+      "narratorEnglish": "Narrated: Ka'b bin Ujrah (رضي الله عنه):",
       "arabicText": "وَعَنْ مُحَمَّدِ بْنِ يُوسُفَ، حَدَّثَنَا وَرْقَاءُ، عَنِ ابْنِ أَبِي نَجِيحٍ، عَنْ مُجَاهِدٍ، أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي لَيْلَى، عَنْ كَعْبِ بْنِ عُجْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم رَآهُ، وَقَمْلُهُ يَسْقُطُ عَلَى وَجْهِهِ‏.‏ مِثْلَهُ‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) saw him (i.e. Ka'b) while the lice were falling on his face</p>",
-      "englishText": "<p>Allah's Messenger (ﷺ) saw him (i.e. Ka'b) while the lice were falling on his face</p>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Ka'b bin Ujrah (رضI الله عنه) ne Rasoolullah (ﷺ) ki meharbani ka bayaan kiya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne Ka'b se farmaya:</strong> \"Apna sar mundwa lo aur teen din roze rakho, ya chheh miskeenon ko khana khilao, ya ek bakri ki qurbani do.\"</li>\n</ul>",
+      "englishText": "<p>Ka'b bin Ujrah (رضي الله عنه) documented the threefold option of Fidya:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) instructed Ka'b:</strong> \"Shave your head and either fast three days, feed six destitute persons, or slaughter a sheep.\"</li>\n</ul>",
+      "summaryMessage": "Fidyah-e-Aza mein Haji ko roza, sadqa ya qurbani mein se kisi ek ko chunne ka mukammal ikhtiyar hai.",
+      "summaryMessageEnglish": "In Fidya for medical necessity, the pilgrim possesses full discretion to select fasting, charity, or sacrifice.",
       "reference": "Sahih al-Bukhari 1818",
       "inBookRef": "Book 27, Hadith 13",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 13"
@@ -294,12 +307,12 @@
       "globalNum": 1819,
       "chapterNum": 9,
       "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narratorEnglish": "Narrated: Abu Huraira (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا شُعْبَةُ، عَنْ مَنْصُورٍ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ حَجَّ هَذَا الْبَيْتَ، فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ، رَجَعَ كَمَا وَلَدَتْهُ أُمُّهُ ‏\"‏‏.‏",
-      "hinglishText": "<p>Allah ke Rasool (ﷺ) said, \"Whoever performs Hajj to this House (Ka`ba) and does not approach his wife for sexual relations nor commits gunaahon (while performing Hajj), he will come out as sinless as a newlyborn child. (Just delivered by his mother)</p>",
-      "englishText": "<ul>\n  <li><strong>Allah's Messenger (ﷺ) said:</strong> \"Whoever performs Hajj to this House (Ka`ba) and does not approach his wife for sexual relations nor commits sins (while performing Hajj), he will come out as sinless as a newlyborn child. (Just delivered by his mother)\"</li>\n</ul>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Abu Huraira (رضI الله عنه) ne farmaya ke Rasoolullah (ﷺ) ne irshad farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne farmaya:</strong> \"Jisne is Ghar (Ka'bah) ka Hajj kiya aur na behooda baat (Rafath) ki aur na gunah (Fisq) kiya, woh apne gunaahon se is tarah paak hokar lautta hai jaise uski maa ne usey aaj hi janam diya ho.\"</li>\n</ul>",
+      "englishText": "<p>Abu Huraira (رضي الله عنه) reported that the Messenger of Allah (ﷺ) declared:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Whoever performs Hajj to this House without uttering obscenities (Rafath) or committing sins (Fisq) will return as cleansed of sins as the day his mother gave birth to him.\"</li>\n</ul>",
+      "summaryMessage": "Hajj-e-Mabrur insaan ko gunaahon ke tamam bojh se azaad karke nayi zindagi ata karta hai.",
+      "summaryMessageEnglish": "An accepted pilgrimage frees the soul from past sins, granting a spiritual rebirth of spotless purity.",
       "reference": "Sahih al-Bukhari 1819",
       "inBookRef": "Book 27, Hadith 14",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 14"
@@ -309,12 +322,12 @@
       "globalNum": 1820,
       "chapterNum": 10,
       "narrator": "Riwayat hai: Abu Huraira (رضي الله عنه) se:",
-      "narratorEnglish": "Narrated Abu Huraira (may Allah be pleased with him):",
+      "narratorEnglish": "Narrated: Abu Huraira (رضي الله عنه):",
       "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ مَنْ حَجَّ هَذَا الْبَيْتَ، فَلَمْ يَرْفُثْ، وَلَمْ يَفْسُقْ، رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ ‏\"‏‏.‏",
-      "hinglishText": "<ul>\n  <li><strong>Nabi (ﷺ) ne farmaya:</strong> \"Whoever performs Hajj to this Ka`ba and does not approach his wife for sexual relations nor commit gunaahon (while performing Hajj), he will come out as sinless as a newborn child, (just delivered by his mother)\"</li>\n</ul>",
-      "englishText": "<ul>\n  <li><strong>The Prophet (ﷺ) said:</strong> \"Whoever performs Hajj to this Ka`ba and does not approach his wife for sexual relations nor commit sins (while performing Hajj), he will come out as sinless as a newborn child, (just delivered by his mother)\"</li>\n</ul>",
-      "summaryMessage": "Hajj Mabrur woh azeem ibadat hai jo insaan ko gunaahon se is tarah paak kar deti hai jaise woh aaj hi apni maa ke pet se paida hua ho.",
-      "summaryMessageEnglish": "An accepted and pure pilgrimage (Hajj Mabrur) cleanses the pilgrim of past misdeeds, granting a spiritual rebirth akin to a newborn child.",
+      "hinglishText": "<p>Abu Huraira (رضI الله عنه) ne isi azeem bakhshish ki basharat ko dohrate hue farmaya:</p>\n<ul>\n  <li><strong>Nabi Kareem (ﷺ) ne irshad farmaya:</strong> \"Jo shakhs Ka'bah ka Hajj kare aur fahash baaton aur na-farmani se bachta rahe, woh aise wapas aayega jaise aaj hi paida hua ho.\"</li>\n</ul>",
+      "englishText": "<p>Abu Huraira (رضي الله عنه) reiterated the divine promise of total redemption:</p>\n<ul>\n  <li><strong>The Prophet (ﷺ) proclaimed:</strong> \"Whoever performs Hajj to this Ka'bah, guarding himself against indecent speech and transgression, shall return as free of guilt as the day he was born.\"</li>\n</ul>",
+      "summaryMessage": "Zaban aur aaza ki hifazat Hajj ki qubooliyat ki sabse ahem bunyad hai.",
+      "summaryMessageEnglish": "Guarding speech and conduct against indecency forms the cornerstone of an accepted pilgrimage.",
       "reference": "Sahih al-Bukhari 1820",
       "inBookRef": "Book 27, Hadith 15",
       "uscMsaRef": "Vol. 1, Book 27, Hadith 15"
