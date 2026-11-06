@@ -10,7 +10,7 @@ export default function BukhariPage() {
   const books = getAllBooks();
 
   return (
-    <div className="space-y-6 max-w-5xl mx-auto">
+    <div className="space-y-6 max-w-5xl mx-auto px-1 sm:px-0">
       {/* Header & Breadcrumb */}
       <div>
         <nav className="flex items-center gap-2 text-mint-sm text-[#5E3B28] mb-2" aria-label="Breadcrumb">
@@ -41,40 +41,49 @@ export default function BukhariPage() {
         </p>
       </div>
 
-      {/* Slim & Aligned Sections List */}
+      {/* Responsive Slim Sections List */}
       <div className="space-y-2.5">
         {books.map((book) => (
           <Link
             key={book.num}
             href={`/bukhari/${book.num}`}
-            className="flex items-center justify-between gap-4 bg-[#FFFFFF] hover:bg-[#F9F2EA] border border-[#53542F]/15 hover:border-[#53542F] rounded-[16px] px-4 sm:px-5 py-2.5 sm:py-3 transition-all group shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
+            className="flex items-center justify-between gap-3 sm:gap-4 bg-[#FFFFFF] hover:bg-[#F9F2EA] border border-[#53542F]/15 hover:border-[#53542F] rounded-[16px] px-3.5 sm:px-5 py-3 transition-all group shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
           >
-            {/* Left: Number Badge + Stacked English/Hinglish Text */}
-            <div className="flex items-center gap-3.5 min-w-0">
+            {/* Left Block: Number Badge + Content */}
+            <div className="flex items-center gap-3 sm:gap-4 min-w-0 flex-1">
               {/* Section number badge */}
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-[10px] bg-[#53542F] text-[#F9F2EA] flex items-center justify-center font-bold text-mint-sm flex-shrink-0 transition-colors shadow-xs">
+              <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-[10px] bg-[#53542F] text-[#F9F2EA] flex items-center justify-center font-bold text-mint-xs sm:text-mint-sm flex-shrink-0 transition-colors shadow-xs">
                 {book.num}
               </div>
 
-              {/* Title & Subtitle block */}
-              <div className="min-w-0">
+              {/* Title, Arabic (on mobile), & Hinglish subtitle */}
+              <div className="min-w-0 flex-1">
+                {/* English Title + Count badge */}
                 <div className="flex items-center gap-2 flex-wrap">
-                  <span className="font-serif-mint text-xl sm:text-2xl text-[#000000] group-hover:text-[#53542F] transition-colors font-normal leading-tight">
+                  <span className="font-serif-mint text-lg sm:text-2xl text-[#000000] group-hover:text-[#53542F] transition-colors font-normal leading-snug sm:leading-tight">
                     {book.title}
                   </span>
-                  <span className="text-mint-xs text-[#53542F] bg-[#F9F2EA] border border-[#53542F]/20 px-2 py-0.5 rounded-[999px] font-medium leading-none">
+                  <span className="text-mint-xs text-[#53542F] bg-[#F9F2EA] border border-[#53542F]/20 px-2 py-0.5 rounded-[999px] font-medium leading-none shrink-0">
                     {book.hadithCount} hadiths
                   </span>
                 </div>
+
+                {/* Mobile-only Arabic title: clean, right-aligned, full breathing room */}
+                <div className="sm:hidden font-arabic text-base text-[#5E3B28] font-bold leading-normal text-right mt-1" dir="rtl">
+                  {book.arabicTitle}
+                </div>
+
+                {/* Hinglish subtitle */}
                 <div className="text-[#5E3B28] text-mint-xs sm:text-mint-sm truncate mt-2 leading-snug">
                   {book.hinglishTitle}
                 </div>
               </div>
             </div>
 
-            {/* Right: Arabic Title & Arrow vertically centered */}
+            {/* Right Block: Desktop Arabic Title + Chevron */}
             <div className="flex items-center gap-3 sm:gap-4 flex-shrink-0">
-              <div className="font-arabic text-lg sm:text-xl text-[#5E3B28] font-bold leading-none text-right" dir="rtl">
+              {/* Arabic title on desktop/tablet only */}
+              <div className="hidden sm:block font-arabic text-lg sm:text-xl text-[#5E3B28] font-bold leading-none text-right" dir="rtl">
                 {book.arabicTitle}
               </div>
               <div className="text-[#0000EE] text-lg sm:text-xl group-hover:translate-x-1 transition-transform">
