@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import { useState, useEffect } from "react";
+import FeedbackModal from "./FeedbackModal";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [lang, setLang] = useState<"urdu" | "english">("urdu");
 
   useEffect(() => {
@@ -66,6 +68,13 @@ export default function Navbar() {
             >
               About Us
             </Link>
+            <button
+              type="button"
+              onClick={() => setFeedbackOpen(true)}
+              className="text-[#F9F2EA] hover:text-[#FFFFFF] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-2 py-1 cursor-pointer flex items-center gap-1.5"
+            >
+              Feedback
+            </button>
 
             {/* Language Switcher Pill */}
             <div
@@ -174,9 +183,21 @@ export default function Navbar() {
             >
               Hamare baare mein
             </Link>
+            <button
+              type="button"
+              onClick={() => {
+                setMenuOpen(false);
+                setFeedbackOpen(true);
+              }}
+              className="w-full text-left block px-4 py-2 hover:bg-[#6C6E3D] rounded-[10px] text-[#F9F2EA] transition-all text-mint-sm cursor-pointer"
+            >
+              Feedback &amp; Report
+            </button>
           </nav>
         )}
       </div>
+
+      <FeedbackModal isOpen={feedbackOpen} onClose={() => setFeedbackOpen(false)} />
     </header>
   );
 }

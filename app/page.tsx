@@ -80,16 +80,6 @@ export default function HomePage() {
           </div>
         </Link>
       </section>
-
-      {/* Mission / About card */}
-      <section className="bg-[#F9F2EA] border border-[#53542F]/20 rounded-[24px] p-6 sm:p-8">
-        <h2 className="font-serif-mint text-mint-xl text-[#5E3B28] mb-3 font-normal">
-          Yeh website kyun bani?
-        </h2>
-        <p className="text-mint-base text-[#000000] leading-relaxed">
-          Bahut se log hadiths padhna chahte hain lekin Arabic ya mushkil English samajh nahi paate. Humne yeh platform banaya hai taake Sahih al-Bukhari ke tamam hadiths aasaan Hinglish mein, seedhi guftagu aur bacchon ke liye bhi samajhne wali zabaan mein dastiyab ho sakein. Har hadith ke sath uska khulasa aur roohani sabaq bhi diya gaya hai.
-        </p>
-      </section>
     </div>
   );
 }
