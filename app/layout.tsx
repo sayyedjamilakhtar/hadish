@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Amiri, Instrument_Serif, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import AppShell from "@/components/AppShell";
+import { getAllBooks } from "@/lib/data";
 
 const amiri = Amiri({
   subsets: ["arabic", "latin"],
@@ -33,17 +35,20 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const books = getAllBooks();
+
   return (
     <html
       lang="hi"
+      data-scroll-behavior="smooth"
       className={`${amiri.variable} ${instrumentSerif.variable} ${inter.variable}`}
     >
       <body className="min-h-screen bg-[#FFFFFF] text-[#000000] antialiased selection:bg-[#5E3B28] selection:text-[#FFFFFF]">
         <Navbar />
-        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <AppShell books={books}>
           {children}
-        </main>
-        <footer className="mt-16 border-t border-[#53542F]/20 bg-[#F9F2EA] py-10 text-center">
+        </AppShell>
+        <footer className="border-t border-[#53542F]/20 bg-[#F9F2EA] py-10 text-center">
           <p className="font-arabic text-xl text-[#53542F] mb-2 font-bold" dir="rtl">
             بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
           </p>

@@ -4,6 +4,9 @@ export interface Book {
   arabicTitle: string;
   hinglishTitle: string;
   hadithCount: number;
+  startHadith?: number;
+  endHadith?: number;
+  chapterCount?: number;
 }
 
 export interface Chapter {

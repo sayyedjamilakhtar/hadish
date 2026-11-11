@@ -54,31 +54,56 @@ export default function HomePage() {
         <h2 className="font-serif-mint text-mint-xl text-[#000000] mb-6">
           Hadith collections
         </h2>
-        <Link
-          href="/bukhari"
-          className="block group rounded-[16px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
-        >
-          <div className="bg-[#FFFFFF] rounded-[16px] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA]/40 transition-all p-6 sm:p-8 flex items-center gap-6 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
-            <div className="w-16 h-16 rounded-[16px] bg-[#F9F2EA] border border-[#53542F]/20 text-[#53542F] flex items-center justify-center font-serif-mint text-2xl font-bold flex-shrink-0">
-              ص
+        <div className="space-y-4">
+          <Link
+            href="/bukhari"
+            className="block group rounded-[16px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
+          >
+            <div className="bg-[#FFFFFF] rounded-[16px] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA]/40 transition-all p-6 sm:p-8 flex items-center gap-6 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
+              <div className="w-16 h-16 rounded-[16px] bg-[#F9F2EA] border border-[#53542F]/20 text-[#53542F] flex items-center justify-center font-serif-mint text-2xl font-bold flex-shrink-0">
+                ص
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="font-serif-mint text-2xl sm:text-3xl text-[#000000] group-hover:text-[#53542F] transition-colors font-normal">
+                  Sahih al-Bukhari
+                </div>
+                <div className="font-arabic text-[#5E3B28] text-xl mt-0.5" dir="rtl">
+                  صحيح البخاري
+                </div>
+                <div className="text-[#5E3B28] text-mint-sm mt-1">
+                  Imam Muhammad al-Bukhari &bull; {books.length} kitabein &bull;{" "}
+                  {totalHadiths.toLocaleString()} hadiths
+                </div>
+              </div>
+              <div className="text-[#0000EE] text-2xl group-hover:translate-x-1 transition-transform">
+                →
+              </div>
+            </div>
+          </Link>
+
+          <div
+            aria-disabled="true"
+            className="bg-[#F9F2EA]/50 rounded-[16px] border border-[#53542F]/15 p-6 sm:p-8 flex items-center gap-6 opacity-85 cursor-default select-none"
+          >
+            <div className="w-16 h-16 rounded-[16px] bg-[#F9F2EA] border border-[#53542F]/20 text-[#5E3B28]/70 flex items-center justify-center font-serif-mint text-2xl font-bold flex-shrink-0">
+              م
             </div>
             <div className="flex-1 min-w-0">
-              <div className="font-serif-mint text-2xl sm:text-3xl text-[#000000] group-hover:text-[#53542F] transition-colors font-normal">
-                Sahih al-Bukhari
+              <div className="font-serif-mint text-2xl sm:text-3xl text-[#5E3B28] font-normal">
+                Sahih Muslim
               </div>
-              <div className="font-arabic text-[#5E3B28] text-xl mt-0.5" dir="rtl">
-                صحيح البخاري
+              <div className="font-arabic text-[#5E3B28]/80 text-xl mt-0.5" dir="rtl">
+                صحيح مسلم
               </div>
-              <div className="text-[#5E3B28] text-mint-sm mt-1">
-                Imam Muhammad al-Bukhari &bull; {books.length} kitabein &bull;{" "}
-                {totalHadiths.toLocaleString()} hadiths
+              <div className="text-[#5E3B28]/80 text-mint-sm mt-1">
+                Imam Muslim bin al-Hajjaj
               </div>
             </div>
-            <div className="text-[#0000EE] text-2xl group-hover:translate-x-1 transition-transform">
-              →
-            </div>
+            <span className="shrink-0 rounded-[999px] bg-[#FFFFFF] border border-[#53542F]/20 text-[#5E3B28] text-mint-xs font-semibold px-3.5 py-1.5 whitespace-nowrap">
+              Coming Soon
+            </span>
           </div>
-        </Link>
+        </div>
       </section>
     </div>
   );

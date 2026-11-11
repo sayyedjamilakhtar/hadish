@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { Book, BookData } from "@/types";
+import { useSidebar } from "./SidebarContext";
 
 interface Props {
   data: BookData;
@@ -12,6 +13,46 @@ interface Props {
 
 export default function BookView({ data, prevBook, nextBook }: Props) {
   const [lang, setLang] = useState<"urdu" | "english">("urdu");
+  const { setBookContext, clearBookContext, setActiveChapterNum } = useSidebar();
+
+  useEffect(() => {
+    setBookContext({
+      bookNum: data.bookNum,
+      title: data.title,
+      hinglishTitle: data.hinglishTitle,
+      chapters: data.chapters,
+    });
+
+    return () => {
+      clearBookContext(data.bookNum);
+    };
+  }, [data, setBookContext, clearBookContext]);
+
+  // Scrollspy for active chapter in LeftSidebar
+  useEffect(() => {
+    const sections = document.querySelectorAll<HTMLElement>("section[data-chapter-num]");
+    if (sections.length === 0) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            const chapNum = Number(entry.target.getAttribute("data-chapter-num"));
+            if (!isNaN(chapNum)) {
+              setActiveChapterNum(chapNum);
+            }
+          }
+        }
+      },
+      {
+        rootMargin: "-15% 0px -70% 0px",
+        threshold: 0,
+      }
+    );
+
+    sections.forEach((sec) => observer.observe(sec));
+    return () => observer.disconnect();
+  }, [data.chapters, setActiveChapterNum]);
 
   useEffect(() => {
     const saved = localStorage.getItem("hadish_lang");
@@ -121,11 +162,17 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
 
       {/* Chapters & Hadiths List */}
       <div className="space-y-10">
-        {data.chapters.map((chapter) => {
+        {data.chapters.map((chapter, idx) => {
           const chapterHadiths = data.hadiths.filter((h) => h.chapterNum === chapter.num);
 
           return (
-            <section key={chapter.num} className="space-y-5">
+            <section
+              key={`${chapter.num}-${idx}`}
+              id={`chapter-${chapter.num}`}
+              data-chapter-num={chapter.num}
+              tabIndex={-1}
+              className="space-y-5 chapter-anchor-target focus:outline-none"
+            >
               {/* Chapter Header Box */}
               <div className="bg-[#FFFFFF] border border-[#53542F]/15 rounded-[16px] p-5 sm:p-6 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] space-y-3">
                 <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
@@ -188,11 +235,11 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
 
               {/* Hadith Cards */}
               <div className="space-y-6">
-                {chapterHadiths.map((hadith) => (
+                {chapterHadiths.map((hadith, hIdx) => (
                   <article
-                    key={hadith.id}
+                    key={`${hadith.id}-${hadith.globalNum}-${hIdx}`}
                     id={`hadith-${hadith.globalNum}`}
-                    className="bg-[#FFFFFF] border border-[#53542F]/15 rounded-[16px] p-6 sm:p-8 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] relative hover:border-[#53542F]/40 transition-all"
+                    className="chapter-anchor-target bg-[#FFFFFF] border border-[#53542F]/15 rounded-[16px] p-6 sm:p-8 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] relative hover:border-[#53542F]/40 transition-all"
                   >
                     <div className="flex items-start gap-4">
                       {/* Decorative medallion */}

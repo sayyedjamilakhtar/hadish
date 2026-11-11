@@ -4,383 +4,545 @@
     "title": "Revelation",
     "arabicTitle": "كتاب بدء الوحي",
     "hinglishTitle": "Wahy Kaise Shuru Hua",
-    "hadithCount": 7
+    "hadithCount": 7,
+    "startHadith": 1,
+    "endHadith": 7,
+    "chapterCount": 6
   },
   {
     "num": 2,
     "title": "Belief",
     "arabicTitle": "كتاب الإيمان",
     "hinglishTitle": "Imaan Ka Bayan (Faith / Belief)",
-    "hadithCount": 51
+    "hadithCount": 51,
+    "startHadith": 8,
+    "endHadith": 58,
+    "chapterCount": 42
   },
   {
     "num": 3,
     "title": "Knowledge",
     "arabicTitle": "كتاب العلم",
     "hinglishTitle": "Ilm Ki Ahmiyat",
-    "hadithCount": 76
+    "hadithCount": 76,
+    "startHadith": 59,
+    "endHadith": 134,
+    "chapterCount": 53
   },
   {
     "num": 4,
     "title": "Ablutions (Wudu')",
     "arabicTitle": "كتاب الوضوء",
     "hinglishTitle": "Wazu Ka Tariqa",
-    "hadithCount": 75
+    "hadithCount": 113,
+    "startHadith": 135,
+    "endHadith": 247,
+    "chapterCount": 79
   },
   {
     "num": 5,
     "title": "Bathing (Ghusl)",
     "arabicTitle": "كتاب الغسل",
     "hinglishTitle": "Ghusl Ka Tariqa",
-    "hadithCount": 28
+    "hadithCount": 46,
+    "startHadith": 248,
+    "endHadith": 293,
+    "chapterCount": 29
   },
   {
     "num": 6,
     "title": "Menstrual Periods",
     "arabicTitle": "كتاب الحيض",
     "hinglishTitle": "Haiz Ke Masail",
-    "hadithCount": 32
+    "hadithCount": 37,
+    "startHadith": 294,
+    "endHadith": 333,
+    "chapterCount": 31
   },
   {
     "num": 7,
     "title": "Rubbing hands and feet with dust (Tayammum)",
     "arabicTitle": "كتاب التيمم",
     "hinglishTitle": "Tayammum Ka Tariqa",
-    "hadithCount": 8
+    "hadithCount": 15,
+    "startHadith": 334,
+    "endHadith": 348,
+    "chapterCount": 9
   },
   {
     "num": 8,
     "title": "Prayers (Salat)",
     "arabicTitle": "كتاب الصلاة",
     "hinglishTitle": "Namaz Ke Masail",
-    "hadithCount": 76
+    "hadithCount": 167,
+    "startHadith": 349,
+    "endHadith": 520,
+    "chapterCount": 109
   },
   {
     "num": 9,
     "title": "Times of the Prayers",
     "arabicTitle": "كتاب مواقيت الصلاة",
     "hinglishTitle": "Namaz Ke Awqat",
-    "hadithCount": 45
+    "hadithCount": 77,
+    "startHadith": 522,
+    "endHadith": 602,
+    "chapterCount": 41
   },
   {
     "num": 10,
     "title": "Call to Prayers (Adhaan)",
     "arabicTitle": "كتاب الأذان",
     "hinglishTitle": "Azan Ke Masail",
-    "hadithCount": 166
+    "hadithCount": 266,
+    "startHadith": 603,
+    "endHadith": 875,
+    "chapterCount": 93
   },
   {
     "num": 11,
     "title": "Friday Prayer",
     "arabicTitle": "كتاب الجمعة",
     "hinglishTitle": "Juma Ki Namaz",
-    "hadithCount": 46
+    "hadithCount": 65,
+    "startHadith": 876,
+    "endHadith": 941,
+    "chapterCount": 41
   },
   {
     "num": 12,
     "title": "Fear Prayer",
     "arabicTitle": "كتاب صلاة الخوف",
     "hinglishTitle": "Khauf Mein Namaz",
-    "hadithCount": 5
+    "hadithCount": 6,
+    "startHadith": 942,
+    "endHadith": 947,
+    "chapterCount": 6
   },
   {
     "num": 13,
     "title": "The Two Festivals (Eids)",
     "arabicTitle": "كتاب العيدين",
     "hinglishTitle": "Eid Ki Namaz",
-    "hadithCount": 25
+    "hadithCount": 37,
+    "startHadith": 948,
+    "endHadith": 989,
+    "chapterCount": 26
   },
   {
     "num": 14,
     "title": "Witr Prayer",
     "arabicTitle": "كتاب الوتر",
     "hinglishTitle": "Witr Ki Namaz",
-    "hadithCount": 11
+    "hadithCount": 15,
+    "startHadith": 990,
+    "endHadith": 1004,
+    "chapterCount": 7
   },
   {
     "num": 15,
     "title": "Invoking Allah for Rain (Istisqaa)",
     "arabicTitle": "كتاب الاستسقاء",
     "hinglishTitle": "Barish Ki Dua",
-    "hadithCount": 18
+    "hadithCount": 34,
+    "startHadith": 1005,
+    "endHadith": 1039,
+    "chapterCount": 29
   },
   {
     "num": 16,
     "title": "Eclipses",
     "arabicTitle": "كتاب الكسوف",
     "hinglishTitle": "Surya Grahan Ki Namaz",
-    "hadithCount": 19
+    "hadithCount": 24,
+    "startHadith": 1040,
+    "endHadith": 1066,
+    "chapterCount": 19
   },
   {
     "num": 17,
     "title": "Prostration During Recital of Quran",
     "arabicTitle": "كتاب سجود القرآن",
     "hinglishTitle": "Quran Mein Sajda",
-    "hadithCount": 12
+    "hadithCount": 13,
+    "startHadith": 1067,
+    "endHadith": 1079,
+    "chapterCount": 12
   },
   {
     "num": 18,
     "title": "Shortening the Prayers (At-Taqseer)",
     "arabicTitle": "كتاب تقصير الصلاة",
     "hinglishTitle": "Safar Mein Namaz",
-    "hadithCount": 19
+    "hadithCount": 39,
+    "startHadith": 1080,
+    "endHadith": 1119,
+    "chapterCount": 20
   },
   {
     "num": 19,
     "title": "Prayer at Night (Tahajjud)",
     "arabicTitle": "كتاب التهجد",
     "hinglishTitle": "Tahajjud Ki Namaz",
-    "hadithCount": 36
+    "hadithCount": 63,
+    "startHadith": 1120,
+    "endHadith": 1187,
+    "chapterCount": 37
   },
   {
     "num": 20,
     "title": "Virtues of Prayer at Masjid Makkah and Madinah",
     "arabicTitle": "كتاب فضل الصلاة في مسجد مكة والمدينة",
     "hinglishTitle": "Haramain Ki Fazeelat",
-    "hadithCount": 6
+    "hadithCount": 9,
+    "startHadith": 1188,
+    "endHadith": 1197,
+    "chapterCount": 6
   },
   {
     "num": 21,
     "title": "Actions while Praying",
     "arabicTitle": "كتاب العمل في الصلاة",
     "hinglishTitle": "Namaz Mein Kya Kiya Jaye",
-    "hadithCount": 24
+    "hadithCount": 27,
+    "startHadith": 1198,
+    "endHadith": 1223,
+    "chapterCount": 18
   },
   {
     "num": 22,
     "title": "Forgetfulness in Prayer",
     "arabicTitle": "كتاب السهو",
     "hinglishTitle": "Namaz Mein Bhool Jana",
-    "hadithCount": 13
+    "hadithCount": 14,
+    "startHadith": 1224,
+    "endHadith": 1236,
+    "chapterCount": 9
   },
   {
     "num": 23,
     "title": "Funerals (Al-Janaa'iz)",
     "arabicTitle": "كتاب الجنائز",
     "hinglishTitle": "Janaze Ke Masail",
-    "hadithCount": 103
+    "hadithCount": 148,
+    "startHadith": 1237,
+    "endHadith": 1394,
+    "chapterCount": 98
   },
   {
     "num": 24,
     "title": "Obligatory Charity Tax (Zakat)",
     "arabicTitle": "كتاب الزكاة",
     "hinglishTitle": "Zakat Ke Masail",
-    "hadithCount": 94
+    "hadithCount": 112,
+    "startHadith": 1395,
+    "endHadith": 1512,
+    "chapterCount": 79
   },
   {
     "num": 25,
     "title": "Hajj (Pilgrimage)",
     "arabicTitle": "كتاب الحج",
     "hinglishTitle": "Hajj Ke Masail",
-    "hadithCount": 189
+    "hadithCount": 247,
+    "startHadith": 1513,
+    "endHadith": 1772,
+    "chapterCount": 82
   },
   {
     "num": 26,
     "title": "Umrah (Minor pilgrimage)",
     "arabicTitle": "كتاب العمرة",
     "hinglishTitle": "Umrah Ke Masail",
-    "hadithCount": 21
+    "hadithCount": 30,
+    "startHadith": 1773,
+    "endHadith": 1805,
+    "chapterCount": 20
   },
   {
     "num": 27,
     "title": "Pilgrims Prevented from Completing the Pilgrimage",
     "arabicTitle": "كتاب المحصر",
     "hinglishTitle": "Hajj Mein Ruka Jana",
-    "hadithCount": 5
+    "hadithCount": 15,
+    "startHadith": 1806,
+    "endHadith": 1820,
+    "chapterCount": 10
   },
   {
     "num": 28,
     "title": "Penalty of Hunting while on Pilgrimage",
     "arabicTitle": "كتاب جزاء الصيد",
     "hinglishTitle": "Ihram Mein Shikar Ka Kaffara",
-    "hadithCount": 32
+    "hadithCount": 46,
+    "startHadith": 1821,
+    "endHadith": 1866,
+    "chapterCount": 27
   },
   {
     "num": 29,
     "title": "Virtues of Madinah",
     "arabicTitle": "كتاب فضائل المدينة",
     "hinglishTitle": "Madina Sharif Ki Fazeelat",
-    "hadithCount": 16
+    "hadithCount": 24,
+    "startHadith": 1867,
+    "endHadith": 1890,
+    "chapterCount": 13
   },
   {
     "num": 30,
     "title": "Fasting",
     "arabicTitle": "كتاب الصوم",
     "hinglishTitle": "Roza Ke Masail",
-    "hadithCount": 61
+    "hadithCount": 112,
+    "startHadith": 1891,
+    "endHadith": 2007,
+    "chapterCount": 69
   },
   {
     "num": 31,
     "title": "Praying at Night in Ramadaan (Taraweeh)",
     "arabicTitle": "كتاب صلاة التراويح",
     "hinglishTitle": "Taraweeh Ki Namaz",
-    "hadithCount": 5
+    "hadithCount": 6,
+    "startHadith": 2008,
+    "endHadith": 2013,
+    "chapterCount": 1
   },
   {
     "num": 32,
     "title": "Virtues of the Night of Qadr",
     "arabicTitle": "كتاب فضل ليلة القدر",
     "hinglishTitle": "Shab-e-Qadr Ki Fazeelat",
-    "hadithCount": 5
+    "hadithCount": 11,
+    "startHadith": 2014,
+    "endHadith": 2024,
+    "chapterCount": 5
   },
   {
     "num": 33,
     "title": "Retiring to a Mosque for Remembrance of Allah (Itikaf)",
     "arabicTitle": "كتاب الاعتكاف",
     "hinglishTitle": "Itikaf Ke Masail",
-    "hadithCount": 20
+    "hadithCount": 21,
+    "startHadith": 2025,
+    "endHadith": 2046,
+    "chapterCount": 19
   },
   {
     "num": 34,
     "title": "Sales and Trade",
     "arabicTitle": "كتاب البيوع",
     "hinglishTitle": "Kharid Farokht Ke Masail",
-    "hadithCount": 112
+    "hadithCount": 184,
+    "startHadith": 2047,
+    "endHadith": 2238,
+    "chapterCount": 113
   },
   {
     "num": 35,
     "title": "Advance Payment",
     "arabicTitle": "كتاب السلم",
     "hinglishTitle": "Peshgi Kharid",
-    "hadithCount": 5
+    "hadithCount": 16,
+    "startHadith": 2239,
+    "endHadith": 2256,
+    "chapterCount": 8
   },
   {
     "num": 36,
     "title": "Pre-emption",
     "arabicTitle": "كتاب الشفعة",
     "hinglishTitle": "Shuf'a Ka Haq",
-    "hadithCount": 4
+    "hadithCount": 3,
+    "startHadith": 2257,
+    "endHadith": 2259,
+    "chapterCount": 3
   },
   {
     "num": 37,
     "title": "Hiring",
     "arabicTitle": "كتاب الإجارة",
     "hinglishTitle": "Kiraye Ke Masail",
-    "hadithCount": 24
+    "hadithCount": 25,
+    "startHadith": 2260,
+    "endHadith": 2286,
+    "chapterCount": 22
   },
   {
     "num": 38,
     "title": "Transferance of a Debt",
     "arabicTitle": "كتاب الحوالات",
     "hinglishTitle": "Qarz Badalna",
-    "hadithCount": 4
+    "hadithCount": 3,
+    "startHadith": 2287,
+    "endHadith": 2289,
+    "chapterCount": 3
   },
   {
     "num": 39,
     "title": "Guarantees",
     "arabicTitle": "كتاب الكفالة",
     "hinglishTitle": "Zamanat Ke Masail",
-    "hadithCount": 7
+    "hadithCount": 9,
+    "startHadith": 2290,
+    "endHadith": 2298,
+    "chapterCount": 5
   },
   {
     "num": 40,
     "title": "Agency",
     "arabicTitle": "كتاب الوكالة",
     "hinglishTitle": "Wakil Banana",
-    "hadithCount": 24
+    "hadithCount": 18,
+    "startHadith": 2299,
+    "endHadith": 2319,
+    "chapterCount": 16
   },
   {
     "num": 41,
     "title": "Agriculture",
     "arabicTitle": "كتاب المزارعة",
     "hinglishTitle": "Kheti Baari Ke Masail",
-    "hadithCount": 24
+    "hadithCount": 28,
+    "startHadith": 2320,
+    "endHadith": 2350,
+    "chapterCount": 21
   },
   {
     "num": 42,
     "title": "Watering",
     "arabicTitle": "كتاب المساقاة",
     "hinglishTitle": "Baghbani Ke Masail",
-    "hadithCount": 22
+    "hadithCount": 31,
+    "startHadith": 2351,
+    "endHadith": 2383,
+    "chapterCount": 18
   },
   {
     "num": 43,
     "title": "Loans, Payment of Loans, Freezing of Property, Bankruptcy",
     "arabicTitle": "كتاب الاستقراض",
     "hinglishTitle": "Qarz Ke Masail",
-    "hadithCount": 24
+    "hadithCount": 24,
+    "startHadith": 2385,
+    "endHadith": 2409,
+    "chapterCount": 20
   },
   {
     "num": 44,
     "title": "Litigation",
     "arabicTitle": "كتاب الخصومات",
     "hinglishTitle": "Jhagde Ka Hal",
-    "hadithCount": 8
+    "hadithCount": 15,
+    "startHadith": 2410,
+    "endHadith": 2425,
+    "chapterCount": 10
   },
   {
     "num": 45,
     "title": "Lost Things Picked up by Someone (Luqtah)",
     "arabicTitle": "كتاب اللقطة",
     "hinglishTitle": "Khoyi Cheez Mili",
-    "hadithCount": 10
+    "hadithCount": 15,
+    "startHadith": 2426,
+    "endHadith": 2439,
+    "chapterCount": 12
   },
   {
     "num": 46,
     "title": "Oppressions",
     "arabicTitle": "كتاب المظالم",
     "hinglishTitle": "Zulm Se Bachna",
-    "hadithCount": 32
+    "hadithCount": 43,
+    "startHadith": 2440,
+    "endHadith": 2482,
+    "chapterCount": 35
   },
   {
     "num": 47,
     "title": "Partnership",
     "arabicTitle": "كتاب الشركة",
     "hinglishTitle": "Shirkat Ke Masail",
-    "hadithCount": 14
+    "hadithCount": 22,
+    "startHadith": 2483,
+    "endHadith": 2507,
+    "chapterCount": 16
   },
   {
     "num": 48,
     "title": "Mortgaging",
     "arabicTitle": "كتاب الرهن",
     "hinglishTitle": "Girhawi Ke Masail",
-    "hadithCount": 6
+    "hadithCount": 8,
+    "startHadith": 2508,
+    "endHadith": 2515,
+    "chapterCount": 6
   },
   {
     "num": 49,
     "title": "Manumission of Slaves",
     "arabicTitle": "كتاب العتق",
     "hinglishTitle": "Ghulam Azad Karna",
-    "hadithCount": 14
+    "hadithCount": 41,
+    "startHadith": 2517,
+    "endHadith": 2559,
+    "chapterCount": 20
   },
   {
     "num": 50,
     "title": "The Mukatab (Contract of Slave Emancipation)",
     "arabicTitle": "كتاب المكاتب",
     "hinglishTitle": "Tohfa Dene Ki Fazeelat",
-    "hadithCount": 32,
-    "nameHinglish": "Makatib (Mukatab Gulaam Ka Bayan)"
+    "hadithCount": 6,
+    "nameHinglish": "Makatib (Mukatab Gulaam Ka Bayan)",
+    "startHadith": 2560,
+    "endHadith": 2565,
+    "chapterCount": 5
   },
   {
     "num": 51,
     "title": "Gifts and the Superiority of Giving (Al-Hiba)",
     "arabicTitle": "كتاب الهبة وفضلها والتحريض عليها",
     "hinglishTitle": "Gawahi Ke Masail",
-    "hadithCount": 32,
-    "nameHinglish": "Hiba (Tohfa Aur Hadiyah Dene Ka Bayan)"
+    "hadithCount": 68,
+    "nameHinglish": "Hiba (Tohfa Aur Hadiyah Dene Ka Bayan)",
+    "startHadith": 2566,
+    "endHadith": 2636,
+    "chapterCount": 37
   },
   {
     "num": 52,
     "title": "Witnesses (Ash-Shahadat)",
     "arabicTitle": "كتاب الشهادات",
     "hinglishTitle": "Sulah Karwana",
-    "hadithCount": 14,
-    "nameHinglish": "Gawahi (Shahadat) Ka Bayan"
+    "hadithCount": 50,
+    "nameHinglish": "Gawahi (Shahadat) Ka Bayan",
+    "startHadith": 2637,
+    "endHadith": 2689,
+    "chapterCount": 30
   },
   {
     "num": 53,
     "title": "Peacemaking (As-Sulh)",
     "arabicTitle": "كتاب الصلح",
     "hinglishTitle": "Shart Lagana",
-    "hadithCount": 19,
-    "nameHinglish": "Sulah (Aapas Me Samjhota Karane Ka Bayan)"
+    "hadithCount": 20,
+    "nameHinglish": "Sulah (Aapas Me Samjhota Karane Ka Bayan)",
+    "startHadith": 2690,
+    "endHadith": 2710,
+    "chapterCount": 14
   },
   {
     "num": 54,
     "title": "Conditions (Ash-Shurut)",
     "arabicTitle": "كتاب الشروط",
     "hinglishTitle": "Wasiyat Ke Masail",
-    "hadithCount": 22,
-    "nameHinglish": "Sharaait (Muahidaat Aur Lain-Dain Ki Sharton Ka Bayan)"
+    "hadithCount": 24,
+    "nameHinglish": "Sharaait (Muahidaat Aur Lain-Dain Ki Sharton Ka Bayan)",
+    "startHadith": 2712,
+    "endHadith": 2737,
+    "chapterCount": 19
   },
   {
     "num": 55,
@@ -388,7 +550,10 @@
     "arabicTitle": "كتاب الوصايا",
     "hinglishTitle": "Wasiyat Ka Bayan",
     "hadithCount": 44,
-    "nameHinglish": "Wasiyat Ka Bayan"
+    "nameHinglish": "Wasiyat Ka Bayan",
+    "startHadith": 2738,
+    "endHadith": 2781,
+    "chapterCount": 37
   },
   {
     "num": 56,
@@ -396,7 +561,10 @@
     "arabicTitle": "كتاب الجهاد والسير",
     "hinglishTitle": "Jihad Aur Siyar Ka Bayan",
     "hadithCount": 294,
-    "nameHinglish": "Jihad Aur Siyar Ka Bayan"
+    "nameHinglish": "Jihad Aur Siyar Ka Bayan",
+    "startHadith": 2782,
+    "endHadith": 3090,
+    "chapterCount": 96
   },
   {
     "num": 57,
@@ -404,7 +572,10 @@
     "arabicTitle": "كتاب فرض الخمس",
     "hinglishTitle": "Khumus (Maal-e-Ghaneemat Ka Panchwan Hissa) Ka Bayan",
     "hadithCount": 63,
-    "nameHinglish": "Khumus (Maal-e-Ghaneemat Ka Panchwan Hissa) Ka Bayan"
+    "nameHinglish": "Khumus (Maal-e-Ghaneemat Ka Panchwan Hissa) Ka Bayan",
+    "startHadith": 3091,
+    "endHadith": 3155,
+    "chapterCount": 20
   },
   {
     "num": 58,
@@ -412,77 +583,110 @@
     "arabicTitle": "كتاب الجزية والموادعة",
     "hinglishTitle": "Jizya Aur Muwada'ah (Sulah Wa Ahad) Ka Bayan",
     "hadithCount": 30,
-    "nameHinglish": "Jizya Aur Muwada'ah (Sulah Wa Ahad) Ka Bayan"
+    "nameHinglish": "Jizya Aur Muwada'ah (Sulah Wa Ahad) Ka Bayan",
+    "startHadith": 3157,
+    "endHadith": 3189,
+    "chapterCount": 22
   },
   {
     "num": 59,
     "title": "Beginning of Creation",
     "arabicTitle": "كتاب بدء الخلق",
     "hinglishTitle": "Makhlooqat Aur Kainaat Ki Shuru'aat Ka Bayan",
-    "hadithCount": 131
+    "hadithCount": 131,
+    "startHadith": 3190,
+    "endHadith": 3325,
+    "chapterCount": 17
   },
   {
     "num": 60,
     "title": "Prophets",
     "arabicTitle": "كتاب أحاديث الأنبياء",
     "hinglishTitle": "Ambiya-e-Kiram Ke Ahadees Aur Waqiyaat Ka Bayan",
-    "hadithCount": 154
+    "hadithCount": 154,
+    "startHadith": 3326,
+    "endHadith": 3488,
+    "chapterCount": 54
   },
   {
     "num": 61,
     "title": "Virtues and Merits (Kitab al-Manaqib)",
     "arabicTitle": "كتاب المناقب",
     "hinglishTitle": "Manaqib - Rasoolullah (ﷺ), Quraish Aur Arab Qabayil Ke Fazaail Ka Bayan",
-    "hadithCount": 151
+    "hadithCount": 151,
+    "startHadith": 3489,
+    "endHadith": 3648,
+    "chapterCount": 28
   },
   {
     "num": 62,
     "title": "Companions of the Prophet (Fada'il Ashab an-Nabi ﷺ)",
     "arabicTitle": "كتاب فضائل أصحاب النبي صلى الله عليه وسلم",
     "hinglishTitle": "Sahaba-e-Kiram Ke Fazaail Aur Manaqib Ka Bayan",
-    "hadithCount": 120
+    "hadithCount": 120,
+    "startHadith": 3649,
+    "endHadith": 3775,
+    "chapterCount": 31
   },
   {
     "num": 63,
     "title": "Merits of the Helpers in Madinah (Ansar)",
     "arabicTitle": "كتاب مناقب الأنصار",
     "hinglishTitle": "Ansar-e-Madinah Ke Fazaail Aur Hijrat Ka Bayan",
-    "hadithCount": 172
+    "hadithCount": 172,
+    "startHadith": 3776,
+    "endHadith": 3948,
+    "chapterCount": 45
   },
   {
     "num": 64,
     "title": "Military Expeditions (Kitab al-Maghazi)",
     "arabicTitle": "كتاب المغازي",
     "hinglishTitle": "Maghazi - Rasoolullah (ﷺ) Ke Ghazwaat Aur Saraya Ka Bayan",
-    "hadithCount": 488
+    "hadithCount": 488,
+    "startHadith": 3949,
+    "endHadith": 4473,
+    "chapterCount": 24
   },
   {
     "num": 65,
     "title": "Prophetic Commentary on the Quran (Kitab at-Tafseer)",
     "arabicTitle": "كتاب التفسير",
     "hinglishTitle": "Tafseer-e-Quran - Quran Majeed Ki Aayaat Ki Nabawi Tafseer",
-    "hadithCount": 499
+    "hadithCount": 499,
+    "startHadith": 4474,
+    "endHadith": 4977,
+    "chapterCount": 85
   },
   {
     "num": 66,
     "title": "Virtues of the Quran (Kitab Fada'il al-Quran)",
     "arabicTitle": "كتاب فضائل القرآن",
     "hinglishTitle": "Fazaail-e-Quran - Quran Majeed Ki Fazeelat, Tilawat Aur Ahkaam Ka Bayan",
-    "hadithCount": 87
+    "hadithCount": 87,
+    "startHadith": 4979,
+    "endHadith": 5062,
+    "chapterCount": 37
   },
   {
     "num": 67,
     "title": "Wedlock, Marriage (Kitab an-Nikah)",
     "arabicTitle": "كتاب النكاح",
     "hinglishTitle": "Kitab-un-Nikah - Nikah, Mahr, Shart-o-Ahkaam Aur Huqooq-e-Zaujain Ka Bayan",
-    "hadithCount": 183
+    "hadithCount": 183,
+    "startHadith": 5063,
+    "endHadith": 5250,
+    "chapterCount": 87
   },
   {
     "num": 68,
     "title": "Divorce (Kitab at-Talaq)",
     "arabicTitle": "كتاب الطلاق",
     "hinglishTitle": "Kitab-ut-Talaq - Talaq, Khula, Iddat, Li'an Aur Ahkaam-e-Furqat Ka Bayan",
-    "hadithCount": 95
+    "hadithCount": 95,
+    "startHadith": 5251,
+    "endHadith": 5350,
+    "chapterCount": 53
   },
   {
     "num": 69,
@@ -490,7 +694,9 @@
     "arabicTitle": "كتاب النفقات",
     "hinglishTitle": "Kitab-un-Nafaqat - Ahl-o-Ayaal, Biwi Aur Bachhon Ke Kharch-o-Kaffalat Ka Bayan",
     "hadithCount": 22,
-    "chapterCount": 16
+    "chapterCount": 16,
+    "startHadith": 5351,
+    "endHadith": 5372
   },
   {
     "num": 70,
@@ -498,7 +704,9 @@
     "arabicTitle": "كتاب الأطعمة",
     "hinglishTitle": "Kitab-ul-At'imah - Khane Peene Ke Masail Aur Aadaab-e-Dastarkhwan Ka Bayan",
     "hadithCount": 95,
-    "chapterCount": 59
+    "chapterCount": 59,
+    "startHadith": 5373,
+    "endHadith": 5466
   },
   {
     "num": 71,
@@ -506,7 +714,9 @@
     "arabicTitle": "كتاب العقيقة",
     "hinglishTitle": "Kitab-ul-Aqiqa - Pedaish Par Qurbani, Tahneek Aur Namkaran Ka Bayan",
     "hadithCount": 9,
-    "chapterCount": 4
+    "chapterCount": 4,
+    "startHadith": 5467,
+    "endHadith": 5474
   },
   {
     "num": 72,
@@ -514,7 +724,9 @@
     "arabicTitle": "كتاب الذبائح والصيد",
     "hinglishTitle": "Kitab-uz-Zaba'ih Was-Sayd - Zibah Aur Shikar Ke Ahkaam Ka Bayan",
     "hadithCount": 69,
-    "chapterCount": 38
+    "chapterCount": 38,
+    "startHadith": 5475,
+    "endHadith": 5544
   },
   {
     "num": 73,
@@ -522,7 +734,9 @@
     "arabicTitle": "كتاب الأضاحي",
     "hinglishTitle": "Kitab-ul-Adahi - Qurbani Ke Ahkaam-o-Masaail Ka Bayan",
     "hadithCount": 30,
-    "chapterCount": 16
+    "chapterCount": 16,
+    "startHadith": 5545,
+    "endHadith": 5574
   },
   {
     "num": 74,
@@ -530,7 +744,9 @@
     "arabicTitle": "كتاب الأشربة",
     "hinglishTitle": "Kitab-ul-Ashriba - Peene Ke Aadaab Aur Sharab Ki Hurmat Ka Bayan",
     "hadithCount": 65,
-    "chapterCount": 31
+    "chapterCount": 31,
+    "startHadith": 5575,
+    "endHadith": 5639
   },
   {
     "num": 75,
@@ -538,7 +754,9 @@
     "arabicTitle": "كتاب المرضى",
     "hinglishTitle": "Kitab-ul-Marda - Mareez Aur Beemari Ke Ahkaam Ka Bayan",
     "hadithCount": 37,
-    "chapterCount": 22
+    "chapterCount": 22,
+    "startHadith": 5640,
+    "endHadith": 5677
   },
   {
     "num": 76,
@@ -546,7 +764,9 @@
     "arabicTitle": "كتاب الطب",
     "hinglishTitle": "Kitab-ut-Tibb - Ilaj Aur Tibb Ke Masail Ka Bayan",
     "hadithCount": 93,
-    "chapterCount": 58
+    "chapterCount": 58,
+    "startHadith": 5678,
+    "endHadith": 5782
   },
   {
     "num": 77,
@@ -554,7 +774,9 @@
     "arabicTitle": "كتاب اللباس",
     "hinglishTitle": "Kitab-ul-Libas - Libas Aur Zeenat Ke Ahkaam Ka Bayan",
     "hadithCount": 185,
-    "chapterCount": 103
+    "chapterCount": 103,
+    "startHadith": 5783,
+    "endHadith": 5969
   },
   {
     "num": 78,
@@ -562,7 +784,9 @@
     "arabicTitle": "كتاب الأدب",
     "hinglishTitle": "Kitab-ul-Adab - Husn-e-Khulq Aur Aadaab-e-Zindagi Ka Bayan",
     "hadithCount": 250,
-    "chapterCount": 80
+    "chapterCount": 80,
+    "startHadith": 5970,
+    "endHadith": 6226
   },
   {
     "num": 79,
@@ -570,7 +794,9 @@
     "arabicTitle": "كتاب الاستئذان",
     "hinglishTitle": "Kitab-ul-Isti'dhan - Ijazat Lene Aur Salam Ke Aadaab Ka Bayan",
     "hadithCount": 75,
-    "chapterCount": 53
+    "chapterCount": 53,
+    "startHadith": 6227,
+    "endHadith": 6303
   },
   {
     "num": 80,
@@ -578,7 +804,9 @@
     "arabicTitle": "كتاب الدعوات",
     "hinglishTitle": "Kitab-ud-Da'awat - Duaon Aur Istighfar Ke Masnoon Ahkaam Ka Bayan",
     "hadithCount": 106,
-    "chapterCount": 70
+    "chapterCount": 70,
+    "startHadith": 6304,
+    "endHadith": 6411
   },
   {
     "num": 81,
@@ -586,7 +814,9 @@
     "arabicTitle": "كتاب الرقاق",
     "hinglishTitle": "Kitab-ur-Riqaq - Dil Ko Naram Karne Aur Aakhirat Ki Fikr Ka Bayan",
     "hadithCount": 181,
-    "chapterCount": 53
+    "chapterCount": 53,
+    "startHadith": 6412,
+    "endHadith": 6593
   },
   {
     "num": 82,
@@ -594,7 +824,9 @@
     "arabicTitle": "كتاب القدر",
     "hinglishTitle": "Kitab-ul-Qadar - Taqdeer Aur Qaza-o-Qadar Par Imaan Ka Bayan",
     "hadithCount": 26,
-    "chapterCount": 16
+    "chapterCount": 16,
+    "startHadith": 6594,
+    "endHadith": 6620
   },
   {
     "num": 83,
@@ -602,7 +834,9 @@
     "arabicTitle": "كتاب الأيمان والنذور",
     "hinglishTitle": "Kitab-ul-Ayman Wan-Nudhur - Qasamon Aur Mannaton Ke Shar'i Ahkaam Ka Bayan",
     "hadithCount": 84,
-    "chapterCount": 33
+    "chapterCount": 33,
+    "startHadith": 6621,
+    "endHadith": 6707
   },
   {
     "num": 84,
@@ -610,7 +844,9 @@
     "arabicTitle": "كتاب كفارات الأيمان",
     "hinglishTitle": "Kitab Kaffarat-il-Ayman - Qasamon Ke Kaffare Ka Bayan",
     "hadithCount": 15,
-    "chapterCount": 10
+    "chapterCount": 10,
+    "startHadith": 6708,
+    "endHadith": 6722
   },
   {
     "num": 85,
@@ -618,75 +854,104 @@
     "arabicTitle": "كتاب الفرائض",
     "hinglishTitle": "Kitab-ul-Fara'idh - Virasat Aur Tarkah Ke Shar'i Ahkaam Ka Bayan",
     "hadithCount": 47,
-    "chapterCount": 31
+    "chapterCount": 31,
+    "startHadith": 6723,
+    "endHadith": 6771
   },
   {
     "num": 86,
     "title": "Limits and Punishments (Kitab al-Hudud)",
     "arabicTitle": "كتاب الحدود",
     "hinglishTitle": "Shar'i Hudood Aur Sazaein (Kitab al-Hudud)",
-    "hadithCount": 81
+    "hadithCount": 81,
+    "startHadith": 6772,
+    "endHadith": 6860,
+    "chapterCount": 48
   },
   {
     "num": 87,
     "title": "Blood Money and Retaliation (Kitab ad-Diyyat)",
     "arabicTitle": "كتاب الديات",
     "hinglishTitle": "Qisas Aur Khoon-Baha Ke Ahkam (Kitab ad-Diyyat)",
-    "hadithCount": 55
+    "hadithCount": 55,
+    "startHadith": 6861,
+    "endHadith": 6917,
+    "chapterCount": 32
   },
   {
     "num": 88,
     "title": "Dealing with Apostates (Kitab Istitabat al-Murtaddin)",
     "arabicTitle": "كتاب استتابة المرتدين",
     "hinglishTitle": "Murtadon Aur Sarkashon Ke Ahkam (Kitab Istitabat al-Murtaddin)",
-    "hadithCount": 21
+    "hadithCount": 21,
+    "startHadith": 6918,
+    "endHadith": 6939,
+    "chapterCount": 9
   },
   {
     "num": 89,
     "title": "Coercion (Kitab al-Ikrah)",
     "arabicTitle": "كتاب الإكراه",
     "hinglishTitle": "Zabardasti Aur Majboori Ke Ahkam (Kitab al-Ikrah)",
-    "hadithCount": 13
+    "hadithCount": 13,
+    "startHadith": 6940,
+    "endHadith": 6952,
+    "chapterCount": 7
   },
   {
     "num": 90,
     "title": "Tricks / Legal Devices (Kitab al-Hiyal)",
     "arabicTitle": "كتاب الحيل",
     "hinglishTitle": "Heela-Sazi Ki Mazammat (Kitab al-Hiyal)",
-    "hadithCount": 28
+    "hadithCount": 28,
+    "startHadith": 6953,
+    "endHadith": 6981,
+    "chapterCount": 15
   },
   {
     "num": 91,
     "title": "Interpretation of Dreams (Kitab Ta'bir ar-Ru'ya)",
     "arabicTitle": "كتاب التعبير",
     "hinglishTitle": "Khwab Aur Unki Tabeer (Kitab Ta'bir ar-Ru'ya)",
-    "hadithCount": 61
+    "hadithCount": 61,
+    "startHadith": 6982,
+    "endHadith": 7047,
+    "chapterCount": 48
   },
   {
     "num": 92,
     "title": "Afflictions and the End of the World (Kitab al-Fitan)",
     "arabicTitle": "كتاب الفتن",
     "hinglishTitle": "Fitnon Aur Qayamat Ki Nishaniyan (Kitab al-Fitan)",
-    "hadithCount": 6,
+    "hadithCount": 83,
     "totalChapters": 28,
-    "totalHadiths": 83
+    "totalHadiths": 83,
+    "startHadith": 7048,
+    "endHadith": 7136,
+    "chapterCount": 28
   },
   {
     "num": 93,
     "title": "Judgments and Governance (Kitab al-Ahkam)",
     "arabicTitle": "كتاب الأحكام",
     "hinglishTitle": "Ahkaam Aur Faisle (Kitab al-Ahkam)",
-    "hadithCount": 36,
+    "hadithCount": 84,
     "totalChapters": 53,
-    "totalHadiths": 84
+    "totalHadiths": 84,
+    "startHadith": 7137,
+    "endHadith": 7225,
+    "chapterCount": 53
   },
   {
     "num": 94,
     "title": "Wishes and Longing (Kitab at-Tamanni)",
     "arabicTitle": "كتاب التمني",
     "hinglishTitle": "Tamanna Aur Aarzoo Ka Bayan (Kitab at-Tamanni)",
-    "hadithCount": 93,
+    "hadithCount": 20,
     "totalChapters": 9,
-    "totalHadiths": 20
+    "totalHadiths": 20,
+    "startHadith": 7226,
+    "endHadith": 7245,
+    "chapterCount": 9
   }
 ]
