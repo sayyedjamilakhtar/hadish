@@ -143,14 +143,14 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
                 </div>
 
                 {(chapter.introArabic || chapter.introEnglish || chapter.introHinglish) && (
-                  <div className="space-y-2 text-mint-sm pt-2 border-t border-[#53542F]/10">
+                  <div className="space-y-3 text-mint-sm pt-3 border-t border-[#53542F]/10">
                     {chapter.introArabic && (
-                      <div className="font-arabic text-right text-[#000000] leading-relaxed font-semibold text-base sm:text-lg" dir="rtl">
+                      <div className="font-arabic text-right text-[#000000] leading-relaxed font-semibold text-base sm:text-lg whitespace-pre-line" dir="rtl">
                         {chapter.introArabic}
                       </div>
                     )}
                     {(isUrdu ? (chapter.introHinglish || chapter.introEnglish) : (chapter.introEnglish || chapter.introHinglish)) && (
-                      <div className="text-[#5E3B28] italic font-medium leading-relaxed">
+                      <div className="text-[#5E3B28] font-normal leading-relaxed whitespace-pre-line">
                         {isUrdu
                           ? (chapter.introHinglish || chapter.introEnglish)
                           : (chapter.introEnglish || chapter.introHinglish)}
@@ -158,7 +158,33 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
                     )}
                   </div>
                 )}
+
+                {(isUrdu ? chapter.summaryMessage : (chapter.summaryMessageEnglish || chapter.summaryMessage)) && (
+                  <div className="bg-[#F9F2EA] border-l-4 border-[#5E3B28] rounded-r-[10px] p-4 mt-3 shadow-xs">
+                    <div className="text-mint-xs font-bold uppercase tracking-wide text-[#5E3B28] flex items-center gap-1.5 mb-1.5">
+                      <span>💡</span>
+                      <span>
+                        {isUrdu
+                          ? "Is baab ka ahem khulasa aur roohani sabaq (Key Takeaways):"
+                          : "Key lessons and summary of this chapter:"}
+                      </span>
+                    </div>
+                    <div className="text-mint-sm text-[#000000] leading-relaxed font-medium whitespace-pre-line">
+                      {isUrdu
+                        ? chapter.summaryMessage
+                        : (chapter.summaryMessageEnglish || chapter.summaryMessage)}
+                    </div>
+                  </div>
+                )}
               </div>
+
+              {chapterHadiths.length === 0 && (
+                <div className="text-mint-xs text-[#5E3B28]/80 italic px-2">
+                  {isUrdu
+                    ? "Is baab ke tehat Imam Bukhari (رحمه الله) ne Imaan ke buniyadi usool Quran ki aayat aur Sahaba ke aqwaal se bayan farmaye hain (alag se Sanad wali hadith darj nahi)."
+                    : "In this chapter, Imam Al-Bukhari outlines the foundations of faith through Quranic verses and companions' statements (without a dedicated narrated hadith)."}
+                </div>
+              )}
 
               {/* Hadith Cards */}
               <div className="space-y-6">

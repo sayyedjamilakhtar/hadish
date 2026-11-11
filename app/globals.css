@@ -29,13 +29,20 @@
 
 :root {
   /* Mint Design System Tokens */
-  --color-1: #000000; /* Text Primary */
-  --color-2: #5E3B28; /* Text Primary / Accent */
-  --color-3: #0000EE; /* Text Primary / Link Accent */
-  --color-4: #53542F; /* Background Dark */
-  --color-5: #6C6E3D; /* Background Dark / Olive */
-  --color-6: #F9F2EA; /* Text Light / Cream Background */
-  --color-7: #FFFFFF; /* Background */
+  --color-1: #000000;
+  /* Text Primary */
+  --color-2: #5E3B28;
+  /* Text Primary / Accent */
+  --color-3: #0000EE;
+  /* Text Primary / Link Accent */
+  --color-4: #53542F;
+  /* Background Dark */
+  --color-5: #6C6E3D;
+  /* Background Dark / Olive */
+  --color-6: #F9F2EA;
+  /* Text Light / Cream Background */
+  --color-7: #FFFFFF;
+  /* Background */
 
   /* Shadows */
   --shadow-sm: rgb(0, 0, 0) 0px 0px 0px 1px inset;

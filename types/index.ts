@@ -15,6 +15,8 @@ export interface Chapter {
   introHinglish?: string;
   introEnglish?: string;
   hadithNums?: number[];
+  summaryMessage?: string;
+  summaryMessageEnglish?: string;
 }
 
 export interface Hadith {
