@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import AppShell from "@/components/AppShell";
 import { getAllBooks } from "@/lib/data";
+import { getAllVocabWords, getVocabCategories } from "@/lib/vocabs";
 
 const amiri = Amiri({
   subsets: ["arabic", "latin"],
@@ -36,6 +37,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   const books = getAllBooks();
+  const vocabCategories = getVocabCategories();
+  const vocabTotalWords = getAllVocabWords().length;
 
   return (
     <html
@@ -45,10 +48,14 @@ export default function RootLayout({
     >
       <body className="min-h-screen bg-[#FFFFFF] text-[#000000] antialiased selection:bg-[#5E3B28] selection:text-[#FFFFFF]">
         <Navbar />
-        <AppShell books={books}>
+        <AppShell
+          books={books}
+          vocabCategories={vocabCategories}
+          vocabTotalWords={vocabTotalWords}
+        >
           {children}
         </AppShell>
-        <footer className="border-t border-[#53542F]/20 bg-[#F9F2EA] py-10 text-center">
+        <footer className="border-t border-[#53542F]/20 bg-[#F9F2EA] py-10 text-center print:hidden">
           <p className="font-arabic text-xl text-[#53542F] mb-2 font-bold" dir="rtl">
             بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
           </p>

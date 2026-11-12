@@ -46,3 +46,76 @@ export interface BookData {
   chapters: Chapter[];
   hadiths: Hadith[];
 }
+
+export type VocabPartOfSpeech = "particle" | "noun" | "verb";
+
+export interface VocabCategory {
+  slug: string;
+  num: number;
+  title: string;
+  hinglishTitle: string;
+  arabicTitle: string;
+  descriptionEnglish: string;
+  descriptionHinglish: string;
+  wordCount?: number;
+}
+
+export interface VocabWord {
+  rank: number;
+  arabic: string;
+  transliteration: string;
+  root: string | null;
+  pos: VocabPartOfSpeech;
+  frequency: number;
+  categorySlug: string;
+  englishMeaning: string;
+  hinglishMeaning: string;
+  memoryTipEnglish: string;
+  memoryTipHinglish: string;
+  exampleArabic: string;
+  exampleRef: string;
+  exampleEnglish: string;
+  exampleHinglish: string;
+}
+
+export type WordLearningStatus = "new" | "learning" | "learned" | "revision";
+
+export type ReviewRating = "again" | "difficult" | "good" | "easy";
+
+export interface WordReviewProgress {
+  status: WordLearningStatus;
+  intervalMinutes: number;
+  repetitions: number;
+  lapses: number;
+  lastReviewedAt: string;
+  nextReviewAt: string;
+}
+
+export interface QuizAttemptRecord {
+  id: string;
+  date: string;
+  mode: string;
+  score: number;
+  total: number;
+}
+
+export interface WordbookSettings {
+  dailyGoal: number;
+  arabicFontScale: "md" | "lg" | "xl";
+  readerTheme: "cream" | "light" | "night";
+  showTransliteration: boolean;
+  showBothLanguages: boolean;
+}
+
+export interface WordbookState {
+  progressByRank: Record<number, WordReviewProgress>;
+  bookmarks: number[];
+  bookPageBookmarks: string[];
+  notesByRank: Record<number, string>;
+  collectionsByRank: Record<number, string[]>;
+  highlightedRanks: number[];
+  lastReaderPageIndex: number;
+  dailyActivity: Record<string, number>;
+  quizAttempts: QuizAttemptRecord[];
+  settings: WordbookSettings;
+}

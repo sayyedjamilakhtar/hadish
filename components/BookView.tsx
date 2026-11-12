@@ -137,19 +137,19 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
 
       {/* Section Title Banner */}
       <div className="bg-[#F9F2EA] border border-[#53542F]/20 rounded-[24px] p-6 sm:p-8 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-[#53542F]/15 pb-5">
-          <div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 sm:items-center gap-4 border-b border-[#53542F]/15 pb-5">
+          <div className="min-w-0 break-words">
             <div className="text-mint-xs uppercase font-semibold text-[#53542F] tracking-wider">
               Sahih al-Bukhari &bull; Section {data.bookNum}
             </div>
-            <h1 className="font-serif-mint text-3xl sm:text-4xl text-[#000000] font-normal mt-1">
+            <h1 className="font-serif-mint text-3xl sm:text-4xl text-[#000000] font-normal mt-1 break-words">
               {data.title}
             </h1>
-            <div className="text-mint-base text-[#5E3B28] mt-1 font-medium">
+            <div className="text-mint-base text-[#5E3B28] mt-1 font-medium break-words">
               {isUrdu ? data.hinglishTitle : data.title}
             </div>
           </div>
-          <div className="font-arabic text-3xl sm:text-4xl text-[#53542F] self-start sm:self-auto font-bold" dir="rtl">
+          <div className="font-arabic text-3xl sm:text-4xl text-[#53542F] font-bold min-w-0 w-full text-right leading-relaxed break-words" dir="rtl">
             {data.arabicTitle}
           </div>
         </div>
@@ -175,15 +175,15 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
             >
               {/* Chapter Header Box */}
               <div className="bg-[#FFFFFF] border border-[#53542F]/15 rounded-[16px] p-5 sm:p-6 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] space-y-3">
-                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
-                  <div className="text-mint-base font-medium text-[#000000] leading-snug">
+                <div className="grid grid-cols-1 sm:grid-cols-2 items-start gap-3 sm:gap-5">
+                  <div className="text-mint-base font-medium text-[#000000] leading-snug min-w-0 break-words">
                     <span className="text-[#53542F] mr-2 font-bold">({chapter.num})</span>
                     <span className="font-serif-mint text-xl font-normal">
                       {isUrdu && chapter.hinglishTitle ? chapter.hinglishTitle : chapter.title}
                     </span>
                   </div>
                   {chapter.arabicTitle && (
-                    <div className="font-arabic text-lg sm:text-xl text-[#5E3B28] font-bold sm:text-right shrink-0" dir="rtl">
+                    <div className="font-arabic text-lg sm:text-xl text-[#5E3B28] font-bold min-w-0 w-full text-right leading-[1.85] break-words" dir="rtl">
                       {chapter.arabicTitle}
                     </div>
                   )}
@@ -192,7 +192,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
                 {(chapter.introArabic || chapter.introEnglish || chapter.introHinglish) && (
                   <div className="space-y-3 text-mint-sm pt-3 border-t border-[#53542F]/10">
                     {chapter.introArabic && (
-                      <div className="font-arabic text-right text-[#000000] leading-relaxed font-semibold text-base sm:text-lg whitespace-pre-line" dir="rtl">
+                      <div className="font-arabic text-right text-[#000000] leading-relaxed font-semibold text-base sm:text-lg whitespace-pre-line min-w-0 break-words" dir="rtl">
                         {chapter.introArabic}
                       </div>
                     )}
@@ -260,7 +260,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
 
                         {/* Arabic Matan */}
                         <div
-                          className="font-arabic text-right text-[#000000] text-xl sm:text-2xl leading-loose border-b border-[#53542F]/15 pb-5"
+                          className="font-arabic text-right text-[#000000] text-xl sm:text-2xl leading-loose border-b border-[#53542F]/15 pb-5 min-w-0 break-words"
                           dir="rtl"
                         >
                           {hadith.arabicText}

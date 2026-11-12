@@ -27,31 +27,8 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
     setDesktopCollapsed,
   } = useSidebar();
 
-const HADITH_COLLECTIONS = [
-  {
-    id: "bukhari",
-    num: 1,
-    title: "Sahih al-Bukhari",
-    arabicTitle: "صحيح البخاري",
-    subtitleUrdu: "94 Sections • 7,245 Hadiths",
-    subtitleEnglish: "94 Sections • 7,245 Hadiths",
-    href: "/bukhari",
-    comingSoon: false,
-  },
-  {
-    id: "muslim",
-    num: 2,
-    title: "Sahih Muslim",
-    arabicTitle: "صحيح مسلم",
-    subtitleUrdu: "Imam Muslim bin al-Hajjaj",
-    subtitleEnglish: "Imam Muslim bin al-Hajjaj",
-    href: null,
-    comingSoon: true,
-  },
-] as const;
-
   const [lang, setLang] = useState<"urdu" | "english">("urdu");
-  const [activeTab, setActiveTab] = useState<"sections" | "chapters" | "books">("sections");
+  const [activeTab, setActiveTab] = useState<"sections" | "chapters">("sections");
   const [searchQuery, setSearchQuery] = useState("");
 
   // Sync with global language switcher
@@ -80,21 +57,10 @@ const HADITH_COLLECTIONS = [
   }, [bookContext, activeTab]);
 
   // Clear search when switching tabs
-  const handleTabSwitch = (tab: "sections" | "chapters" | "books") => {
+  const handleTabSwitch = (tab: "sections" | "chapters") => {
     setActiveTab(tab);
     setSearchQuery("");
   };
-
-  const normalizedQuery = searchQuery.trim().toLowerCase();
-  const filteredCollections = normalizedQuery
-    ? HADITH_COLLECTIONS.filter(
-        (collection) =>
-          collection.title.toLowerCase().includes(normalizedQuery) ||
-          collection.arabicTitle.includes(searchQuery.trim()) ||
-          collection.subtitleUrdu.toLowerCase().includes(normalizedQuery) ||
-          collection.subtitleEnglish.toLowerCase().includes(normalizedQuery)
-      )
-    : HADITH_COLLECTIONS;
 
   // Close mobile drawer on Escape
   useEffect(() => {
@@ -184,55 +150,47 @@ const HADITH_COLLECTIONS = [
       {/* Top Tabs & Search */}
       <div className="px-3.5 pt-3.5 pb-2.5 border-b border-[#53542F]/15 space-y-2.5">
         <div className="flex items-center gap-2">
-          {/* Segmented Pill Toggle: Sections, Chapters (when reading a book), and Books */}
+          {/* Segmented Pill Toggle: Sections vs Chapters (scoped to opened collection) */}
           <div
             className="flex-1 min-w-0 flex items-center bg-[#F9F2EA] p-1 rounded-[999px] border border-[#53542F]/15"
-            role="tablist"
-            aria-label="Sidebar view mode"
+            role={bookContext ? "tablist" : undefined}
+            aria-label={bookContext ? "Sidebar view mode" : undefined}
           >
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeTab === "sections"}
-              onClick={() => handleTabSwitch("sections")}
-              className={`flex-1 min-w-0 truncate py-1.5 px-2 rounded-[999px] text-[11px] sm:text-mint-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
-                activeTab === "sections"
-                  ? "bg-[#FFFFFF] text-[#53542F] shadow-xs"
-                  : "text-[#5E3B28]/80 hover:text-[#000000]"
-              }`}
-            >
-              {`Sections (${books.length})`}
-            </button>
+            {bookContext ? (
+              <>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={activeTab === "sections"}
+                  onClick={() => handleTabSwitch("sections")}
+                  className={`flex-1 min-w-0 truncate py-1.5 px-2.5 rounded-[999px] text-mint-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+                    activeTab === "sections"
+                      ? "bg-[#FFFFFF] text-[#53542F] shadow-xs"
+                      : "text-[#5E3B28]/80 hover:text-[#000000]"
+                  }`}
+                >
+                  {`Sections (${books.length})`}
+                </button>
 
-            {bookContext && (
-              <button
-                type="button"
-                role="tab"
-                aria-selected={activeTab === "chapters"}
-                onClick={() => handleTabSwitch("chapters")}
-                className={`flex-1 min-w-0 truncate py-1.5 px-2 rounded-[999px] text-[11px] sm:text-mint-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
-                  activeTab === "chapters"
-                    ? "bg-[#FFFFFF] text-[#53542F] shadow-xs"
-                    : "text-[#5E3B28]/80 hover:text-[#000000]"
-                }`}
-              >
-                {`Chapters (${bookContext.chapters.length})`}
-              </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={activeTab === "chapters"}
+                  onClick={() => handleTabSwitch("chapters")}
+                  className={`flex-1 min-w-0 truncate py-1.5 px-2.5 rounded-[999px] text-mint-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+                    activeTab === "chapters"
+                      ? "bg-[#FFFFFF] text-[#53542F] shadow-xs"
+                      : "text-[#5E3B28]/80 hover:text-[#000000]"
+                  }`}
+                >
+                  {`Chapters (${bookContext.chapters.length})`}
+                </button>
+              </>
+            ) : (
+              <div className="flex-1 min-w-0 truncate py-1.5 px-3 rounded-[999px] bg-[#FFFFFF] text-[#53542F] text-mint-xs font-semibold text-center shadow-xs">
+                {`Sahih al-Bukhari • Sections (${books.length})`}
+              </div>
             )}
-
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeTab === "books"}
-              onClick={() => handleTabSwitch("books")}
-              className={`flex-1 min-w-0 truncate py-1.5 px-2 rounded-[999px] text-[11px] sm:text-mint-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
-                activeTab === "books"
-                  ? "bg-[#FFFFFF] text-[#53542F] shadow-xs"
-                  : "text-[#5E3B28]/80 hover:text-[#000000]"
-              }`}
-            >
-              Books
-            </button>
           </div>
 
           {isMobile ? (
@@ -281,11 +239,7 @@ const HADITH_COLLECTIONS = [
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder={
-              activeTab === "books"
-                ? isUrdu
-                  ? "Hadith ki kitab talash karein"
-                  : "Search Hadith Books"
-                : activeTab === "sections"
+              activeTab === "sections"
                 ? isUrdu
                   ? "Section ya Hadith # search karein"
                   : "Search Section or Hadith #"
@@ -294,11 +248,7 @@ const HADITH_COLLECTIONS = [
                 : "Search Chapter"
             }
             aria-label={
-              activeTab === "books"
-                ? "Search hadith books"
-                : activeTab === "sections"
-                ? "Search sections"
-                : "Search chapters"
+              activeTab === "sections" ? "Search sections" : "Search chapters"
             }
             className="w-full bg-[#F9F2EA]/60 focus:bg-[#FFFFFF] border border-[#53542F]/20 focus:border-[#53542F] rounded-[999px] pl-9 pr-8 py-2 text-mint-xs text-[#000000] placeholder-[#5E3B28]/60 focus:outline-none transition-colors"
           />
@@ -333,107 +283,7 @@ const HADITH_COLLECTIONS = [
 
       {/* Scrollable Navigation List */}
       <div className="flex-1 overflow-y-auto mint-scrollbar px-2.5 py-2.5 space-y-1">
-        {activeTab === "books" ? (
-          filteredCollections.length === 0 ? (
-            <div className="text-center py-8 px-4 text-mint-xs text-[#5E3B28]/70">
-              {isUrdu
-                ? `"${searchQuery}" se koi kitab nahi mili.`
-                : `No books found matching "${searchQuery}".`}
-            </div>
-          ) : (
-            <div className="space-y-1.5">
-              {filteredCollections.map((collection) => {
-                const isActiveCollection =
-                  !collection.comingSoon &&
-                  Boolean(collection.href && pathname?.startsWith(collection.href));
-                const subtitle = isUrdu
-                  ? collection.subtitleUrdu
-                  : collection.subtitleEnglish;
-
-                if (collection.comingSoon || !collection.href) {
-                  return (
-                    <div
-                      key={collection.id}
-                      aria-disabled="true"
-                      className="flex items-center gap-3 px-2.5 py-2.5 rounded-[12px] border border-[#53542F]/15 bg-[#F9F2EA]/40 opacity-85 cursor-default select-none"
-                    >
-                      <div className="min-w-[2.25rem] h-7 px-2 rounded-[999px] flex items-center justify-center text-mint-xs font-semibold tabular-nums shrink-0 bg-[#F9F2EA] text-[#5E3B28]/70">
-                        {collection.num}
-                      </div>
-
-                      <div className="min-w-0 flex-1">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="text-mint-sm font-medium text-[#5E3B28] truncate leading-snug">
-                            {collection.title}
-                          </span>
-                          <span className="shrink-0 rounded-[999px] bg-[#F9F2EA] border border-[#53542F]/20 text-[#5E3B28] text-[10px] font-semibold px-2 py-0.5 whitespace-nowrap">
-                            Coming Soon
-                          </span>
-                        </div>
-                        <div className="flex items-center justify-between gap-2 mt-0.5">
-                          <span className="text-[11px] text-[#5E3B28]/65 truncate">
-                            {subtitle}
-                          </span>
-                          <span className="font-arabic text-xs text-[#5E3B28]/70 shrink-0" dir="rtl">
-                            {collection.arabicTitle}
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  );
-                }
-
-                return (
-                  <Link
-                    key={collection.id}
-                    href={collection.href}
-                    onClick={() => {
-                      setActiveTab("sections");
-                      setSearchQuery("");
-                      setMobileDrawerOpen(false);
-                    }}
-                    aria-current={isActiveCollection ? "page" : undefined}
-                    className={`flex items-center gap-3 px-2.5 py-2.5 rounded-[12px] transition-all group focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
-                      isActiveCollection
-                        ? "bg-[#F9F2EA] border border-[#53542F]/30 shadow-2xs"
-                        : "hover:bg-[#F9F2EA]/60 border border-transparent"
-                    }`}
-                  >
-                    <div
-                      className={`min-w-[2.25rem] h-7 px-2 rounded-[999px] flex items-center justify-center text-mint-xs font-semibold tabular-nums shrink-0 transition-colors ${
-                        isActiveCollection
-                          ? "bg-[#53542F] text-[#F9F2EA]"
-                          : "bg-[#F9F2EA] text-[#5E3B28] group-hover:bg-[#53542F]/15 group-hover:text-[#53542F]"
-                      }`}
-                    >
-                      {collection.num}
-                    </div>
-
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center justify-between gap-2">
-                        <span
-                          className={`text-mint-sm truncate leading-snug ${
-                            isActiveCollection
-                              ? "font-semibold text-[#53542F]"
-                              : "font-medium text-[#000000] group-hover:text-[#53542F]"
-                          }`}
-                        >
-                          {collection.title}
-                        </span>
-                        <span className="font-arabic text-xs text-[#5E3B28]/80 shrink-0" dir="rtl">
-                          {collection.arabicTitle}
-                        </span>
-                      </div>
-                      <div className="text-[11px] text-[#5E3B28]/75 mt-0.5 truncate">
-                        {subtitle}
-                      </div>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          )
-        ) : activeTab === "sections" ? (
+        {activeTab === "sections" ? (
           filteredBooks.length === 0 ? (
             <div className="text-center py-8 px-4 text-mint-xs text-[#5E3B28]/70">
               {isUrdu

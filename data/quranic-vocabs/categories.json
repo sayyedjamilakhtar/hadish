@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "pronouns-particles",
+    "num": 1,
+    "title": "Pronouns, Prepositions & Spatial Glue",
+    "hinglishTitle": "Zaroori Huroof, Zameer aur Jagah",
+    "arabicTitle": "الضَّمَائِرُ وَالْحُرُوف",
+    "descriptionEnglish": "The highest-frequency prepositions, pronouns, and spatial connectors (in, from, upon, He, above, beneath, between, with) that appear in almost every single ayah.",
+    "descriptionHinglish": "Quran ki har aayat mein baar-baar aane wale buniyadi lafz jaise mein, se, par, Woh, upar, neeche, saath, darmiyan — inko yaad karne se jumlon ki banawat foran samajh aati hai."
+  },
+  {
+    "slug": "negation-questions",
+    "num": 2,
+    "title": "Negation, Questions, Time & Conditions",
+    "hinglishTitle": "Nafi, Sawal, Waqt aur Shart",
+    "arabicTitle": "حُرُوفُ النَّفْيِ وَالشَّرْط",
+    "descriptionEnglish": "Essential words like No, Except, How, When, Before, After, Whenever, and If that unlock Quranic questions, promises, and warnings.",
+    "descriptionHinglish": "Nahi, siwaye, kaise, kab, pehle, baad, agar aur hamesha jaise lafz jo har aayat ka sahi rukh aur waqt wazeh karte hain."
+  },
+  {
+    "slug": "allah-attributes",
+    "num": 3,
+    "title": "Allah & His Beautiful Names",
+    "hinglishTitle": "Allah Ta'ala aur Uski Sifaat",
+    "arabicTitle": "أَسْمَاءُ اللَّهِ وَصِفَاتُه",
+    "descriptionEnglish": "Core Names, attributes, mercy, sovereignty, and majesty of Allah heard repeatedly in Salah, Tasbih, and Ayah endings.",
+    "descriptionHinglish": "Allah ke pyare naam aur sifaat jo hum namaz aur tasbih mein roz padhte hain jaise Rabb, Rahman, Rahim, Qadir, Aleem, Hakim aur Wakil."
+  },
+  {
+    "slug": "faith-revelation",
+    "num": 4,
+    "title": "Faith, Quran, Guidance & Truth",
+    "hinglishTitle": "Imaan, Quran, Hidayat aur Haq",
+    "arabicTitle": "الْإِيمَانُ وَالْوَحْي",
+    "descriptionEnglish": "Vocabulary of belief, revelation, scriptures, clear signs, wisdom, truth, light, and remembrance.",
+    "descriptionHinglish": "Imaan, hidayat, Quran, aayatein, noor, hikmat, sachai aur naseehat se jude sabse aham Quranic alfaaz."
+  },
+  {
+    "slug": "worship-dua",
+    "num": 5,
+    "title": "Worship, Salah, Dua & Righteous Deeds",
+    "hinglishTitle": "Ibadat, Namaz, Dua aur Nek Amaal",
+    "arabicTitle": "الْعِبَادَةُ وَالْأَعْمَالُ الصَّالِحَة",
+    "descriptionEnglish": "Words of Salah, prostration, charity, repentance, gratitude, patience, piety (Taqwa), justice, and striving in goodness.",
+    "descriptionHinglish": "Namaz, sajda, zakat, dua, tasbih, tauba, sabr, shukr, taqwa, insaaf aur nek amaal ke buniyadi alfaaz."
+  },
+  {
+    "slug": "creation-nature",
+    "num": 6,
+    "title": "Creation, Universe & Signs of Nature",
+    "hinglishTitle": "Kainaat, Qudrat aur Fitrat ki Nishaniyan",
+    "arabicTitle": "الْخَلْقُ وَالْكَوْن",
+    "descriptionEnglish": "Allah's awe-inspiring signs across heavens, earth, mountains, oceans, winds, rain, fruits, birds, light, and life.",
+    "descriptionHinglish": "Aasmaan, zameen, pahaad, samandar, hawa, phal, parinde, raat-din aur qudrat ki nishaniyon se jude alfaaz."
+  },
+  {
+    "slug": "people-prophets",
+    "num": 7,
+    "title": "People, Family, Prophets & Nations",
+    "hinglishTitle": "Insaan, Khandan, Ambiya aur Qaumein",
+    "arabicTitle": "النَّاسُ وَالْأَنْبِيَاء",
+    "descriptionEnglish": "Terms for humanity, parents, children, orphans, Messengers, Prophets named in the Quran (Adam to Isa AS), and past nations.",
+    "descriptionHinglish": "Insaan, qaum, ummat, maa-baap, aulad, yateem aur Quran mein zikr hone wale Ambiya-e-Kiram (AS) ke naam."
+  },
+  {
+    "slug": "people-hereafter",
+    "num": 8,
+    "title": "This World, Death & the Hereafter",
+    "hinglishTitle": "Duniya, Maut, Hisab aur Aakhirat",
+    "arabicTitle": "الدُّنْيَا وَالْآخِرَة",
+    "descriptionEnglish": "This fleeting world vs eternal life, death, Resurrection, Scales, Paradise gardens, Hellfire, reward, and accountability.",
+    "descriptionHinglish": "Duniya, aakhirat, maut, qayamat, hisab-kitab, meezan, jannat ki nematein aur jahannam ke zikr wale alfaaz."
+  },
+  {
+    "slug": "essential-verbs",
+    "num": 9,
+    "title": "Core Verbs I — Speech, Belief & Knowledge",
+    "hinglishTitle": "Buniyadi Afaal I — Baat, Imaan aur Ilm",
+    "arabicTitle": "الْأَفْعَالُ الْأَسَاسِيَّةُ (١)",
+    "descriptionEnglish": "High-frequency Quranic action words for saying, knowing, believing, witnessing, reciting, seeing, thinking, and calling upon Allah.",
+    "descriptionHinglish": "Sabse zyada aane wale kaam wale lafz: kaha, jaana, imaan laya, padha, suna, dekha, samjha aur dua ki."
+  },
+  {
+    "slug": "actions-mercy",
+    "num": 10,
+    "title": "Core Verbs II — Creation, Sending & Mercy",
+    "hinglishTitle": "Buniyadi Afaal II — Takhleeq, Madad aur Rehmat",
+    "arabicTitle": "الْأَفْعَالُ الْأَسَاسِيَّةُ (٢)",
+    "descriptionEnglish": "Frequent Quranic verbs for creating, revealing, sending Messengers, guiding, forgiving, saving, providing, and granting victory.",
+    "descriptionHinglish": "Paida karna, naazil karna, bhejna, hidayat dena, maaf karna, rizq dena, bachana aur madad farmana jaise aham verbs."
+  },
+  {
+    "slug": "heart-law-ethics",
+    "num": 11,
+    "title": "Heart, Qualities, Places & Moral Duties",
+    "hinglishTitle": "Dil, Sifaat, Jagah aur Akhlaqi Zimmedariyan",
+    "arabicTitle": "الْقَلْبُ وَالْأَخْلَاقُ وَالصِّفَات",
+    "descriptionEnglish": "Vocabulary covering the heart and intellect, lawful duties, pledges, quantities, rankings, body parts, and everyday dwellings.",
+    "descriptionHinglish": "Dil, seena, aql, ahad-o-paiman, halaal, darjaat, thoda-zyada, pehla-aakhiri aur rozmarra ke buniyadi alfaaz."
+  },
+  {
+    "slug": "trials-warnings",
+    "num": 12,
+    "title": "Trials, Error, Pride & Clear Warnings",
+    "hinglishTitle": "Aazmaish, Galti, Takabbur aur Tanbeeh",
+    "arabicTitle": "الِابْتِلَاءُ وَالتَّحْذِير",
+    "descriptionEnglish": "Important words identifying spiritual pitfalls — Shaytan, arrogance, lying, heedlessness, hypocrisy, harm, corruption, and tests.",
+    "descriptionHinglish": "Shaitan, shirk, takabbur, jhooth, gunah, fasad, ghaflat, aazmaish aur buraiyon se bachne ke liye zaroori alfaaz."
+  }
+]

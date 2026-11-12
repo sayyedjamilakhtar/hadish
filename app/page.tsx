@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { getAllBooks } from "@/lib/data";
+import { getAllVocabWords, getVocabCategories, VOCAB_TARGET_TOTAL } from "@/lib/vocabs";
 
 export default function HomePage() {
   const books = getAllBooks();
   const totalHadiths = books.reduce((sum, b) => sum + b.hadithCount, 0);
+  const vocabWords = getAllVocabWords();
+  const vocabCategories = getVocabCategories();
 
   return (
     <div className="space-y-12">
@@ -50,7 +53,7 @@ export default function HomePage() {
       </section>
 
       {/* Collection card section */}
-      <section>
+      <section id="books" className="scroll-mt-24">
         <h2 className="font-serif-mint text-mint-xl text-[#000000] mb-6">
           Hadith collections
         </h2>
@@ -104,6 +107,42 @@ export default function HomePage() {
             </span>
           </div>
         </div>
+      </section>
+
+      {/* Quranic Vocabs section */}
+      <section>
+        <h2 className="font-serif-mint text-mint-xl text-[#000000] mb-6">
+          Quranic Vocabs
+        </h2>
+        <Link
+          href="/quranic-vocabs"
+          className="block group rounded-[16px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
+        >
+          <div className="bg-[#F9F2EA]/70 rounded-[16px] border border-[#53542F]/25 hover:border-[#53542F] hover:bg-[#F9F2EA] transition-all p-6 sm:p-8 flex items-center gap-6 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
+            <div className="w-16 h-16 rounded-[16px] bg-[#53542F] text-[#F9F2EA] flex items-center justify-center font-arabic text-2xl font-bold flex-shrink-0">
+              ق
+            </div>
+            <div className="flex-1 min-w-0">
+              <div className="flex flex-wrap items-center gap-2.5">
+                <span className="font-serif-mint text-2xl sm:text-3xl text-[#000000] group-hover:text-[#53542F] transition-colors font-normal">
+                  Top Repeated Words in the Quran
+                </span>
+                <span className="rounded-[999px] bg-[#FFFFFF] border border-[#53542F]/20 text-[#53542F] text-mint-xs font-semibold px-3 py-0.5">
+                  Top {vocabWords.length} / {VOCAB_TARGET_TOTAL}
+                </span>
+              </div>
+              <div className="font-arabic text-[#5E3B28] text-xl mt-0.5" dir="rtl">
+                أَشْهَرُ كَلِمَاتِ الْقُرْآنِ الْكَرِيمِ
+              </div>
+              <div className="text-[#5E3B28] text-mint-sm mt-1">
+                {vocabCategories.length} Categories &bull; Hinglish &amp; English meanings &bull; Flashcards &amp; Print PDF
+              </div>
+            </div>
+            <div className="text-[#0000EE] text-2xl group-hover:translate-x-1 transition-transform">
+              →
+            </div>
+          </div>
+        </Link>
       </section>
     </div>
   );

@@ -73,6 +73,8 @@ body {
   direction: rtl;
   line-height: 2;
   font-size: 1.35rem;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 
 /* Editorial headings */
@@ -204,4 +206,49 @@ button:focus-visible {
 /* Offset anchor targets for sticky navbar */
 .chapter-anchor-target {
   scroll-margin-top: 5.5rem;
+}
+
+/* Clean PDF / Print output styles */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 12mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+/* Subtle Islamic Editorial Geometric Frame for Book Reader */
+.islamic-book-frame {
+  position: relative;
+  border: 1px solid rgba(83, 84, 47, 0.28);
+  box-shadow:
+    inset 0 0 0 6px #F9F2EA,
+    inset 0 0 0 7px rgba(184, 147, 82, 0.45),
+    0 12px 32px -12px rgba(83, 84, 47, 0.14);
+}
+
+.islamic-geometric-band {
+  background-image: repeating-linear-gradient(
+      45deg,
+      rgba(184, 147, 82, 0.14) 0px,
+      rgba(184, 147, 82, 0.14) 1px,
+      transparent 1px,
+      transparent 10px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(83, 84, 47, 0.1) 0px,
+      rgba(83, 84, 47, 0.1) 1px,
+      transparent 1px,
+      transparent 10px
+    );
 }

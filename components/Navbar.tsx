@@ -33,7 +33,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className="w-full bg-[#53542F] text-[#F9F2EA] border-b border-[#6C6E3D] sticky top-0 z-50">
+    <header className="w-full bg-[#53542F] text-[#F9F2EA] border-b border-[#6C6E3D] sticky top-0 z-50 print:hidden">
       <div className="w-full px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -55,12 +55,24 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop nav + Language switcher */}
-          <nav className="hidden md:flex items-center gap-6 text-mint-sm font-medium">
+          <nav className="hidden md:flex items-center gap-4 lg:gap-6 text-mint-sm font-medium whitespace-nowrap">
             <Link
-              href="/bukhari"
+              href="/"
               className="text-[#F9F2EA] hover:text-[#FFFFFF] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-2 py-1"
             >
-              Sahih al-Bukhari
+              Home
+            </Link>
+            <Link
+              href="/#books"
+              className="text-[#F9F2EA] hover:text-[#FFFFFF] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-2 py-1"
+            >
+              Books
+            </Link>
+            <Link
+              href="/quranic-vocabs"
+              className="text-[#F9F2EA] hover:text-[#FFFFFF] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-2 py-1"
+            >
+              Quranic Vocabs
             </Link>
             <Link
               href="/about"
@@ -170,11 +182,25 @@ export default function Navbar() {
             aria-label="Mobile navigation"
           >
             <Link
-              href="/bukhari"
+              href="/"
               onClick={() => setMenuOpen(false)}
               className="block px-4 py-2 hover:bg-[#6C6E3D] rounded-[10px] text-[#F9F2EA] transition-all text-mint-sm"
             >
-              Sahih al-Bukhari
+              Home
+            </Link>
+            <Link
+              href="/#books"
+              onClick={() => setMenuOpen(false)}
+              className="block px-4 py-2 hover:bg-[#6C6E3D] rounded-[10px] text-[#F9F2EA] transition-all text-mint-sm"
+            >
+              Books
+            </Link>
+            <Link
+              href="/quranic-vocabs"
+              onClick={() => setMenuOpen(false)}
+              className="block px-4 py-2 hover:bg-[#6C6E3D] rounded-[10px] text-[#F9F2EA] transition-all text-mint-sm"
+            >
+              Quranic Vocabs
             </Link>
             <Link
               href="/about"
