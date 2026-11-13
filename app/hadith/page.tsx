@@ -56,84 +56,6 @@ export default function HadithIndexPage() {
       isAvailable: false,
       badge: "Coming Soon",
     },
-    {
-      id: "nasai",
-      title: "Sunan an-Nasa'i",
-      arabicTitle: "سنن النسائي",
-      compiler: "Imam Ahmad bin Shu'ayb an-Nasa'i",
-      compilerDates: "214–303 AH",
-      hadithCount: "~5,760 Hadiths",
-      sectionsCount: "51 Books",
-      description:
-        "Al-Sunan al-Sughra, renowned for its rigorous scrutiny of narrators, subtle legal distinctions, and comprehensive chapters on acts of worship and ritual purity.",
-      isAvailable: false,
-      badge: "Coming Soon",
-    },
-    {
-      id: "abudawud",
-      title: "Sunan Abi Dawud",
-      arabicTitle: "سنن أبي داود",
-      compiler: "Imam Abu Dawud Sulayman as-Sijistani",
-      compilerDates: "202–275 AH",
-      hadithCount: "~5,270 Hadiths",
-      sectionsCount: "43 Books",
-      description:
-        "A foundational reference work in Islamic jurisprudence (Fiqh), bringing together traditions that form the legal basis of worship, transactions, and justice.",
-      isAvailable: false,
-      badge: "Coming Soon",
-    },
-    {
-      id: "tirmidhi",
-      title: "Jami' at-Tirmidhi",
-      arabicTitle: "جامع الترمذي",
-      compiler: "Imam Abu Isa Muhammad at-Tirmidhi",
-      compilerDates: "209–279 AH",
-      hadithCount: "~3,950 Hadiths",
-      sectionsCount: "49 Books",
-      description:
-        "Famous for pioneering clear authenticity ratings (Sahih, Hasan, Da'if) for each tradition, as well as preserving the early consensus and juristic disagreements of the Sahabah.",
-      isAvailable: false,
-      badge: "Coming Soon",
-    },
-    {
-      id: "ibnmajah",
-      title: "Sunan Ibn Majah",
-      arabicTitle: "سنن ابن ماجه",
-      compiler: "Imam Muhammad bin Yazid Ibn Majah",
-      compilerDates: "209–273 AH",
-      hadithCount: "~4,340 Hadiths",
-      sectionsCount: "37 Books",
-      description:
-        "The sixth work in the classical Kutub al-Sittah canon, offering valuable supplementary narrations and unique traditions organized with great clarity.",
-      isAvailable: false,
-      badge: "Coming Soon",
-    },
-    {
-      id: "malik",
-      title: "Muwatta Malik",
-      arabicTitle: "موطأ الإمام مالك",
-      compiler: "Imam Malik bin Anas",
-      compilerDates: "93–179 AH",
-      hadithCount: "~1,850 Hadiths",
-      sectionsCount: "61 Books",
-      description:
-        "The earliest surviving compilation of legal and Prophetic traditions, reflecting the living Sunnah and practice ('Amal) of the scholars of Madinah al-Munawwarah.",
-      isAvailable: false,
-      badge: "Coming Soon",
-    },
-    {
-      id: "ahmad",
-      title: "Musnad Ahmad",
-      arabicTitle: "مسند الإمام أحمد بن حنبل",
-      compiler: "Imam Ahmad bin Hanbal",
-      compilerDates: "164–241 AH",
-      hadithCount: "~27,000 Hadiths",
-      sectionsCount: "Musnad Format",
-      description:
-        "A vast, encyclopedic compilation arranged companion by companion (Musnad), preserving one of the largest authentic textual repositories in Islamic scholarship.",
-      isAvailable: false,
-      badge: "Coming Soon",
-    },
   ];
 
   return (
@@ -172,7 +94,7 @@ export default function HadithIndexPage() {
 
           <div className="shrink-0 flex items-center gap-3">
             <span className="text-xs font-semibold px-3 py-1.5 rounded-full bg-[#FFFFFF] border border-[#E8DFC8] text-[#53542F] shadow-2xs">
-              1 Active &bull; 7 In Editorial Review
+              1 Active &bull; 1 In Editorial Review
             </span>
           </div>
         </div>
