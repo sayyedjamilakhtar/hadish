@@ -33,7 +33,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className="w-full bg-[#F9F2EA] text-[#2C2A24] border-b border-[#E8DFC8] sticky top-0 z-50 print:hidden shadow-[0_1px_3px_rgba(0,0,0,0.04)]">
+    <header className="w-full bg-[#FFFFFF]/95 backdrop-blur-md text-[#2C2A24] border-b border-[#E8DFC8] sticky top-0 z-50 print:hidden shadow-[0_1px_4px_rgba(0,0,0,0.03)]">
       <div className="w-full px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -59,10 +59,10 @@ export default function Navbar() {
               Home
             </Link>
             <Link
-              href="/#books"
+              href="/hadith"
               className="text-[#5E3B28] hover:text-[#000000] hover:bg-[#5E3B28]/8 transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 rounded-[8px] px-3 py-1.5"
             >
-              Books
+              Hadith
             </Link>
             <Link
               href="/quranic-vocabs"
@@ -91,29 +91,31 @@ export default function Navbar() {
 
             {/* Dark Language Switcher Pill */}
             <div
-              className="flex items-center bg-[#53542F] p-[3px] rounded-[999px] border border-[#3E4022] shadow-sm ml-1"
+              className="flex items-center bg-[#53542F] p-[2px] rounded-[999px] border border-[#3E4022] shadow-sm ml-1"
               role="group"
               aria-label="Language selection"
             >
               <button
                 type="button"
                 onClick={() => switchLanguage("urdu")}
-                className={`px-3 py-1 text-mint-xs font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 ${lang === "urdu"
-                  ? "bg-[#F9F2EA] text-[#53542F] font-bold shadow-sm"
-                  : "text-[#F9F2EA]/85 hover:text-[#FFFFFF]"
-                  }`}
+                className={`px-2.5 py-1 text-mint-xs font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 ${
+                  lang === "urdu"
+                    ? "bg-[#F9F2EA] text-[#53542F] font-bold shadow-sm"
+                    : "text-[#F9F2EA]/85 hover:text-[#FFFFFF]"
+                }`}
               >
-                Urdu (Hinglish)
+                Urdu
               </button>
               <button
                 type="button"
                 onClick={() => switchLanguage("english")}
-                className={`px-3 py-1 text-mint-xs font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 ${lang === "english"
-                  ? "bg-[#F9F2EA] text-[#53542F] font-bold shadow-sm"
-                  : "text-[#F9F2EA]/85 hover:text-[#FFFFFF]"
-                  }`}
+                className={`px-2.5 py-1 text-mint-xs font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 ${
+                  lang === "english"
+                    ? "bg-[#F9F2EA] text-[#53542F] font-bold shadow-sm"
+                    : "text-[#F9F2EA]/85 hover:text-[#FFFFFF]"
+                }`}
               >
-                English
+                EN
               </button>
             </div>
           </nav>
@@ -124,20 +126,22 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => switchLanguage("urdu")}
-                className={`px-2 py-1 rounded-[999px] font-medium transition-all ${lang === "urdu"
-                  ? "bg-[#F9F2EA] text-[#53542F] font-bold"
-                  : "text-[#F9F2EA]/85"
-                  }`}
+                className={`px-2 py-1 rounded-[999px] font-medium transition-all ${
+                  lang === "urdu"
+                    ? "bg-[#F9F2EA] text-[#53542F] font-bold"
+                    : "text-[#F9F2EA]/85"
+                }`}
               >
                 Urdu
               </button>
               <button
                 type="button"
                 onClick={() => switchLanguage("english")}
-                className={`px-2 py-1 rounded-[999px] font-medium transition-all ${lang === "english"
-                  ? "bg-[#F9F2EA] text-[#53542F] font-bold"
-                  : "text-[#F9F2EA]/85"
-                  }`}
+                className={`px-2 py-1 rounded-[999px] font-medium transition-all ${
+                  lang === "english"
+                    ? "bg-[#F9F2EA] text-[#53542F] font-bold"
+                    : "text-[#F9F2EA]/85"
+                }`}
               >
                 EN
               </button>
@@ -179,7 +183,7 @@ export default function Navbar() {
         {/* Mobile menu */}
         {menuOpen && (
           <nav
-            className="md:hidden border-t border-[#E8DFC8] bg-[#F9F2EA] px-2 py-3 space-y-2 shadow-md rounded-b-[12px]"
+            className="md:hidden border-t border-[#E8DFC8] bg-[#FFFFFF] px-2 py-3 space-y-2 shadow-md rounded-b-[12px]"
             aria-label="Mobile navigation"
           >
             <Link
@@ -190,11 +194,11 @@ export default function Navbar() {
               Home
             </Link>
             <Link
-              href="/#books"
+              href="/hadith"
               onClick={() => setMenuOpen(false)}
               className="block px-3.5 py-2 hover:bg-[#5E3B28]/10 rounded-[10px] text-[#5E3B28] font-medium transition-all text-mint-sm"
             >
-              Books
+              Hadith
             </Link>
             <Link
               href="/quranic-vocabs"

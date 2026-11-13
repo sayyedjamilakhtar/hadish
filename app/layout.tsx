@@ -3,6 +3,7 @@ import { Amiri, Instrument_Serif, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import AppShell from "@/components/AppShell";
+import SiteFooter from "@/components/SiteFooter";
 import { getAllBooks } from "@/lib/data";
 import { getAllVocabWords, getVocabCategories } from "@/lib/vocabs";
 
@@ -64,17 +65,7 @@ export default function RootLayout({
         >
           {children}
         </AppShell>
-        <footer className="border-t border-[#53542F]/20 bg-[#F9F2EA] py-10 text-center print:hidden">
-          <p className="font-arabic text-xl text-[#53542F] mb-2 font-bold" dir="rtl">
-            بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
-          </p>
-          <p className="text-mint-sm text-[#5E3B28] font-medium">
-            Hadish — Sahih al-Bukhari Hinglish edition &bull; Sirf Allah ki raza ke liye
-          </p>
-          <p className="font-arabic text-xl text-[#53542F] mb-2 font-bold">
-            Created by Sayyed Rahil
-          </p>
-        </footer>
+        <SiteFooter />
       </body>
     </html>
   );
