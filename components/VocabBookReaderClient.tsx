@@ -576,7 +576,12 @@ export default function VocabBookReaderClient({
                             <span className="text-[11px] bg-[#F9F2EA] text-[#5E3B28] px-2 py-0.5 rounded-[999px]">
                               {word.frequency.toLocaleString()}&times;
                             </span>
-                            <ArabicSpeakButton arabic={word.arabic} isUrdu={isUrdu} compact />
+                            <ArabicSpeakButton
+                              arabic={word.arabic}
+                              isUrdu={isUrdu}
+                              compact
+                              wordRank={word.rank}
+                            />
                           </div>
 
                           <div className="font-serif-mint text-xl break-words">

@@ -75,7 +75,12 @@ export default function VocabWordCard({
         </div>
 
         <div className="flex items-center gap-1.5">
-          <ArabicSpeakButton arabic={word.arabic} isUrdu={isUrdu} compact />
+          <ArabicSpeakButton
+            arabic={word.arabic}
+            isUrdu={isUrdu}
+            compact
+            wordRank={word.rank}
+          />
 
           {onToggleBookmark && (
             <button

@@ -88,7 +88,12 @@ export default function VocabRevisionClient({ words }: { words: VocabWord[] }) {
               {currentDue.transliteration}
             </div>
             <div className="flex justify-center pt-1">
-              <ArabicSpeakButton arabic={currentDue.arabic} isUrdu={isUrdu} compact />
+              <ArabicSpeakButton
+                arabic={currentDue.arabic}
+                isUrdu={isUrdu}
+                compact
+                wordRank={currentDue.rank}
+              />
             </div>
           </div>
 

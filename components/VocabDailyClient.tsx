@@ -181,7 +181,11 @@ export default function VocabDailyClient({ words }: { words: VocabWord[] }) {
                 )}
               </div>
               <div className="flex justify-center">
-                <ArabicSpeakButton arabic={currentWord.arabic} isUrdu={isUrdu} />
+                <ArabicSpeakButton
+                  arabic={currentWord.arabic}
+                  isUrdu={isUrdu}
+                  wordRank={currentWord.rank}
+                />
               </div>
             </div>
 

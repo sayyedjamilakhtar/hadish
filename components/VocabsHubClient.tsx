@@ -6,6 +6,7 @@ import { VocabCategory, VocabWord } from "@/types";
 import { useHadishLang, useWordbookStore } from "@/lib/useVocabPreferences";
 import { VOCAB_TARGET_TOTAL } from "@/lib/vocabs";
 import VocabWordCard from "./VocabWordCard";
+import VocabCatalogCard from "./VocabCatalogCard";
 
 interface VocabsHubClientProps {
   categories: VocabCategory[];
@@ -39,7 +40,8 @@ export default function VocabsHubClient({
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [sortBy, setSortBy] = useState<SortOption>("rank");
   const [showBothLanguages, setShowBothLanguages] = useState(true);
-  const [visibleLimit, setVisibleLimit] = useState<number>(60);
+  const [visibleLimit, setVisibleLimit] = useState<number>(120);
+  const [viewMode, setViewMode] = useState<"grid" | "detailed">("grid");
 
   const categoryMap = useMemo(() => {
     const map = new Map<string, VocabCategory>();
@@ -521,152 +523,175 @@ export default function VocabsHubClient({
         </div>
       </section>
 
-      {/* ALL 600 WORDS EXPLORER */}
+      {/* ALL 600 WORDS CATALOG EXPLORER */}
       <section id="explorer" className="space-y-4 scroll-mt-20">
-        <div className="rounded-[16px] bg-[#F9F2EA]/70 border border-[#53542F]/15 p-4 sm:p-5 space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="rounded-[20px] bg-[#FFFFFF] border border-[#53542F]/20 p-5 sm:p-7 space-y-5 shadow-xs">
+          {/* Catalog Top Header: Title & Counter on Left, Search Input on Right */}
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#53542F]/15 pb-5">
             <div>
-              <h2 className="font-serif-mint text-2xl text-[#000000]">
-                {isUrdu
-                  ? `Tamam ${words.length} Quranic Alfaaz Explore Karein`
-                  : `Explore All ${words.length} Quranic Words`}
+              <div className="text-[11px] font-bold uppercase tracking-widest text-[#5E3B28]/90">
+                Full Lexicon &bull; 600 Verified Quranic Words
+              </div>
+              <h2 className="font-serif-mint text-3xl sm:text-4xl text-[#000000] font-normal mt-1">
+                {isUrdu ? "Quranic Vocabulary Catalog" : "Quranic Vocabulary Catalog"}
               </h2>
-              <p className="text-mint-xs text-[#5E3B28]">
-                {isUrdu
-                  ? "Kisi bhi lafz ke number ya Arabic par click karke uska mukammal Word Detail safha kholein."
-                  : "Search by Arabic, transliteration, English, Roman Urdu, root, or Ayah reference."}
+              <p className="text-mint-sm text-[#5E3B28] mt-1 font-medium">
+                Showing <span className="font-bold text-[#000000]">{filteredWords.length}</span> of{" "}
+                <span className="font-bold text-[#000000]">{words.length}</span> words
               </p>
             </div>
 
-            <button
-              type="button"
-              onClick={() => setShowBothLanguages((v) => !v)}
-              aria-pressed={showBothLanguages}
-              className={`rounded-[999px] px-3.5 py-1.5 text-mint-xs font-semibold border transition-colors cursor-pointer ${
-                showBothLanguages
-                  ? "bg-[#53542F] text-[#F9F2EA] border-[#53542F]"
-                  : "bg-[#FFFFFF] text-[#5E3B28] border-[#53542F]/20"
-              }`}
-            >
-              {showBothLanguages
-                ? "Showing EN + Hinglish"
-                : "Show Single Language"}
-            </button>
-          </div>
-
-          {/* Search & Selectors */}
-          <div className="grid gap-3 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
-            <input
-              type="search"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder={
-                isUrdu
-                  ? "Search karein (e.g. Rabb, Allah, ر ب ب, Qul, #5)..."
-                  : "Search Arabic, transliteration, meaning, root, #rank..."
-              }
-              aria-label="Search Quranic vocabulary"
-              className="w-full rounded-[12px] bg-[#FFFFFF] border border-[#53542F]/20 px-3.5 py-2 text-mint-sm text-[#000000] placeholder:text-[#5E3B28]/60 focus:outline-2 focus:outline-[#53542F]"
-            />
-
-            <select
-              value={selectedCategory}
-              onChange={(e) => setSelectedCategory(e.target.value)}
-              aria-label="Filter by chapter"
-              className="rounded-[12px] bg-[#FFFFFF] border border-[#53542F]/20 px-3 py-2 text-mint-sm text-[#000000]"
-            >
-              <option value="all">
-                {isUrdu
-                  ? `Sabhi Chapters (1–${categories.length})`
-                  : `All Chapters (1–${categories.length})`}
-              </option>
-              {categories.map((c) => (
-                <option key={c.slug} value={c.slug}>
-                  {c.num}. {isUrdu ? c.hinglishTitle : c.title}
-                </option>
-              ))}
-            </select>
-
-            <select
-              value={posFilter}
-              onChange={(e) => setPosFilter(e.target.value as PosFilter)}
-              aria-label="Filter by part of speech"
-              className="rounded-[12px] bg-[#FFFFFF] border border-[#53542F]/20 px-3 py-2 text-mint-sm text-[#000000]"
-            >
-              <option value="all">
-                {isUrdu ? "Sabhi Aqsam (POS)" : "All Categories (POS)"}
-              </option>
-              <option value="particle">
-                {isUrdu ? "Harf / Zameer (Particle)" : "Particle"}
-              </option>
-              <option value="noun">{isUrdu ? "Ism (Noun)" : "Noun"}</option>
-              <option value="verb">{isUrdu ? "Fe'l (Verb)" : "Verb"}</option>
-            </select>
-
-            <select
-              value={sortBy}
-              onChange={(e) => setSortBy(e.target.value as SortOption)}
-              aria-label="Sort vocabulary"
-              className="rounded-[12px] bg-[#FFFFFF] border border-[#53542F]/20 px-3 py-2 text-mint-sm text-[#000000]"
-            >
-              <option value="rank">
-                {isUrdu
-                  ? `Sort: Easy Learning Order (#1–#${words.length})`
-                  : `Sort: Learning Order (#1–#${words.length})`}
-              </option>
-              <option value="frequency">
-                {isUrdu ? "Sort: Sabse Zyada Repeat" : "Sort: Highest Frequency"}
-              </option>
-              <option value="alphabetical">
-                {isUrdu ? "Sort: A–Z Transliteration" : "Sort: A–Z Transliteration"}
-              </option>
-            </select>
-          </div>
-
-          {/* Status Filter Pills */}
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex flex-wrap gap-1.5" role="group" aria-label="Word learning status">
-              {(
-                [
-                  { id: "all", label: isUrdu ? "Sabhi" : "All" },
-                  { id: "to-learn", label: isUrdu ? "Naye Alfaaz" : "To Learn" },
-                  { id: "learned", label: isUrdu ? "Yaad Shuda" : "Learned" },
-                  {
-                    id: "revision",
-                    label: isUrdu
-                      ? `Revision (${revisionRanks.length})`
-                      : `Needs Revision (${revisionRanks.length})`,
-                  },
-                  {
-                    id: "bookmarked",
-                    label: isUrdu
-                      ? `Bookmarked (${state.bookmarks.length})`
-                      : `Bookmarked (${state.bookmarks.length})`,
-                  },
-                ] as { id: StatusFilter; label: string }[]
-              ).map((tab) => (
+            {/* Search Input matching design mockup */}
+            <div className="relative w-full md:w-80 lg:w-96">
+              <span className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#5E3B28]/60">
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                  />
+                </svg>
+              </span>
+              <input
+                type="search"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder={
+                  isUrdu
+                    ? "Search Arabic, English, Urdu, or root..."
+                    : "Search Arabic, English, Urdu, or root..."
+                }
+                aria-label="Search Quranic vocabulary catalog"
+                className="w-full rounded-[12px] bg-[#FFFFFF] border border-[#53542F]/25 pl-9 pr-8 py-2 text-mint-sm text-[#000000] placeholder:text-[#5E3B28]/60 focus:outline-2 focus:outline-[#53542F] transition-all"
+              />
+              {search && (
                 <button
-                  key={tab.id}
                   type="button"
-                  onClick={() => setStatusFilter(tab.id)}
-                  className={`rounded-[999px] px-3 py-1 text-mint-xs font-semibold border transition-colors cursor-pointer ${
-                    statusFilter === tab.id
-                      ? "bg-[#53542F] text-[#F9F2EA] border-[#53542F]"
-                      : "bg-[#FFFFFF] text-[#5E3B28] border-[#53542F]/15 hover:border-[#53542F]/40"
-                  }`}
+                  onClick={() => setSearch("")}
+                  className="absolute inset-y-0 right-0 pr-2.5 flex items-center text-xs text-[#5E3B28]/60 hover:text-[#000000] cursor-pointer"
+                  aria-label="Clear search"
                 >
-                  {tab.label}
+                  ✕
                 </button>
-              ))}
+              )}
+            </div>
+          </div>
+
+          {/* Unified Filters & Controls Strip */}
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            {/* Left Filter Dropdowns */}
+            <div className="flex flex-wrap items-center gap-2.5 flex-1 min-w-0">
+              {/* Chapter Select */}
+              <select
+                value={selectedCategory}
+                onChange={(e) => setSelectedCategory(e.target.value)}
+                aria-label="Filter by chapter"
+                className="rounded-[10px] bg-[#FFFFFF] border border-[#53542F]/25 px-3 py-1.5 text-mint-xs font-medium text-[#000000] cursor-pointer hover:border-[#53542F] focus:outline-2 focus:outline-[#53542F]"
+              >
+                <option value="all">
+                  {`All ${categories.length} Chapters`}
+                </option>
+                {categories.map((c) => (
+                  <option key={c.slug} value={c.slug}>
+                    Ch {c.num}: {c.title}
+                  </option>
+                ))}
+              </select>
+
+              {/* Part of Speech Select */}
+              <select
+                value={posFilter}
+                onChange={(e) => setPosFilter(e.target.value as PosFilter)}
+                aria-label="Filter by part of speech"
+                className="rounded-[10px] bg-[#FFFFFF] border border-[#53542F]/25 px-3 py-1.5 text-mint-xs font-medium text-[#000000] cursor-pointer hover:border-[#53542F] focus:outline-2 focus:outline-[#53542F]"
+              >
+                <option value="all">All Parts of Speech</option>
+                <option value="noun">Ism (Noun / Name)</option>
+                <option value="verb">Fi&apos;l (Verb / Action)</option>
+                <option value="particle">Harf (Particle)</option>
+              </select>
+
+              {/* Learning State Select */}
+              <select
+                value={statusFilter}
+                onChange={(e) => setStatusFilter(e.target.value as StatusFilter)}
+                aria-label="Filter by learning state"
+                className="rounded-[10px] bg-[#FFFFFF] border border-[#53542F]/25 px-3 py-1.5 text-mint-xs font-medium text-[#000000] cursor-pointer hover:border-[#53542F] focus:outline-2 focus:outline-[#53542F]"
+              >
+                <option value="all">All Learning States</option>
+                <option value="to-learn">Not Started</option>
+                <option value="revision">
+                  Needs Revision ({revisionRanks.length})
+                </option>
+                <option value="learned">Memorized ({learnedCount})</option>
+                <option value="bookmarked">
+                  Bookmarked ({state.bookmarks.length})
+                </option>
+              </select>
             </div>
 
-            <span className="text-mint-xs text-[#5E3B28] tabular-nums">
-              {filteredWords.length} {isUrdu ? "alfaaz nazar aa rahe hain" : "words shown"}
-            </span>
+            {/* Right Controls: Sort & View Mode Toggle */}
+            <div className="flex items-center gap-2 shrink-0">
+              <span className="text-mint-xs text-[#5E3B28] font-medium hidden sm:inline">
+                Sort:
+              </span>
+              <select
+                value={sortBy}
+                onChange={(e) => setSortBy(e.target.value as SortOption)}
+                aria-label="Sort vocabulary catalog"
+                className="rounded-[10px] bg-[#FFFFFF] border border-[#53542F]/25 px-3 py-1.5 text-mint-xs font-medium text-[#000000] cursor-pointer hover:border-[#53542F] focus:outline-2 focus:outline-[#53542F]"
+              >
+                <option value="rank">Word Order (#1 &ndash; #{words.length})</option>
+                <option value="frequency">Quran Frequency (High &ndash; Low)</option>
+                <option value="alphabetical">Alphabetical (A &ndash; Z)</option>
+              </select>
+
+              {/* View Mode Toggle Button */}
+              <div
+                className="inline-flex items-center rounded-[10px] bg-[#F9F2EA] border border-[#53542F]/25 p-0.5"
+                role="group"
+                aria-label="Catalog view style"
+              >
+                <button
+                  type="button"
+                  onClick={() => setViewMode("grid")}
+                  aria-pressed={viewMode === "grid"}
+                  title="Compact Focus Cards Grid (4 columns)"
+                  className={`p-1.5 rounded-[8px] transition-all cursor-pointer ${
+                    viewMode === "grid"
+                      ? "bg-[#53542F] text-[#F9F2EA] shadow-2xs"
+                      : "text-[#5E3B28] hover:text-[#000000]"
+                  }`}
+                >
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                    <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setViewMode("detailed")}
+                  aria-pressed={viewMode === "detailed"}
+                  title="Detailed Study Cards with Ayah Examples & Tips"
+                  className={`p-1.5 rounded-[8px] transition-all cursor-pointer ${
+                    viewMode === "detailed"
+                      ? "bg-[#53542F] text-[#F9F2EA] shadow-2xs"
+                      : "text-[#5E3B28] hover:text-[#000000]"
+                  }`}
+                >
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z" />
+                  </svg>
+                </button>
+              </div>
+            </div>
           </div>
         </div>
 
-        {/* Word List */}
+        {/* Word Cards Display: 4-Column Grid Mode vs Detailed Study Cards Mode */}
         {filteredWords.length === 0 ? (
           <div className="rounded-[16px] bg-[#FFFFFF] border border-[#53542F]/15 p-8 text-center space-y-2">
             <p className="font-serif-mint text-xl text-[#000000]">
@@ -675,7 +700,7 @@ export default function VocabsHubClient({
             <p className="text-mint-sm text-[#5E3B28]">
               {isUrdu
                 ? "Apna search ya filter reset karke dubara koshish karein."
-                : "Try clearing your search query or switching status filters."}
+                : "Try clearing your search query or switching filters."}
             </p>
             <button
               type="button"
@@ -690,7 +715,53 @@ export default function VocabsHubClient({
               {isUrdu ? "Filters Reset Karein" : "Reset Filters"}
             </button>
           </div>
+        ) : viewMode === "grid" ? (
+          /* The 4-Column Focus Card Grid matching the user's mockup */
+          <div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+              {filteredWords.slice(0, visibleLimit).map((word) => {
+                const cat = categoryMap.get(word.categorySlug);
+                return (
+                  <VocabCatalogCard
+                    key={word.rank}
+                    word={word}
+                    categoryNum={cat ? cat.num : 1}
+                    isUrdu={isUrdu}
+                    isBookmarked={bookmarkSet.has(word.rank)}
+                    isMemorized={learnedSet.has(word.rank)}
+                    onToggleBookmark={toggleBookmark}
+                    onToggleMemorized={toggleLearned}
+                  />
+                );
+              })}
+            </div>
+
+            {/* Pagination / Load More Controls */}
+            {filteredWords.length > visibleLimit && (
+              <div className="pt-6 flex flex-wrap items-center justify-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => setVisibleLimit((prev) => prev + 60)}
+                  className="rounded-[999px] bg-[#53542F] hover:bg-[#6C6E3D] text-[#F9F2EA] px-6 py-2.5 text-mint-sm font-semibold cursor-pointer transition-colors shadow-xs"
+                >
+                  {isUrdu
+                    ? `Agle 60 Alfaaz Load Karein (${visibleLimit} / ${filteredWords.length})`
+                    : `Load Next 60 Words (${visibleLimit} / ${filteredWords.length})`}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setVisibleLimit(filteredWords.length)}
+                  className="rounded-[999px] bg-[#F9F2EA] hover:bg-[#53542F]/10 text-[#5E3B28] border border-[#53542F]/25 px-6 py-2.5 text-mint-sm font-semibold cursor-pointer transition-colors"
+                >
+                  {isUrdu
+                    ? `Sabhi ${filteredWords.length} Alfaaz Dikhayein (Show All)`
+                    : `Show All ${filteredWords.length} Words`}
+                </button>
+              </div>
+            )}
+          </div>
         ) : (
+          /* Detailed Study Cards Mode (with Ayah example, memory tip & study links) */
           <div className="space-y-4">
             {filteredWords.slice(0, visibleLimit).map((word) => {
               const cat = categoryMap.get(word.categorySlug);
@@ -713,24 +784,24 @@ export default function VocabsHubClient({
             })}
 
             {filteredWords.length > visibleLimit && (
-              <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
+              <div className="pt-6 flex flex-wrap items-center justify-center gap-3">
                 <button
                   type="button"
                   onClick={() => setVisibleLimit((prev) => prev + 60)}
-                  className="rounded-[999px] bg-[#53542F] hover:bg-[#6C6E3D] text-[#F9F2EA] px-6 py-2.5 text-mint-sm font-semibold cursor-pointer transition-colors"
+                  className="rounded-[999px] bg-[#53542F] hover:bg-[#6C6E3D] text-[#F9F2EA] px-6 py-2.5 text-mint-sm font-semibold cursor-pointer transition-colors shadow-xs"
                 >
                   {isUrdu
-                    ? `Agle 60 Alfaaz Dikhayein (${visibleLimit} / ${filteredWords.length})`
+                    ? `Agle 60 Alfaaz Load Karein (${visibleLimit} / ${filteredWords.length})`
                     : `Load Next 60 Words (${visibleLimit} / ${filteredWords.length})`}
                 </button>
                 <button
                   type="button"
                   onClick={() => setVisibleLimit(filteredWords.length)}
-                  className="rounded-[999px] bg-[#F9F2EA] hover:bg-[#53542F]/10 text-[#5E3B28] border border-[#53542F]/25 px-5 py-2.5 text-mint-sm font-semibold cursor-pointer transition-colors"
+                  className="rounded-[999px] bg-[#F9F2EA] hover:bg-[#53542F]/10 text-[#5E3B28] border border-[#53542F]/25 px-6 py-2.5 text-mint-sm font-semibold cursor-pointer transition-colors"
                 >
                   {isUrdu
-                    ? `Sabhi ${filteredWords.length} Dikhayein`
-                    : `Show All ${filteredWords.length}`}
+                    ? `Sabhi ${filteredWords.length} Alfaaz Dikhayein (Show All)`
+                    : `Show All ${filteredWords.length} Words`}
                 </button>
               </div>
             )}

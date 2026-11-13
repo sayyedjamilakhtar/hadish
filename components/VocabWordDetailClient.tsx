@@ -156,7 +156,11 @@ export default function VocabWordDetailClient({
               </div>
             </div>
 
-            <ArabicSpeakButton arabic={word.arabic} isUrdu={isUrdu} />
+            <ArabicSpeakButton
+              arabic={word.arabic}
+              isUrdu={isUrdu}
+              wordRank={word.rank}
+            />
           </div>
         </div>
 

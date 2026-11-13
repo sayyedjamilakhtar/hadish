@@ -508,7 +508,12 @@ export default function VocabFlashcardsClient({
                       &larr; Prev
                     </button>
 
-                    <ArabicSpeakButton arabic={currentWord.arabic} isUrdu={isUrdu} compact />
+                    <ArabicSpeakButton
+                      arabic={currentWord.arabic}
+                      isUrdu={isUrdu}
+                      compact
+                      wordRank={currentWord.rank}
+                    />
 
                     <button
                       type="button"
