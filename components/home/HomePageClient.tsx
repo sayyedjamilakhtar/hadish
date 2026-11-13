@@ -767,7 +767,7 @@ export default function HomePageClient({
                     onClick={() => setFeedbackOpen(true)}
                     className="hover:text-[#53542F] transition-colors text-left cursor-pointer"
                   >
-                    Feedback &amp; Error Report
+                    Contact Us &amp; Feedback
                   </button>
                 </li>
               </ul>

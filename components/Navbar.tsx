@@ -33,7 +33,8 @@ export default function Navbar() {
   };
 
   return (
-    <header className="w-full bg-[#FFFFFF]/95 backdrop-blur-md text-[#2C2A24] border-b border-[#E8DFC8] sticky top-0 z-50 print:hidden shadow-[0_1px_4px_rgba(0,0,0,0.03)]">
+    <>
+      <header className="w-full bg-[#FFFFFF]/95 backdrop-blur-md text-[#2C2A24] border-b border-[#E8DFC8] sticky top-0 z-50 print:hidden shadow-[0_1px_4px_rgba(0,0,0,0.03)]">
       <div className="w-full px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -77,7 +78,7 @@ export default function Navbar() {
               About Us
             </Link>
 
-            {/* Dark Feedback Button */}
+            {/* Dark Contact Us Button */}
             <button
               type="button"
               onClick={() => setFeedbackOpen(true)}
@@ -86,7 +87,7 @@ export default function Navbar() {
               <svg className="w-3.5 h-3.5 text-[#B99A5B]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
               </svg>
-              <span>Feedback</span>
+              <span>Contact Us</span>
             </button>
 
             {/* Dark Language Switcher Pill */}
@@ -225,13 +226,14 @@ export default function Navbar() {
               <svg className="w-4 h-4 text-[#B99A5B]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
               </svg>
-              <span>Feedback &amp; Report</span>
+              <span>Contact Us</span>
             </button>
           </nav>
         )}
       </div>
+    </header>
 
       <FeedbackModal isOpen={feedbackOpen} onClose={() => setFeedbackOpen(false)} />
-    </header>
+    </>
   );
 }
