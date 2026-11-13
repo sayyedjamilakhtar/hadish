@@ -163,7 +163,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
                   role="tab"
                   aria-selected={activeTab === "sections"}
                   onClick={() => handleTabSwitch("sections")}
-                  className={`flex-1 min-w-0 truncate py-1.5 px-2.5 rounded-[999px] text-mint-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+                  className={`flex-1 min-w-0 truncate py-1.5 px-2.5 rounded-[999px] text-mint-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${
                     activeTab === "sections"
                       ? "bg-[#FFFFFF] text-[#53542F] shadow-xs"
                       : "text-[#5E3B28]/80 hover:text-[#000000]"
@@ -177,7 +177,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
                   role="tab"
                   aria-selected={activeTab === "chapters"}
                   onClick={() => handleTabSwitch("chapters")}
-                  className={`flex-1 min-w-0 truncate py-1.5 px-2.5 rounded-[999px] text-mint-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+                  className={`flex-1 min-w-0 truncate py-1.5 px-2.5 rounded-[999px] text-mint-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${
                     activeTab === "chapters"
                       ? "bg-[#FFFFFF] text-[#53542F] shadow-xs"
                       : "text-[#5E3B28]/80 hover:text-[#000000]"
@@ -197,7 +197,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
             <button
               type="button"
               onClick={() => setMobileDrawerOpen(false)}
-              className="p-1.5 rounded-[10px] text-[#5E3B28] hover:bg-[#F9F2EA] transition-colors shrink-0 focus-visible:outline-2 focus-visible:outline-[#0000EE]"
+              className="p-1.5 rounded-[10px] text-[#5E3B28] hover:bg-[#F9F2EA] transition-colors shrink-0 focus-visible:outline-2 focus-visible:outline-[#B99A5B]"
               aria-label="Close navigation panel"
             >
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -208,7 +208,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
             <button
               type="button"
               onClick={() => setDesktopCollapsed(true)}
-              className="p-1.5 rounded-[10px] text-[#5E3B28]/80 hover:text-[#53542F] hover:bg-[#F9F2EA] transition-colors shrink-0 focus-visible:outline-2 focus-visible:outline-[#0000EE]"
+              className="p-1.5 rounded-[10px] text-[#5E3B28]/80 hover:text-[#53542F] hover:bg-[#F9F2EA] transition-colors shrink-0 focus-visible:outline-2 focus-visible:outline-[#B99A5B]"
               title="Collapse sidebar"
               aria-label="Collapse sidebar"
             >
@@ -271,7 +271,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
           <Link
             href={`/bukhari/${matchingHadithBook.num}#hadith-${numericQuery}`}
             onClick={() => setMobileDrawerOpen(false)}
-            className="flex items-center justify-between gap-2 text-mint-xs font-semibold text-[#53542F] hover:text-[#0000EE] transition-colors"
+            className="flex items-center justify-between gap-2 text-mint-xs font-semibold text-[#53542F] hover:text-[#B99A5B] transition-colors"
           >
             <span>
               Hadith #{numericQuery} &rarr; Book {matchingHadithBook.num}
@@ -299,7 +299,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
                   href={`/bukhari/${book.num}`}
                   onClick={() => setMobileDrawerOpen(false)}
                   aria-current={isCurrentBook ? "page" : undefined}
-                  className={`flex items-center gap-3 px-2.5 py-2.5 rounded-[12px] transition-all group focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+                  className={`flex items-center gap-3 px-2.5 py-2.5 rounded-[12px] transition-all group focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${
                     isCurrentBook
                       ? "bg-[#F9F2EA] border border-[#53542F]/30 shadow-2xs"
                       : "hover:bg-[#F9F2EA]/60 border border-transparent"
@@ -369,7 +369,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
                     type="button"
                     onClick={() => scrollToChapter(chap.num)}
                     aria-current={isActiveChap ? "location" : undefined}
-                    className={`w-full text-left flex items-start gap-2.5 px-2.5 py-2.5 rounded-[12px] transition-all cursor-pointer group focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+                    className={`w-full text-left flex items-start gap-2.5 px-2.5 py-2.5 rounded-[12px] transition-all cursor-pointer group focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${
                       isActiveChap
                         ? "bg-[#F9F2EA] border border-[#53542F]/35 shadow-2xs"
                         : "hover:bg-[#F9F2EA]/60 border border-transparent"
@@ -427,7 +427,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
             <button
               type="button"
               onClick={() => setDesktopCollapsed(false)}
-              className="flex items-center gap-1.5 bg-[#F9F2EA] hover:bg-[#53542F] text-[#53542F] hover:text-[#F9F2EA] border border-[#53542F]/25 px-3 py-2 rounded-[999px] text-mint-xs font-semibold shadow-sm transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0000EE]"
+              className="flex items-center gap-1.5 bg-[#F9F2EA] hover:bg-[#53542F] text-[#53542F] hover:text-[#F9F2EA] border border-[#53542F]/25 px-3 py-2 rounded-[999px] text-mint-xs font-semibold shadow-sm transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-[#B99A5B]"
               title="Open sections navigation panel"
               aria-label="Expand sidebar"
             >

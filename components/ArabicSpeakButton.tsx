@@ -199,7 +199,7 @@ export default function ArabicSpeakButton({
             ? "Arabic awaz sunein"
             : "Listen to smooth Arabic pronunciation"
         }
-        className={`inline-flex items-center gap-1.5 rounded-[999px] border px-2.5 py-1 text-[11px] font-semibold transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+        className={`inline-flex items-center gap-1.5 rounded-[999px] border px-2.5 py-1 text-[11px] font-semibold transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${
           isPlaying
             ? "bg-[#53542F] text-[#F9F2EA] border-[#53542F] shadow-xs animate-pulse ring-2 ring-[#B89352]/40"
             : "bg-[#F9F2EA] hover:bg-[#53542F] text-[#5E3B28] hover:text-[#F9F2EA] border-[#53542F]/20"
@@ -230,7 +230,7 @@ export default function ArabicSpeakButton({
               ? "Stop Arabic audio"
               : "Listen to high-quality Arabic pronunciation"
           }
-          className={`inline-flex items-center gap-2 rounded-[999px] px-4 py-2 text-mint-xs font-semibold transition-all cursor-pointer shadow-xs focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+          className={`inline-flex items-center gap-2 rounded-[999px] px-4 py-2 text-mint-xs font-semibold transition-all cursor-pointer shadow-xs focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${
             isPlaying
               ? "bg-[#53542F] text-[#F9F2EA] ring-2 ring-[#B89352]/40"
               : "bg-[#53542F] hover:bg-[#6C6E3D] text-[#F9F2EA]"

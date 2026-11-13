@@ -96,12 +96,12 @@ export async function POST(req: NextRequest) {
           ${feedbackEntry.userEmail ? `
           <tr>
             <td style="padding: 8px 0; color: #4b5563; font-weight: bold;">Sender Email:</td>
-            <td style="padding: 8px 0; color: #0000EE;"><a href="mailto:${feedbackEntry.userEmail}" style="color: #0000EE; text-decoration: underline;">${feedbackEntry.userEmail}</a></td>
+            <td style="padding: 8px 0; color: #B99A5B;"><a href="mailto:${feedbackEntry.userEmail}" style="color: #B99A5B; text-decoration: underline;">${feedbackEntry.userEmail}</a></td>
           </tr>` : ""}
           ${feedbackEntry.pageUrl ? `
           <tr>
             <td style="padding: 8px 0; color: #4b5563; font-weight: bold;">Page / Section URL:</td>
-            <td style="padding: 8px 0; color: #0000EE;"><a href="${feedbackEntry.pageUrl}" target="_blank" style="color: #0000EE; text-decoration: underline;">${feedbackEntry.pageUrl}</a></td>
+            <td style="padding: 8px 0; color: #B99A5B;"><a href="${feedbackEntry.pageUrl}" target="_blank" style="color: #B99A5B; text-decoration: underline;">${feedbackEntry.pageUrl}</a></td>
           </tr>` : ""}
           ${feedbackEntry.incorrectText ? `
           <tr>

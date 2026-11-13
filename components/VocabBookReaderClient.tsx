@@ -195,11 +195,11 @@ export default function VocabBookReaderClient({
         }`}
         aria-label="Breadcrumb"
       >
-        <Link href="/" className="hover:text-[#0000EE] transition-colors px-1">
+        <Link href="/" className="hover:text-[#B99A5B] transition-colors px-1">
           Home
         </Link>
         <span>/</span>
-        <Link href="/quranic-vocabs" className="hover:text-[#0000EE] transition-colors px-1">
+        <Link href="/quranic-vocabs" className="hover:text-[#B99A5B] transition-colors px-1">
           Quranic Vocabs
         </Link>
         <span>/</span>
@@ -638,7 +638,7 @@ export default function VocabBookReaderClient({
                             </button>
                             <Link
                               href={`/quranic-vocabs/word/${word.rank}`}
-                              className="text-[11px] font-semibold text-[#0000EE] hover:underline px-2 py-1"
+                              className="text-[11px] font-semibold text-[#B99A5B] hover:underline px-2 py-1"
                             >
                               Detail →
                             </Link>

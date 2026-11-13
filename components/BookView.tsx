@@ -86,14 +86,14 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
         <nav className="flex items-center gap-2 text-mint-xs sm:text-mint-sm text-[#5E3B28]" aria-label="Breadcrumb">
           <Link
             href="/"
-            className="hover:text-[#0000EE] transition-colors focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-1"
+            className="hover:text-[#B99A5B] transition-colors focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 rounded-[10px] px-1"
           >
             Home
           </Link>
           <span>/</span>
           <Link
             href="/bukhari"
-            className="hover:text-[#0000EE] transition-colors focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-1"
+            className="hover:text-[#B99A5B] transition-colors focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 rounded-[10px] px-1"
           >
             Sahih al-Bukhari
           </Link>
@@ -113,7 +113,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
           <button
             type="button"
             onClick={() => switchLanguage("urdu")}
-            className={`px-3 py-1 font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 ${
+            className={`px-3 py-1 font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 ${
               isUrdu
                 ? "bg-[#53542F] text-[#F9F2EA] shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]"
                 : "text-[#000000]/75 hover:text-[#000000]"
@@ -124,7 +124,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
           <button
             type="button"
             onClick={() => switchLanguage("english")}
-            className={`px-3 py-1 font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 ${
+            className={`px-3 py-1 font-semibold rounded-[999px] transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 ${
               !isUrdu
                 ? "bg-[#53542F] text-[#F9F2EA] shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]"
                 : "text-[#000000]/75 hover:text-[#000000]"
@@ -330,7 +330,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
         {prevBook ? (
           <Link
             href={`/bukhari/${prevBook.num}`}
-            className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-left shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 max-w-[48%]"
+            className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-left shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 max-w-[48%]"
           >
             <div className="text-mint-xs text-[#5E3B28]">
               {isUrdu ? "← Pichla section" : "← Previous section"}
@@ -346,7 +346,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
         {nextBook ? (
           <Link
             href={`/bukhari/${nextBook.num}`}
-            className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-right shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 max-w-[48%]"
+            className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-right shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 max-w-[48%]"
           >
             <div className="text-mint-xs text-[#5E3B28]">
               {isUrdu ? "Agla section →" : "Next section →"}

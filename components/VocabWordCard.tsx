@@ -88,7 +88,7 @@ export default function VocabWordCard({
               onClick={() => onToggleBookmark(word.rank)}
               aria-pressed={isBookmarked}
               title={isUrdu ? "Bookmark karein" : "Bookmark word"}
-              className={`inline-flex items-center justify-center rounded-[999px] px-2.5 py-1 text-mint-xs font-semibold border transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+              className={`inline-flex items-center justify-center rounded-[999px] px-2.5 py-1 text-mint-xs font-semibold border transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${
                 isBookmarked
                   ? "bg-[#B89352]/20 border-[#B89352] text-[#5E3B28]"
                   : "bg-[#FFFFFF] border-[#53542F]/20 text-[#5E3B28]/75 hover:border-[#53542F]"
@@ -102,7 +102,7 @@ export default function VocabWordCard({
             type="button"
             onClick={() => onToggleMemorized(word.rank)}
             aria-pressed={isMemorized}
-            className={`inline-flex items-center gap-1 rounded-[999px] px-3 py-1 text-mint-xs font-semibold transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0000EE] ${
+            className={`inline-flex items-center gap-1 rounded-[999px] px-3 py-1 text-mint-xs font-semibold transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${
               isMemorized
                 ? "bg-[#53542F] text-[#F9F2EA] shadow-2xs"
                 : "bg-[#F9F2EA] text-[#5E3B28] border border-[#53542F]/20 hover:bg-[#53542F]/10 hover:text-[#53542F]"
@@ -166,7 +166,7 @@ export default function VocabWordCard({
           <div className="pt-0.5">
             <Link
               href={`/quranic-vocabs/word/${word.rank}`}
-              className="text-mint-xs font-semibold text-[#0000EE] hover:underline"
+              className="text-mint-xs font-semibold text-[#B99A5B] hover:underline"
             >
               {isUrdu ? "Detail, Notes aur Related Words dekhein →" : "Open Word Study Page →"}
             </Link>

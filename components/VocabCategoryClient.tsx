@@ -39,13 +39,13 @@ export default function VocabCategoryClient({
         className="flex flex-wrap items-center gap-2 text-mint-sm text-[#5E3B28]"
         aria-label="Breadcrumb"
       >
-        <Link href="/" className="hover:text-[#0000EE] transition-colors rounded-[10px] px-1">
+        <Link href="/" className="hover:text-[#B99A5B] transition-colors rounded-[10px] px-1">
           Home
         </Link>
         <span>/</span>
         <Link
           href="/quranic-vocabs"
-          className="hover:text-[#0000EE] transition-colors rounded-[10px] px-1"
+          className="hover:text-[#B99A5B] transition-colors rounded-[10px] px-1"
         >
           Quranic Vocabs
         </Link>

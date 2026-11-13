@@ -16,7 +16,7 @@ export default function BukhariPage() {
         <nav className="flex items-center gap-2 text-mint-sm text-[#5E3B28] mb-2" aria-label="Breadcrumb">
           <Link
             href="/"
-            className="hover:text-[#0000EE] transition-colors focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-1"
+            className="hover:text-[#B99A5B] transition-colors focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 rounded-[10px] px-1"
           >
             Home
           </Link>
@@ -47,7 +47,7 @@ export default function BukhariPage() {
           <Link
             key={book.num}
             href={`/bukhari/${book.num}`}
-            className="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-2 items-center gap-3 sm:gap-4 bg-[#FFFFFF] hover:bg-[#F9F2EA] border border-[#53542F]/15 hover:border-[#53542F] rounded-[16px] px-3.5 sm:px-5 py-3 transition-all group shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
+            className="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-2 items-center gap-3 sm:gap-4 bg-[#FFFFFF] hover:bg-[#F9F2EA] border border-[#53542F]/15 hover:border-[#53542F] rounded-[16px] px-3.5 sm:px-5 py-3 transition-all group shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2"
           >
             {/* Left Block: Number Badge + Content */}
             <div className="flex items-center gap-3 sm:gap-4 min-w-0">
@@ -86,11 +86,11 @@ export default function BukhariPage() {
               <div className="font-arabic text-lg sm:text-xl text-[#5E3B28] font-bold leading-relaxed text-right min-w-0 flex-1 break-words" dir="rtl">
                 {book.arabicTitle}
               </div>
-              <div className="text-[#0000EE] text-lg sm:text-xl group-hover:translate-x-1 transition-transform shrink-0">
+              <div className="text-[#B99A5B] text-lg sm:text-xl group-hover:translate-x-1 transition-transform shrink-0">
                 →
               </div>
             </div>
-            <div className="sm:hidden text-[#0000EE] text-lg group-hover:translate-x-1 transition-transform shrink-0">
+            <div className="sm:hidden text-[#B99A5B] text-lg group-hover:translate-x-1 transition-transform shrink-0">
               →
             </div>
           </Link>

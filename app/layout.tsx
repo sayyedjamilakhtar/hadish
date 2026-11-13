@@ -29,6 +29,15 @@ export const metadata: Metadata = {
   description:
     "Sahih al-Bukhari ke hadiths Hinglish mein — aasaan zabaan mein, bacchon aur bade sabke liye.",
   keywords: ["hadith", "sahih bukhari", "islam", "hinglish", "quran sunnah"],
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/icon.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
 };
 
 export default function RootLayout({

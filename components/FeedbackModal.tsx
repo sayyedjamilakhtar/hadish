@@ -126,7 +126,7 @@ export default function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
           <button
             type="button"
             onClick={onClose}
-            className="w-9 h-9 rounded-[10px] hover:bg-[#6C6E3D]/50 text-[#F9F2EA]/80 hover:text-[#FFFFFF] flex items-center justify-center text-xl transition-colors focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
+            className="w-9 h-9 rounded-[10px] hover:bg-[#6C6E3D]/50 text-[#F9F2EA]/80 hover:text-[#FFFFFF] flex items-center justify-center text-xl transition-colors focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2"
             aria-label="Close feedback modal"
           >
             ✕
@@ -148,7 +148,7 @@ export default function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
             <button
               type="button"
               onClick={onClose}
-              className="mt-6 bg-[#F9F2EA] text-[#53542F] hover:bg-[#FFFFFF] hover:text-[#000000] font-semibold py-3 px-8 rounded-[999px] text-mint-sm transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
+              className="mt-6 bg-[#F9F2EA] text-[#53542F] hover:bg-[#FFFFFF] hover:text-[#000000] font-semibold py-3 px-8 rounded-[999px] text-mint-sm transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2"
             >
               Band karein
             </button>
@@ -178,7 +178,7 @@ export default function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
                       key={cat.id}
                       type="button"
                       onClick={() => setCategory(cat.id)}
-                      className={`flex items-center gap-2.5 px-3.5 py-2.5 rounded-[10px] text-mint-sm transition-all text-left focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 ${
+                      className={`flex items-center gap-2.5 px-3.5 py-2.5 rounded-[10px] text-mint-sm transition-all text-left focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 ${
                         isSelected
                           ? "bg-[#F9F2EA] text-[#53542F] font-semibold shadow-sm"
                           : "bg-[#6C6E3D]/40 text-[#F9F2EA] hover:bg-[#6C6E3D] border border-[#F9F2EA]/15 font-normal"
@@ -310,7 +310,7 @@ export default function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-[#F9F2EA] hover:bg-[#FFFFFF] text-[#53542F] hover:text-[#000000] font-semibold py-3.5 px-6 rounded-[999px] text-mint-base shadow-sm transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full bg-[#F9F2EA] hover:bg-[#FFFFFF] text-[#53542F] hover:text-[#000000] font-semibold py-3.5 px-6 rounded-[999px] text-mint-base shadow-sm transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {isSubmitting ? (
                   <>

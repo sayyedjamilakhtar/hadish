@@ -47,7 +47,7 @@ export default async function BookPage({ params }: Props) {
         </p>
         <Link
           href="/bukhari"
-          className="mt-6 inline-block text-[#0000EE] hover:underline font-semibold text-mint-sm focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 rounded-[10px] px-2 py-1"
+          className="mt-6 inline-block text-[#B99A5B] hover:underline font-semibold text-mint-sm focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 rounded-[10px] px-2 py-1"
         >
           ← Tamam kitabon ki list
         </Link>

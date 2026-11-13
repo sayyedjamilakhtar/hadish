@@ -93,7 +93,7 @@ function MobileBar({
       <button
         type="button"
         onClick={toggleMobileDrawer}
-        className="w-full flex items-center justify-between gap-3 bg-[#FFFFFF] hover:bg-[#FFFFFF] border border-[#53542F]/20 rounded-[12px] px-3.5 py-2 text-left shadow-2xs active:scale-[0.99] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE]"
+        className="w-full flex items-center justify-between gap-3 bg-[#FFFFFF] hover:bg-[#FFFFFF] border border-[#53542F]/20 rounded-[12px] px-3.5 py-2 text-left shadow-2xs active:scale-[0.99] transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B]"
         aria-label={
           isVocabRoute
             ? "Open Quranic vocabs navigation"

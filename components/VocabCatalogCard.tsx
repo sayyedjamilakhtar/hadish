@@ -92,7 +92,7 @@ export default function VocabCatalogCard({
       {/* Middle Hero: Large Centered Arabic Word */}
       <Link
         href={`/quranic-vocabs/word/${word.rank}`}
-        className="py-5 sm:py-6 text-center block focus-visible:outline-2 focus-visible:outline-[#0000EE] rounded-[10px]"
+        className="py-5 sm:py-6 text-center block focus-visible:outline-2 focus-visible:outline-[#B99A5B] rounded-[10px]"
         title={isUrdu ? "Mukammal Word Study safha kholein" : "Open full word study page"}
       >
         <div
@@ -142,7 +142,7 @@ export default function VocabCatalogCard({
           <span>Ch {categoryNum}</span>
           <Link
             href={`/quranic-vocabs/word/${word.rank}`}
-            className="hover:text-[#0000EE] transition-colors font-medium normal-case"
+            className="hover:text-[#B99A5B] transition-colors font-medium normal-case"
           >
             Study &rarr;
           </Link>

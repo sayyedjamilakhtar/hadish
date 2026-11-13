@@ -62,11 +62,11 @@ export default function VocabWordDetailClient({
         className="flex flex-wrap items-center gap-2 text-mint-sm text-[#5E3B28]"
         aria-label="Breadcrumb"
       >
-        <Link href="/" className="hover:text-[#0000EE] transition-colors px-1">
+        <Link href="/" className="hover:text-[#B99A5B] transition-colors px-1">
           Home
         </Link>
         <span>/</span>
-        <Link href="/quranic-vocabs" className="hover:text-[#0000EE] transition-colors px-1">
+        <Link href="/quranic-vocabs" className="hover:text-[#B99A5B] transition-colors px-1">
           Quranic Vocabs
         </Link>
         {category && (
@@ -74,7 +74,7 @@ export default function VocabWordDetailClient({
             <span>/</span>
             <Link
               href={`/quranic-vocabs/${category.slug}`}
-              className="hover:text-[#0000EE] transition-colors px-1"
+              className="hover:text-[#B99A5B] transition-colors px-1"
             >
               {isUrdu ? category.hinglishTitle : category.title}
             </Link>
@@ -213,7 +213,7 @@ export default function VocabWordDetailClient({
 
             <Link
               href="/quranic-vocabs/flashcards"
-              className="text-mint-xs font-semibold text-[#0000EE] hover:underline"
+              className="text-mint-xs font-semibold text-[#B99A5B] hover:underline"
             >
               {isUrdu ? "Flashcards mein practice karein →" : "Practice in Flashcards →"}
             </Link>

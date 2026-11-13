@@ -45,7 +45,7 @@ export default function HomePage() {
         <div className="mt-8">
           <Link
             href="/bukhari"
-            className="inline-block bg-[#F9F2EA] hover:bg-[#FFFFFF] text-[#53542F] font-semibold px-8 py-3 rounded-[999px] text-mint-base shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] transition-all focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2 active:translate-y-0.5"
+            className="inline-block bg-[#F9F2EA] hover:bg-[#FFFFFF] text-[#53542F] font-semibold px-8 py-3 rounded-[999px] text-mint-base shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] transition-all focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 active:translate-y-0.5"
           >
             Padhna shuru karein →
           </Link>
@@ -60,7 +60,7 @@ export default function HomePage() {
         <div className="space-y-4">
           <Link
             href="/bukhari"
-            className="block group rounded-[16px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
+            className="block group rounded-[16px] focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2"
           >
             <div className="bg-[#FFFFFF] rounded-[16px] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA]/40 transition-all p-6 sm:p-8 flex items-center gap-6 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
               <div className="w-16 h-16 rounded-[16px] bg-[#F9F2EA] border border-[#53542F]/20 text-[#53542F] flex items-center justify-center font-serif-mint text-2xl font-bold flex-shrink-0">
@@ -78,7 +78,7 @@ export default function HomePage() {
                   {totalHadiths.toLocaleString()} hadiths
                 </div>
               </div>
-              <div className="text-[#0000EE] text-2xl group-hover:translate-x-1 transition-transform">
+              <div className="text-[#B99A5B] text-2xl group-hover:translate-x-1 transition-transform">
                 →
               </div>
             </div>
@@ -116,7 +116,7 @@ export default function HomePage() {
         </h2>
         <Link
           href="/quranic-vocabs"
-          className="block group rounded-[16px] focus-visible:outline-2 focus-visible:outline-[#0000EE] focus-visible:outline-offset-2"
+          className="block group rounded-[16px] focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2"
         >
           <div className="bg-[#F9F2EA]/70 rounded-[16px] border border-[#53542F]/25 hover:border-[#53542F] hover:bg-[#F9F2EA] transition-all p-6 sm:p-8 flex items-center gap-6 shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px]">
             <div className="w-16 h-16 rounded-[16px] bg-[#53542F] text-[#F9F2EA] flex items-center justify-center font-arabic text-2xl font-bold flex-shrink-0">
@@ -138,7 +138,7 @@ export default function HomePage() {
                 {vocabCategories.length} Categories &bull; Hinglish &amp; English meanings &bull; Flashcards &amp; Print PDF
               </div>
             </div>
-            <div className="text-[#0000EE] text-2xl group-hover:translate-x-1 transition-transform">
+            <div className="text-[#B99A5B] text-2xl group-hover:translate-x-1 transition-transform">
               →
             </div>
           </div>

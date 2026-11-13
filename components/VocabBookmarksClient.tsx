@@ -43,9 +43,9 @@ export default function VocabBookmarksClient({ words }: { words: VocabWord[] }) 
   return (
     <div className="space-y-8 max-w-5xl mx-auto">
       <nav className="flex flex-wrap items-center gap-2 text-mint-sm text-[#5E3B28]" aria-label="Breadcrumb">
-        <Link href="/" className="hover:text-[#0000EE] px-1">Home</Link>
+        <Link href="/" className="hover:text-[#B99A5B] px-1">Home</Link>
         <span>/</span>
-        <Link href="/quranic-vocabs" className="hover:text-[#0000EE] px-1">Quranic Vocabs</Link>
+        <Link href="/quranic-vocabs" className="hover:text-[#B99A5B] px-1">Quranic Vocabs</Link>
         <span>/</span>
         <span className="text-[#000000] font-semibold">
           {isUrdu ? "Bookmarks aur Notes" : "My Bookmarks & Notes"}
@@ -129,7 +129,7 @@ export default function VocabBookmarksClient({ words }: { words: VocabWord[] }) 
               >
                 <Link
                   href={`/quranic-vocabs/book?page=${pageId}`}
-                  className="font-semibold text-[#53542F] hover:text-[#0000EE]"
+                  className="font-semibold text-[#53542F] hover:text-[#B99A5B]"
                 >
                   Open {pageId} →
                 </Link>
