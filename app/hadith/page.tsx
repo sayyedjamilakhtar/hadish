@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getAllBooks } from "@/lib/data";
+import { getAllMuslimBooks } from "@/lib/muslim";
 
 export const metadata = {
   title: "Hadith Collections — HayatSpace",
@@ -28,6 +29,12 @@ export default function HadithIndexPage() {
     0
   );
 
+  const muslimBooks = getAllMuslimBooks();
+  const totalMuslimHadiths = muslimBooks.reduce(
+    (sum, b) => sum + b.hadithCount,
+    0
+  );
+
   const collections: HadithCollectionInfo[] = [
     {
       id: "bukhari",
@@ -49,12 +56,13 @@ export default function HadithIndexPage() {
       arabicTitle: "صحيح مسلم",
       compiler: "Imam Muslim bin al-Hajjaj",
       compilerDates: "204–261 AH",
-      hadithCount: "~7,500 Hadiths",
-      sectionsCount: "54 Books",
+      hadithCount: `${totalMuslimHadiths.toLocaleString()} Hadiths`,
+      sectionsCount: `${muslimBooks.length} Books`,
       description:
         "The second canonical compilation of Sahih traditions, celebrated worldwide for its strict thematic arrangement, precise textual integrity, and unbroken chains of transmission.",
-      isAvailable: false,
-      badge: "Coming Soon",
+      isAvailable: true,
+      href: "/muslim",
+      badge: "Available Now",
     },
   ];
 
@@ -94,7 +102,7 @@ export default function HadithIndexPage() {
 
           <div className="shrink-0 flex items-center gap-3">
             <span className="text-xs font-semibold px-3 py-1.5 rounded-full bg-[#FFFFFF] border border-[#E8DFC8] text-[#53542F] shadow-2xs">
-              1 Active &bull; 1 In Editorial Review
+              2 Active Collections &bull; Verified Sahihayn
             </span>
           </div>
         </div>

@@ -128,8 +128,13 @@ export default function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link href="/hadith" className="text-[#77766D]/75 hover:text-[#53542F] transition-colors">
-                  Sahih Muslim (Coming Soon)
+                <Link href="/muslim" className="hover:text-[#53542F] transition-colors">
+                  Sahih Muslim (57 Books)
+                </Link>
+              </li>
+              <li>
+                <Link href="/muslim/1" className="hover:text-[#53542F] transition-colors">
+                  Book 1: Faith (Iman)
                 </Link>
               </li>
             </ul>

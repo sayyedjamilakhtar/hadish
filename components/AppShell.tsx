@@ -10,17 +10,21 @@ import { usePathname } from "next/navigation";
 
 function MobileBar({
   books,
+  muslimBooks,
   isVocabRoute,
   vocabCategories,
   vocabTotalWords,
 }: {
   books: Book[];
+  muslimBooks?: Book[];
   isVocabRoute: boolean;
   vocabCategories: VocabCategory[];
   vocabTotalWords: number;
 }) {
   const { bookContext, toggleMobileDrawer } = useSidebar();
   const pathname = usePathname();
+  const isMuslim = pathname === "/muslim" || pathname.startsWith("/muslim/");
+  const activeHadithBooks = isMuslim ? muslimBooks || [] : books;
   const [lang, setLang] = useState<"urdu" | "english">("urdu");
 
   useEffect(() => {
@@ -78,8 +82,12 @@ function MobileBar({
       }`
     : pathname === "/bukhari"
     ? isUrdu
-      ? "Tamam Sections (94 Kitabein)"
+      ? "Sahih al-Bukhari (94 Kitabein)"
       : "Sahih al-Bukhari (94 Books)"
+    : pathname === "/muslim"
+    ? isUrdu
+      ? "Sahih Muslim (57 Kitabein)"
+      : "Sahih Muslim (57 Books)"
     : pathname === "/about"
     ? isUrdu
       ? "Hamare Baare Mein"
@@ -123,7 +131,7 @@ function MobileBar({
             ? `${vocabTotalWords} Words`
             : bookContext
             ? `${bookContext.chapters.length} Baab`
-            : `${books.length} Sections`}
+            : `${activeHadithBooks.length} Sections`}
         </span>
       </button>
     </div>
@@ -132,11 +140,13 @@ function MobileBar({
 
 export default function AppShell({
   books,
+  muslimBooks,
   vocabCategories,
   vocabTotalWords,
   children,
 }: {
   books: Book[];
+  muslimBooks?: Book[];
   vocabCategories: VocabCategory[];
   vocabTotalWords: number;
   children: React.ReactNode;
@@ -144,15 +154,22 @@ export default function AppShell({
   const pathname = usePathname();
   const isBukhariOpen =
     pathname === "/bukhari" || pathname?.startsWith("/bukhari/");
+  const isMuslimOpen =
+    pathname === "/muslim" || pathname?.startsWith("/muslim/");
+  const isHadithOpen = isBukhariOpen || isMuslimOpen;
   const isVocabOpen =
     pathname === "/quranic-vocabs" || pathname?.startsWith("/quranic-vocabs/");
 
+  const activeHadithBooks = isMuslimOpen ? muslimBooks || [] : books;
+  const hadithSlug = isMuslimOpen ? "muslim" : "bukhari";
+
   return (
     <SidebarProvider>
-      {isBukhariOpen || isVocabOpen ? (
+      {isHadithOpen || isVocabOpen ? (
         <>
           <MobileBar
             books={books}
+            muslimBooks={muslimBooks}
             isVocabRoute={isVocabOpen}
             vocabCategories={vocabCategories}
             vocabTotalWords={vocabTotalWords}
@@ -164,7 +181,11 @@ export default function AppShell({
                 totalWords={vocabTotalWords}
               />
             ) : (
-              <LeftSidebar books={books} />
+              <LeftSidebar
+                books={activeHadithBooks}
+                collectionSlug={hadithSlug}
+                collectionName={isMuslimOpen ? "Sahih Muslim" : "Sahih al-Bukhari"}
+              />
             )}
             <main
               className={`flex-1 min-w-0 px-4 sm:px-6 lg:px-10 py-8 ${

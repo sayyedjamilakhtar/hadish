@@ -223,12 +223,12 @@ export default function HomePageClient({
                   Hadith
                 </h3>
                 <p className="text-[#77766D] text-sm sm:text-base leading-relaxed mb-4">
-                  Discover authentic Hadith collections. Read Sahih al-Bukhari with verified chains, clear Hinglish explanations, and parallel Arabic and English texts.
+                  Discover authentic Hadith collections. Read Sahih al-Bukhari and Sahih Muslim with verified chains, clear Hinglish explanations, and parallel Arabic and English texts.
                 </p>
                 <div className="flex flex-wrap gap-2 text-xs text-[#5E3B28]">
                   <span className="bg-[#FFFFFF] px-2.5 py-1 rounded-md border border-[#E6DCB8]">Sahih al-Bukhari</span>
-                  <span className="bg-[#FFFFFF] px-2.5 py-1 rounded-md border border-[#E6DCB8]">7,563 Traditions</span>
-                  <span className="bg-[#FFFFFF] px-2.5 py-1 rounded-md border border-[#E6DCB8]">Urdu &amp; English</span>
+                  <span className="bg-[#FFFFFF] px-2.5 py-1 rounded-md border border-[#E6DCB8]">Sahih Muslim</span>
+                  <span className="bg-[#FFFFFF] px-2.5 py-1 rounded-md border border-[#E6DCB8]">15,000+ Traditions</span>
                 </div>
               </div>
               <div className="mt-6 pt-4 border-t border-[#E6DCB8] flex items-center justify-between text-sm font-semibold text-[#53542F] group-hover:text-[#B99A5B] transition-colors">
@@ -591,10 +591,10 @@ export default function HomePageClient({
                 Upcoming
               </span>
               <h3 className="font-serif text-xl font-bold text-[#24251D]">
-                Sahih Muslim &amp; Sunan
+                Sunan Books &amp; Kutub al-Sittah
               </h3>
               <p className="text-xs sm:text-sm text-[#77766D] leading-relaxed">
-                Extending our Hadith library beyond Sahih al-Bukhari to cover Sahih Muslim and the remaining Kutub al-Sittah.
+                Extending our Hadith library beyond Sahih al-Bukhari and Sahih Muslim to cover Sunan Abi Dawud, Jami` at-Tirmidhi, and Sunan an-Nasa&apos;i.
               </p>
             </div>
           </div>

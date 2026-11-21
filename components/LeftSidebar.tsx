@@ -8,6 +8,8 @@ import { useSidebar } from "./SidebarContext";
 
 interface LeftSidebarProps {
   books: Book[];
+  collectionSlug?: "bukhari" | "muslim";
+  collectionName?: string;
 }
 
 function padNum(n?: number): string {
@@ -15,8 +17,14 @@ function padNum(n?: number): string {
   return n < 10 ? `0${n}` : `${n}`;
 }
 
-export default function LeftSidebar({ books }: LeftSidebarProps) {
+export default function LeftSidebar({
+  books,
+  collectionSlug,
+  collectionName,
+}: LeftSidebarProps) {
   const pathname = usePathname();
+  const slug = collectionSlug || (pathname.startsWith("/muslim") ? "muslim" : "bukhari");
+  const defaultName = slug === "muslim" ? "Sahih Muslim" : "Sahih al-Bukhari";
   const {
     bookContext,
     activeChapterNum,
@@ -188,7 +196,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
               </>
             ) : (
               <div className="flex-1 min-w-0 truncate py-1.5 px-3 rounded-[999px] bg-[#FFFFFF] text-[#53542F] text-mint-xs font-semibold text-center shadow-xs">
-                {`Sahih al-Bukhari • Sections (${books.length})`}
+                {`${collectionName || defaultName} • Sections (${books.length})`}
               </div>
             )}
           </div>
@@ -269,7 +277,7 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
       {activeTab === "sections" && matchingHadithBook && numericQuery !== null && (
         <div className="mx-3 mt-2.5 p-2.5 rounded-[12px] bg-[#F9F2EA] border border-[#53542F]/25">
           <Link
-            href={`/bukhari/${matchingHadithBook.num}#hadith-${numericQuery}`}
+            href={`/${slug}/${matchingHadithBook.num}#hadith-${numericQuery}`}
             onClick={() => setMobileDrawerOpen(false)}
             className="flex items-center justify-between gap-2 text-mint-xs font-semibold text-[#53542F] hover:text-[#B99A5B] transition-colors"
           >
@@ -292,11 +300,11 @@ export default function LeftSidebar({ books }: LeftSidebarProps) {
             </div>
           ) : (
             filteredBooks.map((book) => {
-              const isCurrentBook = pathname === `/bukhari/${book.num}`;
+              const isCurrentBook = pathname === `/${slug}/${book.num}`;
               return (
                 <Link
                   key={book.num}
-                  href={`/bukhari/${book.num}`}
+                  href={`/${slug}/${book.num}`}
                   onClick={() => setMobileDrawerOpen(false)}
                   aria-current={isCurrentBook ? "page" : undefined}
                   className={`flex items-center gap-3 px-2.5 py-2.5 rounded-[12px] transition-all group focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${

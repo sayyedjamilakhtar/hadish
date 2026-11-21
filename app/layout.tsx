@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import AppShell from "@/components/AppShell";
 import SiteFooter from "@/components/SiteFooter";
 import { getAllBooks } from "@/lib/data";
+import { getAllMuslimBooks } from "@/lib/muslim";
 import { getAllVocabWords, getVocabCategories } from "@/lib/vocabs";
 
 const amiri = Amiri({
@@ -26,10 +27,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Hadish — Sahih al-Bukhari Hinglish",
+  title: "HayatSpace — Sahih al-Bukhari & Sahih Muslim",
   description:
-    "Sahih al-Bukhari ke hadiths Hinglish mein — aasaan zabaan mein, bacchon aur bade sabke liye.",
-  keywords: ["hadith", "sahih bukhari", "islam", "hinglish", "quran sunnah"],
+    "Sahih al-Bukhari aur Sahih Muslim ke authentic hadiths Hinglish aur English mein — aasaan zabaan mein.",
+  keywords: ["hadith", "sahih bukhari", "sahih muslim", "islam", "hinglish", "quran sunnah"],
   icons: {
     icon: [
       { url: "/favicon.ico" },
@@ -47,6 +48,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   const books = getAllBooks();
+  const muslimBooks = getAllMuslimBooks();
   const vocabCategories = getVocabCategories();
   const vocabTotalWords = getAllVocabWords().length;
 
@@ -60,6 +62,7 @@ export default function RootLayout({
         <Navbar />
         <AppShell
           books={books}
+          muslimBooks={muslimBooks}
           vocabCategories={vocabCategories}
           vocabTotalWords={vocabTotalWords}
         >

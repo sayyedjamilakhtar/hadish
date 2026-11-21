@@ -15,7 +15,7 @@
 
 <p align="center">
   A modern, serene, and accessible Islamic learning platform built with <strong>Next.js 16</strong>, <strong>React 19</strong>, and <strong>Tailwind CSS v4</strong>.<br />
-  Featuring the complete collection of <strong>Sahih al-Bukhari</strong> (with Hinglish/Roman Urdu, English, and Arabic) and a comprehensive <strong>Quranic Vocabulary</strong> learning suite with audio pronunciation.
+  Featuring the canonical collections of <strong>Sahih al-Bukhari</strong> (94 Books) &amp; <strong>Sahih Muslim</strong> (57 Books) with parallel Hinglish/Roman Urdu, English, and vocalized Arabic, alongside a comprehensive <strong>Quranic Vocabulary</strong> learning suite with audio pronunciation.
 </p>
 
 <p align="center">
@@ -39,8 +39,9 @@ HayatSpace provides a warm, distraction-free sanctuary where anyone — from you
 
 ## ✨ Key Features
 
-### 📖 1. Authentic Hadith Library (Sahih al-Bukhari)
-* **All 94 Books**: Complete, organized repository of Imam al-Bukhari's authentic collection.
+### 📖 1. Authentic Hadith Library (Al-Sahihayn)
+* **Sahih al-Bukhari (94 Books)**: All 7,563 traditions of Imam al-Bukhari's authentic compilation.
+* **Sahih Muslim (57 Books)**: Complete canonical compilation of 7,459 traditions from Imam Muslim ibn al-Hajjaj.
 * **Multi-Language Parallel View**:
   * **Hinglish (Roman Urdu)**: Accessible phrasing specifically tailored for readers who understand Urdu/Hindi phonetically.
   * **English**: Clean, idiomatic English translation for global readers.
@@ -95,6 +96,8 @@ hadish/
 │   ├── about/                         # About HayatSpace & mission statement
 │   ├── bukhari/                       # Sahih al-Bukhari books and reader
 │   │   └── [bookNum]/                 # Dynamic book view (Books 1 - 94)
+│   ├── muslim/                        # Sahih Muslim books and reader
+│   │   └── [bookNum]/                 # Dynamic book view (Books 0 - 56)
 │   ├── hadith/                        # Hadith collections overview
 │   ├── quranic-vocabs/                # Vocabulary learning suite
 │   │   ├── [categorySlug]/            # Category-specific vocabulary view
@@ -121,6 +124,7 @@ hadish/
 │   └── ...
 ├── data/
 │   ├── bukhari/                       # Structured JSON data for Bukhari books
+│   ├── muslim/                        # Structured JSON data for Muslim books
 │   └── quranic-vocabs/                # Words and category definitions
 ├── lib/                               # Data loaders, state hooks, and helpers
 └── public/

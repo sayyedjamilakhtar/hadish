@@ -9,9 +9,17 @@ interface Props {
   data: BookData;
   prevBook?: Book;
   nextBook?: Book;
+  collectionSlug?: string;
+  collectionName?: string;
 }
 
-export default function BookView({ data, prevBook, nextBook }: Props) {
+export default function BookView({
+  data,
+  prevBook,
+  nextBook,
+  collectionSlug = "bukhari",
+  collectionName = "Sahih al-Bukhari",
+}: Props) {
   const [lang, setLang] = useState<"urdu" | "english">("urdu");
   const { setBookContext, clearBookContext, setActiveChapterNum } = useSidebar();
 
@@ -92,10 +100,10 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
           </Link>
           <span>/</span>
           <Link
-            href="/bukhari"
+            href={`/${collectionSlug}`}
             className="hover:text-[#B99A5B] transition-colors focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 rounded-[10px] px-1"
           >
-            Sahih al-Bukhari
+            {collectionName}
           </Link>
           <span>/</span>
           <span className="text-[#000000] font-medium truncate max-w-[200px] sm:max-w-md">
@@ -140,7 +148,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
         <div className="grid grid-cols-1 sm:grid-cols-2 sm:items-center gap-4 border-b border-[#53542F]/15 pb-5">
           <div className="min-w-0 break-words">
             <div className="text-mint-xs uppercase font-semibold text-[#53542F] tracking-wider">
-              Sahih al-Bukhari &bull; Section {data.bookNum}
+              {collectionName} &bull; Section {data.bookNum}
             </div>
             <h1 className="font-serif-mint text-3xl sm:text-4xl text-[#000000] font-normal mt-1 break-words">
               {data.title}
@@ -329,7 +337,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
       <footer className="pt-8 flex justify-between gap-4 border-t border-[#53542F]/15">
         {prevBook ? (
           <Link
-            href={`/bukhari/${prevBook.num}`}
+            href={`/${collectionSlug}/${prevBook.num}`}
             className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-left shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 max-w-[48%]"
           >
             <div className="text-mint-xs text-[#5E3B28]">
@@ -345,7 +353,7 @@ export default function BookView({ data, prevBook, nextBook }: Props) {
 
         {nextBook ? (
           <Link
-            href={`/bukhari/${nextBook.num}`}
+            href={`/${collectionSlug}/${nextBook.num}`}
             className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-right shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 max-w-[48%]"
           >
             <div className="text-mint-xs text-[#5E3B28]">
