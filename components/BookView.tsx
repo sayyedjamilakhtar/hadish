@@ -86,6 +86,8 @@ export default function BookView({
   };
 
   const isUrdu = lang === "urdu";
+  const isMuslimIntro =
+    collectionSlug === "muslim" && (data.bookNum === 0 || data.isIntroduction);
 
   return (
     <div className="space-y-8 max-w-5xl mx-auto">
@@ -107,7 +109,7 @@ export default function BookView({
           </Link>
           <span>/</span>
           <span className="text-[#000000] font-medium truncate max-w-[200px] sm:max-w-md">
-            {data.title}
+            {isMuslimIntro ? "Introduction (Al-Muqaddimah)" : data.title}
           </span>
         </nav>
 
@@ -148,10 +150,14 @@ export default function BookView({
         <div className="grid grid-cols-1 sm:grid-cols-2 sm:items-center gap-4 border-b border-[#53542F]/15 pb-5">
           <div className="min-w-0 break-words">
             <div className="text-mint-xs uppercase font-semibold text-[#53542F] tracking-wider">
-              {collectionName} &bull; Section {data.bookNum}
+              {isMuslimIntro
+                ? "Sahih Muslim • Al-Muqaddimah"
+                : collectionSlug === "muslim"
+                ? `Sahih Muslim • Book ${data.bookNum} of 56`
+                : `${collectionName} • Book ${data.bookNum}`}
             </div>
             <h1 className="font-serif-mint text-3xl sm:text-4xl text-[#000000] font-normal mt-1 break-words">
-              {data.title}
+              {isMuslimIntro ? "Al-Muqaddimah (Introduction)" : data.title}
             </h1>
             <div className="text-mint-base text-[#5E3B28] mt-1 font-medium break-words">
               {isUrdu ? data.hinglishTitle : data.title}
@@ -161,6 +167,27 @@ export default function BookView({
             {data.arabicTitle}
           </div>
         </div>
+
+        {isMuslimIntro && (
+          <div className="mt-4 pt-3 border-t border-[#53542F]/15 text-mint-sm text-[#5E3B28] leading-relaxed">
+            {isUrdu ? (
+              <p>
+                <strong>Khusoosi Wazahat:</strong> Yeh aam hadith ki kitaab ki tarah
+                aam ahkaam ki kitab nahi hai, balki Imam Muslim (رحمه الله) ka
+                tareekhi tehqeeqi muqaddama hai jisme Ilm-e-Hadith ke usool, asnad
+                ki tehqeeq, thiqah aur da&apos;eef raawiyon mein farq, aur jhooti riwayaat
+                se bachne ke zawaabit bayan kiye gaye hain.
+              </p>
+            ) : (
+              <p>
+                <strong>Editorial Note:</strong> This is Imam Muslim&apos;s celebrated
+                scholarly treatise on Hadith methodology (Al-Muqaddimah). It establishes
+                the fundamental principles of Isnād criticism, narrator credibility, and
+                the stringent criteria utilized to safeguard the authentic Sunnah.
+              </p>
+            )}
+          </div>
+        )}
 
         <div className="mt-4 flex items-center justify-between text-mint-xs text-[#5E3B28]">
           <span>{data.chapters.length} chapters (Baab)</span>
@@ -305,14 +332,20 @@ export default function BookView({
                             <span className="font-bold text-[#000000]">Reference</span>
                             <span>:</span>
                             <span className="text-[#53542F] font-semibold">
-                              {hadith.reference}
+                              {isMuslimIntro
+                                ? `Sahih Muslim Introduction ${hadith.id}`
+                                : hadith.reference}
                             </span>
                           </div>
 
                           <div className="flex flex-wrap items-baseline gap-x-2">
                             <span className="font-bold text-[#000000]">In-book reference</span>
                             <span>:</span>
-                            <span>{hadith.inBookRef}</span>
+                            <span>
+                              {isMuslimIntro
+                                ? hadith.inBookRef.replace(/^Book 0,/, "Introduction,")
+                                : hadith.inBookRef}
+                            </span>
                           </div>
 
                           {hadith.uscMsaRef && (
@@ -333,18 +366,24 @@ export default function BookView({
         })}
       </div>
 
-      {/* Prev / Next Footer (Section based navigation) */}
+      {/* Prev / Next Footer (Book / Section based navigation) */}
       <footer className="pt-8 flex justify-between gap-4 border-t border-[#53542F]/15">
         {prevBook ? (
           <Link
-            href={`/${collectionSlug}/${prevBook.num}`}
+            href={
+              prevBook.num === 0 || prevBook.isIntroduction
+                ? `/${collectionSlug}/introduction`
+                : `/${collectionSlug}/${prevBook.num}`
+            }
             className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-left shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 max-w-[48%]"
           >
             <div className="text-mint-xs text-[#5E3B28]">
-              {isUrdu ? "← Pichla section" : "← Previous section"}
+              {isUrdu ? "← Pichli Kitaab / Section" : "← Previous Book / Section"}
             </div>
             <div className="font-serif-mint font-normal text-[#000000] text-mint-base sm:text-mint-lg truncate mt-0.5">
-              {prevBook.num}. {prevBook.title}
+              {prevBook.num === 0 || prevBook.isIntroduction
+                ? "Al-Muqaddimah (Introduction)"
+                : `${prevBook.num}. ${prevBook.title}`}
             </div>
           </Link>
         ) : (
@@ -353,14 +392,20 @@ export default function BookView({
 
         {nextBook ? (
           <Link
-            href={`/${collectionSlug}/${nextBook.num}`}
+            href={
+              nextBook.num === 0 || nextBook.isIntroduction
+                ? `/${collectionSlug}/introduction`
+                : `/${collectionSlug}/${nextBook.num}`
+            }
             className="bg-[#FFFFFF] border border-[#53542F]/20 hover:border-[#53542F] hover:bg-[#F9F2EA] rounded-[16px] px-5 py-4 transition-all text-right shadow-[rgba(0,0,0,0.12)_0px_1px_2px_0px] focus-visible:outline-2 focus-visible:outline-[#B99A5B] focus-visible:outline-offset-2 max-w-[48%]"
           >
             <div className="text-mint-xs text-[#5E3B28]">
-              {isUrdu ? "Agla section →" : "Next section →"}
+              {isUrdu ? "Agli Kitaab / Section →" : "Next Book / Section →"}
             </div>
             <div className="font-serif-mint font-normal text-[#000000] text-mint-base sm:text-mint-lg truncate mt-0.5">
-              {nextBook.num}. {nextBook.title}
+              {nextBook.num === 0 || nextBook.isIntroduction
+                ? "Al-Muqaddimah (Introduction)"
+                : `${nextBook.num}. ${nextBook.title}`}
             </div>
           </Link>
         ) : (

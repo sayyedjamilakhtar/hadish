@@ -177,7 +177,7 @@ export default function LeftSidebar({
                       : "text-[#5E3B28]/80 hover:text-[#000000]"
                   }`}
                 >
-                  {`Sections (${books.length})`}
+                  {slug === "muslim" ? "56 Books + Intro" : `Sections (${books.length})`}
                 </button>
 
                 <button
@@ -196,7 +196,9 @@ export default function LeftSidebar({
               </>
             ) : (
               <div className="flex-1 min-w-0 truncate py-1.5 px-3 rounded-[999px] bg-[#FFFFFF] text-[#53542F] text-mint-xs font-semibold text-center shadow-xs">
-                {`${collectionName || defaultName} • Sections (${books.length})`}
+                {slug === "muslim"
+                  ? `${collectionName || defaultName} • 56 Books + Intro`
+                  : `${collectionName || defaultName} • Sections (${books.length})`}
               </div>
             )}
           </div>
@@ -300,11 +302,19 @@ export default function LeftSidebar({
             </div>
           ) : (
             filteredBooks.map((book) => {
-              const isCurrentBook = pathname === `/${slug}/${book.num}`;
+              const isIntro = book.isIntroduction || book.num === 0;
+              const bookHref =
+                isIntro && slug === "muslim"
+                  ? `/${slug}/introduction`
+                  : `/${slug}/${book.num}`;
+              const isCurrentBook =
+                pathname === `/${slug}/${book.num}` ||
+                (isIntro && pathname === `/${slug}/introduction`);
+
               return (
                 <Link
                   key={book.num}
-                  href={`/${slug}/${book.num}`}
+                  href={bookHref}
                   onClick={() => setMobileDrawerOpen(false)}
                   aria-current={isCurrentBook ? "page" : undefined}
                   className={`flex items-center gap-3 px-2.5 py-2.5 rounded-[12px] transition-all group focus-visible:outline-2 focus-visible:outline-[#B99A5B] ${
@@ -318,10 +328,12 @@ export default function LeftSidebar({
                     className={`min-w-[2.25rem] h-7 px-2 rounded-[999px] flex items-center justify-center text-mint-xs font-semibold tabular-nums shrink-0 transition-colors ${
                       isCurrentBook
                         ? "bg-[#53542F] text-[#F9F2EA]"
+                        : isIntro
+                        ? "bg-[#53542F]/15 text-[#53542F] font-bold"
                         : "bg-[#F9F2EA] text-[#5E3B28] group-hover:bg-[#53542F]/15 group-hover:text-[#53542F]"
                     }`}
                   >
-                    {book.num}
+                    {isIntro ? "Intro" : padNum(book.num)}
                   </div>
 
                   {/* Title & Hadith Range */}
@@ -333,11 +345,19 @@ export default function LeftSidebar({
                           : "font-medium text-[#000000] group-hover:text-[#53542F]"
                       }`}
                     >
-                      {isUrdu ? book.hinglishTitle : book.title}
+                      {isIntro
+                        ? isUrdu
+                          ? "Al-Muqaddimah (Introduction)"
+                          : "Introduction (Al-Muqaddimah)"
+                        : isUrdu
+                        ? book.hinglishTitle
+                        : book.title}
                     </div>
                     <div className="text-mint-xs text-[#5E3B28]/80 truncate mt-0.5">
-                      {book.startHadith !== undefined && book.endHadith !== undefined
-                        ? `Hadith Range: ${padNum(book.startHadith)} - ${padNum(book.endHadith)}`
+                      {isIntro
+                        ? "Hadiths 1 – 7 • 91 Asnad"
+                        : book.startHadith !== undefined && book.endHadith !== undefined
+                        ? `Hadiths: ${padNum(book.startHadith)} – ${padNum(book.endHadith)}`
                         : `${book.hadithCount} hadiths`}
                     </div>
                   </div>

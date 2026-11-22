@@ -7,6 +7,7 @@ export interface Book {
   startHadith?: number;
   endHadith?: number;
   chapterCount?: number;
+  isIntroduction?: boolean;
 }
 
 export interface Chapter {
@@ -43,6 +44,7 @@ export interface BookData {
   title: string;
   arabicTitle: string;
   hinglishTitle: string;
+  isIntroduction?: boolean;
   chapters: Chapter[];
   hadiths: Hadith[];
 }

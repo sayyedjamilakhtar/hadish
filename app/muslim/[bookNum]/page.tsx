@@ -9,22 +9,37 @@ interface Props {
 
 export async function generateStaticParams() {
   const books = getAllMuslimBooks();
-  return books.map((b) => ({ bookNum: String(b.num) }));
+  const params = books.map((b) => ({ bookNum: String(b.num) }));
+  // Add direct "introduction" URL alias (matches https://sunnah.com/muslim/introduction)
+  params.push({ bookNum: "introduction" });
+  return params;
 }
 
 export async function generateMetadata({ params }: Props) {
   const { bookNum } = await params;
-  const data = await getMuslimBookData(Number(bookNum));
+  const isIntro = bookNum === "introduction" || bookNum === "0";
+  const num = isIntro ? 0 : Number(bookNum);
+  const data = await getMuslimBookData(num);
   if (!data) return { title: "Book Not Found — Sahih Muslim" };
+
+  if (isIntro || data.isIntroduction || num === 0) {
+    return {
+      title: "Al-Muqaddimah (Introduction) — Sahih Muslim | HayatSpace",
+      description:
+        "Imam Muslim's foundational Introduction (Al-Muqaddimah) on Hadith methodology, verification of isnad, and narrator reliability in Arabic, Hinglish, and English.",
+    };
+  }
+
   return {
-    title: `Book ${bookNum}: ${data.title} — Sahih Muslim | HayatSpace`,
-    description: `Read Sahih Muslim Book ${bookNum} (${data.arabicTitle}) with authentic Arabic, Urdu (Hinglish), and English translation.`,
+    title: `Book ${num}: ${data.title} — Sahih Muslim | HayatSpace`,
+    description: `Read Sahih Muslim Book ${num} (${data.arabicTitle}) with authentic Arabic, Urdu (Hinglish), and English translation.`,
   };
 }
 
 export default async function MuslimBookPage({ params }: Props) {
   const { bookNum } = await params;
-  const num = Number(bookNum);
+  const isIntro = bookNum === "introduction" || bookNum === "0";
+  const num = isIntro ? 0 : Number(bookNum);
   const data = await getMuslimBookData(num);
   const allBooks = getAllMuslimBooks();
 
@@ -55,8 +70,18 @@ export default async function MuslimBookPage({ params }: Props) {
     );
   }
 
-  const prevBook = allBooks.find((b) => b.num === num - 1);
-  const nextBook = allBooks.find((b) => b.num === num + 1);
+  // Authentic Hadith Book Navigation:
+  // - Introduction (num === 0): Prev is undefined, Next is Book 1 (Faith)
+  // - Book 1 (num === 1): Prev is Introduction (num: 0), Next is Book 2 (Purification)
+  // - Book 56 (num === 56): Prev is Book 55, Next is undefined
+  const prevBook =
+    num === 0
+      ? undefined
+      : allBooks.find((b) => b.num === num - 1);
+  const nextBook =
+    num === 56
+      ? undefined
+      : allBooks.find((b) => b.num === num + 1);
 
   return (
     <BookView

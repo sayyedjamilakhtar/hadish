@@ -3,11 +3,12 @@
     "num": 0,
     "title": "Introduction",
     "arabicTitle": "المقدمة",
-    "hinglishTitle": "Muqaddama (Introduction to Hadith Science)",
+    "hinglishTitle": "Al-Muqaddimah (Imam Muslim's Methodological Introduction)",
     "hadithCount": 91,
-    "startHadith": 7369,
-    "endHadith": 7459,
-    "chapterCount": 1
+    "startHadith": 1,
+    "endHadith": 7,
+    "chapterCount": 1,
+    "isIntroduction": true
   },
   {
     "num": 1,
@@ -15,9 +16,9 @@
     "arabicTitle": "كتاب الإيمان",
     "hinglishTitle": "Imaan Ka Bayan (Faith / Belief)",
     "hadithCount": 439,
-    "startHadith": 1,
-    "endHadith": 439,
-    "chapterCount": 13
+    "startHadith": 8,
+    "endHadith": 222,
+    "chapterCount": 92
   },
   {
     "num": 2,
@@ -25,548 +26,548 @@
     "arabicTitle": "كتاب الطهارة",
     "hinglishTitle": "Paaki Aur Wazu Ka Bayan (Purification)",
     "hadithCount": 144,
-    "startHadith": 440,
-    "endHadith": 583,
-    "chapterCount": 1
+    "startHadith": 223,
+    "endHadith": 292,
+    "chapterCount": 8
   },
   {
     "num": 3,
     "title": "The Book of Menstruation",
     "arabicTitle": "كتاب الحيض",
-    "hinglishTitle": "Haiz (Menstruation) Ke Ahkaam",
+    "hinglishTitle": "Haiz (Menstruation) Aur Taharat Ke Shar'ee Ahkaam",
     "hadithCount": 157,
-    "startHadith": 584,
-    "endHadith": 740,
-    "chapterCount": 1
+    "startHadith": 293,
+    "endHadith": 376,
+    "chapterCount": 32
   },
   {
     "num": 4,
     "title": "The Book of Prayers",
     "arabicTitle": "كتاب الصلاة",
-    "hinglishTitle": "Namaz (Salah) Ke Masail Aur Fazilat",
-    "hadithCount": 322,
-    "startHadith": 741,
-    "endHadith": 1062,
-    "chapterCount": 1
+    "hinglishTitle": "Namaz (Salah) Ke Ahkaam, Azaan, Qira'at Aur Sunnat Tareeqa",
+    "hadithCount": 321,
+    "startHadith": 837,
+    "endHadith": 1160,
+    "chapterCount": 43
   },
   {
     "num": 5,
     "title": "The Book of Mosques and Places of Prayer",
-    "arabicTitle": "كتاب الْمَسَاجِدِ وَمَوَاضِعِ الصَّلاَةِ",
-    "hinglishTitle": "Masjid Aur Namaz Ki Jagah Ke Ahkaam",
+    "arabicTitle": "كتاب المساجد ومواضع الصلاة",
+    "hinglishTitle": "Masjidon Ke Fazail, Ba-Jama'at Namaz, Safon Ki Durustagi Aur Adaab",
     "hadithCount": 402,
-    "startHadith": 1063,
-    "endHadith": 1464,
-    "chapterCount": 1
+    "startHadith": 1161,
+    "endHadith": 1562,
+    "chapterCount": 52
   },
   {
     "num": 6,
     "title": "The Book of Prayer - Travellers",
     "arabicTitle": "كتاب صلاة المسافرين وقصرها",
-    "hinglishTitle": "Musafir Ki Namaz Aur Qasr Ke Ahkaam",
+    "hinglishTitle": "Musafir Ki Namaz (Qasr), Jam' Bainas Salatain, Tahajjud Aur Fazail-e-Quran",
     "hadithCount": 378,
-    "startHadith": 1465,
-    "endHadith": 1842,
-    "chapterCount": 1
+    "startHadith": 1563,
+    "endHadith": 1940,
+    "chapterCount": 57
   },
   {
     "num": 7,
     "title": "The Book of Prayer - Friday",
     "arabicTitle": "كتاب الجمعة",
-    "hinglishTitle": "Juma Ki Namaz Aur Uske Fazail",
+    "hinglishTitle": "Jumu'ah Ki Fazilat, Ghusl, Khutbah Aur Sa'at-ul-Ijabah (Qabooliyat Ki Ghadi)",
     "hadithCount": 93,
-    "startHadith": 1843,
-    "endHadith": 1935,
-    "chapterCount": 1
+    "startHadith": 1941,
+    "endHadith": 2033,
+    "chapterCount": 18
   },
   {
     "num": 8,
     "title": "The Book of Prayer - Two Eids",
     "arabicTitle": "كتاب صلاة العيدين",
-    "hinglishTitle": "Eidain (Donon Eid) Ki Namaz",
+    "hinglishTitle": "Eid-ul-Fitr Aur Eid-ul-Adha Ki Namaz, Khutbah Aur Khushiyan",
     "hadithCount": 24,
-    "startHadith": 1936,
-    "endHadith": 1959,
-    "chapterCount": 1
+    "startHadith": 2034,
+    "endHadith": 2057,
+    "chapterCount": 4
   },
   {
     "num": 9,
     "title": "The Book of Prayer - Rain",
-    "arabicTitle": "كتاب صلاة الاستسقاء‏",
-    "hinglishTitle": "Salatul Istisqa (Baarish Ki Dua Aur Namaz)",
+    "arabicTitle": "كتاب صلاة الاستسقاء",
+    "hinglishTitle": "Namaz-e-Istisqa (Dua-e-Baarish), Rida Palatna Aur Aandhi Ki Duayein",
     "hadithCount": 19,
-    "startHadith": 1960,
-    "endHadith": 1978,
-    "chapterCount": 1
+    "startHadith": 894,
+    "endHadith": 900,
+    "chapterCount": 2
   },
   {
     "num": 10,
     "title": "The Book of Prayer - Eclipses",
     "arabicTitle": "كتاب الكسوف",
-    "hinglishTitle": "Salatul Kusoof (Suraj Aur Chand Grahan Ki Namaz)",
+    "hinglishTitle": "Suraj Aur Chand Grahan (Kusuf wa Khusuf) Ki Namaz Aur Tauba-o-Istighfar",
     "hadithCount": 31,
-    "startHadith": 1979,
-    "endHadith": 2009,
-    "chapterCount": 1
+    "startHadith": 901,
+    "endHadith": 915,
+    "chapterCount": 2
   },
   {
     "num": 11,
     "title": "The Book of Prayer - Funerals",
     "arabicTitle": "كتاب الجنائز",
-    "hinglishTitle": "Janaza Ki Namaz Aur Tadfeen Ke Ahkaam",
+    "hinglishTitle": "Janaza Ke Ahkaam, Mayyit Ka Ghusl, Kafan, Namaz-e-Janazah Aur Dafan",
     "hadithCount": 138,
-    "startHadith": 2010,
-    "endHadith": 2147,
-    "chapterCount": 1
+    "startHadith": 916,
+    "endHadith": 978,
+    "chapterCount": 5
   },
   {
     "num": 12,
     "title": "The Book of Zakat",
     "arabicTitle": "كتاب الزكاة",
-    "hinglishTitle": "Zakat Aur Sadqaat Ke Ahkaam",
+    "hinglishTitle": "Zakat Ke Ahkaam, Nisab, Sadaqat-ul-Fitr Aur Nafli Khairat",
     "hadithCount": 231,
-    "startHadith": 2148,
-    "endHadith": 2378,
-    "chapterCount": 1
+    "startHadith": 979,
+    "endHadith": 1078,
+    "chapterCount": 6
   },
   {
     "num": 13,
     "title": "The Book of Fasting",
     "arabicTitle": "كتاب الصيام",
-    "hinglishTitle": "Roze (Fasting) Ke Ahkaam Aur Fazilat",
+    "hinglishTitle": "Ramadan Ke Roze, Sehri, Iftar, Shab-e-Qadr Aur Nafli Roze",
     "hadithCount": 285,
-    "startHadith": 2379,
-    "endHadith": 2663,
-    "chapterCount": 1
+    "startHadith": 1079,
+    "endHadith": 1170,
+    "chapterCount": 8
   },
   {
     "num": 14,
     "title": "The Book of I'tikaf",
     "arabicTitle": "كتاب الاعتكاف",
-    "hinglishTitle": "I'tikaf Ke Ahkaam",
+    "hinglishTitle": "Ramadan Ke Aakhri Ashray Ka I'tikaf Aur Masjid Mein Qiyam",
     "hadithCount": 11,
-    "startHadith": 2664,
-    "endHadith": 2674,
+    "startHadith": 1171,
+    "endHadith": 1176,
     "chapterCount": 1
   },
   {
     "num": 15,
     "title": "The Book of Pilgrimage",
     "arabicTitle": "كتاب الحج",
-    "hinglishTitle": "Hajj Aur Umrah Ka Mukammal Bayan",
+    "hinglishTitle": "Hajj Aur Umrah Ke Manasik, Ahram, Tawaf, Sa'i, Wuqoof-e-Arafat Aur Ramy",
     "hadithCount": 601,
-    "startHadith": 2675,
-    "endHadith": 3275,
-    "chapterCount": 1
+    "startHadith": 1177,
+    "endHadith": 1399,
+    "chapterCount": 8
   },
   {
     "num": 16,
     "title": "The Book of Marriage",
     "arabicTitle": "كتاب النكاح",
-    "hinglishTitle": "Nikah Aur Rishtedaari Ke Ahkaam",
+    "hinglishTitle": "Nikah Ke Ahkaam, Deendaar Biwi Ka Intikhab, Mahr, Walimah Aur Huqooq",
     "hadithCount": 169,
-    "startHadith": 3276,
-    "endHadith": 3444,
-    "chapterCount": 1
+    "startHadith": 1400,
+    "endHadith": 1443,
+    "chapterCount": 5
   },
   {
     "num": 17,
     "title": "The Book of Suckling",
     "arabicTitle": "كتاب الرضاع",
-    "hinglishTitle": "Raza'at (Doodh Pilane) Ke Masail",
+    "hinglishTitle": "Raza'at (Doodh Peene) Ke Ahkaam Aur Hurmat-e-Nikah",
     "hadithCount": 84,
-    "startHadith": 3445,
-    "endHadith": 3528,
-    "chapterCount": 1
+    "startHadith": 1444,
+    "endHadith": 1470,
+    "chapterCount": 2
   },
   {
     "num": 18,
     "title": "The Book of Divorce",
     "arabicTitle": "كتاب الطلاق",
-    "hinglishTitle": "Talaq Aur Iddat Ke Masail",
+    "hinglishTitle": "Talaq-e-Sunnat, Haiz Mein Talaq Ki Mumani'at Aur Iddat Ke Ahkaam",
     "hadithCount": 87,
-    "startHadith": 3529,
-    "endHadith": 3615,
-    "chapterCount": 1
+    "startHadith": 1471,
+    "endHadith": 1491,
+    "chapterCount": 3
   },
   {
     "num": 19,
     "title": "The Book of Invoking Curses",
     "arabicTitle": "كتاب اللعان",
-    "hinglishTitle": "Li'an Ke Ahkaam",
+    "hinglishTitle": "Li'an Ka Bayan: Zina Ke Ilzam Par Mian Biwi Ki Qasmein Aur Alhedgi",
     "hadithCount": 27,
-    "startHadith": 3616,
-    "endHadith": 3642,
+    "startHadith": 1492,
+    "endHadith": 1500,
     "chapterCount": 1
   },
   {
     "num": 20,
     "title": "The Book of Emancipating Slaves",
     "arabicTitle": "كتاب العتق",
-    "hinglishTitle": "Ghulam Azaad Karne Ki Fazilat",
+    "hinglishTitle": "Azaadi-e-Ghulam Ki Fazilat, Kaffarah Aur Wala' Ka Bayan",
     "hadithCount": 30,
-    "startHadith": 3643,
-    "endHadith": 3672,
+    "startHadith": 1501,
+    "endHadith": 1510,
     "chapterCount": 1
   },
   {
     "num": 21,
     "title": "The Book of Transactions",
     "arabicTitle": "كتاب البيوع",
-    "hinglishTitle": "Kharid-o-Farokht (Business Transactions) Ke Masail",
+    "hinglishTitle": "Kharid-o-Farokht, Halal Tijarat, Khiyar-e-Majlis Aur Dhoke Ki Mumani'at",
     "hadithCount": 160,
-    "startHadith": 3673,
-    "endHadith": 3832,
-    "chapterCount": 1
+    "startHadith": 1511,
+    "endHadith": 1550,
+    "chapterCount": 6
   },
   {
     "num": 22,
     "title": "The Book of Musaqah",
     "arabicTitle": "كتاب المساقاة",
-    "hinglishTitle": "Batai, Kheti Aur Qarz Ke Ahkaam",
+    "hinglishTitle": "Sood (Riba) Ki Hurmat, Tabadla-e-Zar, Batai Aur Qarz Ke Ahkaam",
     "hadithCount": 178,
-    "startHadith": 3833,
-    "endHadith": 4010,
-    "chapterCount": 1
+    "startHadith": 1551,
+    "endHadith": 1613,
+    "chapterCount": 6
   },
   {
     "num": 23,
     "title": "The Book of the Rules of Inheritance",
     "arabicTitle": "كتاب الفرائض",
-    "hinglishTitle": "Wirasat (Meeras) Ke Taqseem Ke Qawaneen",
+    "hinglishTitle": "Ilm-ul-Fara'id: Wirasat Ke Qurani Hisse, Asabah Aur Kalalah Ke Ahkaam",
     "hadithCount": 23,
-    "startHadith": 4011,
-    "endHadith": 4033,
-    "chapterCount": 1
+    "startHadith": 1614,
+    "endHadith": 1619,
+    "chapterCount": 3
   },
   {
     "num": 24,
     "title": "The Book of Gifts",
     "arabicTitle": "كتاب الهبات",
-    "hinglishTitle": "Hiba (Tohfa / Gifts) Dene Ke Ahkaam",
+    "hinglishTitle": "Tohfe (Hiba) Ke Ahkaam, Aulad Mein Barabari Aur Wapas Lene Ki Mumani'at",
     "hadithCount": 41,
-    "startHadith": 4034,
-    "endHadith": 4074,
-    "chapterCount": 1
+    "startHadith": 1620,
+    "endHadith": 1626,
+    "chapterCount": 3
   },
   {
     "num": 25,
     "title": "The Book of Wills",
     "arabicTitle": "كتاب الوصية",
-    "hinglishTitle": "Wasiyat Ke Masail",
+    "hinglishTitle": "Wasiyat Likhna, One-Third Ki Hadd Aur Sadqa-e-Jariyah Ka Bayan",
     "hadithCount": 31,
-    "startHadith": 4075,
-    "endHadith": 4105,
-    "chapterCount": 1
+    "startHadith": 1627,
+    "endHadith": 1637,
+    "chapterCount": 3
   },
   {
     "num": 26,
     "title": "The Book of Vows",
     "arabicTitle": "كتاب النذر",
-    "hinglishTitle": "Nazr Aur Mannat Ke Ahkaam",
+    "hinglishTitle": "Nazar (Mannat) Poori Karna, Gunah Ki Nazar Aur Uska Kaffarah",
     "hadithCount": 18,
-    "startHadith": 4106,
-    "endHadith": 4123,
-    "chapterCount": 1
+    "startHadith": 1638,
+    "endHadith": 1645,
+    "chapterCount": 3
   },
   {
     "num": 27,
     "title": "The Book of Oaths",
     "arabicTitle": "كتاب الأيمان",
-    "hinglishTitle": "Qasam (Aimaan) Khane Aur Kaffara Ke Masail",
+    "hinglishTitle": "Qasam Ke Ahkaam, Ghairullah Ki Qasam Ki Hurmat Aur Kaffarah",
     "hadithCount": 88,
-    "startHadith": 4124,
-    "endHadith": 4211,
-    "chapterCount": 1
+    "startHadith": 1646,
+    "endHadith": 1668,
+    "chapterCount": 4
   },
   {
     "num": 28,
-    "title": "The Book of Oaths, Muharibin, Qasas (Retaliation), and Diyat (Blood Money)",
+    "title": "The Book of Oaths, Muharibin, Qasas, and Diyat",
     "arabicTitle": "كتاب القسامة والمحاربين والقصاص والديات",
-    "hinglishTitle": "Qasas, Diyat Aur Hudood Ke Ahkaam",
+    "hinglishTitle": "Qasamah, Dacoity Ki Had, Jaan Ka Qisas Aur Khoon-Baha (Diyat)",
     "hadithCount": 56,
-    "startHadith": 4212,
-    "endHadith": 4267,
-    "chapterCount": 1
+    "startHadith": 1669,
+    "endHadith": 1683,
+    "chapterCount": 4
   },
   {
     "num": 29,
     "title": "The Book of Legal Punishments",
     "arabicTitle": "كتاب الحدود",
-    "hinglishTitle": "Shar'ee Sazayein (Hudood) Ke Ahkaam",
+    "hinglishTitle": "Hudood-e-Shara: Zina Ki Hadd (Rajam), Chori (Sariqah) Aur Sharaab Noshi",
     "hadithCount": 72,
-    "startHadith": 4268,
-    "endHadith": 4339,
-    "chapterCount": 1
+    "startHadith": 1684,
+    "endHadith": 1710,
+    "chapterCount": 3
   },
   {
     "num": 30,
     "title": "The Book of Judicial Decisions",
     "arabicTitle": "كتاب الأقضية",
-    "hinglishTitle": "Faislay Aur Adalat (Judiciary) Ke Qawaneen",
+    "hinglishTitle": "Qazi Ke Faisle, Ijtihad Ka Ajar, Bayyinah Aur Gusse Mein Faisle Ki Mumani'at",
     "hadithCount": 28,
-    "startHadith": 4340,
-    "endHadith": 4367,
-    "chapterCount": 1
+    "startHadith": 1711,
+    "endHadith": 1721,
+    "chapterCount": 3
   },
   {
     "num": 31,
     "title": "The Book of Lost Property",
     "arabicTitle": "كتاب اللقطة",
-    "hinglishTitle": "Giri Hui Cheez (Luqta) Ke Ahkaam",
+    "hinglishTitle": "Luqatah (Giri Hui Cheez), Gumshuda Janwar Aur Mehmaan-Nawazi Ke Ahkaam",
     "hadithCount": 20,
-    "startHadith": 4368,
-    "endHadith": 4387,
-    "chapterCount": 1
+    "startHadith": 1722,
+    "endHadith": 1729,
+    "chapterCount": 3
   },
   {
     "num": 32,
     "title": "The Book of Jihad and Expeditions",
     "arabicTitle": "كتاب الجهاد والسير",
-    "hinglishTitle": "Jihad Aur Ghazwaat Ka Bayan",
+    "hinglishTitle": "Jihad Ke Aadaab, Sulh-e-Hudaibiyah, Maal-e-Ghaneemat Aur Ghazwat-e-Nabawi",
     "hadithCount": 182,
-    "startHadith": 4388,
-    "endHadith": 4569,
-    "chapterCount": 1
+    "startHadith": 1730,
+    "endHadith": 1817,
+    "chapterCount": 5
   },
   {
     "num": 33,
     "title": "The Book on Government",
     "arabicTitle": "كتاب الإمارة",
-    "hinglishTitle": "Imarat (Governance) Aur Qayadat Ke Usul",
+    "hinglishTitle": "Imarat (Hukoomat) Ke Usool, Ameer Ki Ita'at, Re'aya Ke Huqooq Aur Shahadat Ki Fazilat",
     "hadithCount": 266,
-    "startHadith": 4570,
-    "endHadith": 4835,
-    "chapterCount": 1
+    "startHadith": 1818,
+    "endHadith": 1928,
+    "chapterCount": 6
   },
   {
     "num": 34,
     "title": "The Book of Hunting, Slaughter, and what may be Eaten",
     "arabicTitle": "كتاب الصيد والذبائح وما يؤكل من الحيوان",
-    "hinglishTitle": "Shikaar Aur Zabah Ke Ahkaam",
+    "hinglishTitle": "Shikar Ke Ahkaam, Zabiha Ke Aadaab, Halal Wa Haram Janwar Aur Gosht",
     "hadithCount": 92,
-    "startHadith": 4836,
-    "endHadith": 4927,
-    "chapterCount": 1
+    "startHadith": 1929,
+    "endHadith": 1959,
+    "chapterCount": 4
   },
   {
     "num": 35,
     "title": "The Book of Sacrifices",
-    "arabicTitle": "كتاب الأضاحى",
-    "hinglishTitle": "Qurbani Ke Ahkaam Aur Sharait",
+    "arabicTitle": "كتاب الأضاحي",
+    "hinglishTitle": "Qurbani Ke Ahkaam, Janwar Ki Umar, Baal-Nakhun Na Katwana Aur Gosht Ki Taqseem",
     "hadithCount": 62,
-    "startHadith": 4928,
-    "endHadith": 4989,
-    "chapterCount": 1
+    "startHadith": 1960,
+    "endHadith": 1978,
+    "chapterCount": 4
   },
   {
     "num": 36,
     "title": "The Book of Drinks",
     "arabicTitle": "كتاب الأشربة",
-    "hinglishTitle": "Peene Ki Cheezein Aur Sharab Ki Hurmat",
+    "hinglishTitle": "Sharaab Ki Qat'ee Hurmat, Nabeedh, Peene Ke Aadaab Aur Bartan Dhakna",
     "hadithCount": 257,
-    "startHadith": 4990,
-    "endHadith": 5246,
-    "chapterCount": 1
+    "startHadith": 1979,
+    "endHadith": 2064,
+    "chapterCount": 4
   },
   {
     "num": 37,
     "title": "The Book of Clothes and Adornment",
     "arabicTitle": "كتاب اللباس والزينة",
-    "hinglishTitle": "Libas Aur Zeenat (Clothing & Adornment)",
+    "hinglishTitle": "Resham Aur Sona, Isbal-e-Izar Ki Mumani'at, Tasweer-kashi Aur Fitrat Ki Sunnatein",
     "hadithCount": 193,
-    "startHadith": 5247,
-    "endHadith": 5439,
-    "chapterCount": 1
+    "startHadith": 2065,
+    "endHadith": 2130,
+    "chapterCount": 4
   },
   {
     "num": 38,
     "title": "The Book of Manners and Etiquette",
-    "arabicTitle": "كتاب الآداب",
-    "hinglishTitle": "Husn-e-Akhlaq Aur Aadaab-e-Zindagi",
+    "arabicTitle": "كتاب الأدب",
+    "hinglishTitle": "Achhe Naam Rakhna, Bura Naam Badalna, Majlis Ke Aadaab Aur Kaan-phusi Ki Mumani'at",
     "hadithCount": 60,
-    "startHadith": 5440,
-    "endHadith": 5499,
-    "chapterCount": 1
+    "startHadith": 2131,
+    "endHadith": 2159,
+    "chapterCount": 3
   },
   {
     "num": 39,
     "title": "The Book of Greetings",
     "arabicTitle": "كتاب السلام",
-    "hinglishTitle": "Salaam Aur Ijazat Lene Ke Aadaab",
+    "hinglishTitle": "Salam Phailana, Ahle Kitab Ka Jawab, Isti'dhan (Ijazat) Aur Nazar-e-Bad Ka Dam",
     "hadithCount": 212,
-    "startHadith": 5500,
-    "endHadith": 5711,
-    "chapterCount": 1
+    "startHadith": 2160,
+    "endHadith": 2245,
+    "chapterCount": 4
   },
   {
     "num": 40,
     "title": "The Book Concerning the Use of Correct Words",
     "arabicTitle": "كتاب الألفاظ من الأدب وغيرها",
-    "hinglishTitle": "Guftagu Aur Alfaaz Ke Sahih Istemal",
+    "hinglishTitle": "Alfaz Ka Sahi Istemal: Zamane Ko Bura Na Kehna Aur Zabaan Ki Hifazat",
     "hadithCount": 23,
-    "startHadith": 5712,
-    "endHadith": 5734,
-    "chapterCount": 1
+    "startHadith": 2246,
+    "endHadith": 2254,
+    "chapterCount": 3
   },
   {
     "num": 41,
     "title": "The Book of Poetry",
     "arabicTitle": "كتاب الشعر",
-    "hinglishTitle": "Shayari Ke Mutalliq Shar'ee Ahkaam",
+    "hinglishTitle": "Hikmat-Bhari Shayari Ki Ijazat Aur Behooda Shayari Ki Mumani'at",
     "hadithCount": 11,
-    "startHadith": 5735,
-    "endHadith": 5745,
-    "chapterCount": 1
+    "startHadith": 2255,
+    "endHadith": 2260,
+    "chapterCount": 2
   },
   {
     "num": 42,
     "title": "The Book of Dreams",
     "arabicTitle": "كتاب الرؤيا",
-    "hinglishTitle": "Khwabon Ki Tabeer (Dreams) Ka Bayan",
+    "hinglishTitle": "Sacha Khwab Nabuwwat Ka Hissa, Ziyarat-e-Nabawi Aur Bura Khwab",
     "hadithCount": 41,
-    "startHadith": 5746,
-    "endHadith": 5786,
-    "chapterCount": 1
+    "startHadith": 2261,
+    "endHadith": 2275,
+    "chapterCount": 3
   },
   {
     "num": 43,
     "title": "The Book of Virtues",
     "arabicTitle": "كتاب الفضائل",
-    "hinglishTitle": "Nabi (ﷺ) Aur Ambia Ke Fazail-o-Kamaalat",
+    "hinglishTitle": "Khatam-un-Nabiyyeen (ﷺ) Ki Fazilat, Husn-o-Jamal, Mojizaat Aur Hauz-e-Kausar",
     "hadithCount": 226,
-    "startHadith": 5787,
-    "endHadith": 6012,
-    "chapterCount": 1
+    "startHadith": 2276,
+    "endHadith": 2380,
+    "chapterCount": 5
   },
   {
     "num": 44,
     "title": "The Book of the Merits of the Companions",
-    "arabicTitle": "كتاب فضائل الصحابة رضى الله تعالى عنهم",
-    "hinglishTitle": "Sahaba Karam (رضي الله عنهم) Ke Fazail",
+    "arabicTitle": "كتاب فضائل الصحابة",
+    "hinglishTitle": "Khulafa-e-Rashideen, Ahle Badr, Ahle Bait Aur Sahaba-e-Karam Ki Hurmat",
     "hadithCount": 328,
-    "startHadith": 6013,
-    "endHadith": 6340,
-    "chapterCount": 1
+    "startHadith": 2381,
+    "endHadith": 2547,
+    "chapterCount": 5
   },
   {
     "num": 45,
-    "title": "The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship",
+    "title": "The Book of Virtue, Good Manners, and Joining Ties of Kinship",
     "arabicTitle": "كتاب البر والصلة والآداب",
-    "hinglishTitle": "Sila Rehmi Aur Husn-e-Sulook",
+    "hinglishTitle": "Walidain Ka Haq, Sila-Rehmi, Aapas Ke Huqooq Aur Zulm Ki Hurmat",
     "hadithCount": 217,
-    "startHadith": 6341,
-    "endHadith": 6557,
-    "chapterCount": 1
+    "startHadith": 2548,
+    "endHadith": 2642,
+    "chapterCount": 5
   },
   {
     "num": 46,
     "title": "The Book of Destiny",
     "arabicTitle": "كتاب القدر",
-    "hinglishTitle": "Taqdeer (Qadr) Par Imaan Ka Bayan",
+    "hinglishTitle": "Taqdeer Ka Bayan: Maa Ke Pet Mein Tehreer, Aamaal Aur Raza-bil-Qada",
     "hadithCount": 52,
-    "startHadith": 6558,
-    "endHadith": 6609,
-    "chapterCount": 1
+    "startHadith": 2643,
+    "endHadith": 2664,
+    "chapterCount": 3
   },
   {
     "num": 47,
     "title": "The Book of Knowledge",
     "arabicTitle": "كتاب العلم",
-    "hinglishTitle": "Ilm-e-Deen Ki Ahmiyat Aur Uski Talab",
+    "hinglishTitle": "Ilm Ka Uth Jana, Ulema Ki Wafat, Mutashabihat Aur Sunnat-e-Hasana",
     "hadithCount": 30,
-    "startHadith": 6610,
-    "endHadith": 6639,
-    "chapterCount": 1
+    "startHadith": 2665,
+    "endHadith": 2674,
+    "chapterCount": 3
   },
   {
     "num": 48,
-    "title": "The Book Pertaining to the Remembrance of Allah, Supplication, Repentance and Seeking Forgiveness",
+    "title": "The Book Pertaining to Remembrance of Allah, Supplication, and Forgiveness",
     "arabicTitle": "كتاب الذكر والدعاء والتوبة والاستغفار",
-    "hinglishTitle": "Zikr, Dua Aur Tauba-o-Istighfar",
+    "hinglishTitle": "Zikr-e-Ilahi, Majalis-e-Zikr, Dua Ke Aadaab Aur Masnoon Istighfar",
     "hadithCount": 127,
-    "startHadith": 6640,
-    "endHadith": 6766,
-    "chapterCount": 1
+    "startHadith": 2675,
+    "endHadith": 2743,
+    "chapterCount": 4
   },
   {
     "num": 49,
     "title": "The Book of Heart-Melting Traditions",
     "arabicTitle": "كتاب الرقاق",
-    "hinglishTitle": "Dil Ko Narm Karne Wali Baatein (Riqaq)",
+    "hinglishTitle": "Dunya Ki Haqeeqat, Maal Ki Aazmaish Aur Ghareebon Ki Fazilat",
     "hadithCount": 15,
-    "startHadith": 6767,
-    "endHadith": 6781,
-    "chapterCount": 1
+    "startHadith": 2744,
+    "endHadith": 2750,
+    "chapterCount": 2
   },
   {
     "num": 50,
     "title": "The Book of Repentance",
     "arabicTitle": "كتاب التوبة",
-    "hinglishTitle": "Tauba Ki Qubooliyat Aur Allah Ki Rahmat",
+    "hinglishTitle": "Tauba Ki Fazilat, 100 Qatl Karne Wale Ki Bakhshish Aur Tauba Ka Darwaza",
     "hadithCount": 68,
-    "startHadith": 6782,
-    "endHadith": 6849,
-    "chapterCount": 1
+    "startHadith": 2751,
+    "endHadith": 2771,
+    "chapterCount": 3
   },
   {
     "num": 51,
     "title": "Characteristics of The Hypocrites And Rulings Concerning Them",
     "arabicTitle": "كتاب صفات المنافقين وأحكامهم",
-    "hinglishTitle": "Munafiqon Ki Nishaniyan Aur Ahkaam",
+    "hinglishTitle": "Munafiqeen Ki Nishaniyan, Abdullah bin Ubayy Aur Aqabah Ki Sazish",
     "hadithCount": 21,
-    "startHadith": 6850,
-    "endHadith": 6870,
-    "chapterCount": 1
+    "startHadith": 2772,
+    "endHadith": 2784,
+    "chapterCount": 3
   },
   {
     "num": 52,
     "title": "Characteristics of the Day of Judgment, Paradise, and Hell",
     "arabicTitle": "كتاب صفة القيامة والجنة والنار",
-    "hinglishTitle": "Qayamat, Jannat Aur Jahannam Ka Bayan",
+    "hinglishTitle": "Qayamat Ka Din, Hashr Ka Maidan, Jahannam Ka Azaab Aur Hisab-Kitab",
     "hadithCount": 82,
-    "startHadith": 6871,
-    "endHadith": 6952,
-    "chapterCount": 1
+    "startHadith": 2785,
+    "endHadith": 2821,
+    "chapterCount": 4
   },
   {
     "num": 53,
     "title": "The Book of Paradise, its Description, its Bounties and its Inhabitants",
     "arabicTitle": "كتاب الجنة وصفة نعيمها وأهلها",
-    "hinglishTitle": "Jannat Ki Nematein Aur Ahle Jannat",
+    "hinglishTitle": "Jannat Ki Nematon Ka Bayan, Mehalat, Aakhri Jannati Aur Deedar-e-Ilahi",
     "hadithCount": 103,
-    "startHadith": 6953,
-    "endHadith": 7055,
-    "chapterCount": 1
+    "startHadith": 2822,
+    "endHadith": 2879,
+    "chapterCount": 4
   },
   {
     "num": 54,
     "title": "The Book of Tribulations and Portents of the Last Hour",
     "arabicTitle": "كتاب الفتن وأشراط الساعة",
-    "hinglishTitle": "Aakhri Zamaane Ke Fitne Aur Qayamat Ki Nishaniyan",
+    "hinglishTitle": "Qayamat Ki Badi Nishaniyan, Dajjal Ka Khurooj, Yajooj-Majooj Aur Andhere Fitne",
     "hadithCount": 177,
-    "startHadith": 7056,
-    "endHadith": 7232,
-    "chapterCount": 1
+    "startHadith": 2880,
+    "endHadith": 2955,
+    "chapterCount": 5
   },
   {
     "num": 55,
     "title": "The Book of Zuhd and Softening of Hearts",
     "arabicTitle": "كتاب الزهد والرقائق",
-    "hinglishTitle": "Duniya Se Be-Raghbati (Zuhd) Aur Aakhirat Ki Fikr",
+    "hinglishTitle": "Nabi (ﷺ) Ki Saadgi, Riyakari Ki Hurmat, Khuloos-e-Niyyat Aur Dunya Ki Haqeeqat",
     "hadithCount": 96,
-    "startHadith": 7233,
-    "endHadith": 7328,
-    "chapterCount": 1
+    "startHadith": 2956,
+    "endHadith": 3014,
+    "chapterCount": 4
   },
   {
     "num": 56,
     "title": "The Book of Commentary on the Qur'an",
     "arabicTitle": "كتاب التفسير",
-    "hinglishTitle": "Quran-e-Pak Ki Tafseer Aur Aayat Ke Shan-e-Nuzool",
+    "hinglishTitle": "Tafseer-e-Quran: Surah Fatiha, Baqarah, Al-Kawthar Aur Shan-e-Nuzool Ki Ahadees",
     "hadithCount": 40,
-    "startHadith": 7329,
-    "endHadith": 7368,
-    "chapterCount": 1
+    "startHadith": 3015,
+    "endHadith": 3033,
+    "chapterCount": 3
   }
 ]

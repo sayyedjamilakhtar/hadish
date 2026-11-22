@@ -56,8 +56,8 @@ export default function HadithIndexPage() {
       arabicTitle: "صحيح مسلم",
       compiler: "Imam Muslim bin al-Hajjaj",
       compilerDates: "204–261 AH",
-      hadithCount: `${totalMuslimHadiths.toLocaleString()} Hadiths`,
-      sectionsCount: `${muslimBooks.length} Books`,
+      hadithCount: "3,033 Hadiths (7,450+ Asnad)",
+      sectionsCount: "56 Books + Introduction",
       description:
         "The second canonical compilation of Sahih traditions, celebrated worldwide for its strict thematic arrangement, precise textual integrity, and unbroken chains of transmission.",
       isAvailable: true,
